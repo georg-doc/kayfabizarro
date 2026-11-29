@@ -11,6 +11,7 @@
 2. **NPCs:** Figuren, Porträts, Präsenz in der Welt.
 3. **Gesamtdesign:** ein Look über Welt, HUD und Bühnen.
 4. **Kickoff (Leitspiel):** Arena-Skins, Wagen inklusive VFX, Deformer und SFX, HUD, Logo/Skins, Bot-TV als Bildschirmschoner.
+   - **Offene Option (Georg 30.11.):** Skylines und Arena-Kulissen als modulare PNG-Ebenen mit Parallaxe statt nur 3D. Dafür braucht es ein Mentalmodell für alle Kameras (Verfolgung, Ballkamera, TV-Totale, Cockpit, Replay): Tiefenringe, Horizontlinie, Ausrichtung zur Kamera, Übergang zu den 3D-Teilen (Voxel-Stadt, Banden). Bitte im Plan gegen die 3D-Variante abwägen (Wirkung, Kosten, Skin-Wechsel) und als Wahl mit Bild an Georg.
 5. **Laufend:** Creative R&D (Spiele, Shader, Patch-Games, CC0-Funde → visuelle Experimente) und Visual Asset Librarian (vorhandene Bausteine katalogisieren und kombinieren statt neu zu generieren).
 
 ## 2 · Eingänge (alles lesen, bevor du planst)
