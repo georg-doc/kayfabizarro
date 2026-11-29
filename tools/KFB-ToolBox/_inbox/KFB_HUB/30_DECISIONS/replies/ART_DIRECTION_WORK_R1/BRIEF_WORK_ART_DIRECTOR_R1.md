@@ -12,7 +12,8 @@
 3. **Gesamtdesign:** ein Look über Welt, HUD und Bühnen.
 4. **Kickoff (Leitspiel):** Arena-Skins, Wagen inklusive VFX, Deformer und SFX, HUD, Logo/Skins, Bot-TV als Bildschirmschoner.
    - **Offene Option (Georg 30.11.):** Skylines und Arena-Kulissen als modulare PNG-Ebenen mit Parallaxe statt nur 3D. Dafür braucht es ein Mentalmodell für alle Kameras (Verfolgung, Ballkamera, TV-Totale, Cockpit, Replay): Tiefenringe, Horizontlinie, Ausrichtung zur Kamera, Übergang zu den 3D-Teilen (Voxel-Stadt, Banden). Bitte im Plan gegen die 3D-Variante abwägen (Wirkung, Kosten, Skin-Wechsel) und als Wahl mit Bild an Georg.
-5. **Laufend:** Creative R&D (Spiele, Shader, Patch-Games, CC0-Funde → visuelle Experimente) und Visual Asset Librarian (vorhandene Bausteine katalogisieren und kombinieren statt neu zu generieren).
+5. **Sound Design (Georg 30.11.: SFX „mehr als suboptimal“):** Klang als Teil der Art Direction, vor allem im Kickoff (Motor, Reifen, Boost, Aufprall, Ball, Tor, Publikum) und in der Welt; dazu **Bubble FM** (unser Radio, Core-Feature, q909) als durchgehende Musik- und Moderations-Ebene in Kickoff, Racer und Welt. Befund, Vorschlag und Jobaufteilung wie bei den Bildern; Klangbeispiele als Referenz-Links, nichts herunterladen.
+6. **Laufend:** Creative R&D (Spiele, Shader, Patch-Games, CC0-Funde → visuelle Experimente) und Visual Asset Librarian (vorhandene Bausteine katalogisieren und kombinieren statt neu zu generieren).
 
 ## 2 · Eingänge (alles lesen, bevor du planst)
 - **Spielbilder (privat):** Repo `georg-doc/KFB-Stunt-Car-Race`, Zweig `ad/work-r0`, Ordner `ad/work-r0/` mit README (Startzone-Auftakt, Wald von oben, Spielkamera, Kicker, Boxen, HUD-Entwurf).
