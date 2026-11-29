@@ -1,0 +1,587 @@
+{
+ "schema": "kfb.writers-room-sample/1",
+ "note": "Stichprobe nur aus dem Bestand, nichts neu geschrieben. tr1 = Entwurf, von Georg NICHT abgenommen (Urteil 24.10.: Der Tratsch ist okay, aber die Triplets sind falsch; Form an Mission Control 1 bis 11 abgenickt). Die tr1-Zeilen sind das Material, das der Writers Room verbessern soll, kein Vorbild.",
+ "sources": {
+  "cards": "nahkampf-wt src/data/cards.json (Druckfassung, Felder [deckIndex, nummer, cardName, power, lore])",
+  "tr1": "nahkampf-wt src/data/npc/tratsch/tratsch-data.r1.json (Quelle georg-doc/kayfabizarro ws-song/workshop-r1 @a428e091)",
+  "openers": "nahkampf-wt src/data/spoken/ssot-lines.r1.json"
+ },
+ "tr1CountsByDeck": {
+  "frizzlebob_s_mission_control": 56,
+  "the_bards_barnyard_beatdown": 49,
+  "sonic_warfare_music_history_01": 40,
+  "the_kayfabe_money_trail_9_11": 55,
+  "symphonic_savagery": 56,
+  "geopolitical_thrillers_conspiracy_theories": 43,
+  "frizzlebob_s_ego_mania_narcissist": 48,
+  "anti_rules_toolkit": 56,
+  "shadow_politics": 38,
+  "the_biology_of_rebellion_hilfe_ich_bin_ein_mensc": 33,
+  "cinematic_kayfabizarro_2": 56
+ },
+ "tripletSample": {
+  "frizzlebob_s_mission_control": {
+   "deckTitle": "Uncle FrizzleBob’s Mission Control Deck",
+   "cards": [
+    {
+     "cardNumber": 1,
+     "cardName": "Cartography Sidequest",
+     "power": "Weaponized FOMO - Target opponent must skip their next turn to draw cards they are not allowed to look at.",
+     "lore": "Go everywhere on the map. Prove to the machine that you have surveyed every inch of your own cage.",
+     "tr1Triplet": "Go everywhere on the map with Cartography Sidequest and prove to the machine you surveyed every inch of your own cage."
+    },
+    {
+     "cardNumber": 2,
+     "cardName": "Level Goal",
+     "power": "Goalpost Shift - Move target opponent's victory token back three spaces.",
+     "lore": "Reach the end of the level. Your reward is a slightly harder level.",
+     "tr1Triplet": "Reach the end of the Level Goal, and your reward is a slightly harder level."
+    },
+    {
+     "cardNumber": 3,
+     "cardName": "The Maze",
+     "power": "Cognitive Loop - Force opponent to shuffle their hand into their deck and redraw the same number minus one.",
+     "lore": "Find an exit to the level. Spoilers: there is no outside.",
+     "tr1Triplet": "Find an exit to The Maze? Spoilers, there is no outside."
+    },
+    {
+     "cardNumber": 4,
+     "cardName": "It's All Upstairs From Here",
+     "power": "False Summit - Cancel an opponent's action just as it resolves.",
+     "lore": "Ascend to the top of a tower to fight a guy who could have just met you in the lobby.",
+     "tr1Triplet": "It's All Upstairs From Here, so you ascend a tower to fight a guy who could have just met you in the lobby."
+    },
+    {
+     "cardNumber": 5,
+     "cardName": "Run or Die",
+     "power": "Panic Attack - Opponent must play their next card in 3 seconds or discard it.",
+     "lore": "Go that way and don't stop. The illusion of choice, accelerated.",
+     "tr1Triplet": "Run or Die, so go that way and don't stop. The illusion of choice, accelerated."
+    },
+    {
+     "cardNumber": 6,
+     "cardName": "Escape Sequence",
+     "power": "Scripted Collapse - Destroy all resource cards currently in play. Everyone starts running.",
+     "lore": "Run away from danger until you reach safety. Safety is a cutscene.",
+     "tr1Triplet": "Escape Sequence runs you away from danger until you reach safety, and safety is a cutscene."
+    }
+   ]
+  },
+  "the_bards_barnyard_beatdown": {
+   "deckTitle": "The Bard's Barnyard Beatdown",
+   "cards": [
+    {
+     "cardNumber": 1,
+     "cardName": "The Rib-Breaker",
+     "power": "THE FALL: Flip a coin. If heads, opponent loses 3 Ribs (HP).",
+     "lore": "He that escapes me without some shaky limb shall acquit him well.",
+     "tr1Triplet": "Flip a coin for The Rib-Breaker, and if heads, the fall breaks your ribs."
+    },
+    {
+     "cardNumber": 2,
+     "cardName": "The Youngest Brother",
+     "power": "SPIRIT OF MY FATHER: Gain +1 Attack for every turn you have been losing.",
+     "lore": "The spirit of my father begins to mutiny against this servitude.",
+     "tr1Triplet": "The Youngest Brother has been losing, so the spirit of his father begins to mutiny against this servitude."
+    },
+    {
+     "cardNumber": 3,
+     "cardName": "The Tyrant Brother",
+     "power": "KINDLE THE BOY: Force target to attack the strongest enemy, not you.",
+     "lore": "I had as lief thou didst break his neck as his finger.",
+     "tr1Triplet": "The Tyrant Brother forces the boy to attack the strongest, and would as lief he break his neck as his finger."
+    },
+    {
+     "cardNumber": 4,
+     "cardName": "The Old Servant",
+     "power": "THRIFTY HIRE: Sacrifice this card to fully heal another character.",
+     "lore": "I have lost my teeth in your service.",
+     "tr1Triplet": "The Old Servant has lost his teeth in your service, so sacrifice him to fully heal another character."
+    },
+    {
+     "cardNumber": 5,
+     "cardName": "The Exile",
+     "power": "SWEET ADVERSITY: Draw two cards whenever you take damage from the environment.",
+     "lore": "This our life finds tongues in trees and books in running brooks.",
+     "tr1Triplet": "Whenever The Exile takes adversity from the environment, he finds books in running brooks."
+    },
+    {
+     "cardNumber": 6,
+     "cardName": "The Melancholy Sad-Sack",
+     "power": "SUCK MELANCHOLY: Drain 1 Action Point from opponent to restore your own Ego.",
+     "lore": "I can suck melancholy out of a song as a weasel sucks eggs.",
+     "tr1Triplet": "As a weasel sucks eggs, The Melancholy Sad-Sack sucks melancholy out of a song to restore his own ego."
+    }
+   ]
+  },
+  "symphonic_savagery": {
+   "deckTitle": "Symphonic Savagery",
+   "cards": [
+    {
+     "cardNumber": 1,
+     "cardName": "The Monophonic Monastery",
+     "power": "Limit your opponent to playing one single melodic line card per turn.",
+     "lore": "From AD 900 to the 14th century, surviving religious music was entirely monophonic vocal chant. Common-practice tonality didn't exist yet.",
+     "tr1Triplet": "The Monophonic Monastery limits you to one single melodic line, because tonality did not exist yet."
+    },
+    {
+     "cardNumber": 2,
+     "cardName": "Gregorian Chant",
+     "power": "Hypnotize the arena, rendering all high-flying moves useless for two turns.",
+     "lore": "The most notable style of the Middle Ages; highly effective for pacifying crowds before polyphony ruined everything.",
+     "tr1Triplet": "Gregorian Chant hypnotized the arena until polyphony ruined everything."
+    },
+    {
+     "cardNumber": 3,
+     "cardName": "The 40-Part Motet",
+     "power": "Overbook the ring with 40 active wrestlers, causing massive confusion damage.",
+     "lore": "Thomas Tallis defined the Renaissance era with vocal music so densely polyphonic that clergymen found it impossibly chaotic to relate to.",
+     "tr1Triplet": "Thomas Tallis overbooked the ring with The 40-Part Motet, and clergymen found it impossibly chaotic."
+    },
+    {
+     "cardNumber": 4,
+     "cardName": "The Renaissance Patron",
+     "power": "Buy off the referee and fund a secular madrigal distraction.",
+     "lore": "Wealthy patrons funded secular chansons and madrigals, aggressively blurring the lines between religious and secular music.",
+     "tr1Triplet": "The Renaissance Patron will fund a secular madrigal distraction and buy off the referee."
+    },
+    {
+     "cardNumber": 5,
+     "cardName": "The Harpsichord",
+     "power": "Pluck your opponent's nerves; this weapon's terraced dynamics cannot be silenced once deployed.",
+     "lore": "The stereotypical keyboard instrument of the Baroque era, weaponized by the elite before the piano replaced it.",
+     "tr1Triplet": "The Harpsichord was weaponized by the elite to pluck your nerves, until the piano replaced it."
+    },
+    {
+     "cardNumber": 6,
+     "cardName": "Sonata Form",
+     "power": "Force your opponent to repeat their opening move at the exact end of the match.",
+     "lore": "Joseph Haydn developed this dominant structure: state a theme, develop it in the middle, and lazily restate it at the end.",
+     "tr1Triplet": "In Sonata Form you state a theme, develop it in the middle, and lazily restate it at the end."
+    }
+   ]
+  },
+  "anti_rules_toolkit": {
+   "deckTitle": "The Anti-Rules Manifesto",
+   "cards": [
+    {
+     "cardNumber": 1,
+     "cardName": "The Rules Lawyer",
+     "power": "Objection! Play this card to demand a player cite a non-existent rule. If they hesitate, their action fails.",
+     "lore": "Dry leader. Busy.",
+     "tr1Triplet": "The Rules Lawyer demands you cite a non-existent rule, and if you hesitate, your action fails."
+    },
+    {
+     "cardNumber": 2,
+     "cardName": "The Optimizer",
+     "power": "Efficiency Protocol: You may reroll a die, but your story narration must be devoid of fun or flavor.",
+     "lore": "Nothing breaks faster than trying to weaponize ambiguity.",
+     "tr1Triplet": "The Optimizer is trying to weaponize ambiguity, and nothing breaks faster."
+    },
+    {
+     "cardNumber": 3,
+     "cardName": "The Nervous Beginner",
+     "power": "Panic Check: Ask “Is this right?” If anyone answers “Yes,” discard this card and ignore the consequence.",
+     "lore": "Confusing clarity with safety.",
+     "tr1Triplet": "The Nervous Beginner asks if this is right, and confuses clarity for safety."
+    },
+    {
+     "cardNumber": 4,
+     "cardName": "The Authority Figure",
+     "power": "The Meta: Cancel a move that is “too fun” on the grounds that it isn’t optimal.",
+     "lore": "Authority sneaks back in wearing a helpful voice.",
+     "tr1Triplet": "In a helpful voice, the Authority Figure cancels a move that is too fun."
+    },
+    {
+     "cardNumber": 5,
+     "cardName": "The Panic",
+     "power": "Internal Scream: If a die rolls off the table, you must freeze until someone tells you it's okay.",
+     "lore": "For those who freeze when meaning is not externally validated.",
+     "tr1Triplet": "The Panic is an internal scream, so you freeze until someone tells you it's okay."
+    },
+    {
+     "cardNumber": 6,
+     "cardName": "The Crutch",
+     "power": "Dependency: You cannot take an Action unless another player gives you permission first.",
+     "lore": "Stabilize play when certainty becomes a crutch.",
+     "tr1Triplet": "With The Crutch you cannot take an action until another player gives you permission."
+    }
+   ]
+  }
+ },
+ "openerPool": {
+  "poolA_openersA": [
+   {
+    "id": "op45",
+    "text": "Did you hear of",
+    "stance": "Frage",
+    "q": true,
+    "family": "heard"
+   },
+   {
+    "id": "op47",
+    "text": "Do you know",
+    "stance": "Frage",
+    "q": true,
+    "family": "know"
+   },
+   {
+    "id": "op51",
+    "text": "Have you heard of",
+    "stance": "Frage",
+    "q": true,
+    "family": "heard"
+   },
+   {
+    "id": "op52",
+    "text": "You know",
+    "stance": "Frage",
+    "q": false,
+    "family": "know"
+   },
+   {
+    "id": "op53",
+    "text": "You know the thing with",
+    "stance": "Frage",
+    "q": false,
+    "family": "thing"
+   },
+   {
+    "id": "op66",
+    "text": "The thing about",
+    "stance": "Behauptung",
+    "q": false,
+    "family": "thing"
+   }
+  ],
+  "poolT_openersT": [
+   {
+    "id": "ot47",
+    "text": "Do you know",
+    "stance": "Frage",
+    "q": true,
+    "slot": "into_title",
+    "family": "know"
+   },
+   {
+    "id": "ot52",
+    "text": "You know",
+    "stance": "Frage",
+    "q": false,
+    "slot": "into_title",
+    "family": "know"
+   },
+   {
+    "id": "ot58",
+    "text": "What if",
+    "stance": "Theorie",
+    "q": true,
+    "slot": "into_title",
+    "family": null
+   },
+   {
+    "id": "ot68",
+    "text": "Everyone agrees",
+    "stance": "Behauptung",
+    "q": false,
+    "slot": "own_clause",
+    "family": "official"
+   },
+   {
+    "id": "ot93",
+    "text": "Remember",
+    "stance": "Rückruf",
+    "q": false,
+    "slot": "into_title",
+    "family": null
+   },
+   {
+    "id": "ot96",
+    "text": "I used to believe",
+    "stance": "Zweifel/Wende",
+    "q": false,
+    "slot": "into_title",
+    "family": null
+   },
+   {
+    "id": "ot116",
+    "text": "Not a metaphor",
+    "stance": "Meta",
+    "q": false,
+    "slot": "own_clause",
+    "family": null
+   },
+   {
+    "id": "ot124",
+    "text": "Meanwhile elsewhere",
+    "stance": "Szenenwechsel",
+    "q": false,
+    "slot": "own_clause",
+    "family": null
+   }
+  ]
+ },
+ "blockedCards": {
+  "geopolitical_thrillers_conspiracy_theories": [
+   3,
+   18,
+   21,
+   22,
+   26,
+   27,
+   28,
+   31,
+   38,
+   39,
+   41,
+   42,
+   44
+  ],
+  "shadow_politics": [
+   13,
+   14,
+   22,
+   23,
+   24,
+   31,
+   33
+  ],
+  "the_kayfabe_money_trail_9_11": [
+   9,
+   12,
+   34,
+   45,
+   49
+  ]
+ },
+ "signatureSample": [
+  {
+   "figure": "Norman",
+   "models": [
+    "Norman (DP)"
+   ],
+   "deck": "bullshit_jobs_uncut",
+   "basis": "GEORG"
+  },
+  {
+   "figure": "Combat Mech",
+   "models": [
+    "CombatMech"
+   ],
+   "deck": "the_biological_metropolis",
+   "basis": "GEORG"
+  },
+  {
+   "figure": "4GTN",
+   "models": [
+    "4GTN"
+   ],
+   "deck": "forget_utopia",
+   "basis": "GEORG-KANON"
+  },
+  {
+   "figure": "4GTN Forgotten",
+   "models": [
+    "4GTN_Forgotten"
+   ],
+   "deck": "embrace_protopia",
+   "basis": "GEORG-KANON"
+  },
+  {
+   "figure": "Lorekeeper",
+   "models": [
+    "Lorekeeper"
+   ],
+   "deck": "frizzlebob_s_mission_control",
+   "basis": "GEORG-IDEE"
+  },
+  {
+   "figure": "Mumien (Duo)",
+   "models": [
+    "Mummy_A",
+    "Mummy_B"
+   ],
+   "deck": "pharaoh_piledriver",
+   "basis": "GEORG"
+  },
+  {
+   "figure": "Orc Brute",
+   "models": [
+    "OrcBrute"
+   ],
+   "deck": "the_uruk_rumble",
+   "basis": "BESTÄTIGT"
+  },
+  {
+   "figure": "Caveman",
+   "models": [
+    "Caveman"
+   ],
+   "deck": "philosopher_dungeon_raid",
+   "basis": "GEORG-IDEE"
+  },
+  {
+   "figure": "Toy Soldier",
+   "models": [
+    "ToySoldier"
+   ],
+   "deck": "geopolitical_thrillers_conspiracy_theories",
+   "basis": "GEORG-IDEE"
+  },
+  {
+   "figure": "Goth Girl",
+   "models": [
+    "GothGirl"
+   ],
+   "deck": "project_gateway_kayfabe",
+   "basis": "VORSCHLAG"
+  },
+  {
+   "figure": "Lord Hunky",
+   "models": [
+    "Lord Hunky (DP, Space-Ranger-Körper)"
+   ],
+   "deck": "cosmic_grift_dark_journalism",
+   "basis": "VORSCHLAG"
+  },
+  {
+   "figure": "Lady Dory",
+   "models": [
+    "Lady Dory (DP, Space-Ranger-Körper)"
+   ],
+   "deck": "the_kayfabizarro_manifesto_cover_up",
+   "basis": "VORSCHLAG"
+  }
+ ],
+ "greetLinesSchema": {
+  "schema": "kfb.npc-greet-lines/1",
+  "decision": "Georg 22.10. (G-2, über den Lead): Begrüßungen bekommen Sprechblase und Laut. Texte liefern WS0/Writers Room (je Grund 3–5 kurze Varianten, Deutsch, pro Figur färbbar); WS-NPC erfindet keine.",
+  "contract": "Blasen nur mit geprüften Zeilen (S5b, isIssuedLine). Bis Zeilen da sind und ein Ausgabe-Weg im Pool-Leser besteht, zeigt die Blase das Schweigen-Symbol (SILENCE „…“, Denkblase).",
+  "keys": {
+   "greet.cure": [],
+   "greet.fight": [],
+   "greet.known": []
+  },
+  "noBubble": [
+   "first"
+  ]
+ },
+ "checkRules_SSOT_SPOKEN_LINES_R1_3": [
+  {
+   "id": "S1",
+   "rule": "Kein Doppelpunkt, nie 'Titel: …'; Titel steht im Satz.",
+   "level": "FAIL"
+  },
+  {
+   "id": "S2",
+   "rule": "Ganze Sätze, kurz, Comic, Flow; keine Fragmente/Telegramm.",
+   "level": "FAIL"
+  },
+  {
+   "id": "S3",
+   "rule": "Keine Satzschablone über das Deck.",
+   "level": "FAIL"
+  },
+  {
+   "id": "S4",
+   "rule": "Nicht vorlesen; Aussage + Pointe der Karte.",
+   "level": "FAIL"
+  },
+  {
+   "id": "S5",
+   "rule": "Nur Kartenwörter + Grammatik, max. ein Fluff-o-lect-Wort.",
+   "level": "FAIL"
+  },
+  {
+   "id": "S6",
+   "rule": "Regelmechanik nie als Regel; Power im Tratsch-Rückfall nie.",
+   "level": "FAIL"
+  },
+  {
+   "id": "S7",
+   "rule": "Keine Klammern; Ziffern/Symbole ausschreiben oder weglassen.",
+   "level": "FAIL"
+  },
+  {
+   "id": "S8",
+   "rule": "Opener bettet ein: Opener + Zeile = ein Satz; nie lose Wörter, nie Ballast-Satz.",
+   "level": "FAIL"
+  },
+  {
+   "id": "S9",
+   "rule": "Kein Opener doppelt; Familienabstand >= 10; Frage/Behauptung wechseln.",
+   "level": "FAIL"
+  },
+  {
+   "id": "S10",
+   "rule": "Nur was der Hörer kennt (kein Asset-Wissen, keine Bildbeschreibung ohne Bild).",
+   "level": "FAIL"
+  },
+  {
+   "id": "S11",
+   "rule": "Absurd statt Klischee (kein Büro/HR/Sitcom).",
+   "level": "FAIL"
+  },
+  {
+   "id": "S12",
+   "rule": "Tonfall heikle Decks (9/11, Verschwörung, Therapie).",
+   "level": "FAIL"
+  },
+  {
+   "id": "S13",
+   "rule": "Lint/Gate-PASS ist kein Qualitätsbeweis.",
+   "level": "FAIL"
+  },
+  {
+   "id": "W1",
+   "rule": "Länge 50–100 Zeichen; Tratsch <=110, Song <=120.",
+   "level": "WARN"
+  },
+  {
+   "id": "W2",
+   "rule": "<=70 % Zeilen mit Titel vorn; kein Folgewort nach Titel >25 %.",
+   "level": "WARN"
+  },
+  {
+   "id": "W3",
+   "rule": "Kein Semikolon.",
+   "level": "WARN"
+  },
+  {
+   "id": "W4",
+   "rule": "Kartentext: Set >=90 %, Song ~70–80 %.",
+   "level": "WARN"
+  },
+  {
+   "id": "F1",
+   "rule": "PDF führt immer; JSON wird nachgezogen.",
+   "level": "FAIL"
+  },
+  {
+   "id": "F2",
+   "rule": "Tratsch-Rückfall ohne Triplet: Titel + gedruckte Lore + POOL-Opener, Power nie, 'roh' markiert.",
+   "level": "FAIL"
+  },
+  {
+   "id": "F3",
+   "rule": "Song = Best-of nach Dramaturgie, nie die ersten N.",
+   "level": "FAIL"
+  },
+  {
+   "id": "F4",
+   "rule": "Erst Probe (8–10 Zeilen) an Georg, dann skalieren.",
+   "level": "FAIL"
+  },
+  {
+   "id": "D1",
+   "rule": "Bühnen-Dialog: A = POOL-Opener + Triplet bzw. Titel (ein Satz); B = Social Call/Erwiderung + Nachlegen bzw. bereinigte Lore; Power nie.",
+   "level": "FAIL"
+  },
+  {
+   "id": "D2",
+   "rule": "Lore-Bereinigung im Rückfall: Klammern, Titel-/Versalien-Etiketten, Stat-/Power-Angaben, Doppelpunkte entfernen (lore_fallback.clean_lore).",
+   "level": "FAIL"
+  }
+ ],
+ "openerCandidatesNote": "Weitere Satz-Opener (Gerücht: Between you and me, Don't tell anyone but, I heard, Legend has it, Rumor has it, They say, Word is) stehen als KANDIDAT 24.10. in SONGS_WORKSHOP_R1/OPENER_POOL_BY_STANCE_R1.json (Branch ws-song/workshop-r1), Freigabe offen."
+}

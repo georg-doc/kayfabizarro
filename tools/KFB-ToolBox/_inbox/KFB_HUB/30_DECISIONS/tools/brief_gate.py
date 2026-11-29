@@ -37,6 +37,8 @@ def main():
     # Einträge ab V-1612 stehen nur in DECISIONS.md (build_decisions.py kennt sie nicht): Zeilen aus der Tabelle ergänzen
     for m in re.finditer(r'^\| (V-\d{3,4}) \|[^|]*\|[^|]*\|[^|]*\| (?:\*\*([A-Z]+)\*\*)?[^|]*\| ([^|]*)', load('DECISIONS.md'), re.M):   # Status auch „**DONE**/offen“ oder nur „offen“
         by_id.setdefault(m.group(1), {'id': m.group(1), 'verdict': m.group(2) or 'OFFEN', 'text': m.group(3)})
+    for m in re.finditer(r'^\| (V-\d{3,4}) \| [^|]*\| ([^|]*)', load('DECISIONS.md'), re.M):   # V-2361: kurze Zeilen (V-2290 ff., nur Datum + Text)
+        by_id.setdefault(m.group(1), {'id': m.group(1), 'verdict': 'OFFEN', 'text': m.group(2)})
     domains = json.loads(load('tools/brief_domains.json'))['domains']
 
     hits = {d: sum(len(re.findall(r'(?<![\wäöüß])' + re.escape(k.strip()) + r'(?![\wäöüß])', low)) for k in cfg['keywords'])
@@ -66,6 +68,10 @@ def main():
     rcv = '\n'.join(low.split('\n')[:3] + [l for l in low.split('\n') if 'empfänger' in l])  # Empfänger = Kopf bzw. Empfänger-Zeile, nicht jede Erwähnung
     if re.search(r'claude design', rcv) and re.search(r'style-frames?|endqualität|moodboard|style frames?', low) and not re.search(r'nur code|three\.js-bühne|aus gelieferten bildern', low):
         blockers.append('Empfänger Claude Design: Auftrag verlangt gerenderte Bilder bzw. Moodboard – Claude Design kann keine Bilder generieren (V-1022, RECEIVER_CAPABILITIES_R1)')
+
+    # V-2361: Aufträge an Stationen verlangen den Pflichtblock FÜR GEORG (replies/RUECKMELDUNG_FUER_GEORG_R1.md)
+    if re.search(r'\b(wsa|ws1|wsb|wsv|wsr|claude design)\b', rcv) and 'rueckmeldung_fuer_georg' not in low:
+        blockers.append('Rückmeldung für Georg fehlt: Auftrag muss replies/RUECKMELDUNG_FUER_GEORG_R1.md nennen und den Block FÜR GEORG verlangen (V-2361)')
 
     # Prüfpaket
     areas = {a for d in chosen for a in domains[d]['areas']}

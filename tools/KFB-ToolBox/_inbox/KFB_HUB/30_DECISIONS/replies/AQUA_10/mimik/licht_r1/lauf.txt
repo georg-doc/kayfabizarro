@@ -1,0 +1,163 @@
+Schritt: Chrome verbunden
+Schritt: geladen {"d":true,"done":"loading done","url":"http://127.0.0.1:5377/?lang=en&nointro=1"}
+Bild r5_00_tank.png
+Schritt: Tür und Start {"place":"tank","keys":["startRide","rideAussteigen","ride","rideStand","rideOn","rideVorbereiten","rideFx"]}
+Aufbau 2.5 s
+Schritt: startRide gerufen
+Lauf 0 s {"on":true,"takt":9,"ev":1} Bilder 2
+Lauf 5 s {"on":true,"takt":11.9,"ev":6} Bilder 310
+Lauf 10 s {"on":true,"takt":14.8,"ev":9} Bilder 615
+Lauf 15 s {"on":true,"takt":17.6,"ev":11} Bilder 915
+Bild r5_01_echo_t18.png
+Bild r5_02_frontal_t19.8.png
+Lauf 20 s {"on":true,"takt":20.9,"ev":16} Bilder 1262
+Lauf 25 s {"on":true,"takt":23.9,"ev":19} Bilder 1561
+Lauf 30 s {"on":true,"takt":26.7,"ev":20} Bilder 1870
+Lauf 35 s {"on":true,"takt":29.6,"ev":21} Bilder 2180
+Lauf 40 s {"on":true,"takt":32.5,"ev":24} Bilder 2478
+Lauf 45 s {"on":true,"takt":35.4,"ev":30} Bilder 2760
+Lauf 50 s {"on":true,"takt":38.4,"ev":31} Bilder 3073
+Lauf 55 s {"on":true,"takt":41.3,"ev":34} Bilder 3372
+Lauf 60 s {"on":true,"takt":44.2,"ev":38} Bilder 3665
+Lauf 65 s {"on":true,"takt":47.1,"ev":44} Bilder 3950
+Lauf 70 s {"on":true,"takt":50.1,"ev":50} Bilder 4232
+Lauf 75 s {"on":true,"takt":53,"ev":50} Bilder 4548
+Lauf 80 s {"on":true,"takt":55.8,"ev":51} Bilder 4859
+Lauf 85 s {"on":true,"takt":58.8,"ev":53} Bilder 5165
+Lauf 90 s {"on":true,"takt":61.7,"ev":55} Bilder 5472
+Bild r5_03_frontal_t63.png
+Lauf 95 s {"on":true,"takt":64.8,"ev":59} Bilder 5790
+Lauf 100 s {"on":true,"takt":67.7,"ev":61} Bilder 6097
+Lauf 105 s {"on":true,"takt":70.5,"ev":63} Bilder 6406
+Bild r5_04_echo_t71.3.png
+Bild r5_05_frontal_t72.2.png
+Lauf 110 s {"on":true,"takt":73.8,"ev":69} Bilder 6741
+Lauf 115 s {"on":true,"takt":76.8,"ev":71} Bilder 7042
+Lauf 120 s {"on":true,"takt":79.6,"ev":74} Bilder 7335
+Lauf 125 s {"on":true,"takt":82.6,"ev":76} Bilder 7648
+Lauf 130 s {"on":true,"takt":85.6,"ev":83} Bilder 7926
+Lauf 135 s {"on":true,"takt":88.5,"ev":87} Bilder 8221
+Bild r5_06_frontal_t90.8.png
+Lauf 140 s {"on":true,"takt":91.6,"ev":90} Bilder 8544
+Lauf 145 s {"on":true,"takt":94.6,"ev":93} Bilder 8842
+Lauf 150 s {"on":true,"takt":97.5,"ev":98} Bilder 9139
+Lauf 155 s {"on":true,"takt":100.5,"ev":102} Bilder 9430
+Lauf 160 s {"on":true,"takt":103.3,"ev":105} Bilder 9732
+Bild r5_07_echo_t103.png
+Bild r5_08_frontal_t103.7.png
+Lauf 165 s {"on":true,"takt":106.6,"ev":111} Bilder 10062
+Bildzeit ms p50/p90/p99 17.1 24.9 30.7 über 10054 Bilder
+EV ["stimmung",9,"gluecklich",0.2,null]
+EV ["stimmung",10.4,"begeistert",0.33,"airtime"]
+EV ["stimmung",10.5,"aengstlich",0.32,"drop"]
+EV ["stimmung",11.3,"gluecklich",0.2,null]
+EV ["stimmung",11.6,"begeistert",0.33,"airtime"]
+EV ["stimmung",11.7,"aengstlich",0.3,"drop"]
+EV ["stimmung",12.5,"gluecklich",0.2,null]
+EV ["stimmung",13.3,"aengstlich",0.35,"drop"]
+EV ["stimmung",14.1,"gluecklich",0.2,null]
+EV ["stimmung",16,"skeptisch",0.24,"kuppe"]
+EV ["stimmung",16.8,"gluecklich",0.2,null]
+EV ["echo",18,"Free at last!"]
+EV ["frontal",19.8,true]
+EV ["stimmung",20.1,"skeptisch",0.24,"kuppe"]
+EV ["stimmung",20.9,"gluecklich",0.2,null]
+EV ["stimmung",20.9,"aengstlich",0.47,"drop"]
+EV ["frontal",21.1,false]
+EV ["stimmung",21.8,"gluecklich",0.2,null]
+EV ["stimmung",22.9,"begeistert",0.3,"helix"]
+EV ["stimmung",26.4,"gluecklich",0.2,null]
+EV ["stimmung",28.7,"aengstlich",0.35,"drop"]
+EV ["stimmung",29.6,"gluecklich",0.2,null]
+EV ["stimmung",30.1,"verwirrt",0.39,"inversion"]
+EV ["stimmung",30.7,"gluecklich",0.21,null]
+EV ["stimmung",33,"begeistert",0.3,"airtime"]
+EV ["stimmung",33.2,"gluecklich",0.2,null]
+EV ["stimmung",33.2,"aengstlich",0.31,"drop"]
+EV ["stimmung",34.1,"gluecklich",0.2,null]
+EV ["stimmung",34.5,"begeistert",0.32,"airtime"]
+EV ["stimmung",35.2,"gluecklich",0.2,null]
+EV ["stimmung",37.2,"begeistert",0.31,"helix"]
+EV ["stimmung",39.7,"gluecklich",0.2,null]
+EV ["stimmung",39.9,"verwirrt",0.45,"inversion"]
+EV ["stimmung",40.3,"gluecklich",0.21,null]
+EV ["stimmung",42.2,"aengstlich",0.36,"drop"]
+EV ["stimmung",43,"gluecklich",0.2,null]
+EV ["stimmung",43.4,"begeistert",0.29,"airtime"]
+EV ["stimmung",43.4,"aengstlich",0.39,"drop"]
+EV ["stimmung",44.3,"gluecklich",0.2,null]
+EV ["stimmung",44.7,"begeistert",0.34,"airtime"]
+EV ["stimmung",45.3,"gluecklich",0.2,null]
+EV ["stimmung",46,"begeistert",0.3,"airtime"]
+EV ["stimmung",46.2,"aengstlich",0.35,"drop"]
+EV ["stimmung",47,"gluecklich",0.2,null]
+EV ["stimmung",47.3,"begeistert",0.33,"airtime"]
+EV ["stimmung",47.4,"aengstlich",0.34,"drop"]
+EV ["stimmung",48.3,"gluecklich",0.2,null]
+EV ["stimmung",49,"verwirrt",0.41,"inversion"]
+EV ["stimmung",49.6,"gluecklich",0.22,null]
+EV ["stimmung",49.8,"begeistert",0.32,"helix"]
+EV ["stimmung",55.4,"gluecklich",0.2,null]
+EV ["stimmung",55.9,"verwirrt",0.44,"inversion"]
+EV ["stimmung",56.5,"gluecklich",0.22,null]
+EV ["stimmung",59.9,"skeptisch",0.24,"kuppe"]
+EV ["stimmung",60.7,"gluecklich",0.2,null]
+EV ["stimmung",61.9,"skeptisch",0.24,"kuppe"]
+EV ["stimmung",62.7,"gluecklich",0.2,null]
+EV ["frontal",63,true]
+EV ["stimmung",63.6,"begeistert",0.35,"helix"]
+EV ["frontal",64.8,false]
+EV ["stimmung",67,"gluecklich",0.2,null]
+EV ["stimmung",68.4,"skeptisch",0.24,"kuppe"]
+EV ["stimmung",69.2,"gluecklich",0.2,null]
+EV ["stimmung",70.6,"skeptisch",0.23,"kuppe"]
+EV ["echo",71.3,"But they're watching…"]
+EV ["frontal",72.2,true]
+EV ["stimmung",72.9,"gluecklich",0.2,null]
+EV ["stimmung",73,"aengstlich",0.52,"drop"]
+EV ["frontal",73.2,false]
+EV ["stimmung",74,"gluecklich",0.22,null]
+EV ["stimmung",74.2,"begeistert",0.5,"helix"]
+EV ["stimmung",78,"gluecklich",0.2,null]
+EV ["stimmung",78.7,"begeistert",0.38,"airtime"]
+EV ["stimmung",79,"gluecklich",0.2,null]
+EV ["stimmung",81.5,"aengstlich",0.38,"drop"]
+EV ["stimmung",82.5,"gluecklich",0.21,null]
+EV ["stimmung",82.8,"begeistert",0.36,"airtime"]
+EV ["stimmung",83,"aengstlich",0.46,"drop"]
+EV ["stimmung",84,"gluecklich",0.2,null]
+EV ["stimmung",84.3,"begeistert",0.35,"airtime"]
+EV ["stimmung",84.5,"gluecklich",0.2,null]
+EV ["stimmung",84.5,"aengstlich",0.3,"drop"]
+EV ["stimmung",85.4,"gluecklich",0.2,null]
+EV ["stimmung",86.1,"verwirrt",0.43,"inversion"]
+EV ["stimmung",86.7,"gluecklich",0.22,null]
+EV ["stimmung",87.1,"begeistert",0.37,"airtime"]
+EV ["stimmung",87.6,"gluecklich",0.2,null]
+EV ["frontal",90.8,true]
+EV ["stimmung",91,"verwirrt",0.4,"inversion"]
+EV ["stimmung",91.5,"gluecklich",0.21,null]
+EV ["frontal",92.3,false]
+EV ["stimmung",93.4,"verwirrt",0.4,"inversion"]
+EV ["stimmung",93.9,"gluecklich",0.2,null]
+EV ["stimmung",95.4,"begeistert",0.38,"airtime"]
+EV ["stimmung",95.6,"gluecklich",0.2,null]
+EV ["stimmung",95.6,"aengstlich",0.33,"drop"]
+EV ["stimmung",96.6,"gluecklich",0.2,null]
+EV ["stimmung",97,"skeptisch",0.23,"kuppe"]
+EV ["stimmung",97.8,"gluecklich",0.2,null]
+EV ["stimmung",98.8,"skeptisch",0.25,"kuppe"]
+EV ["stimmung",99.6,"gluecklich",0.2,null]
+EV ["stimmung",100.3,"begeistert",0.31,"helix"]
+EV ["stimmung",102.8,"gluecklich",0.2,null]
+EV ["echo",103,"Be careful, little fish…"]
+EV ["stimmung",103,"erleichtert",0.5,"bremse"]
+EV ["frontal",103.7,true]
+EV ["stimmung",104.3,"gluecklich",0.2,null]
+EV ["stimmung",104.5,"aengstlich",0.32,"drop"]
+EV ["frontal",105.3,false]
+EV ["stimmung",105.4,"gluecklich",0.2,null]
+EV ["stimmung",106.5,"erleichtert",0.65,"ausstieg"]
+Bild r5_zz_ankunft.png
+NACH {"place":"sea","rideOn":false}
+Konsole: leer

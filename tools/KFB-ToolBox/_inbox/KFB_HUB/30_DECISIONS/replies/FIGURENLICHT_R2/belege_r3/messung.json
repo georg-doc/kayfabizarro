@@ -1,0 +1,584 @@
+[
+ {
+  "datei": "p1_tag_mit.png",
+  "label": "P1 tag mit die Sonne",
+  "gesicht": 167,
+  "buehne": 152.7,
+  "boden": 132.8,
+  "verhaeltnis": 1.09,
+  "clipProzent": 0,
+  "mundStirn": 0.95,
+  "kinnStirn": 0.86,
+  "mundStirnRoh": 0.71,
+  "lichtWarm": 1.18,
+  "stirn": 185.7,
+  "mund": 131.7,
+  "wangen": [
+   174.2,
+   176.4
+  ],
+  "warmRB": 3.62,
+  "augenabstandPx": 76.3,
+  "licht": {
+   "lage": "vorn_oben",
+   "farbe": "#ffcf9b",
+   "I": 5.14,
+   "fill": 1.101,
+   "eGesicht": 0.969,
+   "eSoll": 2.07
+  },
+  "spot": null,
+  "stunde": 13,
+  "hauptlicht": "sun",
+  "hautRGB": [
+   219,
+   178,
+   68
+  ],
+  "hautTon": [
+   43,
+   0.69
+  ],
+  "bodenFuss": 121,
+  "bodenNeben": 130,
+  "fleck": 0.93,
+  "rig": 1,
+  "L9": "PASS"
+ },
+ {
+  "datei": "p1_tag_gegen.png",
+  "label": "P1 tag gegen die Sonne",
+  "gesicht": 158.2,
+  "buehne": 146.9,
+  "boden": 130.1,
+  "verhaeltnis": 1.08,
+  "clipProzent": 0,
+  "mundStirn": 0.96,
+  "kinnStirn": 0.75,
+  "mundStirnRoh": 0.73,
+  "lichtWarm": 1.22,
+  "stirn": 178.3,
+  "mund": 129.7,
+  "wangen": [
+   173.7,
+   151.1
+  ],
+  "warmRB": 4.45,
+  "augenabstandPx": 79.8,
+  "licht": {
+   "lage": "vorn_oben",
+   "farbe": "#ffcf9b",
+   "I": 7.73,
+   "fill": 1.686,
+   "eGesicht": 0.384,
+   "eSoll": 2.07
+  },
+  "spot": null,
+  "stunde": 13,
+  "hauptlicht": "sun",
+  "hautRGB": [
+   214,
+   166,
+   53
+  ],
+  "hautTon": [
+   42,
+   0.75
+  ],
+  "bodenFuss": 115.3,
+  "bodenNeben": 128.8,
+  "fleck": 0.9,
+  "rig": 1,
+  "L9": "PASS"
+ },
+ {
+  "datei": "p0_tag_gegen_heute.png",
+  "label": "Vergleich: heutiger Stand (ohne Figurenlicht), Tag gegen die Sonne",
+  "gesicht": 65.1,
+  "buehne": 146.4,
+  "boden": 129.6,
+  "verhaeltnis": 0.44,
+  "clipProzent": 0,
+  "mundStirn": null,
+  "kinnStirn": null,
+  "mundStirnRoh": 0.48,
+  "lichtWarm": null,
+  "stirn": 97.8,
+  "mund": 47.3,
+  "wangen": [
+   57.8,
+   57.5
+  ],
+  "warmRB": 9.26,
+  "augenabstandPx": 79.1,
+  "licht": "aus",
+  "spot": null,
+  "stunde": 13,
+  "hauptlicht": "sun",
+  "hautRGB": [
+   97,
+   69,
+   12
+  ],
+  "hautTon": [
+   40,
+   0.87
+  ],
+  "bodenFuss": 112.1,
+  "bodenNeben": 127.6,
+  "fleck": 0.88,
+  "rig": null,
+  "L9": "ohne Lichtbild"
+ },
+ {
+  "datei": "p1_gold_mit.png",
+  "label": "P1 gold mit die Sonne",
+  "gesicht": 134.4,
+  "buehne": 93.8,
+  "boden": 76.6,
+  "verhaeltnis": 1.43,
+  "clipProzent": 0,
+  "mundStirn": 1.09,
+  "kinnStirn": 0.97,
+  "mundStirnRoh": 0.85,
+  "lichtWarm": 1.52,
+  "stirn": 139.5,
+  "mund": 118.1,
+  "wangen": [
+   152.6,
+   127.5
+  ],
+  "warmRB": 7.06,
+  "augenabstandPx": 76.2,
+  "licht": {
+   "lage": "vorn_oben",
+   "farbe": "#ffc28a",
+   "I": 0,
+   "fill": 0,
+   "eGesicht": 0.619,
+   "eSoll": 0.354
+  },
+  "spot": null,
+  "stunde": 17.4,
+  "hauptlicht": "sun",
+  "hautRGB": [
+   212,
+   129,
+   32
+  ],
+  "hautTon": [
+   32,
+   0.85
+  ],
+  "bodenFuss": null,
+  "bodenNeben": null,
+  "fleck": null,
+  "rig": 0.62,
+  "L9": "PASS"
+ },
+ {
+  "datei": "p0_gold_mit_heute.png",
+  "label": "Vergleich: ohne Figurenlicht, Gold mit der Sonne (Clipping kommt vom Rig)",
+  "gesicht": 168.4,
+  "buehne": 91.6,
+  "boden": 71.1,
+  "verhaeltnis": 1.84,
+  "clipProzent": 0.036,
+  "mundStirn": null,
+  "kinnStirn": null,
+  "mundStirnRoh": 0.84,
+  "lichtWarm": null,
+  "stirn": 178.7,
+  "mund": 150.6,
+  "wangen": [
+   183.6,
+   160.7
+  ],
+  "warmRB": 4.27,
+  "augenabstandPx": 76.3,
+  "licht": "aus",
+  "spot": null,
+  "stunde": 17.4,
+  "hauptlicht": "sun",
+  "hautRGB": [
+   236,
+   168,
+   59
+  ],
+  "hautTon": [
+   37,
+   0.75
+  ],
+  "bodenFuss": null,
+  "bodenNeben": null,
+  "fleck": null,
+  "rig": null,
+  "L9": "ohne Lichtbild"
+ },
+ {
+  "datei": "p1_gold_gegen.png",
+  "label": "P1 gold gegen die Sonne",
+  "gesicht": 85.3,
+  "buehne": 86.1,
+  "boden": 72.8,
+  "verhaeltnis": 0.99,
+  "clipProzent": 0,
+  "mundStirn": 1.1,
+  "kinnStirn": 0.99,
+  "mundStirnRoh": 0.68,
+  "lichtWarm": 1.24,
+  "stirn": 88.3,
+  "mund": 60.3,
+  "wangen": [
+   94.5,
+   97.9
+  ],
+  "warmRB": 8.77,
+  "augenabstandPx": 76.5,
+  "licht": {
+   "lage": "vorn_oben",
+   "farbe": "#ffc28a",
+   "I": 0.49,
+   "fill": 0.142,
+   "eGesicht": 0.253,
+   "eSoll": 0.354
+  },
+  "spot": null,
+  "stunde": 17.4,
+  "hauptlicht": "sun",
+  "hautRGB": [
+   140,
+   88,
+   18
+  ],
+  "hautTon": [
+   34,
+   0.87
+  ],
+  "bodenFuss": null,
+  "bodenNeben": null,
+  "fleck": null,
+  "rig": 0.62,
+  "L9": "PASS"
+ },
+ {
+  "datei": "p3_farbe_lila.png",
+  "label": "P3 Farbe lila (Fluff), Gold gegen die Sonne",
+  "gesicht": 54.1,
+  "buehne": 86.3,
+  "boden": 67.6,
+  "verhaeltnis": 0.63,
+  "clipProzent": 0,
+  "mundStirn": null,
+  "kinnStirn": null,
+  "mundStirnRoh": 0.49,
+  "lichtWarm": null,
+  "stirn": 66.3,
+  "mund": 32.7,
+  "wangen": [
+   80.7,
+   36.6
+  ],
+  "warmRB": 0.96,
+  "augenabstandPx": 76.4,
+  "licht": {
+   "lage": "vorn_oben",
+   "farbe": "#cb59ff",
+   "I": 7.22,
+   "fill": 0.366,
+   "eGesicht": 0.057,
+   "eSoll": 0.354
+  },
+  "spot": null,
+  "stunde": 17.4,
+  "hauptlicht": "sun",
+  "hautRGB": [
+   114,
+   40,
+   119
+  ],
+  "hautTon": [
+   297,
+   0.67
+  ],
+  "bodenFuss": null,
+  "bodenNeben": 66.8,
+  "fleck": null,
+  "rig": 0.12,
+  "L9": "ohne Lichtbild"
+ },
+ {
+  "datei": "p3_farbe_rot.png",
+  "label": "P3 Farbe rot (Fluff), Gold gegen die Sonne",
+  "gesicht": 37.3,
+  "buehne": 85.1,
+  "boden": 67.9,
+  "verhaeltnis": 0.44,
+  "clipProzent": 0,
+  "mundStirn": null,
+  "kinnStirn": null,
+  "mundStirnRoh": 0.59,
+  "lichtWarm": null,
+  "stirn": 43.2,
+  "mund": 25.3,
+  "wangen": [
+   53.6,
+   26.9
+  ],
+  "warmRB": 12.35,
+  "augenabstandPx": 74.9,
+  "licht": {
+   "lage": "vorn_oben",
+   "farbe": "#ff2a4e",
+   "I": 7.27,
+   "fill": 0.34,
+   "eGesicht": 0.052,
+   "eSoll": 0.354
+  },
+  "spot": null,
+  "stunde": 17.4,
+  "hauptlicht": "sun",
+  "hautRGB": [
+   150,
+   12,
+   13
+  ],
+  "hautTon": [
+   359,
+   0.92
+  ],
+  "bodenFuss": null,
+  "bodenNeben": null,
+  "fleck": null,
+  "rig": 0.12,
+  "L9": "ohne Lichtbild"
+ },
+ {
+  "datei": "p1_nacht_mit.png",
+  "label": "P1 nacht mit die Sonne",
+  "gesicht": 91.7,
+  "buehne": 71.9,
+  "boden": 92.4,
+  "verhaeltnis": 1.28,
+  "clipProzent": 0,
+  "mundStirn": 1.39,
+  "kinnStirn": 1.58,
+  "mundStirnRoh": 0.94,
+  "lichtWarm": 1.05,
+  "stirn": 90.2,
+  "mund": 85,
+  "wangen": [
+   82.9,
+   108.8
+  ],
+  "warmRB": 2.64,
+  "augenabstandPx": 73.5,
+  "licht": {
+   "lage": "vorn_oben",
+   "farbe": "#ffbf86",
+   "I": 0.12,
+   "fill": 0.064,
+   "eGesicht": 0.158,
+   "eSoll": 0.161
+  },
+  "spot": null,
+  "stunde": 23,
+  "hauptlicht": "moon",
+  "hautRGB": [
+   120,
+   90,
+   56
+  ],
+  "hautTon": [
+   32,
+   0.53
+  ],
+  "bodenFuss": 119.9,
+  "bodenNeben": 69.2,
+  "fleck": 1.73,
+  "rig": 0.38,
+  "L9": "PASS"
+ },
+ {
+  "datei": "p1_nacht_gegen.png",
+  "label": "P1 nacht gegen die Sonne",
+  "gesicht": 69.9,
+  "buehne": 57,
+  "boden": 92.8,
+  "verhaeltnis": 1.23,
+  "clipProzent": 0,
+  "mundStirn": 0.85,
+  "kinnStirn": 0.77,
+  "mundStirnRoh": 0.7,
+  "lichtWarm": 1.47,
+  "stirn": 84,
+  "mund": 59.2,
+  "wangen": [
+   66.5,
+   70.1
+  ],
+  "warmRB": 17.3,
+  "augenabstandPx": 75.4,
+  "licht": {
+   "lage": "vorn_oben",
+   "farbe": "#ffbf86",
+   "I": 0.12,
+   "fill": 0.064,
+   "eGesicht": 0.103,
+   "eSoll": 0.161
+  },
+  "spot": null,
+  "stunde": 23,
+  "hauptlicht": "moon",
+  "hautRGB": [
+   115,
+   68,
+   8
+  ],
+  "hautTon": [
+   34,
+   0.93
+  ],
+  "bodenFuss": 106.6,
+  "bodenNeben": 123.8,
+  "fleck": 0.86,
+  "rig": 0.38,
+  "L9": "PASS"
+ },
+ {
+  "datei": "p0_nacht_gegen_heute.png",
+  "label": "Vergleich: heutiger Stand, Nacht gegen den Mond",
+  "gesicht": 97.2,
+  "buehne": 50.5,
+  "boden": 75.9,
+  "verhaeltnis": 1.93,
+  "clipProzent": 0,
+  "mundStirn": null,
+  "kinnStirn": null,
+  "mundStirnRoh": 0.48,
+  "lichtWarm": null,
+  "stirn": 149.2,
+  "mund": 71.3,
+  "wangen": [
+   88.5,
+   79.9
+  ],
+  "warmRB": 6.08,
+  "augenabstandPx": 75,
+  "licht": "aus",
+  "spot": null,
+  "stunde": 23,
+  "hauptlicht": "moon",
+  "hautRGB": [
+   140,
+   104,
+   27
+  ],
+  "hautTon": [
+   41,
+   0.81
+  ],
+  "bodenFuss": 84.7,
+  "bodenNeben": 86.6,
+  "fleck": 0.98,
+  "rig": null,
+  "L9": "ohne Lichtbild"
+ },
+ {
+  "datei": "p2_unten_nacht.png",
+  "label": "P2 lage unten (Horror), Nacht",
+  "gesicht": 54,
+  "buehne": 55.5,
+  "boden": 89.9,
+  "verhaeltnis": 0.97,
+  "clipProzent": 0,
+  "mundStirn": null,
+  "kinnStirn": null,
+  "mundStirnRoh": 6.1,
+  "lichtWarm": null,
+  "stirn": 15.7,
+  "mund": 95.5,
+  "wangen": [
+   53.2,
+   51.8
+  ],
+  "warmRB": 15.88,
+  "augenabstandPx": 73.9,
+  "licht": {
+   "lage": "unten",
+   "farbe": "#ffbf86",
+   "I": 0.47,
+   "fill": 0.216,
+   "eGesicht": 0.005,
+   "eSoll": 0.161
+  },
+  "spot": null,
+  "stunde": 23,
+  "hauptlicht": "moon",
+  "hautRGB": [
+   71,
+   35,
+   5
+  ],
+  "hautTon": [
+   27,
+   0.93
+  ],
+  "bodenFuss": 107.9,
+  "bodenNeben": 127.4,
+  "fleck": 0.85,
+  "rig": 0.02,
+  "L9": "ohne Lichtbild"
+ },
+ {
+  "datei": "p4_spot_nacht.png",
+  "label": "P4 Spot frontal mit sichtbarem Kegel und Bodenfleck, Nacht",
+  "gesicht": 130.2,
+  "buehne": 76,
+  "boden": 97,
+  "verhaeltnis": 1.71,
+  "clipProzent": 0.019,
+  "mundStirn": null,
+  "kinnStirn": null,
+  "mundStirnRoh": 0.54,
+  "lichtWarm": null,
+  "stirn": 176.1,
+  "mund": 94.6,
+  "wangen": [
+   130,
+   119.9
+  ],
+  "warmRB": 2.83,
+  "augenabstandPx": 73.9,
+  "licht": {
+   "lage": "vorn_oben",
+   "farbe": "#ffbf86",
+   "I": 0,
+   "fill": 0.216,
+   "eGesicht": 0.104,
+   "eSoll": 0.161
+  },
+  "spot": {
+   "figur": "spieler",
+   "kegelDeg": 11,
+   "I": 6.76,
+   "anteil": 1
+  },
+  "stunde": 23,
+  "hauptlicht": "moon",
+  "hautRGB": [
+   182,
+   138,
+   64
+  ],
+  "hautTon": [
+   38,
+   0.65
+  ],
+  "bodenFuss": 122,
+  "bodenNeben": 138.4,
+  "fleck": 0.88,
+  "rig": 0.38,
+  "L9": "ohne Lichtbild"
+ }
+]

@@ -1,0 +1,400 @@
+{
+ "fehler": [],
+ "info": {
+  "marken": 3,
+  "kugel": {
+   "engine": "läuft",
+   "fehler": null,
+   "kern": true,
+   "starts": 1,
+   "pulled": 221,
+   "biom": 2,
+   "at": [
+    417.4,
+    -368
+   ],
+   "r": 5.5,
+   "y": -8.134,
+   "mitteUeberBoden": 0,
+   "kontakt": {
+    "saum": true,
+    "band": true,
+    "breite": 2.48,
+    "k": 0.7,
+    "kBand": 0.6
+   },
+   "steine": {
+    "steine": 71,
+    "laeufe": 1,
+    "k": 0.5
+   },
+   "puffs": 1,
+   "kollision": true,
+   "kernInfo": {
+    "ready": true,
+    "uploads": 221,
+    "pool": 481,
+    "modus": "worker",
+    "fehler": null,
+    "workerFehler": null
+   }
+  },
+  "vitrine": {
+   "i": 2,
+   "n": 17,
+   "id": "crimson_flame_dragster",
+   "gezeigt": "crimson_flame_dragster",
+   "laedt": null,
+   "wechsel": 1,
+   "laenge": 5.18,
+   "masse": {
+    "L": 5.18,
+    "B": 2.91,
+    "H": 1.78,
+    "spur": 1.67,
+    "radstand": 3.32
+   },
+   "teile": 3,
+   "teileSoll": 3,
+   "drehbuehne": true,
+   "deckDrehung": 1.216,
+   "hebe": {
+    "id": "patch_vireo",
+    "masse": {
+     "L": 4.13,
+     "B": 2.07,
+     "H": 1.38,
+     "spur": 1.57,
+     "radstand": 2.52
+    },
+    "passt": true,
+    "laedt": null
+   },
+   "koerper": 7,
+   "fehler": [],
+   "buehne": [
+    431.13,
+    -373.59
+   ],
+   "pult": [
+    430.36,
+    -379.46
+   ]
+  },
+  "aoObjekte": 8,
+  "anzeigeYaw": -1.9834260089421285,
+  "dreiviertel": {
+   "dw": 1.3,
+   "ab": 3.6,
+   "fbAb": 1.18,
+   "wb": 1.68,
+   "ok": false
+  },
+  "status": {
+   "i": 2,
+   "n": 17,
+   "id": "crimson_flame_dragster",
+   "gezeigt": "crimson_flame_dragster",
+   "laedt": null,
+   "wechsel": 1,
+   "laenge": 5.18,
+   "masse": {
+    "L": 5.18,
+    "B": 2.91,
+    "H": 1.78,
+    "spur": 1.67,
+    "radstand": 3.32
+   },
+   "teile": 3,
+   "teileSoll": 3,
+   "drehbuehne": true,
+   "deckDrehung": -1.384,
+   "hebe": {
+    "id": "patch_vireo",
+    "masse": {
+     "L": 4.13,
+     "B": 2.07,
+     "H": 1.38,
+     "spur": 1.57,
+     "radstand": 2.52
+    },
+    "passt": true,
+    "laedt": null
+   },
+   "koerper": 7,
+   "fehler": [],
+   "buehne": [
+    431.13,
+    -373.59
+   ],
+   "pult": [
+    430.36,
+    -379.46
+   ]
+  }
+ },
+ "profile": {
+  "1_kuppel_vorn": {
+   "zeilen": [
+    {
+     "s": -0.02,
+     "n": 10,
+     "dunkel": 0.412,
+     "min": 0,
+     "max": 0.424
+    },
+    {
+     "s": 0.02,
+     "n": 10,
+     "dunkel": 0.449,
+     "min": 0,
+     "max": 0.477
+    },
+    {
+     "s": 0.05,
+     "n": 10,
+     "dunkel": 0.449,
+     "min": 0,
+     "max": 0.46
+    },
+    {
+     "s": 0.1,
+     "n": 10,
+     "dunkel": 0.386,
+     "min": 0,
+     "max": 0.395
+    },
+    {
+     "s": 0.15,
+     "n": 10,
+     "dunkel": 0.303,
+     "min": 0,
+     "max": 0.309
+    },
+    {
+     "s": 0.2,
+     "n": 10,
+     "dunkel": 0.201,
+     "min": 0.151,
+     "max": 0.216
+    },
+    {
+     "s": 0.25,
+     "n": 10,
+     "dunkel": 0.115,
+     "min": 0.113,
+     "max": 0.121
+    },
+    {
+     "s": 0.3,
+     "n": 10,
+     "dunkel": 0.052,
+     "min": 0.05,
+     "max": 0.054
+    },
+    {
+     "s": 0.4,
+     "n": 10,
+     "dunkel": 0,
+     "min": 0,
+     "max": 0
+    },
+    {
+     "s": 0.6,
+     "n": 10,
+     "dunkel": 0,
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "monoton": true,
+   "groessterSprung": 0.102
+  },
+  "1_kuppel_vorn_haut": {
+   "zeilen": [
+    {
+     "s": 0.01,
+     "n": 4,
+     "dunkel": 0.34,
+     "min": 0.243,
+     "max": 0.408
+    },
+    {
+     "s": 0.03,
+     "n": 4,
+     "dunkel": 0.364,
+     "min": 0.361,
+     "max": 0.366
+    },
+    {
+     "s": 0.06,
+     "n": 4,
+     "dunkel": 0.279,
+     "min": 0.278,
+     "max": 0.281
+    },
+    {
+     "s": 0.1,
+     "n": 4,
+     "dunkel": 0.128,
+     "min": 0.127,
+     "max": 0.131
+    },
+    {
+     "s": 0.15,
+     "n": 4,
+     "dunkel": 0.016,
+     "min": 0.016,
+     "max": 0.207
+    },
+    {
+     "s": 0.2,
+     "n": 4,
+     "dunkel": 0,
+     "min": 0,
+     "max": 0
+    },
+    {
+     "s": 0.3,
+     "n": 4,
+     "dunkel": 0,
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "monoton": false,
+   "groessterSprung": 0.151
+  },
+  "2_kuppel_dreiviertel": {
+   "zeilen": [
+    {
+     "s": -0.02,
+     "n": 10,
+     "dunkel": 0.436,
+     "min": 0.409,
+     "max": 0.448
+    },
+    {
+     "s": 0.02,
+     "n": 10,
+     "dunkel": 0.482,
+     "min": 0.444,
+     "max": 0.494
+    },
+    {
+     "s": 0.05,
+     "n": 10,
+     "dunkel": 0.454,
+     "min": 0.448,
+     "max": 0.467
+    },
+    {
+     "s": 0.1,
+     "n": 10,
+     "dunkel": 0.389,
+     "min": 0.385,
+     "max": 0.394
+    },
+    {
+     "s": 0.15,
+     "n": 10,
+     "dunkel": 0.306,
+     "min": 0.299,
+     "max": 0.316
+    },
+    {
+     "s": 0.2,
+     "n": 10,
+     "dunkel": 0.204,
+     "min": 0.199,
+     "max": 0.219
+    },
+    {
+     "s": 0.25,
+     "n": 10,
+     "dunkel": 0.116,
+     "min": 0.114,
+     "max": 0.122
+    },
+    {
+     "s": 0.3,
+     "n": 10,
+     "dunkel": 0.052,
+     "min": 0.05,
+     "max": 0.053
+    },
+    {
+     "s": 0.4,
+     "n": 10,
+     "dunkel": 0,
+     "min": 0,
+     "max": 0
+    },
+    {
+     "s": 0.6,
+     "n": 10,
+     "dunkel": 0,
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "monoton": true,
+   "groessterSprung": 0.102
+  },
+  "2_kuppel_dreiviertel_haut": {
+   "zeilen": [
+    {
+     "s": 0.01,
+     "n": 4,
+     "dunkel": 0.409,
+     "min": 0.408,
+     "max": 0.435
+    },
+    {
+     "s": 0.03,
+     "n": 4,
+     "dunkel": 0.366,
+     "min": 0.361,
+     "max": 0.37
+    },
+    {
+     "s": 0.06,
+     "n": 4,
+     "dunkel": 0.28,
+     "min": 0.273,
+     "max": 0.282
+    },
+    {
+     "s": 0.1,
+     "n": 4,
+     "dunkel": 0.128,
+     "min": 0.127,
+     "max": 0.133
+    },
+    {
+     "s": 0.15,
+     "n": 4,
+     "dunkel": 0.015,
+     "min": 0.014,
+     "max": 0.244
+    },
+    {
+     "s": 0.2,
+     "n": 4,
+     "dunkel": 0,
+     "min": 0,
+     "max": 0
+    },
+    {
+     "s": 0.3,
+     "n": 4,
+     "dunkel": 0,
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "monoton": true,
+   "groessterSprung": 0.152
+  }
+ }
+}

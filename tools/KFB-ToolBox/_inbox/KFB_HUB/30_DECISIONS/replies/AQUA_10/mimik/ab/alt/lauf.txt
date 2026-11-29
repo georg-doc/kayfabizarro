@@ -1,0 +1,58 @@
+Schritt: Chrome verbunden
+Schritt: geladen {"d":true,"done":"loading done","url":"http://127.0.0.1:5377/?lang=en&nointro=1"}
+Schritt: Tür und Start {"place":"tank","keys":["startRide","rideAussteigen","ride","rideStand","rideOn","rideVorbereiten","rideFx"]}
+Aufbau 5.4 s
+Schritt: startRide gerufen
+Lauf 0 s {"on":true,"takt":9,"ev":1} Bilder 2
+Lauf 5 s {"on":true,"takt":12.4,"ev":6} Bilder 226
+Lauf 10 s {"on":true,"takt":16.2,"ev":10} Bilder 406
+Bild r5_01_echo_t18.png
+Bild r5_02_frontal_t19.9.png
+Lauf 15 s {"on":true,"takt":21.5,"ev":17} Bilder 624
+Lauf 20 s {"on":true,"takt":25.5,"ev":19} Bilder 795
+Lauf 25 s {"on":true,"takt":29.2,"ev":21} Bilder 969
+Lauf 30 s {"on":true,"takt":33,"ev":25} Bilder 1123
+Lauf 35 s {"on":true,"takt":34.1,"ev":26} Bilder 1291
+Lauf 40 s {"on":true,"takt":35.2,"ev":29} Bilder 1466
+Lauf 45 s {"on":true,"takt":36.2,"ev":29} Bilder 1653
+Lauf 50 s {"on":true,"takt":37.1,"ev":29} Bilder 1826
+Lauf 55 s {"on":true,"takt":38.2,"ev":30} Bilder 2019
+Lauf 60 s {"on":true,"takt":40.1,"ev":32} Bilder 2197
+Lauf 65 s {"on":true,"takt":41.2,"ev":33} Bilder 2385
+Bildzeit ms p50/p90/p99 37.3 58.1 79.1 über 2541 Bilder
+EV ["stimmung",9,"gluecklich",0.2,null]
+EV ["stimmung",10.4,"begeistert",0.32,"airtime"]
+EV ["stimmung",10.5,"aengstlich",0.31,"drop"]
+EV ["stimmung",11.3,"gluecklich",0.2,null]
+EV ["stimmung",11.6,"begeistert",0.43,"airtime"]
+EV ["stimmung",11.7,"aengstlich",0.34,"drop"]
+EV ["stimmung",12.5,"gluecklich",0.2,null]
+EV ["stimmung",13.3,"aengstlich",0.48,"drop"]
+EV ["stimmung",14.1,"gluecklich",0.2,null]
+EV ["stimmung",16,"skeptisch",0.26,"kuppe"]
+EV ["stimmung",16.8,"gluecklich",0.2,null]
+EV ["echo",18,"Free at last!"]
+EV ["frontal",19.9,true]
+EV ["stimmung",20.1,"skeptisch",0.29,"kuppe"]
+EV ["stimmung",20.9,"gluecklich",0.2,null]
+EV ["stimmung",20.9,"aengstlich",0.47,"drop"]
+EV ["frontal",21.1,false]
+EV ["stimmung",21.8,"gluecklich",0.22,null]
+EV ["stimmung",22.9,"begeistert",0.28,"helix"]
+EV ["stimmung",26.4,"gluecklich",0.2,null]
+EV ["stimmung",28.8,"aengstlich",0.43,"drop"]
+EV ["stimmung",29.6,"gluecklich",0.2,null]
+EV ["stimmung",30.1,"verwirrt",0.43,"inversion"]
+EV ["stimmung",30.7,"gluecklich",0.2,null]
+EV ["stimmung",33,"begeistert",0.52,"airtime"]
+EV ["stimmung",33.2,"aengstlich",0.6,"drop"]
+EV ["stimmung",34.1,"gluecklich",0.2,null]
+EV ["stimmung",34.5,"begeistert",0.32,"airtime"]
+EV ["stimmung",35.2,"gluecklich",0.2,null]
+EV ["stimmung",37.2,"begeistert",0.29,"helix"]
+EV ["stimmung",39.7,"gluecklich",0.2,null]
+EV ["stimmung",39.9,"verwirrt",0.43,"inversion"]
+EV ["stimmung",40.3,"gluecklich",0.21,null]
+Bild r5_zz_ankunft.png
+NACH {"place":"tank","rideOn":true}
+Konsole: leer
