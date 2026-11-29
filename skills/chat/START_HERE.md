@@ -13,6 +13,13 @@
 ---
 
 
+## 2026-11-29 · WS0 DIRECT INTAKE · KICKOFF GAME / ARENA / BATTLECAR ATLAS R1
+
+**GEORG REQUESTED RESEARCH · DOCS ONLY.** [Reference Atlas](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/6e51c9f55df2050f78b05d475d9c0c3d8b093409/docs/kickoff/GAME_REFERENCES_ART_DIRECTION_R1.md) · [Kickoff owner Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/72ee1b34f18279cbc893ca14463a235dd9750725/docs/kickoff/RETURN.md) · [active Draft #172](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/172) · [Work Art Direction #479/#480](https://github.com/georg-doc/kayfabizarro/pull/480) · [WS0 intake #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153). 24 reference rows, 11 mode proposals, 3 battlecar roles, layered arena design + cross-lane Open World/NPC/Kickoff inputs. Priority references: Crossout Steel Championship, Overboost Carball (2–6 teams), Rocket League mutators/Knockout, Cel Damage, Turbo Golf Racing, Hot Wheels and Patch Turbo Kart Rally (MIT claim, source pin pending). Owner branch `kickoff/arena-rezept-r1 @72ee1b34f18279cbc893ca14463a235dd9750725`; existing R42 / V39 human dice size/readability gate unchanged. Work starts approved real Open World art pass; NPC/Kickoff follow within existing workflow, not a second pilot/owner. No gameplay or asset changes, no runtime tests, Stage/Live/merge. Research links are not acceptance surfaces. No new human gate.
+
+---
+
+
 
 ## 2026-11-29 · WS0 DIRECT INTAKE · VOXEL-STADT R0
 
