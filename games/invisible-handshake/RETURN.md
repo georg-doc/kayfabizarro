@@ -1,3 +1,11 @@
+## 2026-11-29 · Regellabor v9 · Tower Circuit arena replay
+
+- Existing owner-private Site. [Arena replay](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena). Site source `7c7ee3f7477d1ca8f8fd819aa6427441d00f78ca`, build `ff029134b3a2`.
+- The two original X/Y avatars stand on the legal fields in the arena treatment. The six original Amethyst Verdict crystals use brighter transparent glass with the KFB STORY_MODES Fluff palette. Warm tower key, low boxing-style perimeter, localized bloom during impact. Optional landing and hit cues synthesized in the browser.
+- Seed 42, arena-two-step-v1, steps 33–40 of 104, final replay hash `63e3d256`. Alpha lands on the two spoke fields, waits during gate rotation, and claims The Doomsday Clock on the next eligible turn. The tower hit depicts the legal trophy claim. No rule engine changes.
+- Checks: 2,137 rule assertions, deterministic position/claim proof for the excerpt and full replay hash, production build, local browser replay and sound toggle, plus authenticated Chrome replay on the exact live route through step 40/104.
+- Source changes in the Site repo: `lab/arena-stage.js`, `lab/arena-replay.js`, renderer/controls in `lab/`, original hex spell's glass option, build fingerprint and output. Private donor models remain in the private package only. Next gate: review arena framing and hit readability before extending to other actions.
+
 ## 2026-11-28 · Regellabor v8 · Playable walking fields and clearer board
 
 - Owner-private release on the existing Site. Site source `5b92b0d693473a4cb3c1e82183c2d4695cfad88c`, build `b1c53368f8c0`. [Tower Circuit live replay](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=spoke) opens just before the first move inward. Step forward from 13/104 to 14/104.
