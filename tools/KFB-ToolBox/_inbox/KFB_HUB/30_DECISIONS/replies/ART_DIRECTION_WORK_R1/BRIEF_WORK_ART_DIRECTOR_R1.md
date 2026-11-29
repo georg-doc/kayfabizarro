@@ -18,6 +18,7 @@
 - **Kickoff-Ausgangsbilder (von WSA Kickoff, Ordner `docs/kickoff/art-direction-r43/ausgang/`):**
   - **Blanko:** alle Elemente ausgeblendet, nur die Rechteck-Muster-Fläche und die Stadt;
   - **KFB-Karten-Spielfeld:** eine Kartenseite (2 × 2, beschnitten) als Spielfeld. Georg: bisher ganz okay; zu verbessern sind vor allem die Banden und der Kuppel-Shader (patch.gg) und was dazugehört.
+  - **Fehlende Übergänge (Georg):** Mit dem Karten-Spielfeld liegt im Tor noch der Original-Rasen, Spielfeld-Markierungen fehlen bzw. passen nicht zur Karte; Tor, Banden und Feld brauchen einen gemeinsamen Übergang.
   - Beide aus denselben Kameras (Verfolgung, Ballkamera, TV-Totale).
 - **Kickoff:** im selben Repo `docs/kickoff/art-direction-r43/BRIEF_DECK_PLAN.md` (Art-Direction-Paket von WSA Kickoff) und `docs/kickoff/GAME_REFERENCES_ART_DIRECTION_R1.md` (Referenzatlas); Benchmark Arena-Skins: https://liquipedia.net/rocketleague/Portal%3AMaps und https://liquipedia.net/rocketleague/Portal:Non-Standard_Maps.
 - **Kanon und Pläne:** Repo `georg-doc/kayfabizarro`, Zweig `docs/kfb-decisions-register-2026-10-11`, Ordner `tools/KFB-ToolBox/_inbox/KFB_HUB/30_DECISIONS/`:

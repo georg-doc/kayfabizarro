@@ -6,8 +6,9 @@ Georg hat den Plan „Kickoff als Leitspiel“ freigegeben (q961, `replies/KICKO
 In euren Zweig unter `docs/kickoff/art-direction-r43/ausgang/` (PNG, 1600 × 900 oder größer):
 1. **Blanko:** alle Elemente ausgeblendet, nur die Rechteck-Muster-Fläche und die Stadt.
 2. **KFB-Karten-Spielfeld:** Kartenseite (2 × 2, beschnitten) als Spielfeld, wie heute. Georg: bisher ganz okay; zu verbessern sind vor allem die Banden und der Kuppel-Shader (patch.gg).
-3. **Kameras:** beide Fassungen je aus Verfolgung, Ballkamera und TV-Totale, mit einem Wagen im Bild.
-4. Eine kurze `README.md` mit Version, Hash bzw. Schaltern und welche Elemente an oder aus sind.
+3. **Übergänge zeigen (Georg):** Mit dem Karten-Spielfeld liegt im Tor noch der Original-Rasen, Spielfeld-Markierungen fehlen bzw. passen nicht zur Karte. Bitte je ein Bild in die Tormündung und eines auf eine Markierung, damit der AD die Übergänge (Tor, Banden, Feld) gestalten kann.
+4. **Kameras:** beide Fassungen je aus Verfolgung, Ballkamera und TV-Totale, mit einem Wagen im Bild.
+5. Eine kurze `README.md` mit Version, Hash bzw. Schaltern und welche Elemente an oder aus sind.
 
 ## Danach (Plan R1, Reihenfolge)
 1. Nach eurem Größen-Umbau der Wagen: den Fahrzeug-Kern offenlegen (Physik, Kollision, Hartgummi, VFX, SFX, Steuerung je Wagen), damit WS0 ihn in Welt und Racer einbinden kann.
