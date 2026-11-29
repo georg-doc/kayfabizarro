@@ -1,3 +1,11 @@
+## 2026-11-29 · Regellabor v10 · KayKit Mage and Barbarian
+
+- [Private Tower Circuit replay and Cast close-up](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena). Tracked Site source `57c21a1585b83579ec57f14cdcdb6d0f61bfe5fb`, build `78af04734575`.
+- Arena cast uses the actual CC0 KayKit Adventurers 2.0 FREE Mage and Barbarian models and pack items, pinned to kayfabizarro `f9dd7a64c4ae0907b8752717861eba065e557d9d`. Original staff on the right handslot, axe on the right and round shield on the left. Profiles from KFB Adventurers cast, face setup through original FaceHost and EyeRig v6, pinned locally to avoid the CDN.
+- Rig_Medium KFB game banks from KFB-Stunt-Car-Race `94c87df1b1e566335fca86e48020a4095860e1ef`. Both use Jump_Full_Short at the board's landing cadence. Mage uses Ranged_Magic_Shoot at the .30-second KFB combat reference, with the visual projectile emitted at the staff tip. Barbarian has Melee_1H_Attack_Chop configured at the .60-second combat reference, and moves in the demonstration. Replay intentionally features the Mage's claim.
+- Light treatment: darker board, violet and amber edge light and eye halos, six Fluff gems, readable path markers, localized impact bloom and brief camera push on claim. Ordinary R24 and other variants still use their existing presentation.
+- Checks: 2137 rule assertions, unchanged seed 42 / excerpt 33–40 / full replay hash `63e3d256`, isolated Cast close-up and successful v10 browser replay through the Mage trophy claim at 40/104. Next gate: Georg's visual review of the cast and staff strike.
+
 ## 2026-11-29 · Regellabor v9 · Tower Circuit arena replay
 
 - Existing owner-private Site. [Arena replay](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena). Site source `7c7ee3f7477d1ca8f8fd819aa6427441d00f78ca`, build `ff029134b3a2`.
