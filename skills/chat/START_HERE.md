@@ -13,6 +13,13 @@
 ---
 
 
+
+## 2026-11-30 · WS0 DIRECT INTAKE · COMPLETE ARENA ENVIRONMENT SCENES R0
+
+**RESEARCH / DOCS ONLY.** [Complete scene donor shortlist, source previews, external demos and transfer plan](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/d57498669cdb9ed8578ae45154774de606b27835/docs/kickoff/ENVIRONMENT_SCENE_DONORS_R0.md) · [active Kickoff PR #172 intake](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/172#issuecomment-7287647843). Georg needs coherent finished environments rather than isolated models. P0 SuperTuxKart browser asset collection (36 scene folders; 6 actual screenshots and license texts inspected), Calinou OBJ maps (geometry only), P1 Stunt Rally 3 and browser scene recipes. Existing Voxel-Stadt/Atlas preserved. R42/V39 gate unchanged; actual owner branch kickoff/arena-rezept-r1 @64ce8b62e8a10026dea7ceb3dc9e78d4968b4f7f. Next: isolate actual Las Dunas geometry/material dependencies, compare from existing driver camera; adapt exterior only, no extra runtime owner. Rights and tight Site budget pending. 0 imports, 0 runtime tests, 10 NOT_RUN, no Stage/Live/merge.
+
+---
+
 ## 2026-11-30 · WS0 KICKOFF · CLAUDE CODE WEB DESIGN & INTERACTIVE EXPERIENCE STUDIO R0
 
 **GEORG REQUESTED WS0 CHECK & PLAN · DOCS ONLY.** [Kickoff / source map / orchestration / copy-ready Claude Code start prompt](https://github.com/georg-doc/kayfabizarro/blob/b10d44efd7c3b34de54677c04fc934c4d4703eb7/skills/chat/workflows/KFB_WEB_DESIGN_ORCHESTRATION_R0_2026-11-30/KICKOFF_WS0.md). Dedicated Claude Code execution lane for real KFB and DocCheck landing pages, web designs and interactive experiences, complementary to existing Work Art Direction #479/#480 and InstaLanding #486; WS0 coordinates existing owners. Awwwards Three.js, InstaLanding, four Patch Toolbox catalogs, current KFB VFX R2 (237 effects), module catalog and Librarian/live 3D pools; rights per source/asset, no off-Patch import without permission. Keep distinct product design, clean HUD / Thorn direction, responsive and actual content. No new runtime/registry/Site or auto-merge. Librarian Site fetch unavailable; 12 checks NOT_RUN, no runtime/browser tests. Next: WS0 selects one actual product/owner/branch and checks tools, then starts dedicated Claude Code chat; no automatic dispatch or new human setup gate.
