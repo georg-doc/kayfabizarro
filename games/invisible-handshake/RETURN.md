@@ -1,3 +1,9 @@
+## 2026-11-30 · Rule Lab Site version 15 · Native KayKit eye surfaces
+
+- Published and verified on the existing owner-private [Glow roster](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=glow). Site source `845cdfb1a5e06db924a4b094388fb3b12fb52d57`, build `2bef76b25932`.
+- Removed the fabricated eye cores and halo sprites. Skeletons use their native Eyes meshes. The other figures apply emissive material groups to the verified eye triangles in each native skinned head. The original vertex locations, normals, UVs and skin weights are retained. Selective bloom uses the occluding surfaces of the figure. Body rim and local light levels were lowered.
+- Changes: `lab/arena-glow-roster.js`, `lab/active-bloom.js`, optional ranking for the local copy of the donor eye finder, and the build fingerprint. Build, whitespace and 2,137 engine assertions passed. Visual check of Lorekeeper in Forbidden from front and three-quarter view and successful Tower Circuit replay locally. Verified the expected build and all 17 character selections on the published Site.
+
 ## 2026-11-30 · Rule Lab Site version 14 · KayKit glow roster
 
 - Published and verified on the existing owner-private Site. [Glow roster](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=glow). Site source `746b63a7f0b10ec8f358ce299c7a7827cd8139a0`, build `54b5a2c7a733`.
