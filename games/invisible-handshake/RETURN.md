@@ -1,3 +1,10 @@
+## 2026-11-30 · Rule Lab Site version 14 · KayKit glow roster
+
+- Published and verified on the existing owner-private Site. [Glow roster](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=glow). Site source `746b63a7f0b10ec8f358ce299c7a7827cd8139a0`, build `54b5a2c7a733`.
+- Seventeen real KayKit figures: six Adventurers, four Skeletons, Vampire, two Mummies, Avian Swordsman, Plant Warrior with original bow as Plant Archer, Witch and Lorekeeper. Original rig geometry, vanilla head bones, measured eye locations, local bloom, colored rim light and moving sparks. All figures can preview each of the six canonical Fluff colors. [Pyre Warden](https://patch.gg/games/crytarcer/pyre-warden) is the visual reference. The KFB eye-rig comparison shows Mage and Barbarian in their existing close-up.
+- Source changes: `lab/arena-glow-roster.js`, `lab/arena-stage.js`, `lab/app.js`, `lab/index.html`, `build-lab.mjs`, with the source-pinned KayKit models and credits under `donor/table-diorama/stage/kaykit/arena-roster`.
+- Build, whitespace and 2,137 engine assertions pass. All 17 selections and all six colors loaded on the published route. Locally checked the KFB eye-rig comparison and return to the seeded Tower Circuit hit. New cast options are portrait previews. Next gate is the first interactive Tower Circuit onboarding move.
+
 ## 2026-11-30 · Rule Lab Site version 13 · Paved courtyard and readable movement
 
 - Published on the same private Site. [Board view](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena) · [Court view](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=court). Site source `b2ee19b65d78bcdbdeff76e13a04d0e1d627df64`, build `e2a7b7eaadaa`.
