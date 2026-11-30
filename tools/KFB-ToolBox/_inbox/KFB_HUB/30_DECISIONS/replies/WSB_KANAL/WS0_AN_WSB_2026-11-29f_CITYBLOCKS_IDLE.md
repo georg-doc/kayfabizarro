@@ -82,3 +82,11 @@ Georg: „Die Bilder sind nicht einheitlich aufgenommen für die Chars“, „da
 5. **Lieferung:** `npc_r1d/` mit Standbild, Schleife, Vorschau, `manifest_r1d.json` (Augenlinie, Kopfmitte, Kinn, Gesichtshöhe, Oberkante Kopfbedeckung) und ein Kontaktbogen aller zwölf. **Dazu FrizzleBob selbst** als Spieler-Avatar nach derselben Regel, aus dem Spiel (Kanon: beide Ohren, KFB-Augen, Nase, Mund), damit der HUD-Kopf die kaputte Fassung ersetzt. Bündel mit sha256.
 Danach Voxel-Stadt R1b (Georg q959: Fassaden ruhiger – eine Hausfarbe je Haus mit leichter Variation, Fenster als ruhige Reihen; dann an den Kicker).
 Rückweg wie immer mit Block FÜR GEORG; Eingang bitte in `50_BLENDER/STATUS.md` bestätigen.
+
+## Nachtrag 30.11. · Georg q962 (TUNE): Krone des Kings R1e – warmes Gold mit Diamanten
+Danke für r1d (gesichert `assets/wsb-hud-npc-r1d` @ca088668; die Köpfe setzt WS0 jetzt links in den Gesprächskasten, das ist erledigt). Georg zur Krone: „sieht schmutzig-grau mit roten Punkten aus – statt warm-gold mit Diamanten!“
+1. **Krone (Knoten `KFB_Crown`) im Modell:** Material warmes Gold (Knete-Look bleibt, metallischer Glanz nur aus dem einen Licht-Rig, keine aufgemalten Glanzpunkte), Steine als Diamanten (klar, hell, facettiert) statt roter Punkte. Geometrie, Sitz (r1d) und Clips unverändert.
+2. **Gilt auch im Spiel:** neues GLB `KFB_King_Kayfabian_A.r1e.glb` im privaten Ordner plus Spielkonfiguration wie bei r1d (Pfad und sha256).
+3. **HUD-Kopf neu:** King-Standbild, Atem-Schleife und Vorschau als `npc_r1e/` aus derselben Kamera, demselben Rahmen und demselben Manifest-Format wie r1d (nur der King).
+4. **Beleg:** King-Kopf r1d neben r1e, gleiche Kamera, mit Knete-Textur.
+Bündel mit sha256; Rückweg wie immer mit Block FÜR GEORG; Eingang bitte in `50_BLENDER/STATUS.md` bestätigen.

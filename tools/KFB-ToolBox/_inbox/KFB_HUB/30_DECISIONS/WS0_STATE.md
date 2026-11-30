@@ -253,3 +253,10 @@ Waffen, Sterne R2, Hero-Shot: PASS, Feinschliff spaeter (Mario-Funken, Explosion
 - Warten auf: WSB R1d (Köpfe + Krone), dann Voxel-Stadt R1b; WSA Stage b621 (Deploy @56b9ae91); WSA World b596; Rooms b597/b625; Regeln b624.
 - HUD: Arbeitsdatei `KFB Claymation Reference/KFB Clean HUD v2/KFB_HUD_R7_SESSION_2026-11-29/design/KFB HUD R8 WS0.dc.html` (R8d Zwischenstand, nach WSB r1d auf neue Köpfe umstellen).
 - Scratchpad wird beim Neustart geleert; alles Wichtige liegt unter replies/ bzw. im Register.
+
+## Nachtrag 30.11. ~01:00 (vor Georgs Neustart)
+- Erledigt seit dem letzten Stand: q961 PASS; AD-Briefing Work Phase 0 im Hub (b626, nach b627 einfügen), Kickoff-Ausgangsbilder-Auftrag (b627); Bilder privat `ad/work-r0`; WSB R1d Köpfe → HUD R8e (q962 offen); WSB Voxel-Stadt R1b gesichert (`assets/wsb-voxel-stadt-r1b` @6c5b456d).
+- Als Nächstes WS0:
+  1. **Voxel-Stadt R1b an den Kicker** (q959): Zweig `ws0/kickerstadt-r0` liegt auf GitHub (lokal nicht vorhanden → `git fetch origin ws0/kickerstadt-r0`); Module aus `refs/wsb/voxel-stadt-r1b` (`50_BLENDER/WSB_VOXEL_STADT_R1/r1b/module/voxel_block_<a–d>`), Blöcke a 260×169, b 200×186, c 283×300, d 81×296 m um den Kicker (Plateau r 145 + 45); danach assets/private mergen.
+  2. **King-Krone r1d**: erledigt (Stamm @a560fff4, assets/private @de0cd225).
+  3. Garage R3 am Hub (q960), Racer-Brief q958, Boxen-Fixes q953, AD-Kameras, Fähigkeiten-Vorschlag, Fluff-Obst R3, Farbband-Probe (Liste oben).
