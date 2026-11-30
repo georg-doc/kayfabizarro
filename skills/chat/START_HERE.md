@@ -14,6 +14,13 @@
 
 
 
+## 2026-12-01 · WS0 DIRECT INTAKE · DONOR-FIRST PRODUCTION R1 · ENVIRONMENT + RACER
+
+**GEORG REQUESTED FULL CONSOLIDATION · DOCS / EXECUTION BRIEF ONLY.** [Single complete AI-start package for Demal / Perseus / WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/370268c78f272e64c7884f792569a7df32bc2c73/docs/kickoff/KFB_DONOR_PRODUCTION_PACKAGE_R1.md) · [WS0 queue #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7294980449) · [Kickoff #172](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/172#issuecomment-7294971929) · [Racer #167](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/167#issuecomment-7294976443). Georg wants actual finished game environments and reusable race-course donors, not more generic AI scenery. Includes 36 STK scene IDs, Calinou/Red Eclipse/Xonotic/Stunt Rally, 17 racer/browser candidates, music/track/voxel tools and art/game references, commercial license triage and portable original/converted scene/recipe package with rights, provenance and same-camera evidence. Proposed Demal first STK Las Dunas original, Perseus first Cold Smoke and Turbo Kart Rally Palm Cove original; stop broad research once one environment and one course are portable, then existing owners integrate. No wholesale runtime replacement, no auto-merge/Live, existing R42/V39 and Racer gates retained. Verified owner branch kickoff/arena-rezept-r1 @ff92227b970313d0483002dab9a4ee7fb9d71434; Racer @69ca8dfb09ffcf01d4e9870d0deaeb23dfe8a708; stem @6b9744a99fb8b551fd273472a095f8833be9ba2e. 0 imports/runtime tests, 16 NOT_RUN. No actual agent dispatch or new assets claimed.
+
+---
+
+
 ## 2026-11-30 · WS0 DIRECT INTAKE · COMPLETE ARENA ENVIRONMENT SCENES R0
 
 **RESEARCH / DOCS ONLY.** [Complete scene donor shortlist, source previews, external demos and transfer plan](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/d57498669cdb9ed8578ae45154774de606b27835/docs/kickoff/ENVIRONMENT_SCENE_DONORS_R0.md) · [active Kickoff PR #172 intake](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/172#issuecomment-7287647843). Georg needs coherent finished environments rather than isolated models. P0 SuperTuxKart browser asset collection (36 scene folders; 6 actual screenshots and license texts inspected), Calinou OBJ maps (geometry only), P1 Stunt Rally 3 and browser scene recipes. Existing Voxel-Stadt/Atlas preserved. R42/V39 gate unchanged; actual owner branch kickoff/arena-rezept-r1 @64ce8b62e8a10026dea7ceb3dc9e78d4968b4f7f. Next: isolate actual Las Dunas geometry/material dependencies, compare from existing driver camera; adapt exterior only, no extra runtime owner. Rights and tight Site budget pending. 0 imports, 0 runtime tests, 10 NOT_RUN, no Stage/Live/merge.
