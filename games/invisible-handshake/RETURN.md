@@ -1,3 +1,10 @@
+## 2026-11-30 · Rule Lab Site version 13 · Paved courtyard and readable movement
+
+- Published on the same private Site. [Board view](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena) · [Court view](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=court). Site source `b2ee19b65d78bcdbdeff76e13a04d0e1d627df64`, build `e2a7b7eaadaa`.
+- Rechecked [Bellfall world](https://patch.gg/games/joshxy/bellfall/source/files/src/world.js) and its model declarations. Reused the matching Kenney CC0 wall and square mid-tower module from the KFB donor mirror with their texture atlas. Fitted an original KFB layout with warm fire pools, cool light, continuous perimeter walls and separate solid floor slabs. Existing KayKit torch props remain in use.
+- Six card stops, ring steps and radial steps keep the exact rule-derived positions. Walking fields use circles, with directional ring arrows, solid open spokes and dashed closed spokes. Active legal landing fills come from the existing legal-action path highlighting.
+- Checked build, whitespace and 2,137 independent engine assertions. Read the published legend, played the Tower Circuit excerpt to “Tower hit · Mage claims The Doomsday Clock”, changed cameras, and verified the outcome remained. No repeat of the Kenney texture-load error on the published route. Next review: Georg checks legibility on the board overview.
+
 ## 2026-11-30 · Rule Lab Site version 12 · Courtyard lighting
 
 - Published privately on the existing Rule Lab Site. [Board view](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena) · [Court view](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=court). Site source `63e4b6f338c013f54bc8ea63b8a9dffbb33e875b`, build `eedc95c84ed7`.
