@@ -72,6 +72,9 @@ def main():
     # V-2361: Aufträge an Stationen verlangen den Pflichtblock FÜR GEORG (replies/RUECKMELDUNG_FUER_GEORG_R1.md)
     if re.search(r'\b(wsa|ws1|wsb|wsv|wsr|claude design)\b', rcv) and 'rueckmeldung_fuer_georg' not in low:
         blockers.append('Rückmeldung für Georg fehlt: Auftrag muss replies/RUECKMELDUNG_FUER_GEORG_R1.md nennen und den Block FÜR GEORG verlangen (V-2361)')
+    # V-2454: Aufträge an Stationen nennen ihren Pfad im SOP-Baum (KFB_SOP_PFADE_R1.md)
+    if re.search(r'\b(wsa|ws1|wsb|wsv|wsr|claude design|art direction|astra)\b', rcv) and not re.search(r'^\s*\**pfad\b', low, re.M):
+        blockers.append('PFAD fehlt: Auftrag braucht eine Zeile „PFAD: Stamm › Ast › Unterast“ (KFB_SOP_PFADE_R1.md, V-2454)')
 
     # Prüfpaket
     areas = {a for d in chosen for a in domains[d]['areas']}

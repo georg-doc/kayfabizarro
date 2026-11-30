@@ -1,10 +1,21 @@
-# KFB SOP · Stamm · Version R2 (23.11.2026, V-2097, V-2100)
+# KFB SOP · Stamm · Version R3 (01.12.2026, V-2097, V-2100, V-2454)
 
 **Gilt für jede Sitzung:** WS0, Owner-Chats (Aqua, Buchmaschine, WSA), WSB (Blender), Webchats und Kritiker. Diese Seite ist der Einstieg. Sie ersetzt `START_HERE_STEERING.md` und `KFB_WORKING_RULES_R1.md` als Startpunkt; deren Inhalte sind hier eingeordnet.
 
 **Baum:** Dieser Stamm gilt für alle: Absicht, Leitplanken, Ablauf, Briefing-Form, Prüfmatrix, Eskalationsleiter. Die Fachgebiete stehen als Äste in `KFB_SOP_AESTE_R1.md` (HUD, 3D, Szene, Regie, Animation, VFX, Ton, Text, Metanarrativ, Beschaffung, Spiel), jeder Ast mit Regeln, Golden, Anti, Gate und Lücke. Die Benchmarks von außen stehen in `KFB_REFERENZEN_R1.md`. Ein Auftrag = konkreter Job + welche Äste + welche Referenzen.
 
 **Grundsatz:** Kein Bau ohne Ziel. Kein Zeigen ohne bestandene Prüfung. Keine neue Mikro-Regel pro Vorfall: Ein Vorfall ändert diese Seite (Version hochzählen) oder wird einer bestehenden Zeile zugeordnet.
+
+## 0 · Wurzel (gilt für jede Station, vor allem anderen)
+1. Erst das Mentalmodell, dann messen, dann nehmen, was funktioniert (Prime Directive).
+2. Bestand vor Neubau (Eskalationsleiter §2a); Standard-Builds der Äste zuerst.
+3. Feedback ändert nur den genannten Punkt; Freigegebenes bleibt eingefroren.
+4. Ein Owner je Datei und Modul.
+5. Georg sieht Bilder und Videos, keine Zahlen; Entscheidungen nur als Hub-Karte.
+6. Teure Modelle nur für ganze Jobs mit fertigen Eingaben.
+7. Schlüssel und private Medien bleiben privat (§4 Stufe A).
+
+**Pfad:** Jeder Auftrag nennt seinen Pfad (Stamm › Ast › Unterast). Die Station liest von hier bis zum Blatt; was weiter oben steht, gilt mit. Bereiche und Unteräste: `KFB_SOP_AESTE_R1.md`, Pfade je Station: `KFB_SOP_PFADE_R1.md`.
 
 ## 1 · Rangfolge (was gilt, wenn sich etwas widerspricht)
 1. Georgs eigene Worte in der aktuellen Aufgabe.
@@ -38,6 +49,7 @@ Auf keiner Stufe erlaubt: basteln, hochskalieren, zurechtschneiden, Platzhalter 
 
 ## 3 · Briefing-Form (jedes Briefing, jede Sitzung)
 ```
+PFAD     (1 Zeile)   Stamm › Ast › Unterast, z. B. „3a Spenderszenen + 4 Belege“ (KFB_SOP_PFADE_R1.md).
 ABSICHT  (1 Satz)     Was soll der Zuschauer/Spieler erleben? Wer ist der Star?
 GENRE    (1 Zeile)    Welche bekannte Grammatik gilt (Produktfilm, GTA-Heist, Award-Scrollseite, Cartoon-Kampf)?
 OWNER    (1 Zeile)    Genau eine bauende Sitzung, Branch, Modul.
@@ -46,7 +58,7 @@ FERTIG   (1 Zeile)    Prüfmatrix §5 bestanden + welche Gates.
 GRENZEN  (≤ 3 Zeilen) Was nicht angefasst wird (fremde Owner, Kanon).
 DETAIL   (1 Block)    Nur was ohne die Links nicht klar ist.
 ```
-Kein Briefing ohne ABSICHT und ZIEL. Das Brief-Gate (`tools/brief_gate.py`, `tools/BRIEF_GATE_PROMPT.md`) prüft Widersprüche zum Register, bevor es rausgeht.
+Kein Briefing ohne PFAD, ABSICHT und ZIEL. Regeln aus dem Pfad werden im Briefing nicht wiederholt. Das Brief-Gate (`tools/brief_gate.py`, `tools/BRIEF_GATE_PROMPT.md`) prüft Widersprüche zum Register, bevor es rausgeht.
 
 ## 4 · Leitplanken in Prüf-Reihenfolge
 **Stufe A · hart, immer (Verstoß = sofort Stopp)**
@@ -118,3 +130,4 @@ Maschinenlesbar in `tools/qa_matrix.r1.json`, Prompt in `tools/CRITIC_BLIND_PROM
 - R1.1 · 23.11.2026 · Texte und Stimme in Stufe C, Anti-Samples (V-2098, Falkenstein-FAIL).
 - R2 · 23.11.2026 · Baum (Äste), Eskalationsleiter, Rückkanal, Referenzen (V-2100).
 - R2.1 · 23.11.2026 · Kritik ohne Zielbild: paarweiser Vergleich, Plateau-Regel (V-2118).
+- R3 · 01.12.2026 · Wurzel (§0), Pfad in der Briefing-Form, Bereiche, Unteräste mit Standard-Builds, Äste 12–16, Stationspfade (V-2454).

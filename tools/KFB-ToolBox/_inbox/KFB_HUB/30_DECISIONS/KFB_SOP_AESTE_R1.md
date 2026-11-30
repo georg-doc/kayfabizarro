@@ -1,10 +1,19 @@
-# KFB SOP · Äste R1 (23.11.2026, V-2100)
+# KFB SOP · Äste R1 · Stand R3 (23.11.2026, V-2100; R3 01.12.2026, V-2454)
 
 Stamm: `KFB_SOP_R1.md` (aktuell Version R2). Referenzen von außen: `KFB_REFERENZEN_R1.md`.
 Jeder Auftrag nennt die Äste, die gelten. Jeder Ast hat dieselbe Form: **Regeln** (das Wichtigste, mit Quelle), **Golden** (so soll es aussehen), **Anti** (so nie), **Gate** (Prüfung im Code), **Lücke** (was noch fehlt).
 Die Karten verweisen auf bestehende Dokumente und schreiben sie nicht neu. Bei Widerspruch gilt das Dokument mit der höchsten V-Nummer. Ein bekannter Widerspruch steht hier als „Klärung“.
 
 Pfade: `R/` = `replies/`, `C/` = `CANON_3D/`, `T/` = Spiel-Repo `test/`, `O/` = Spiel-Repo `docs/`, `M:` = WS0-Gedächtnis.
+
+## Baum R3 · Bereiche (01.12.2026, V-2454)
+Ein Pfad liest sich von oben nach unten: Stamm (`KFB_SOP_R1.md`) › Bereich › Ast › Unterast. Was darüber steht, gilt mit und wird unten nicht wiederholt. Welche Station welchen Pfad liest: `KFB_SOP_PFADE_R1.md`.
+- **Design:** 1 HUD · 2 3D, Material, Licht · 3 Szene und Welt (3a Spenderszenen) · 5 Figuren (5a Augen, 5b Bewegung und Posen, 5c Mimik, 5d FrizzleBob und Figuren-SSOT) · 12 Web, Landingpage, Dashboards (12a Aqua-Seite) · 13 Decks, Karten, Slides · 14 Video und Trailer
+- **Spiel:** 11 Spielschleife, Kampf, Waffen (11a Waffenhaltung, 11b Fahren und Cockpit) · 6 VFX, Treffer, Zerstörung (6a Voxel-Zerstörung)
+- **Ton und Text:** 7 Ton und Musik · 8 Text, Stimme, Dialog · 9 Metanarrativ und Kanon
+- **Produktion:** 4 Regie, Kamera, Belege · 10 Beschaffung · 15 Technik · 16 Stationen, Hub, Briefings
+
+Neues Feld ab R3: **Standard-Builds** = fertige Module, Skripte und Builds, die man nimmt, statt sie neu zu bauen (Pfad, Branch). Pfade dort: `S/` = Spiel-Repo `src/`.
 
 ## 1 · HUD und Interface
 - **Regeln:**
@@ -74,6 +83,11 @@ Pfade: `R/` = `replies/`, `C/` = `CANON_3D/`, `T/` = Spiel-Repo `test/`, `O/` = 
 - **Klärung:** Die 10 Konzeptblätter in `65_SCENELETS/` sind R1 vom 20./21.10. Sie sind vor Clay v1.2 und V-1887 entstanden. Vor neuer Nutzung werden sie geprüft.
 - **Lücke:** Kaum freigegebene Diorama-Bilder.
 
+### 3a · Spenderszenen (V-2451)
+- **Regeln:** Ganze, fertige Spielumgebungen als Spender statt Einzelteile oder 2D-Parallaxe; Look fair nur am Original (Blender-Szene), nicht am verkleinerten Web-Paket beurteilen; Voxel ist kein Muss mehr.
+- **Standard-Builds:** WS0 `~/kfb-ws0/donors/_tools/` (`stkfetch.py`, `stk2glb.py`, `render.mjs`, `view/`); Las-Dunas-Originalszene unter `~/kfb-ws0/donors/stkroot/`.
+- **Lücke:** Noch keine Szene gewählt; erster Vergleich Original gegen KFB-Licht und Clay durch WSB.
+
 ## 4 · Regie, Kamera, Belege
 - **Regeln:**
   - `R/BELEG_STANDARD_R1.md` (V-1609).
@@ -112,6 +126,26 @@ Pfade: `R/` = `replies/`, `C/` = `CANON_3D/`, `T/` = Spiel-Repo `test/`, `O/` = 
 - **Gate:** `T/limbClip.mjs`, `T/anim-takt-audit.mjs`, `T/_ausdruck-blatt.mjs`, `T/fb-canon.mjs`.
 - **Lücke:** Kein als PASS markierter Golden-Clip-Satz. Ihn bilden die nächsten Abnahmen.
 
+### 5a · Augen
+- **Regeln:** Jede Figur hat KFB-Augen, Lider als dünne E2-Haut, nie Kappen, nie doppelt, nie schielend. Andere Sitzungen nutzen den Augen-Pfad des Spiels und setzen nie selbst Augen.
+- **Standard-Builds:** `S/vendor/eyes/kaykit-eye-adapter.v1.js` mit Profilen `R/RESIDENT_ATLAS_S17_1to1/data/eye-rig/eye-rig-medium.batch-1.json`; `S/modules/augenR2.js` (augen=r2); Host ruft einmal `setState('rest')` und je Bild `update(dt)`.
+- **Golden:** `R/E2_REFERENCE/E2_approved_closed_lid_skin.png`.
+- **Gate:** `T/fb-canon.mjs`, `T/lib/fbKanon.mjs`.
+
+### 5b · Bewegung und Posen
+- **Regeln:** Vorhandene Clips unverändert. Auswahl auf Extremposen. Keine Gliedmaßen im Körper und nie durch Abspreizen reparieren. Rucksäcke sitzen wie die vorhandenen.
+- **Standard-Builds:** `R/MOTION_BLOCKS_KAMPF_R1/`, `R/IDLE_R1/`, `R/LAUFSTUFEN_R1/`.
+- **Gate:** `T/limbClip.mjs`, `T/anim-takt-audit.mjs`.
+
+### 5c · Mimik
+- **Regeln:** Avery-Stufen. Zuerst das Mentalmodell (Brauen über den Augen, endbasiert, Lidkopplung), nie Parameter nach Gefühl skalieren.
+- **Standard-Builds:** `R/AUSDRUCK_R1/ACTING_KATALOG_R1.md`.
+- **Gate:** `T/_ausdruck-blatt.mjs`.
+
+### 5d · FrizzleBob und Figuren-SSOT
+- **Regeln:** Vor jedem FB-Beleg den Stamm mergen und `fbKanonPruefen(page)` laufen lassen. Außerhalb des Spiels FB nur aus `appearance.export.v.web`. SSOT = Daten plus gebackener Web-Build je Figur, Freigaben über `freigabe()` statt Hash.
+- **Standard-Builds:** `CHARACTERS_R1/`, `tools/build_character_registry.py`, `tools/check_character_parity.py`.
+
 ## 6 · VFX, Treffer, Zerstörung
 - **Regeln:**
   - `R/KRATER_MENTALMODELL_R1.md` (V-862/863).
@@ -132,6 +166,11 @@ Pfade: `R/` = `replies/`, `C/` = `CANON_3D/`, `T/` = Spiel-Repo `test/`, `O/` = 
 - **Gate:** `T/design/crater-gate`, `fracture-gate`, `T/_ende-gate.mjs`, Treffer- und Kaskadenrezept-Tests.
 - **Klärung:** Combat-VFX baut der Stamm bzw. WS0. WSA veröffentlicht nur (V-2019 ersetzt V-1520).
 - **Lücke:** Aus `O/vfx/VORBILDER_R1.md` ist noch kein Treffer- oder Explosions-Golden gewählt.
+
+### 6a · Voxel-Zerstörung (V-2450)
+- **Regeln:** Alle Voxel-Gebilde verhalten sich gleich und sind nur nahe am Spieler aktiv. Die offene Welt setzt sich mit der Zeit wieder zusammen. Mittellinien-Wände im Kickoff sind eine Idee, kein Auftrag.
+- **Standard-Builds:** `S/modules/destruction/` (volume, voxelize, Stütz-Prüfung, Schutt, Reste); Voxel-Baukasten R4 (WSA Patch); Voxel-Stadt R0c–R1b (WSB).
+- **Lücke:** Ein Zellformat, ein Treffer-Eingang mit Auto-Impuls im gemeinsamen Fahrzeugkern, Innenräume und Stockwerke, Nah-Aktivierung mit Schutt-Budget.
 
 ## 7 · Ton und Musik
 - **Regeln:**
@@ -212,6 +251,63 @@ Pfade: `R/` = `replies/`, `C/` = `CANON_3D/`, `T/` = Spiel-Repo `test/`, `O/` = 
   - Referenz- und Video-QA je Waffe.
   - `T/combat-cascade*.mjs`.
 - **Lücke:** Kein freigegebener Golden-Gameplay-Clip.
+
+### 11a · Waffenhaltung und Nahkampf
+- **Regeln:** Zuerst das Griffmodell: hintere Hand am Stielende, vordere gleitet, Masse im Kopf, Bogen, Arme beim Aufprall gestreckt, Treffer an echter Berührung. Waffe an der Haupthand, Nebenhand per IK am Griffpunkt. Kit-Waffen mit eigenen Slots und Clips unverändert.
+- **Standard-Builds:** Anker `KFB_Grip_R/L`, `KFB_Head`; `R/WEAPON_GRIP_MODELS_R1.md`; `O/konzepte/WAFFENHALTUNG_R2.md`.
+- **Gate:** `T/waffenHalt.mjs`.
+
+### 11b · Fahren und Cockpit
+- **Regeln:** Fahrkamera 12°. Cockpit über den Adapter (V-2450): Vireo zuerst; das KFB-Armaturenbrett baut WSB einmal; der Fahrer zeigt vor der Kamera weder Kopf noch Oberkörper.
+- **Standard-Builds:** `S/vendor/patch-car/` (car.js, effects.js, sound.js, Release 3.0.3); `S/vendor/patch-car-model/` (Namen `eye_driver`, `part_steering_wheel`, `part_needle_*`, `showInside(true)`).
+- **Lücke:** Der Kamera-Code von Patch ist nicht übernommen.
+
+## 12 · Web, Landingpage, Dashboards
+- **Regeln:**
+  - Bestand zuerst: InstaLanding (98 Bausteine) und `R/WEB_DESIGN_STUDIO_R0/WEB_UI_WERKZEUGE_R1.md` (17 Werkzeuge). Verhalten und Bewegung übernehmen, der KFB-Look bleibt.
+  - Vorschauen für Georg als veröffentlichtes Artefakt, nie als lokaler Server.
+  - Wichtige Knöpfe nicht an den unteren Rand, weil das Artefakt-Fenster unten abschneidet.
+  - Große Builds als Artefakt: höchstens 511 Dateien, keine glb, keine data:-URLs.
+- **Standard-Builds:** `scripts/vitrine_artefakt.py` (Packer), Hub-Artefakt als Vorlage für Karten und Briefings.
+- **Lücke:** Kein freigegebenes Golden für Website oder Landingpage.
+
+### 12a · Aqua-Seite (DocCheck)
+- **Regeln:** Rollen auf `dc/aquarium-standalone`: Aquarium-Chat besitzt die Spiellogik, Polish-Chat besitzt radio, hudReakt und suchLicht. Aqua-Rückmeldungen gehen direkt zwischen Georg und Aqua-Chat. Bullauge-Videos bleiben fotoreal. Nur entfernen, was Georg nennt. HUD nur aus dem Aqua-Kit (`hud_kit/kit.json`).
+
+## 13 · Decks, Karten, Slides
+- **Regeln:**
+  - Je Deck ein Dossier: Quellen → Essay → Deck → Karten → Song (V-363, `R/DECK_DOSSIER_ARCHITECTURE_R1.md`, `registry/assets/v1/decks/<deckId>.json`).
+  - Benennung immer mit deckId und gedrucktem Titel.
+  - Karten sind Comic-Panels: Die KFB-Tuschekontur ist die Schnittkante. In der Welt eine flache Ebene mit Kontur und KFB-Rückseite. Zuschnitt als Viertelseite, Randnotizen bleiben.
+  - MedKayfab ruht.
+- **Standard-Builds:** Skill `kfb-deck-essay`; Leser-Spender `FrizzleBob/index.html`.
+- **Lücke:** Kein KFB-Standard für Slides. Wenn Georg ein Deck will, über den Artefakt-Typ Slides.
+
+## 14 · Video und Trailer
+- **Regeln:** Skill `kfb-video` (WSV) mit Einrichtung, Pipeline, Look-Regeln und QA. Trailer aus echtem Spielmaterial in Remotion (Ast 4). HeyGen nur für sprechende Avatare mit Georgs Zeilen (Ast 8). Cut-out à la Gilliam nur mit Gag-Konzept aus echtem Handwerk und Storyboard.
+- **Standard-Builds:** `KFB_HUB/60_VIDEO/remotion/` mit `components/kfb-stage`, `60_VIDEO/LESSONS.md`.
+
+## 15 · Technik: Git, Build, Disk, Performance
+- **Regeln:**
+  - Proof-Builds mit `KFB_SPLIT=1`, über file:// mit `--base=./`. Ein dist-Ordner, der überschrieben wird.
+  - Kein npm install in Worktrees. `src/private` nie committen. Bundles nur additiv, vor dem Push `diff-tree` prüfen.
+  - Große Repos ohne Blobs: lesen per sparse-checkout, schreiben per mktree. Exit-Code von merge-tree prüfen. Einen exportierten `GIT_INDEX_FILE` nie in derselben Shell weiterverwenden. zsh-Refspecs als `${C}:refs/…`.
+  - Disk: vor schweren Läufen freien Platz prüfen, keine Klone in Dropbox, keine breiten Dropbox-Suchen. Testserver mit `srv.stop()` beenden, Vorschau-Tabs schließen.
+  - GPU-Zeit nur per Readback messen. Messläufe laufen unter dem GPU-Lock.
+  - Register: neue Zeilen nach der letzten V-Zeile, nie `build_decisions.py`. Sync mit `zsh ./sync_github.sh`, auf „pushed“ prüfen.
+  - Neue Flags und URL-Parameter nur auf Englisch.
+- **Standard-Builds:** `sync_github.sh`; `scripts/perf/ladezeit.mjs` und `ladeprofil.mjs` (Ladezeit R1); `tools/push_private_assets.sh`; `tools/package_check.py`.
+
+## 16 · Stationen, Hub, Briefings
+- **Regeln:**
+  - Briefing = PFAD plus Form aus Stamm §3. Brief-Gate davor. Block FÜR GEORG nach `R/RUECKMELDUNG_FUER_GEORG_R1.md`.
+  - Nur briefen, was vorhanden ist (Teile, SDKs, Figuren erreichbar), und nur, was der Empfänger kann (`R/RECEIVER_CAPABILITIES_R1.md`; Claude Design baut nur Code).
+  - Teure Modelle (Astra, Fable) nur für ganze Jobs mit fertigen Eingaben. Nie Stopp- oder Pausentexte schicken; Pause heißt: nichts senden.
+  - WSA-Chats nur zum Veröffentlichen, gebündelt zu Meilensteinen. Immer sagen, welcher WSA gemeint ist.
+  - Material als GitHub-Verweis (privater Branch plus Ordner), nie als ZIP.
+  - Hub: Jede offene Wahl ist eine Bildkarte, jeder Einfügetext ein Briefing, im selben Zug. Briefings sofort als erledigt markieren. Optionen = Bildbeschriftungen, ein Vergleich je Bild, keine Suchbilder, keine Zahlen.
+  - Nur die fünf Orte aus `R/TOOL_MAP_R1.md`, keine neue Seite.
+- **Kanäle:** WSB über `R/WSB_KANAL/` plus `50_BLENDER/STATUS.md`, jede Nachricht wird quittiert · WS1 `comms/ws0-ws1` · WSV `comms/ws0-wsv` · WSR `comms/ws0-wsr` · Webchats, AD und WSA über Hub-Briefings.
 
 ## Pflege
 Neue Erkenntnisse kommen über den Rückkanal (Stamm §8). Sie werden in eine dieser Karten oder den Stamm eingeordnet, es entsteht kein neues Einzeldokument. Golden und Anti wachsen mit jeder Abnahme: Was Georg mit PASS abnimmt, kommt als Golden in den Ast, was er mit FAIL ablehnt, als Anti.
