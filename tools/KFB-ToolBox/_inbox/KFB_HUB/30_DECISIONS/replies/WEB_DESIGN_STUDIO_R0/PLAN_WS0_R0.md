@@ -24,3 +24,6 @@ Quelle: Kickoff `kayfabizarro` main `skills/chat/workflows/KFB_WEB_DESIGN_ORCHES
 - Georg öffnet die neue Claude-Code-Session mit dem Startprompt aus §6 des Kickoffs plus diesem Auftrag.
 - Rückgabe über WS0 mit Block FÜR GEORG; WS0 prüft und gibt an den Site-Owner weiter. Kein automatisches Live.
 - Thorn-Mischpult für Bubble FM bleibt ein eigener HUD-/Audio-Auftrag und ist keine Voraussetzung.
+
+## Werkzeug-Vorrat
+- `WEB_UI_WERKZEUGE_R1.md`: 17 freie Web-UI-Werkzeuge (Georg 30.11.), nach InstaLanding und eigenem Bestand prüfen; nicht fürs Spiel-HUD.
