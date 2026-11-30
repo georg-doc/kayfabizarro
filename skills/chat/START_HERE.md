@@ -17,6 +17,9 @@
 
 **GEORG REQUESTED WS0 CHECK & PLAN · DOCS ONLY.** [Kickoff / source map / orchestration / copy-ready Claude Code start prompt](https://github.com/georg-doc/kayfabizarro/blob/b10d44efd7c3b34de54677c04fc934c4d4703eb7/skills/chat/workflows/KFB_WEB_DESIGN_ORCHESTRATION_R0_2026-11-30/KICKOFF_WS0.md). Dedicated Claude Code execution lane for real KFB and DocCheck landing pages, web designs and interactive experiences, complementary to existing Work Art Direction #479/#480 and InstaLanding #486; WS0 coordinates existing owners. Awwwards Three.js, InstaLanding, four Patch Toolbox catalogs, current KFB VFX R2 (237 effects), module catalog and Librarian/live 3D pools; rights per source/asset, no off-Patch import without permission. Keep distinct product design, clean HUD / Thorn direction, responsive and actual content. No new runtime/registry/Site or auto-merge. Librarian Site fetch unavailable; 12 checks NOT_RUN, no runtime/browser tests. Next: WS0 selects one actual product/owner/branch and checks tools, then starts dedicated Claude Code chat; no automatic dispatch or new human setup gate.
 
+**Additive HUD reference shortlist (30.11):** [existing HUD owner #130 — curated InstaLanding, game UI and vector/control donors](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/130#issuecomment-7265550154). Research only; normal HUD: Control/Rollerdrome; contextual selection: Ghost of Tsushima/Medura; expanded mixer: Thorn; Vector One instrumentation, Halden text overlays. No new owner or implementation, no extra gate. WS0 routes via existing icon-first HUD seam.
+
+
 ---
 
 
