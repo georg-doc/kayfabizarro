@@ -1,0 +1,606 @@
+{
+ "label": "lokal_debug",
+ "mbit": 0,
+ "readyWallMs": 12886,
+ "zeiten": {
+  "zeiten": {
+   "figurOk": 9787,
+   "vorlauf": 12439,
+   "fassade": 12529,
+   "atlas": 12529,
+   "popup": 12579,
+   "compile": 12579,
+   "ready": 12844
+  },
+  "vorlauf": {
+   "fassade": true,
+   "fuell": 0,
+   "fassadeProg": 4,
+   "atlasMs": 0,
+   "atlas": 1,
+   "popupProg": 5,
+   "ms": 140
+  },
+  "precompileMs": 406,
+  "vegWartMs": 2651
+ },
+ "beiReady": {
+  "programme": 291,
+  "geo": 609,
+  "tex": 96,
+  "t": 12912
+ },
+ "nach15": {
+  "programme": 321,
+  "geo": 723,
+  "tex": 175,
+  "t": 27916
+ },
+ "nach30": {
+  "programme": 322,
+  "geo": 725,
+  "tex": 175,
+  "t": 42921
+ },
+ "vorReady": {
+  "dateien": 505,
+  "mb": 86.3,
+  "jeArt": {
+   "js": {
+    "n": 114,
+    "mb": 23.7
+   },
+   "css": {
+    "n": 5,
+    "mb": 0
+   },
+   "json": {
+    "n": 9,
+    "mb": 0
+   },
+   "woff2": {
+    "n": 62,
+    "mb": 0
+   },
+   "glb": {
+    "n": 93,
+    "mb": 48.7
+   },
+   "png": {
+    "n": 82,
+    "mb": 5.1
+   },
+   "webp": {
+    "n": 122,
+    "mb": 7.1
+   },
+   "bin": {
+    "n": 10,
+    "mb": 0.4
+   },
+   "sonst": {
+    "n": 3,
+    "mb": 0
+   },
+   "ttf": {
+    "n": 1,
+    "mb": 0
+   },
+   "mjs": {
+    "n": 2,
+    "mb": 0.4
+   },
+   "jpg": {
+    "n": 1,
+    "mb": 0.1
+   },
+   "gltf": {
+    "n": 1,
+    "mb": 0.6
+   }
+  },
+  "groesste": [
+   [
+    "/assets/FB_R8_probe_A11-X3BwBFqw.glb",
+    6.2,
+    1535,
+    1666
+   ],
+   [
+    "/assets/FB_R8_probe_A11-X3BwBFqw.glb",
+    6.2,
+    3026,
+    3328
+   ],
+   [
+    "/assets/crimson_flame_dragster_browser.v3-BW4UGChv.glb",
+    3.8,
+    2604,
+    3043
+   ],
+   [
+    "/assets/M2Car-CVgblWHy.js",
+    3.8,
+    109,
+    156
+   ],
+   [
+    "/assets/M1World-q-41Misw.js",
+    3.1,
+    107,
+    123
+   ],
+   [
+    "/assets/vireo-rally-CvVsRCmf.glb",
+    2.8,
+    3169,
+    3347
+   ],
+   [
+    "/assets/KFB_Motion_Library_Rig_Medium.fb-C3LyL8C7.glb",
+    2.8,
+    8701,
+    9039
+   ],
+   [
+    "/assets/rapier-CAhEmPy6.js",
+    2.2,
+    7,
+    54
+   ],
+   [
+    "/assets/KFB_Motion_idle.v2.Rig_Medium.fb-C06DFj47.glb",
+    1.9,
+    8702,
+    8711
+   ],
+   [
+    "/assets/craterR1-v2Vq-2F8.js",
+    1.8,
+    109,
+    148
+   ],
+   [
+    "/assets/placeVeg-CqSysyPo.js",
+    1.5,
+    109,
+    147
+   ],
+   [
+    "/assets/KFB_Motion_locomotion-C8Ye3Vwd.glb",
+    1.4,
+    8701,
+    8710
+   ],
+   [
+    "/assets/cards--KRBFL4r.js",
+    1.4,
+    7,
+    50
+   ],
+   [
+    "/assets/KFB_Motion_gesture.v2.Rig_Medium.fb-Cdn7rXiQ.glb",
+    1.2,
+    8702,
+    8717
+   ],
+   [
+    "/assets/KFB_Flight.r1h.RigMedium-D9kQP5DJ.glb",
+    1.1,
+    8702,
+    8709
+   ],
+   [
+    "/assets/kaykit_forest_kfb-42IH-lM-.glb",
+    1.1,
+    1685,
+    1688
+   ],
+   [
+    "/assets/KFB_Laufstufen.r1b.RigMedium-BwV9tc1p.glb",
+    1.1,
+    8701,
+    8709
+   ],
+   [
+    "/assets/Rig_Medium_CombatMelee-DNBxeEaZ.glb",
+    1,
+    4912,
+    4914
+   ],
+   [
+    "/assets/Rig_Medium_CombatRanged.fb-CbhQAXbz.glb",
+    1,
+    6643,
+    6645
+   ],
+   [
+    "/assets/Rig_Medium_CombatRanged.fb-CbhQAXbz.glb",
+    1,
+    8701,
+    8708
+   ],
+   [
+    "/assets/kfb_stone_kit.v4.mo-Cts7NmOl.glb",
+    0.9,
+    1685,
+    1687
+   ],
+   [
+    "/assets/index-D2Xp8HfX.js",
+    0.9,
+    7,
+    19
+   ],
+   [
+    "/assets/AG2_armed.r7c-CD0JtcsT.glb",
+    0.9,
+    294,
+    296
+   ],
+   [
+    "/assets/Rig_Medium_Simulation-yuR66crM.glb",
+    0.9,
+    6003,
+    6008
+   ],
+   [
+    "/assets/Rig_Medium_General-2TzhNLMO.glb",
+    0.8,
+    3180,
+    3181
+   ]
+  ]
+ },
+ "nachReady": {
+  "dateien": 112,
+  "mb": 67.8,
+  "groesste": [
+   [
+    "/assets/KFB_BlobCorp_Tower_Eye.game.r10b-DlWHUxYC.glb",
+    5.1,
+    13473
+   ],
+   [
+    "/assets/slop_atlas.r1.s2-mzWNO3d4.webp",
+    4.7,
+    20156
+   ],
+   [
+    "/assets/slop_atlas.r1-C3FzMVNJ.webp",
+    4.5,
+    17601
+   ],
+   [
+    "/assets/slop_atlas.r1.s3-CV7RnWbz.webp",
+    4.1,
+    20564
+   ],
+   [
+    "/assets/slop_atlas.r1.s4-X9_SQgCa.webp",
+    3,
+    20675
+   ],
+   [
+    "/assets/slop_atlas.r1.s2.sdf-DkW_gGNa.png",
+    2.1,
+    21113
+   ],
+   [
+    "/assets/slop_atlas.r1.sdf-DOU9W3vW.png",
+    2.1,
+    18116
+   ],
+   [
+    "/assets/slop_atlas.r1.s3.sdf-B9x_lgtI.png",
+    2.1,
+    21716
+   ],
+   [
+    "/assets/Lorekeeper_RobotArm_heroic_funnel1.r6b_final-wVUGTU9O.glb",
+    2,
+    17432
+   ],
+   [
+    "/assets/sky_props.r1-BJDDt8yI.webp",
+    1.7,
+    16871
+   ],
+   [
+    "/assets/slop_atlas.r1.s4.sdf-CvyDvIc-.png",
+    1.6,
+    22040
+   ],
+   [
+    "/assets/Lorekeeper_victim.v544-Bdi0kiHC.glb",
+    1.5,
+    13812
+   ],
+   [
+    "/assets/Lorekeeper_victim.v544-Bdi0kiHC.glb",
+    1.5,
+    14202
+   ],
+   [
+    "/assets/KFB_Ninja_red_katana.r1-CSwgZ4TP.glb",
+    1.2,
+    21813
+   ],
+   [
+    "/assets/AGL_armed.r7b-20aPNm0X.glb",
+    1.2,
+    13811
+   ]
+  ]
+ },
+ "frames5s": {
+  "0": {
+   "n": 213,
+   "ueber50": 8,
+   "ueber100": 3,
+   "max": 316.7
+  },
+  "5": {
+   "n": 91,
+   "ueber50": 28,
+   "ueber100": 13,
+   "max": 450
+  },
+  "10": {
+   "n": 267,
+   "ueber50": 2,
+   "ueber100": 1,
+   "max": 450
+  },
+  "15": {
+   "n": 291,
+   "ueber50": 0,
+   "ueber100": 0,
+   "max": 33.4
+  },
+  "20": {
+   "n": 300,
+   "ueber50": 0,
+   "ueber100": 0,
+   "max": 16.8
+  },
+  "25": {
+   "n": 300,
+   "ueber50": 0,
+   "ueber100": 0,
+   "max": 16.8
+  },
+  "30": {
+   "n": 4,
+   "ueber50": 0,
+   "ueber100": 0,
+   "max": 16.8
+  }
+ },
+ "schlimmste": [
+  [
+   8.7,
+   450
+  ],
+  [
+   11,
+   450
+  ],
+  [
+   7.7,
+   350
+  ],
+  [
+   5.1,
+   333.3
+  ],
+  [
+   3.9,
+   316.7
+  ],
+  [
+   8.1,
+   316.6
+  ],
+  [
+   9.2,
+   183.4
+  ],
+  [
+   4.6,
+   166.7
+  ],
+  [
+   6.9,
+   166.6
+  ],
+  [
+   8.9,
+   149.9
+  ],
+  [
+   5.5,
+   133.3
+  ],
+  [
+   5.7,
+   133.3
+  ],
+  [
+   1.4,
+   116.7
+  ],
+  [
+   5.3,
+   116.7
+  ],
+  [
+   8.3,
+   116.7
+  ]
+ ],
+ "longVorReady": [
+  [
+   6741,
+   1407
+  ],
+  [
+   3411,
+   1246
+  ],
+  [
+   1724,
+   426
+  ],
+  [
+   929,
+   362
+  ],
+  [
+   2612,
+   305
+  ],
+  [
+   5594,
+   305
+  ],
+  [
+   180,
+   253
+  ],
+  [
+   5029,
+   250
+  ],
+  [
+   4658,
+   245
+  ],
+  [
+   6168,
+   236
+  ],
+  [
+   2176,
+   228
+  ],
+  [
+   617,
+   224
+  ],
+  [
+   9566,
+   221
+  ],
+  [
+   8718,
+   181
+  ],
+  [
+   9234,
+   174
+  ]
+ ],
+ "fehler": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ],
+ "fehlt": [
+  "/@kfb-audio/soul/vehicle_soul_r1/manifest.json",
+  "/card-packs/forget_utopia/manifest.json",
+  "/card-packs/ignore_dystopia/manifest.json",
+  "/h15/hypernorm_r3/pd_pool/manifest.json",
+  "/@kfb-audio/index.json"
+ ],
+ "readyT": 12844,
+ "doppelt": [
+  [
+   "/assets/AG2_armed.r7c-CD0JtcsT.glb",
+   3
+  ],
+  [
+   "/assets/fluff_ball_comic_M.r1-B562fwXu.glb",
+   2
+  ],
+  [
+   "/assets/forest_texture-DWLdv4ls.png",
+   7
+  ],
+  [
+   "/assets/actionfigure_texture-DpFtTJ_3.png",
+   2
+  ],
+  [
+   "/assets/fist-xOeI1rDB.png",
+   2
+  ],
+  [
+   "/card-packs/forget_utopia/manifest.json",
+   2
+  ],
+  [
+   "/assets/settings0-C9u4IIvC.png",
+   2
+  ],
+  [
+   "/assets/band_blau-DWP4WpMq.webp",
+   2
+  ],
+  [
+   "/assets/band_koralle-BJwj-sLD.webp",
+   2
+  ],
+  [
+   "/assets/FB_R8_probe_A11-X3BwBFqw.glb",
+   2
+  ],
+  [
+   "/assets/FB_TEMPLATE_LOOK_v5b-DXEvrNEk.glb",
+   2
+  ],
+  [
+   "/assets/kfb_stone_leicht_kiesel.r2b-P6XVlad8.glb",
+   2
+  ],
+  [
+   "/assets/KFB_Tail_Bunny_A_rund.r1-DTiL_o5L.glb",
+   2
+  ],
+  [
+   "/assets/Rig_Medium_CombatRanged.fb-CbhQAXbz.glb",
+   2
+  ],
+  [
+   "/assets/AG1_agent_bald_armed.r7c-CSn9E-9D.glb",
+   2
+  ],
+  [
+   "/assets/AG3_armed.r7c-B_rylIUS.glb",
+   2
+  ],
+  [
+   "/assets/AGL_armed.r7b-20aPNm0X.glb",
+   2
+  ],
+  [
+   "/assets/Lorekeeper_victim.v544-Bdi0kiHC.glb",
+   2
+  ],
+  [
+   "/assets/Explosion_Rauch_8x8_2048-DQ5NJgu0.webp",
+   2
+  ],
+  [
+   "/assets/Explosion_Feuer_6x6-DBGLF3n9.webp",
+   2
+  ],
+  [
+   "/assets/KFB_smokebomb.k10-DlN8iW76.glb",
+   2
+  ]
+ ]
+}
