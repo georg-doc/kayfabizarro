@@ -13,6 +13,13 @@
 ---
 
 
+## 2026-11-30 · WS0 KICKOFF · CLAUDE CODE WEB DESIGN & INTERACTIVE EXPERIENCE STUDIO R0
+
+**GEORG REQUESTED WS0 CHECK & PLAN · DOCS ONLY.** [Kickoff / source map / orchestration / copy-ready Claude Code start prompt](https://github.com/georg-doc/kayfabizarro/blob/b10d44efd7c3b34de54677c04fc934c4d4703eb7/skills/chat/workflows/KFB_WEB_DESIGN_ORCHESTRATION_R0_2026-11-30/KICKOFF_WS0.md). Dedicated Claude Code execution lane for real KFB and DocCheck landing pages, web designs and interactive experiences, complementary to existing Work Art Direction #479/#480 and InstaLanding #486; WS0 coordinates existing owners. Awwwards Three.js, InstaLanding, four Patch Toolbox catalogs, current KFB VFX R2 (237 effects), module catalog and Librarian/live 3D pools; rights per source/asset, no off-Patch import without permission. Keep distinct product design, clean HUD / Thorn direction, responsive and actual content. No new runtime/registry/Site or auto-merge. Librarian Site fetch unavailable; 12 checks NOT_RUN, no runtime/browser tests. Next: WS0 selects one actual product/owner/branch and checks tools, then starts dedicated Claude Code chat; no automatic dispatch or new human setup gate.
+
+---
+
+
 ## 2026-11-30 · WS0 DIRECT INTAKE · BELLFALL R0 / ACTION-RPG & ARENA-DIORAMA
 
 **GEORG REQUESTED DETAILED CROSS-LANE RESEARCH · SOURCE-PARTIAL · DOCS ONLY.** [Complete owner briefing, source map, transfer plan, Return/changelog, 20 proposed checks](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/174). Actual Patch page text confirms dark-fantasy FPS / hordes / bell / fortress rebuild; gallery captions identify skeleton courtyard and three blessings. No actual gameplay, image-pixel/audio or source/license inspection. [Patch terms 26.11.2026](https://patch.gg/terms): Remix is not off-platform import permission; require applicable open license/creator OK and individual asset rights, otherwise native concept transfer only. WS0 coordinates existing owners (WSA Regel-Chat, Open World, Arena-Diorama/environment, Combat/VFX/SFX, Audio, FPS, Animation, RPG); Work Art Direction #479/#480 is existing visual workflow. Current game branch `game/integration-r2 @56b9ae9129f0f8b7273c7f32c5abbc8df1403b4b`; 11 source files read, no runtime changes/tests, 20 NOT_RUN, no Stage/Live/merge. Next: WS0 routes one real donor run + source/credits and legal state trace, then selects one native card/arena loop using existing owners. No second runtime, no new human gate, WB2 STOP unchanged. WSA exact current separate dispatch route unresolved; GitHub queue only, no started chat claim.
