@@ -22,7 +22,7 @@ Neues Feld ab R3: **Standard-Builds** = fertige Module, Skripte und Builds, die 
   - Positionen bleiben, außer Georg sagt es.
   - Flyouts ohne Überschrift und ohne X, Klick daneben schließt.
   - Diegetisch, aus dem Master-Kit.
-  - Erst nachsehen, was definiert ist (HUD_BELEGUNG, Register).
+  - Erst nachsehen, was definiert ist (HUD_BELEGUNG, Register) und was im Bestand liegt (Index `replies/HUD_BESTAND_R1/`, Georgs Bögen in Dropbox „KFB HUD Skins + UI“); Teile mit Bogen und ID benennen, Georg nie nachreichen lassen. Fehlt ein Teil: nicht basteln, nicht über- oder ungleichmäßig skalieren, sondern Georg fragen und als einen Sammel-Auftrag ins Hub (V-2488).
 - **Golden:**
   - `R/HUD_PROTOTYP_R1/` (V-2005).
   - `R/HUD_MIN_R14_EINBAU/` (Zustände h1–h4).
