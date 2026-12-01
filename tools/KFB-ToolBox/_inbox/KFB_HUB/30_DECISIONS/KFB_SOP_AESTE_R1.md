@@ -304,8 +304,8 @@ Neues Feld ab R3: **Standard-Builds** = fertige Module, Skripte und Builds, die 
   - Nur briefen, was vorhanden ist (Teile, SDKs, Figuren erreichbar), und nur, was der Empfänger kann (`R/RECEIVER_CAPABILITIES_R1.md`; Claude Design baut nur Code).
   - Teure Modelle (Astra, Fable) nur für ganze Jobs mit fertigen Eingaben. Nie Stopp- oder Pausentexte schicken; Pause heißt: nichts senden.
   - WSA-Chats nur zum Veröffentlichen, gebündelt zu Meilensteinen. Immer sagen, welcher WSA gemeint ist.
-  - Material als GitHub-Verweis (privater Branch plus Ordner), nie als ZIP.
-  - Hub: Jede offene Wahl ist eine Bildkarte, jeder Einfügetext ein Briefing, im selben Zug. Briefings sofort als erledigt markieren. Optionen = Bildbeschriftungen, ein Vergleich je Bild, keine Suchbilder, keine Zahlen.
+  - Material als GitHub-Verweis (privater Branch plus Ordner), nie als ZIP. Ausnahme Claude Design: ein ZIP mit Briefing und Dateien, privat auf GitHub, Kopie in Dropbox (V-2495).
+  - Hub: Jede offene Wahl ist eine Bildkarte, jeder Einfügetext ein Briefing, im selben Zug. Im Hub steht nur, was Georg jetzt einfügen oder entscheiden kann: Titel im Klartext „Station · was · warum jetzt“, ein Satz Kontext, wo die Station gerade steht; keine Abhängigkeits-Kürzel wie „[nach b644 Stufe P1]“. Wartendes und Reihenfolgen führt WS0 in `replies/WS0_WARTESCHLANGE.md` und legt die Karte erst hin, wenn sie dran ist (V-2496). Briefings sofort als erledigt markieren. Optionen = Bildbeschriftungen, ein Vergleich je Bild, keine Suchbilder, keine Zahlen.
   - Nur die fünf Orte aus `R/TOOL_MAP_R1.md`, keine neue Seite.
 - **Kanäle:** WSB über `R/WSB_KANAL/` plus `50_BLENDER/STATUS.md`, jede Nachricht wird quittiert · WS1 `comms/ws0-ws1` · WSV `comms/ws0-wsv` · WSR `comms/ws0-wsr` · Webchats, AD und WSA über Hub-Briefings.
 
