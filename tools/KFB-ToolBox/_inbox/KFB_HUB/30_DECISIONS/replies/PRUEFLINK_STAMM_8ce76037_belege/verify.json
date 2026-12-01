@@ -1,0 +1,82 @@
+{
+ "start": {
+  "ready": true,
+  "tReadyMs": 15953,
+  "info": {
+   "preset": "start",
+   "hudkit": "hudkit=clay",
+   "apex": "",
+   "dungeon": null,
+   "kiesel": false
+  },
+  "errs": [],
+  "n404": 6,
+  "miss": [
+   "/@kfb-audio/soul/vehicle_soul_r1/manifest.json",
+   "/card-packs/forget_utopia/manifest.json",
+   "/card-packs/ignore_dystopia/manifest.json",
+   "/h15/hypernorm_r3/pd_pool/manifest.json",
+   "/@kfb-audio/index.json"
+  ]
+ },
+ "apex": {
+  "ready": true,
+  "tReadyMs": 27183,
+  "info": {
+   "preset": "apex",
+   "hudkit": "hudkit=clay",
+   "apex": "apex=kirishima+airfield+harbor",
+   "dungeon": null,
+   "kiesel": false
+  },
+  "errs": [],
+  "n404": 7,
+  "miss": [
+   "/@kfb-audio/soul/vehicle_soul_r1/manifest.json",
+   "/card-packs/forget_utopia/manifest.json",
+   "/@kfb-audio/index.json",
+   "/card-packs/ignore_dystopia/manifest.json",
+   "/h15/hypernorm_r3/pd_pool/manifest.json"
+  ]
+ },
+ "dungeon": {
+  "ready": true,
+  "tReadyMs": 19869,
+  "info": {
+   "preset": "dungeon",
+   "hudkit": "hudkit=clay",
+   "apex": "",
+   "dungeon": null,
+   "kiesel": false
+  },
+  "errs": [],
+  "n404": 6,
+  "miss": [
+   "/@kfb-audio/soul/vehicle_soul_r1/manifest.json",
+   "/card-packs/forget_utopia/manifest.json",
+   "/card-packs/ignore_dystopia/manifest.json",
+   "/@kfb-audio/index.json",
+   "/h15/hypernorm_r3/pd_pool/manifest.json"
+  ]
+ },
+ "kiesel": {
+  "ready": true,
+  "tReadyMs": 22041,
+  "info": {
+   "preset": "kiesel",
+   "hudkit": "hudkit=kiesel",
+   "apex": "",
+   "dungeon": null,
+   "kiesel": true
+  },
+  "errs": [],
+  "n404": 6,
+  "miss": [
+   "/@kfb-audio/soul/vehicle_soul_r1/manifest.json",
+   "/card-packs/forget_utopia/manifest.json",
+   "/h15/hypernorm_r3/pd_pool/manifest.json",
+   "/@kfb-audio/index.json",
+   "/card-packs/ignore_dystopia/manifest.json"
+  ]
+ }
+}
