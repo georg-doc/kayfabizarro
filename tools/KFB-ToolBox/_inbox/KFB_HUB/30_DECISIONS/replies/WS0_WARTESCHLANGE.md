@@ -9,7 +9,7 @@ Alles Offene steckt im Sammelauftrag (Hub b661, replies/BRIEF_WSA_KICKOFF_SAMMEL
 Erledigt 01.12.: Messung Prüflink, FB Kragen (wsb/fb-kragen-r1, Einbau offen). Reihenfolge: Lack-Flasche (b653) → Lorekeeper-Porträt (b654) → Aufkleber- und Anbauplätze (b645) → Strecken-Übergänge R4 (b641) → Flame-Dragster-Bruchteile (b640).
 
 ## WS0 als Nächstes
-- Nächste Merge-Runde: wsa-rooms/dungeon-r4 @1d54a408 (R10-Handy-HUD; zwei Item-Grafiken aus R10d privat bereitstellen), hud/kiesel-r8-einbau @bc713108, Ziel „Stage“ aus HUD_GOALS nehmen, FB-Kragen einbauen.
+- Nächste Merge-Runde: wsa-rooms/dungeon-r4 @1d54a408 (R10-Handy-HUD; zwei Item-Grafiken aus R10d privat bereitstellen), hud/kiesel-r8-einbau @bc713108, Ziel „Stage“ aus HUD_GOALS nehmen, hnkern=1 aus SLICE1_HASH nehmen (Kuppel bleibt), FB-Kragen einbauen.
 - Mixamo R7 (258 Clips) in die Bewegungsbibliothek.
 - Neue Hintergründe Claude Design (HUD-Sitzung nimmt mit SLICE1_HASH auf), dann ZIP neu und Folgerunde R12b.
 
