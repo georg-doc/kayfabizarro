@@ -98,3 +98,11 @@ Auslöser: Georg hat die R12-Hintergründe abgelehnt (Amphitheater, Platzhalter)
 - **Dungeon:** Wandkarten mit Text, oben rechts angeschnittenes „Shine Test“, wie in R12.
 - **Konsole:** nur die bekannten 404 auf `card-packs/*/manifest.json`. Kein Vorhang, keine Entwicklertexte.
 - **Safe-Ebenen** unverändert (HUD-Lage gleich).
+
+**Korrektur R12b (Prüfung der Terrain-Sitzung), Zweig @`6f5bb7fc`:**
+- **Garage neu, Desktop und Handy, mit und ohne HUD:** Die Mindscape-Kugel mit Ersatzhaut schwebte im Bild.
+  - Ursache: Der Kugel fehlt auf dem Dev-Server `h15/`, die H15-Seite liegt nur im Site-Build. Das ist kein Zwei-Minuten-Fix.
+  - Lösung: Kamera nach `vorGarage` auf Polar 1,0 statt 1,3, am Handy zusätzlich +0,14 rad Azimut (sonst Kuppel am rechten Rand). Skript `werkzeug/vorlage_r12b_garage.mjs`.
+- **Alle `hud_*` neu:** Ohne den Prüfknopf „Bühne (J)“ (`[data-ui="buehne-panel-knopf"]` per CSS nur im Aufnahmeskript). Sonst gleiche Szenen.
+- **README:** Neue Zeile „Stage target will be dropped; don't design it.“
+- **Offen für die HUD-Runde:** `veh_patch_vireo.webp` fehlt in `kiesel_r1`.
