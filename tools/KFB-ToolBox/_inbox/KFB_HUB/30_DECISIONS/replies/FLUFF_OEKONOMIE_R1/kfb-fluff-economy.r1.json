@@ -1,0 +1,102 @@
+{
+  "schema": "kfb.fluff-economy/1",
+  "version": 1,
+  "id": "kfb-fluff-economy.r1",
+  "stand": "2026-12-01",
+  "owner": "WS0",
+  "quellen": ["V-368", "V-2421 (q939)", "V-2468", "V-2469", "V-2472", "V-2475", "V-2476", "FAHRKERN_BATTLECARS_R1", "HUD R10 OFFEN.md (cd/hud-r10-modi)"],
+  "grundsatz": "Chill & fun, satirisches Hochleveln, kein kompetitives Balancing. Nichts geht verloren, nichts verfällt, keine Strafen. Zahlen sind so gewählt, dass das erste Rezept nach wenigen Minuten geht und spätere Stufen absichtlich übertrieben teuer klingen, aber in einer Sitzung erreichbar bleiben.",
+  "sorten": ["tragic", "comic", "absurd", "heroic", "mystical", "forbidden"],
+  "sorten_hinweis": "Reihenfolge = src/world/fluff.js FLUFF_KINDS = Reihenfolge der HUD-Zellen (Kiesel FLUFF_IDS). Kostenlisten in dieser Reihenfolge.",
+
+  "sammeln": {
+    "quelle": "src/world/fluff.js zoneWeights(main, { main, min, bias })",
+    "zone_hauptsorte_anteil": 0.4,
+    "zone_mindestanteil": 0.08,
+    "seltenheit_bias": { "tragic": 1.0, "comic": 1.0, "absurd": 1.0, "heroic": 1.0, "mystical": 1.6, "forbidden": 1.3 },
+    "seltenheit_hinweis": "bias verteilt den freien Anteil über dem Mindestanteil auf die Nebensorten. Messung test/unit/harvest (3 Zonen, 183 Kugeln): mystical 4, forbidden 8, übrige 31–51. Keine Zone hat mystical oder forbidden als Hauptsorte; der bias hebt beide an, damit jede Farbe in einer Sitzung zu einer Lack-Flasche reicht. Forbidden bleibt eine Spur besonders. Ohne Hauptsorte (main = null) bleibt Gleichverteilung.",
+    "kugeln_je_baum_mittel": 11.4,
+    "kugeln_je_baum_quelle": "test/unit/harvest ballsPerTree (min 5, max 17)",
+    "gutschriften": { "ruinenfund": 1, "truhe_fluff": 1 },
+    "gesamt_score": "fluffTotal zählt jede gesammelte Kugel und sinkt nie (Georg 24.10.). Verbrauch zieht nur von den Sorten-Zählern ab.",
+    "richtwert_minuten": { "paint_hauptsorte": 2, "paint_nebensorte": 6, "paint_forbidden": 12, "backpack_page_2": 8 }
+  },
+
+  "rucksack": {
+    "plaetze_je_seite": 20,
+    "start_seiten": 1,
+    "max_seiten": 5,
+    "max_seiten_hinweis": "5 Seiten = 100 Plätze. Reicht für jede Sammelwut; Seitenpunkte im Kiesel-HUD passen bis 5.",
+    "stapel_max": 99,
+    "waffen_zaehlen_mit": true,
+    "waffen_hinweis": "Wie heute (HudR5f addItem): Waffen plus Gegenstände teilen sich die Plätze."
+  },
+
+  "rezepte": [
+    {
+      "id": "paint",
+      "name": "Paint",
+      "status": "aktiv",
+      "kosten_art": "eine_sorte",
+      "menge": 6,
+      "ergebnis": { "art": "item", "id_muster": "paint_<sorte>", "key_muster": "paint:<sorte>", "name_muster": "<Sorte> paint", "stapelbar": true },
+      "regel": "6 Fluff einer Sorte ergeben eine Lack-Flasche in der Farbe dieser Sorte (Georg V-2468). Die erste Sorte in der Schale legt die Farbe fest (HUD R2)."
+    },
+    {
+      "id": "backpack_page",
+      "name": "+20 slots",
+      "status": "aktiv",
+      "kosten_art": "je_stufe",
+      "stufen": [
+        { "seite": 2, "kosten": [3, 3, 0, 3, 3, 3], "titel": "Extra Pocket" },
+        { "seite": 3, "kosten": [3, 3, 3, 3, 3, 3], "titel": "Pocket Dimension" },
+        { "seite": 4, "kosten": [5, 5, 5, 5, 5, 5], "titel": "Pocket Universe" },
+        { "seite": 5, "kosten": [8, 8, 8, 8, 8, 8], "titel": "Pocket Multiverse (Deluxe)" }
+      ],
+      "ergebnis": { "art": "rucksack_seite", "plaetze": 20 },
+      "regel": "Seite 2 kostet genau den Platzhalter aus Claude Design R10 (HUD muss nichts ändern). Danach steigt der Preis satirisch, bleibt aber in einer Sitzung erreichbar. Ab Seite 5 ist das Rezept erledigt (ausgegraut, \"Backpack is as big as it gets\")."
+    },
+    {
+      "id": "missing_card",
+      "name": "Missing card",
+      "status": "entschieden_ohne_ui",
+      "kosten_art": "fest",
+      "kosten": [1, 1, 1, 1, 1, 1],
+      "voraussetzung": "mindestens eine Karte desselben Decks im Almanach",
+      "ergebnis": { "art": "karte" },
+      "regel": "Georg q939: je 1 Fluff jeder Sorte."
+    },
+    {
+      "id": "paint_mix",
+      "name": "Mixed paint",
+      "status": "spaeter",
+      "kosten_art": "zwei_sorten",
+      "kosten_je_sorte": 3,
+      "voraussetzung": "Rezept gefunden (Lootbox, NPC-Geschenk oder Hexen, V-2468)",
+      "ergebnis": { "art": "item", "id_muster": "paint_<sorteA>_<sorteB>", "stapelbar": true },
+      "regel": "3 + 3 aus zwei Sorten ergeben die Mischfarbe. Gleiche Menge wie Paint, damit Mischen nie teurer wirkt."
+    },
+    { "id": "potion_heal", "name": "Fluffy Tonic", "status": "spaeter", "kosten_art": "fest", "kosten": [2, 0, 0, 0, 2, 0], "ergebnis": { "art": "item", "stapelbar": true, "wirkung": "heilt voll" } },
+    { "id": "potion_speed", "name": "Turbo Syrup", "status": "spaeter", "kosten_art": "fest", "kosten": [0, 3, 0, 2, 0, 0], "ergebnis": { "art": "item", "stapelbar": true, "wirkung": "Tempo für 60 s" } },
+    { "id": "mushroom_trip", "name": "Suspicious Mushroom", "status": "spaeter", "kosten_art": "fest", "kosten": [0, 0, 2, 0, 2, 2], "ergebnis": { "art": "item", "stapelbar": true, "wirkung": "psychedelischer Bildeffekt für einige Minuten (V-467)" } },
+    { "id": "perk_sturdy", "name": "Perk: Sturdy but Sluggish", "status": "spaeter", "kosten_art": "fest", "kosten": [4, 0, 0, 4, 0, 0], "ergebnis": { "art": "perk", "fahrzeug": true } },
+    { "id": "perk_grip", "name": "Perk: Extra Grip", "status": "spaeter", "kosten_art": "fest", "kosten": [0, 4, 4, 0, 0, 0], "ergebnis": { "art": "perk", "fahrzeug": true } },
+    { "id": "perk_boost", "name": "Perk: More Boost", "status": "spaeter", "kosten_art": "fest", "kosten": [0, 0, 0, 4, 0, 4], "ergebnis": { "art": "perk", "fahrzeug": true } },
+    { "id": "prop_kayfabricate", "name": "Kayfabricated prop", "status": "spaeter", "kosten_art": "fest", "kosten": [1, 1, 1, 1, 1, 1], "ergebnis": { "art": "prop" }, "regel": "Grundpreis wie eine Karte; einzelne Props dürfen mehr kosten, nie mehr als 12 Fluff." }
+  ],
+
+  "lack": {
+    "ziel": "fahrzeug",
+    "ziel_hinweis": "Georg V-2472: vorerst nur Fahrzeug; Jetpack und Outfit Backlog.",
+    "verbrauch": "Eine Flasche = eine Lackierung des gerade gefahrenen Fahrzeugs über die Lackmaske. Beim Einsatz wird genau eine Flasche verbraucht (host.paintVehicle ruft consume()). Gleiche Farbe nochmal ist erlaubt und verbraucht ebenfalls.",
+    "dauer": "Die Farbe bleibt am Fahrzeug, bis neu lackiert wird (Garage-Teil des Spielstands, Owner WSA Kickoff).",
+    "teamspiel": "Im Teamspiel gilt die Teamfarbe; Lackieren ist dort gesperrt und verbraucht nichts (V-2468).",
+    "fahndung": "Jede Lackierung senkt die Fahndungsstufe um 1 (b647, sobald es die Stufe gibt). Die Polizei prüft nur, ob der Lack frisch ist.",
+    "verfall": "keiner"
+  },
+
+  "speicher": {
+    "fluff": "kfb.save/1 fluff je Sorte (Abzug über createHarvestState().spend), fluffTotal unverändert",
+    "rucksack": "kfb.spielstand/1 Wirt-Teil rucksack: { v: 1, seiten, items[] } (Waffen nicht, die gehören dem Loadout)"
+  }
+}

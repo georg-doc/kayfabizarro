@@ -1,0 +1,21 @@
+# WS0 → WSA Kickoff · Kickoff-Audio R1 umsetzen (nach der Bubble-FM-Reparatur) · 01.12.2026
+
+PFAD: Stamm › 7 Ton und Musik + 11b Fahren + 1 HUD (UI-Klänge) + 4 Belege
+ABSICHT: Kickoff klingt sauber und unterscheidbar. Ein Ballkontakt klingt nicht mehr nach Bande, Wagen gegen Wagen nicht mehr wie Wagen gegen Bande. Das Pfeifen unter dem Motor ist weg. Sprünge, Ausweichen und Landung sind hörbar, Menüs klicken.
+GENRE: Arcade-Car-Ball, Cartoon-Dieselpunk.
+OWNER: WSA Kickoff, Zweig kickoff/arena-rezept-r1. WS0 ist Audio-Owner und hat die Analyse geliefert (Issue 168, V-2464).
+ZIEL: `KFB_HUB/40_AUDIO/kickoff_audio_r1/` mit EVENT_CUE_BUS.md (Ereignis → Cue → Bus), kickoff_audio_r1.mapping.json (`code_changes`, `events`, `acceptance`) und HOERPROBE.html; Rückgabe replies/KICKOFF_AUDIO_R1.md.
+FERTIG: Prüfmatrix §5 bestanden; Gate Ast 7 (Ton) und Ast 4 (Belege).
+1. Die `code_changes` aus der Mapping-Datei umsetzen:
+   - `game-drive.js`: ballHit nicht mehr als railImpact; Wagenkontakte nativ, ohne die Unterdrückung bei externalPropulsion (nur Boost bleibt unterdrückt); harte Landung des Fokuswagens als eigener Klang.
+   - `mix.ts`: Sprung und Ausweichen auf die vorhandenen Namen der Bank.
+   - Wagen mit Rädern: Preset aus drive_georg_r2 (Grit/Skid). Schwebewagen behalten ihr Preset.
+   - Menüs rufen ui(hover/click/select/back), Ready den Bestätigungsklang.
+2. **Pfeifton:** Die Turbinenschicht (engine_r2 T1, Dauerton) und der Rasen-Schwebeloop tragen das Pfeifen. Die Option `fahrtonHalt({ layers: { turbine: 0, skipT1: true } })` in `src/audio/kfbAudio.js` (+ `engineLayers.js`) baust du ein. Das Modul ist geteilt: Die Option ist nur ein Zusatz, ohne sie bleibt alles wie heute; Kickoff setzt sie.
+3. Abnahme nach `acceptance` aus der Mapping-Datei: je Ereignis eine kurze Aufnahme aus dem echten Spiel (Ballkontakt leicht und hart, Wagen gegen Wagen, Wagen gegen Bande, Sprung, Landung, Menü). Dazu der Motor eines Jet-Wagens vorher und nachher.
+4. Sprechchöre (Bingo/Boggle/Blödsinn) kommen erst nach Georgs Ja (Hub q985); bis dahin bleibt der Platz leer.
+GRENZEN:
+- Keine neuen Klänge erzeugen, nur Bestand zuordnen. Sonniss-Rohaufnahmen bleiben lokal.
+- Nichts öffentlich, keine Auto-Merges.
+- Andere Nutzer von kfbAudio.js dürfen sich nicht verändern.
+DETAIL: Rückweg im Kickoff-Return, beginnend mit dem Block FÜR GEORG nach replies/RUECKMELDUNG_FUER_GEORG_R1.md.
