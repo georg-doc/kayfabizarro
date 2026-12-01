@@ -11,6 +11,8 @@ FÜR GEORG
 
 ---
 
+**Abschluss 01.12.:** WS0 hat geprüft und `game/integration-r2` per Fast-Forward auf `8ce76037` vorgerückt (V-2478; `git ls-remote` bestätigt). Die Worktree `~/kfb-ws0/merge-wt` ist entfernt; der Zweig bleibt im Repo.
+
 ## Zweig und Kopf
 
 - Zweig `merge/stamm-kandidat-2026-12-01` im Repo georg-doc/KFB-Stunt-Car-Race, Kopf **`8ce76037`** (gepusht als Fast-Forward von `a663be52`, `git ls-remote` bestätigt).
