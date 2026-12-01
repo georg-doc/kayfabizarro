@@ -21,7 +21,7 @@ B · person-like names (unclassified): #1 Charles Darwin; #3 Lynn Margulis; #5 M
 ## kayfabizarro_monomyth_mayhem
 Source: `KFB_HUB/30_DECISIONS/replies/TRIPLET_SETS_R2/kayfabizarro_monomyth_mayhem.hub.json`
 
-B · person-like names (unclassified): #25 Threshold Guardian; #29 Quest Die; #41 Timeline Shift; #44 Fractal Narrative; #56 Card Back Design
+B · person-like names (unclassified): #25 Threshold Guardian; #29 Quest Die; #41 Timeline Shift; #44 Fractal Narrative; #51 King Kayfabian; #56 Card Back Design
 
 ## kayfabizarro_monopolies_manipulation_murder_vol
 Source: `KFB_HUB/30_DECISIONS/replies/TRIPLET_SETS_R2/kayfabizarro_monopolies_manipulation_murder_vol.hub.json`
@@ -70,7 +70,6 @@ B · person-like names (unclassified): #22 Birnam Wood; #48 Excessive Wine; #53 
 - epistemic_sabotage #1 Uncle FrizzleBob's Meta-Cover → `frizzlebob`
 - epistemic_sabotage #60 Uncle FrizzleBob's Megaphone → `frizzlebob`
 - kayfabizarro_monomyth_mayhem #32 Uncle FrizzleBob → `frizzlebob`
-- kayfabizarro_monomyth_mayhem #51 King Kayfabian → `king_kayfabian`
 - nibelungen_booster_pack_design #56 Uncle FrizzleBob (The Author) → `frizzlebob`
 - observation_underground #1 Uncle FrizzleBob → `frizzlebob`
 - uncle_frizzlebob_s_tragic_flaws_id #56 Uncle FrizzleBob's Approval → `frizzlebob`

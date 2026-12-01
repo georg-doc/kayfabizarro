@@ -7,17 +7,15 @@ Wanted fields (V-394): `identity.name`, `story.background`, `personality.quirks`
 ## Summary
 | id | kind | filled | todo | figure refs | todo fields |
 |---|---|---|---|---|---|
-| `4gtn_ceo` | kit_character | 6 | 8 | 1 | quirks, speechPatterns, spec, instrument, weapons, variants, animations, songs |
-| `4gtn_forgotten` | kit_character | 6 | 8 | 1 | quirks, speechPatterns, spec, instrument, weapons, variants, animations, songs |
+| `4gtn_ceo` | kit_character | 5 | 9 | 0 | quirks, speechPatterns, spec, instrument, weapons, figureRefs, variants, animations, songs |
+| `4gtn_forgotten` | kit_character | 5 | 9 | 0 | quirks, speechPatterns, spec, instrument, weapons, figureRefs, variants, animations, songs |
 | `action_figure` | kit_character | 5 | 9 | 0 | background, quirks, speechPatterns, instrument, weapons, biome, figureRefs, variants, animations |
-| `adventurer_barbarian` | kit_character | 5 | 9 | 3 | background, quirks, speechPatterns, spec, instrument, biome, dioramas, relationships, songs |
-| `adventurer_knight` | kit_character | 5 | 9 | 3 | background, quirks, speechPatterns, spec, instrument, biome, dioramas, relationships, songs |
-| `adventurer_mage` | kit_character | 5 | 9 | 3 | background, quirks, speechPatterns, spec, instrument, biome, dioramas, relationships, songs |
-| `adventurer_ranger` | kit_character | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `adventurer_rogue` | kit_character | 5 | 9 | 3 | background, quirks, speechPatterns, spec, instrument, biome, dioramas, relationships, songs |
-| `adventurer_rogue_hooded` | kit_character | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `agent` | custom_rig | 3 | 11 | 2 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, animations, songs |
-| `agent_large` | custom_rig | 3 | 11 | 2 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, animations, songs |
+| `adventurer_barbarian` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
+| `adventurer_knight` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
+| `adventurer_mage` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
+| `adventurer_ranger` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
+| `adventurer_rogue` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
+| `adventurer_rogue_hooded` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `animal_beaver` | pet | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `animal_bee` | pet | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `animal_cat` | pet | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
@@ -43,118 +41,101 @@ Wanted fields (V-394): `identity.name`, `story.background`, `personality.quirks`
 | `animal_tiger` | pet | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `animatronic_creepy` | kit_character | 6 | 8 | 0 | background, quirks, instrument, weapons, biome, figureRefs, variants, animations |
 | `animatronic_normal` | kit_character | 6 | 8 | 0 | background, quirks, instrument, weapons, biome, figureRefs, variants, animations |
-| `astronaut_barbarathebee` | kit_character | 4 | 10 | 4 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
-| `astronaut_fernandotheflamingo` | kit_character | 4 | 10 | 4 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
-| `astronaut_finnthefrog` | kit_character | 4 | 10 | 4 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
-| `astronaut_raetheredpanda` | kit_character | 4 | 10 | 4 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
-| `avian_swordsman` | kit_character | 9 | 5 | 5 | background, quirks, speechPatterns, instrument, weapons |
-| `black_knight` | kit_character | 10 | 4 | 14 | background, quirks, instrument, biome |
-| `brain_cyborg` | custom_rig | 2 | 12 | 2 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, variants, animations, songs |
-| `brick_fish` | custom_rig | 2 | 12 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, variants, animations, songs |
+| `astronaut_barbarathebee` | kit_character | 3 | 11 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, figureRefs, variants, songs |
+| `astronaut_fernandotheflamingo` | kit_character | 3 | 11 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, figureRefs, variants, songs |
+| `astronaut_finnthefrog` | kit_character | 3 | 11 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, figureRefs, variants, songs |
+| `astronaut_raetheredpanda` | kit_character | 3 | 11 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, figureRefs, variants, songs |
+| `avian_swordsman` | kit_character | 9 | 5 | 1 | background, quirks, speechPatterns, instrument, weapons |
+| `black_knight` | kit_character | 9 | 5 | 2 | background, quirks, instrument, weapons, biome |
+| `brain_cyborg` | npc | 2 | 12 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, variants, animations, songs |
 | `caveman` | kit_character | 7 | 7 | 0 | background, quirks, instrument, weapons, figureRefs, variants, animations |
-| `chief_warden` | custom_rig | 3 | 11 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, variants, songs |
 | `clanker` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
-| `cleric` | kit_character | 11 | 3 | 3 | background, quirks, instrument |
-| `clown` | kit_character | 10 | 4 | 3 | background, quirks, instrument, variants |
-| `combat_mech` | kit_character | 7 | 7 | 3 | background, quirks, speechPatterns, spec, instrument, animations, songs |
-| `demon_lord` | kit_character | 10 | 4 | 9 | background, quirks, instrument, weapons |
+| `cleric` | kit_character | 8 | 6 | 0 | background, quirks, instrument, weapons, figureRefs, animations |
+| `clown` | kit_character | 9 | 5 | 0 | background, quirks, instrument, figureRefs, variants |
+| `combat_mech` | kit_character | 6 | 8 | 0 | background, quirks, speechPatterns, spec, instrument, figureRefs, animations, songs |
+| `cube_pet_chick` | cube_pet | 5 | 9 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, variants, songs |
+| `cube_pet_cow` | cube_pet | 5 | 9 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, variants, songs |
+| `cube_pet_pig` | cube_pet | 5 | 9 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, variants, songs |
+| `demon_lord` | kit_character | 10 | 4 | 2 | background, quirks, instrument, weapons |
+| `disco_soldier` | custom_rig | 4 | 10 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
 | `driver` | kit_character | 3 | 11 | 0 | background, quirks, speechPatterns, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations |
-| `eraser` | prop_character | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
+| `eraser` | prop_character | 5 | 9 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, songs |
 | `farmer_a` | kit_character | 7 | 7 | 0 | background, quirks, instrument, weapons, figureRefs, variants, animations |
-| `farmer_b` | kit_character | 11 | 3 | 3 | background, quirks, variants |
-| `farmer_daumen` | custom_rig | 5 | 9 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, variants, songs |
-| `farmer_hut` | custom_rig | 5 | 9 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, variants, songs |
-| `farmer_karre` | custom_rig | 5 | 9 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, variants, songs |
-| `flyer_bat` | custom_rig | 3 | 11 | 2 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, variants, songs |
-| `flyer_raven` | custom_rig | 3 | 11 | 2 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, variants, songs |
-| `frizzlebob` | hero | 10 | 4 | 6 | quirks, weapons, biome, relationships |
+| `farmer_b` | kit_character | 12 | 2 | 1 | background, quirks |
+| `farmer_daumen` | custom_rig | 6 | 8 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, songs |
+| `farmer_hut` | npc | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
+| `farmer_karre` | custom_rig | 6 | 8 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, songs |
+| `frizzlebob` | hero | 9 | 5 | 1 | quirks, weapons, biome, relationships, animations |
 | `frost_golem` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `gothgirl` | hero | 8 | 6 | 1 | background, quirks, instrument, weapons, variants, animations |
 | `helper_a` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `helper_b` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
-| `hero_man` | kit_character | 11 | 3 | 8 | background, quirks, instrument |
+| `hero_man` | kit_character | 11 | 3 | 2 | background, quirks, instrument |
 | `hiker` | kit_character | 5 | 9 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, figureRefs, animations, songs |
-| `hoarder` | kit_character | 7 | 7 | 6 | background, quirks, speechPatterns, spec, instrument, weapons, songs |
-| `kaeptn_kayfa_bizarro` | custom_rig | 3 | 11 | 5 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, animations, songs |
-| `kayfabrick_bot` | custom_rig | 3 | 11 | 1 | background, quirks, speechPatterns, spec, weapons, biome, dioramas, relationships, variants, animations, songs |
-| `kayfabrick_bot_one` | custom_rig | 3 | 11 | 2 | background, quirks, speechPatterns, spec, weapons, biome, dioramas, relationships, variants, animations, songs |
-| `kayfabrick_bot_two` | custom_rig | 3 | 11 | 2 | background, quirks, speechPatterns, spec, weapons, biome, dioramas, relationships, variants, animations, songs |
-| `king_kayfabian` | custom_rig | 5 | 9 | 4 | quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, animations |
+| `hoarder` | kit_character | 5 | 9 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, figureRefs, animations, songs |
+| `kfb_astronaut_barbarathebee` | custom_rig | 4 | 10 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
+| `kfb_astronaut_fernandotheflamingo` | custom_rig | 4 | 10 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
+| `kfb_astronaut_finnthefrog` | custom_rig | 4 | 10 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
+| `kfb_astronaut_raetheredpanda` | custom_rig | 4 | 10 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
+| `kfb_farmer_hut` | custom_rig | 5 | 9 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, variants, songs |
 | `lady_dory` | hero | 7 | 7 | 1 | quirks, weapons, biome, dioramas, variants, animations, songs |
 | `lord_hunky` | hero | 7 | 7 | 1 | quirks, weapons, biome, dioramas, variants, animations, songs |
-| `lorekeeper` | kit_character | 13 | 1 | 3 | quirks |
+| `lorekeeper` | kit_character | 11 | 3 | 0 | quirks, figureRefs, variants |
 | `magical_girl` | kit_character | 4 | 10 | 0 | background, quirks, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations |
-| `man_in_black` | custom_rig | 2 | 12 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, variants, animations, songs |
 | `mannequin_medium` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `marksman` | kit_character | 5 | 9 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, figureRefs, animations, songs |
 | `monster` | kit_character | 4 | 10 | 0 | background, quirks, speechPatterns, instrument, weapons, biome, dioramas, relationships, figureRefs, animations |
-| `monstrosity` | kit_character | 8 | 6 | 3 | background, quirks, instrument, weapons, biome, animations |
+| `monstrosity` | kit_character | 7 | 7 | 1 | background, quirks, instrument, weapons, biome, variants, animations |
 | `mummy_a` | kit_character | 7 | 7 | 1 | background, quirks, speechPatterns, instrument, weapons, variants, animations |
 | `mummy_b` | kit_character | 7 | 7 | 1 | background, quirks, speechPatterns, instrument, weapons, variants, animations |
-| `ninja` | kit_character | 8 | 6 | 7 | background, quirks, instrument, biome, dioramas, relationships |
+| `ninja` | kit_character | 6 | 8 | 0 | background, quirks, instrument, biome, dioramas, relationships, figureRefs, animations |
 | `norman` | prop_character | 3 | 11 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, variants, animations, songs |
-| `orc_brute` | hero | 10 | 4 | 17 | background, quirks, instrument, weapons |
-| `orc_legacy_a` | kit_character | 6 | 8 | 5 | background, quirks, speechPatterns, spec, instrument, weapons, animations, songs |
-| `orc_legacy_b` | kit_character | 6 | 8 | 5 | background, quirks, speechPatterns, spec, instrument, weapons, animations, songs |
-| `orc_raider` | kit_character | 5 | 9 | 13 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, songs |
+| `orc_brute` | hero | 10 | 4 | 2 | background, quirks, instrument, weapons |
+| `orc_legacy_a` | kit_character | 5 | 9 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, figureRefs, animations, songs |
+| `orc_legacy_b` | kit_character | 5 | 9 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, figureRefs, animations, songs |
+| `orc_raider` | kit_character | 5 | 9 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, songs |
 | `paladin` | kit_character | 2 | 12 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, animations, songs |
-| `pencil` | prop_character | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
-| `pet_chick` | cube_pet | 5 | 9 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, variants, songs |
-| `pet_cow` | cube_pet | 5 | 9 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, variants, songs |
-| `pet_pig` | cube_pet | 5 | 9 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, relationships, variants, songs |
+| `pencil` | prop_character | 5 | 9 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, songs |
+| `pet_chick` | npc | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
+| `pet_cow` | npc | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
+| `pet_pig` | npc | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `plant_warrior` | kit_character | 5 | 9 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, figureRefs, animations, songs |
-| `protagonist_a` | kit_character | 10 | 4 | 5 | background, quirks, instrument, weapons |
+| `protagonist_a` | kit_character | 10 | 4 | 1 | background, quirks, instrument, weapons |
 | `protagonist_b` | kit_character | 7 | 7 | 0 | background, quirks, instrument, weapons, figureRefs, variants, animations |
 | `prototype_pete` | npc | 4 | 10 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, figureRefs, variants, animations, songs |
-| `q_alien` | cube_pet | 5 | 9 | 3 | background, quirks, speechPatterns, spec, weapons, biome, dioramas, relationships, songs |
-| `q_alien_tall` | cube_pet | 5 | 9 | 3 | background, quirks, speechPatterns, spec, weapons, biome, dioramas, relationships, songs |
-| `q_cactus` | plant | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_chicken` | cube_pet | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_crab` | cube_pet | 4 | 10 | 4 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_cyclops` | cube_pet | 4 | 10 | 4 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_deer` | cube_pet | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_demon` | cube_pet | 4 | 10 | 4 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_ghost` | cube_pet | 5 | 9 | 2 | background, quirks, speechPatterns, spec, weapons, biome, dioramas, relationships, songs |
-| `q_greendemon` | cube_pet | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_mushroom` | plant | 4 | 10 | 6 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_panda` | cube_pet | 4 | 10 | 4 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_penguin` | cube_pet | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_pig` | cube_pet | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_tree` | plant | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
-| `q_yeti` | cube_pet | 4 | 10 | 3 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, songs |
 | `robot_one` | kit_character | 2 | 12 | 0 | background, quirks, speechPatterns, spec, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `robot_two` | kit_character | 2 | 12 | 0 | background, quirks, speechPatterns, spec, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
-| `skeleton_mage` | kit_character | 9 | 5 | 5 | background, quirks, instrument, weapons, biome |
-| `skeleton_minion` | kit_character | 8 | 6 | 11 | background, quirks, instrument, weapons, biome, relationships |
-| `skeleton_rogue` | kit_character | 9 | 5 | 8 | background, quirks, instrument, weapons, biome |
-| `skeleton_warrior` | kit_character | 9 | 5 | 8 | background, quirks, instrument, weapons, biome |
+| `skeleton_mage` | kit_character | 9 | 5 | 1 | background, quirks, instrument, weapons, biome |
+| `skeleton_minion` | kit_character | 8 | 6 | 2 | background, quirks, instrument, weapons, biome, relationships |
+| `skeleton_rogue` | kit_character | 9 | 5 | 1 | background, quirks, instrument, weapons, biome |
+| `skeleton_warrior` | kit_character | 9 | 5 | 1 | background, quirks, instrument, weapons, biome |
+| `snowbeast` | npc | 2 | 12 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, variants, animations, songs |
 | `space_ranger` | kit_character | 2 | 12 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, animations, songs |
-| `suit_ct` | custom_rig | 2 | 12 | 2 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, variants, animations, songs |
 | `superhero` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `survivalist` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `tiefling` | kit_character | 2 | 12 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, figureRefs, variants, animations, songs |
-| `toy_soldier` | faction_unit | 12 | 2 | 31 | quirks, instrument |
-| `toy_soldier_cop` | custom_rig | 2 | 12 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, variants, animations, songs |
-| `vampire` | kit_character | 5 | 9 | 1 | background, quirks, instrument, weapons, biome, dioramas, relationships, variants, animations |
+| `toy_soldier` | faction_unit | 9 | 5 | 0 | quirks, instrument, weapons, figureRefs, animations |
+| `toy_soldier_squad` | faction_unit | 4 | 10 | 1 | background, quirks, speechPatterns, spec, instrument, weapons, biome, relationships, variants, songs |
+| `vampire` | kit_character | 4 | 10 | 0 | background, quirks, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations |
 | `werewolf_man` | kit_character | 1 | 13 | 0 | background, quirks, speechPatterns, spec, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations, songs |
 | `werewolf_wolf` | kit_character | 4 | 10 | 0 | background, quirks, instrument, weapons, biome, dioramas, relationships, figureRefs, variants, animations |
-| `witch` | kit_character | 10 | 4 | 8 | background, quirks, instrument, weapons |
+| `witch` | kit_character | 10 | 4 | 2 | background, quirks, instrument, weapons |
 
 ## Todo count per wanted field
-- `identity.name` (identity/name): 0 of 132 todo
-- `story.background` (backstory): 124 of 132 todo
-- `personality.quirks` (quirks): 132 of 132 todo
-- `dialogue.speechPatterns` (speech patterns): 103 of 132 todo
-- `voice.spec` (voice): 97 of 132 todo
-- `chatter.instrument` (chatter instrument): 119 of 132 todo
-- `preferences.weapons` (preferred weapons): 119 of 132 todo
-- `preferences.biome` (preferred biome): 99 of 132 todo
-- `dioramas` (diorama assignments): 82 of 132 todo
-- `memory.relationships` (relationships/memory): 93 of 132 todo
-- `appearance.figureRefs` (appearance (figure cards)): 50 of 132 todo
-- `variants` (variants): 78 of 132 todo
-- `performance.animations` (animations): 75 of 132 todo
-- `songs` (songs): 98 of 132 todo
+- `identity.name` (identity/name): 0 of 113 todo
+- `story.background` (backstory): 106 of 113 todo
+- `personality.quirks` (quirks): 113 of 113 todo
+- `dialogue.speechPatterns` (speech patterns): 84 of 113 todo
+- `voice.spec` (voice): 78 of 113 todo
+- `chatter.instrument` (chatter instrument): 106 of 113 todo
+- `preferences.weapons` (preferred weapons): 107 of 113 todo
+- `preferences.biome` (preferred biome): 80 of 113 todo
+- `dioramas` (diorama assignments): 57 of 113 todo
+- `memory.relationships` (relationships/memory): 74 of 113 todo
+- `appearance.figureRefs` (appearance (figure cards)): 76 of 113 todo
+- `variants` (variants): 82 of 113 todo
+- `performance.animations` (animations): 80 of 113 todo
+- `songs` (songs): 80 of 113 todo
 
 ## Unresolved aliases (not guessed)
 - `KayKit Mummy` → candidates ['mummy_a', 'mummy_b'] · conflicting evidence: S1 identity.aliases KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/mummy_a.character.json | S1 identity.aliases KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/mummy_b.character.json · seen in S1 identity.aliases KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/mummy_b.character.json
@@ -169,106 +150,898 @@ Wanted fields (V-394): `identity.name`, `story.background`, `personality.quirks`
 - `monster` kept → `monster` (S8 kit actor monster (KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json)); rejected → `monstrosity` (S2 figure aliases KFB_HUB/30_DECISIONS/replies/FIGURES_R1/figures/monstrosity.figure.json · qualifier: monster (EYE-CLEANUP-02 id) (qualified alias, scoped))
 
 ## Excluded ids (not characters)
-- `b51_popouts`: figure card role 'fx' (not a character) (KFB_HUB/50_BLENDER/B51/data/b51_popouts.figure.json)
-- `b51_popouts_orc`: figure card role 'fx' (not a character) (KFB_HUB/50_BLENDER/B51/data/b51_popouts_orc.figure.json)
-- `blobcorp_orb_eye`: figure card role 'prop' (not a character) (KFB_HUB/50_BLENDER/B40/data/blobcorp_orb_eye.figure.json)
 - `georg_chronicler`: voice casting rigClass 'keine Figur (Erzähler/Marketing)' (narrator, not a figure) (KFB_HUB/30_DECISIONS/replies/voice_casting.r1.json)
-- `kfb_panopticon_eye`: figure card role 'prop' (not a character) (KFB_HUB/50_BLENDER/B47/data/panopticon_eye.figure.json)
 
 ## Duplicates
 ### Same card id in several files
-- `b51_popouts`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/B51/data/b51_popouts.figure.json`, `KFB_HUB/50_BLENDER/B51/scenelet/b51_popouts.figure.json`
-- `b51_popouts_orc`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/B51/data/b51_popouts_orc.figure.json`, `KFB_HUB/50_BLENDER/B51/scenelet/b51_popouts_orc.figure.json`
-- `cube_pet_chick_b44`: 3 files, 1 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/cube_pet_chick.figure.json`, `KFB_HUB/50_BLENDER/B44/data/cube_pet_chick.figure.json`, `KFB_HUB/50_BLENDER/B44/scenelet/cube_pet_chick.figure.json`
-- `cube_pet_cow_b44`: 3 files, 1 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/cube_pet_cow.figure.json`, `KFB_HUB/50_BLENDER/B44/data/cube_pet_cow.figure.json`, `KFB_HUB/50_BLENDER/B44/scenelet/cube_pet_cow.figure.json`
-- `cube_pet_pig_b44`: 3 files, 1 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/cube_pet_pig.figure.json`, `KFB_HUB/50_BLENDER/B44/data/cube_pet_pig.figure.json`, `KFB_HUB/50_BLENDER/B44/scenelet/cube_pet_pig.figure.json`
-- `kaeptn_kayfa_bizarro_r2b`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B42/data/kaeptn_kayfa_bizarro_r2b.figure.json`, `KFB_HUB/50_BLENDER/B45/data/kaeptn_kingcand.figure.json`, `KFB_HUB/50_BLENDER/B45/scenelet/kaeptn_kingcand.figure.json`
-- `kayfabrick_bot_one`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B31/data/kayfabrick_bot_one.figure.r2.json`, `KFB_HUB/50_BLENDER/B31/data/kayfabrick_bot_one.figure.r3.json`
-- `kayfabrick_bot_two`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B31/data/kayfabrick_bot_two.figure.r2.json`, `KFB_HUB/50_BLENDER/B31/data/kayfabrick_bot_two.figure.r3.json`
-- `kfb_astronaut_barbarathebee`: 4 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_BarbaraTheBee.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/data/sf_BarbaraTheBee.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/data/sf_BarbaraTheBee_pose_idle.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/scenelet/sf_BarbaraTheBee.figure.json`
-- `kfb_astronaut_fernandotheflamingo`: 4 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_FernandoTheFlamingo.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/data/sf_FernandoTheFlamingo.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/data/sf_FernandoTheFlamingo_pose_idle.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/scenelet/sf_FernandoTheFlamingo.figure.json`
-- `kfb_astronaut_finnthefrog`: 4 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_FinnTheFrog.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/data/sf_FinnTheFrog.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/data/sf_FinnTheFrog_pose_idle.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/scenelet/sf_FinnTheFrog.figure.json`
-- `kfb_astronaut_raetheredpanda`: 4 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_RaeTheRedPanda.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/data/sf_RaeTheRedPanda.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/data/sf_RaeTheRedPanda_pose_idle.figure.json`, `KFB_HUB/50_BLENDER/B50/scifi/scenelet/sf_RaeTheRedPanda.figure.json`
-- `kfb_band_drummer`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.figure.json`, `KFB_HUB/50_BLENDER/ORKBAND/scenelet/band_drummer.figure.json`
-- `kfb_band_guitarist`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/ORKBAND/data/band_guitarist.figure.json`, `KFB_HUB/50_BLENDER/ORKBAND/scenelet/band_guitarist.figure.json`
-- `kfb_band_leader`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.figure.json`, `KFB_HUB/50_BLENDER/ORKBAND/scenelet/band_leader.figure.json`
-- `kfb_band_trumpeter`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.figure.json`, `KFB_HUB/50_BLENDER/ORKBAND/scenelet/band_trumpeter.figure.json`
-- `kfb_brawl_brute`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/B51/data/brawl_brute.figure.json`, `KFB_HUB/50_BLENDER/B51/scenelet/brawl_brute.figure.json`
-- `kfb_brawl_raider`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/B51/data/brawl_raider.figure.json`, `KFB_HUB/50_BLENDER/B51/scenelet/brawl_raider.figure.json`
-- `kfb_brawl_rogue`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/B51/data/brawl_rogue.figure.json`, `KFB_HUB/50_BLENDER/B51/scenelet/brawl_rogue.figure.json`
-- `kfb_brawl_warrior`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/B51/data/brawl_warrior.figure.json`, `KFB_HUB/50_BLENDER/B51/scenelet/brawl_warrior.figure.json`
-- `kfb_camp_barbarian`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json`, `KFB_HUB/50_BLENDER/B48/data/barbarian_pose_camp.figure.json`, `KFB_HUB/50_BLENDER/B48/scenelet/barbarian.figure.json`
-- `kfb_camp_cleric`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B48/data/cleric.figure.json`, `KFB_HUB/50_BLENDER/B48/data/cleric_pose_camp.figure.json`, `KFB_HUB/50_BLENDER/B48/scenelet/cleric.figure.json`
-- `kfb_camp_hoarder_a`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B48/data/hoarder_a.figure.json`, `KFB_HUB/50_BLENDER/B48/data/hoarder_a_pose_camp.figure.json`, `KFB_HUB/50_BLENDER/B48/scenelet/hoarder_a.figure.json`
-- `kfb_camp_hoarder_b`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B48/data/hoarder_b.figure.json`, `KFB_HUB/50_BLENDER/B48/data/hoarder_b_pose_camp.figure.json`, `KFB_HUB/50_BLENDER/B48/scenelet/hoarder_b.figure.json`
-- `kfb_camp_knight`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B48/data/knight.figure.json`, `KFB_HUB/50_BLENDER/B48/data/knight_pose_camp.figure.json`, `KFB_HUB/50_BLENDER/B48/scenelet/knight.figure.json`
-- `kfb_camp_mage`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B48/data/mage.figure.json`, `KFB_HUB/50_BLENDER/B48/data/mage_pose_camp.figure.json`, `KFB_HUB/50_BLENDER/B48/scenelet/mage.figure.json`
-- `kfb_camp_ranger`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B48/data/ranger.figure.json`, `KFB_HUB/50_BLENDER/B48/data/ranger_pose_camp.figure.json`, `KFB_HUB/50_BLENDER/B48/scenelet/ranger.figure.json`
-- `kfb_camp_rogue`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B48/data/rogue.figure.json`, `KFB_HUB/50_BLENDER/B48/data/rogue_pose_camp.figure.json`, `KFB_HUB/50_BLENDER/B48/scenelet/rogue.figure.json`
-- `kfb_camp_rogue_hooded`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B48/data/rogue_hooded.figure.json`, `KFB_HUB/50_BLENDER/B48/data/rogue_hooded_pose_camp.figure.json`, `KFB_HUB/50_BLENDER/B48/scenelet/rogue_hooded.figure.json`
-- `kfb_chief_warden`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B47/data/warden.figure.json`, `KFB_HUB/50_BLENDER/B47/data/warden_pose_press.figure.json`, `KFB_HUB/50_BLENDER/B47/scenelet/warden.figure.json`
-- `kfb_clown`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B50/clown/data/clown.figure.json`, `KFB_HUB/50_BLENDER/B50/clown/data/clown_pose_juggle.figure.json`, `KFB_HUB/50_BLENDER/B50/clown/scenelet/clown.figure.json`
-- `kfb_combatmech_minigun`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B50/data/combatmech_duel.figure.json`, `KFB_HUB/50_BLENDER/B50/data/combatmech_duel_pose_shoot.figure.json`, `KFB_HUB/50_BLENDER/B50/scenelet/combatmech_duel.figure.json`
-- `kfb_dark_knight`: 5 files, 3 distinct contents: `KFB_HUB/50_BLENDER/B45/data/dark_knight.figure.json`, `KFB_HUB/50_BLENDER/B45/data/dark_knight_pose_block.figure.json`, `KFB_HUB/50_BLENDER/B45/data/dark_knight_pose_guard.figure.json`, `KFB_HUB/50_BLENDER/B45/scenelet/dark_knight.figure.json`, `KFB_HUB/50_BLENDER/B48/scenelet/dark_knight.figure.json`
-- `kfb_disco_avian`: 4 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_avian.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_avian_pose_dance.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_avian.figure.json`
-- `kfb_disco_demon`: 4 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_demon.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_demon.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_demon_pose_dance.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_demon.figure.json`
-- `kfb_disco_knight`: 4 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_knight.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_knight.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_knight_pose_dance.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_knight.figure.json`
-- `kfb_disco_mc`: 4 files, 4 distinct contents: `KFB_HUB/50_BLENDER/K12/_work/disco_mc.figure.vor_floorlift.json`, `KFB_HUB/50_BLENDER/K12/_work/disco_mc.figure.vor_k12b.json`, `KFB_HUB/50_BLENDER/K12/_work/disco_mc.figure.vor_k12c.json`, `KFB_HUB/50_BLENDER/K12/data/disco_mc.figure.json`
-- `kfb_disco_minion`: 4 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_minion.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_minion.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_minion_pose_dance.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_minion.figure.json`
-- `kfb_disco_soldier`: 4 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_soldier.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_soldier.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_soldier_pose_dance.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_soldier.figure.json`
-- `kfb_disco_teen`: 4 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_teen.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_teen_pose_dance.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_teen.figure.json`
-- `kfb_disco_witch`: 4 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_witch.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_witch.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/data/disco_witch_pose_dance.figure.json`, `KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_witch.figure.json`
-- `kfb_eraser_b46`: 3 files, 1 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/b46_pencil_eraser_01/eraser.figure.json`, `KFB_HUB/50_BLENDER/B46/data/eraser.figure.json`, `KFB_HUB/50_BLENDER/B46/scenelet/eraser.figure.json`
-- `kfb_farmer_daumen`: 3 files, 1 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/farmer_daumen.figure.json`, `KFB_HUB/50_BLENDER/B44/data/farmer_daumen.figure.json`, `KFB_HUB/50_BLENDER/B44/scenelet/farmer_daumen.figure.json`
-- `kfb_farmer_harke`: 3 files, 1 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/farmer_harke.figure.json`, `KFB_HUB/50_BLENDER/B44/data/farmer_harke.figure.json`, `KFB_HUB/50_BLENDER/B44/scenelet/farmer_harke.figure.json`
-- `kfb_farmer_hut`: 3 files, 1 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/farmer_hut.figure.json`, `KFB_HUB/50_BLENDER/B44/data/farmer_hut.figure.json`, `KFB_HUB/50_BLENDER/B44/scenelet/farmer_hut.figure.json`
-- `kfb_farmer_karre`: 3 files, 1 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/farmer_karre.figure.json`, `KFB_HUB/50_BLENDER/B44/data/farmer_karre.figure.json`, `KFB_HUB/50_BLENDER/B44/scenelet/farmer_karre.figure.json`
-- `kfb_fight_brute`: 5 files, 3 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/wrestling_ring_01/fight_brute.figure.json`, `KFB_HUB/50_BLENDER/B50/wrestling/data/fight_brute.figure.json`, `KFB_HUB/50_BLENDER/B50/wrestling/data/fight_brute_pose_box.figure.json`, `KFB_HUB/50_BLENDER/B50/wrestling/hammer/fight_brute_hammer.figure.json`, `KFB_HUB/50_BLENDER/B50/wrestling/scenelet/fight_brute.figure.json`
-- `kfb_fight_raider`: 5 files, 3 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/wrestling_ring_01/fight_raider.figure.json`, `KFB_HUB/50_BLENDER/B50/wrestling/data/fight_raider.figure.json`, `KFB_HUB/50_BLENDER/B50/wrestling/data/fight_raider_pose_box.figure.json`, `KFB_HUB/50_BLENDER/B50/wrestling/hammer/fight_raider_squash.figure.json`, `KFB_HUB/50_BLENDER/B50/wrestling/scenelet/fight_raider.figure.json`
-- `kfb_flyer_bat`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/B47/data/flyer_bat.figure.json`, `KFB_HUB/50_BLENDER/B47/scenelet/flyer_bat.figure.json`
-- `kfb_flyer_raven`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/B47/data/flyer_raven.figure.json`, `KFB_HUB/50_BLENDER/B47/scenelet/flyer_raven.figure.json`
-- `kfb_heroman_blue`: 4 files, 3 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/gunfight_duel_01/heroman_blue.figure.json`, `KFB_HUB/50_BLENDER/B50/data/heroman_blue.figure.json`, `KFB_HUB/50_BLENDER/B50/data/heroman_blue_pose_shoot.figure.json`, `KFB_HUB/50_BLENDER/B50/scenelet/heroman_blue.figure.json`
-- `kfb_heroman_red`: 4 files, 3 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/gunfight_duel_01/heroman_red.figure.json`, `KFB_HUB/50_BLENDER/B50/data/heroman_red.figure.json`, `KFB_HUB/50_BLENDER/B50/data/heroman_red_pose_shoot.figure.json`, `KFB_HUB/50_BLENDER/B50/scenelet/heroman_red.figure.json`
-- `kfb_king_a`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/B45/data/king_a.figure.json`, `KFB_HUB/50_BLENDER/B45/scenelet/king_a.figure.json`
-- `kfb_king_b`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/B45/data/king_b.figure.json`, `KFB_HUB/50_BLENDER/B45/scenelet/king_b.figure.json`
-- `kfb_lorekeeper`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K11/_work/lorekeeper.figure.vor_k11b.json`, `KFB_HUB/50_BLENDER/K11/data/lorekeeper.figure.json`
-- `kfb_ninja_red_katana`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json`, `KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana_pose_stab.figure.json`, `KFB_HUB/50_BLENDER/B50/ninja/scenelet/ninja_red_katana.figure.json`
-- `kfb_ninja_white_dual`: 3 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json`, `KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual_pose_stab.figure.json`, `KFB_HUB/50_BLENDER/B50/ninja/scenelet/ninja_white_dual.figure.json`
-- `kfb_orc_legacy_a`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_a.figure.json`, `KFB_HUB/50_BLENDER/ORKBAND/scenelet/orc_legacy_a.figure.json`
-- `kfb_orc_legacy_b`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_b.figure.json`, `KFB_HUB/50_BLENDER/ORKBAND/scenelet/orc_legacy_b.figure.json`
-- `kfb_panopticon_eye`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/B47/data/panopticon_eye.figure.json`, `KFB_HUB/50_BLENDER/B47/scenelet/panopticon_eye.figure.json`
-- `kfb_pencil_b46`: 3 files, 1 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/b46_pencil_eraser_01/pencil.figure.json`, `KFB_HUB/50_BLENDER/B46/data/pencil.figure.json`, `KFB_HUB/50_BLENDER/B46/scenelet/pencil.figure.json`
-- `kfb_q_alien`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_alien.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_alien.figure.json`
-- `kfb_q_alien_tall`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_alien_tall.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_alien_tall.figure.json`
-- `kfb_q_cactus`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_cactus.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_cactus.figure.json`
-- `kfb_q_chicken`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_chicken.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_chicken.figure.json`
-- `kfb_q_crab`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_crab.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_crab.figure.json`
-- `kfb_q_cyclops`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_cyclops.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_cyclops.figure.json`
-- `kfb_q_deer`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_deer.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_deer.figure.json`
-- `kfb_q_demon`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_demon.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_demon.figure.json`
-- `kfb_q_greendemon`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_greendemon.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_greendemon.figure.json`
-- `kfb_q_mushroom`: 3 files, 3 distinct contents: `KFB_HUB/50_BLENDER/K11/data/q_mushroom.figure.json`, `KFB_HUB/50_BLENDER/K15/data/kfb/q_mushroom.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_mushroom.figure.json`
-- `kfb_q_mushroom_healed`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K11/data/q_mushroom_healed.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_mushroom_healed.figure.json`
-- `kfb_q_panda`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_panda.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_panda.figure.json`
-- `kfb_q_penguin`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_penguin.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_penguin.figure.json`
-- `kfb_q_pig`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_pig.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_pig.figure.json`
-- `kfb_q_tree`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_tree.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_tree.figure.json`
-- `kfb_q_yeti`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/K15/data/kfb/q_yeti.figure.json`, `KFB_HUB/50_BLENDER/K15/data/q_yeti.figure.json`
-- `kfb_skeleton_mage`: 5 files, 4 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_mage.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_mage.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_mage_cc0.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_mage_pose_dance.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/scenelet/gy_mage.figure.json`
-- `kfb_skeleton_minion`: 6 files, 5 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_minion.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion_cc0.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion_pose_dance.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion_pose_idle.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/scenelet/gy_minion.figure.json`
-- `kfb_skeleton_rogue`: 6 files, 5 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_rogue.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_rogue.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_rogue_cc0.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_rogue_pose_dance.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_rogue_pose_idle.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/scenelet/gy_rogue.figure.json`
-- `kfb_skeleton_warrior`: 6 files, 5 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior_cc0.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior_pose_dance.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior_pose_idle.figure.json`, `KFB_HUB/50_BLENDER/B50/graveyard/scenelet/gy_warrior.figure.json`
-- `kfb_toysoldier_carbine`: 22 files, 17 distinct contents: `KFB_HUB/50_BLENDER/B50/_work/toysoldier_duel_r3b.figure.vor_r3c.json`, `KFB_HUB/50_BLENDER/B50/data/toysoldier_duel.figure.json`, `KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_pose_idle.figure.json`, `KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_pose_shoot.figure.json`, `KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r2b.figure.json`, `KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r2b_pose_shoot.figure.json` …
-- `orc_brute`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/ORC/data/orc_brute.figure.orc.json`, `KFB_HUB/50_BLENDER/ORKBAND/scenelet/orc_brute.figure.orc.json`
-- `orc_raider`: 2 files, 1 distinct contents: `KFB_HUB/50_BLENDER/ORC/data/orc_raider.figure.json`, `KFB_HUB/50_BLENDER/ORKBAND/scenelet/orc_raider.figure.json`
-- `suit_ct`: 2 files, 2 distinct contents: `KFB_HUB/50_BLENDER/B12/data/suit_ct.figure.r3.json`, `KFB_HUB/50_BLENDER/B12/data/suit_ct.figure.r4.json`
-- `toy_soldier_squad`: 3 files, 2 distinct contents: `KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/toy_soldier_parade_01/toy_soldier_squad.figure.r4.json`, `KFB_HUB/50_BLENDER/B11/data/toy_soldier_squad.figure.r3.json`, `KFB_HUB/50_BLENDER/B11/data/toy_soldier_squad.figure.r4.json`
 
 ### Separate characters on the same kit base body (possible duplicates, decide)
-- base `knight`: `adventurer_knight`, `man_in_black`
-- base `robot_one`: `kayfabrick_bot_one`, `robot_one`
-- base `robot_two`: `kayfabrick_bot`, `kayfabrick_bot_two`, `robot_two`
-- base `toysoldier`: `chief_warden`, `toy_soldier`, `toy_soldier_cop`
+- base `toysoldier`: `toy_soldier`, `toy_soldier_squad`
+
+### Build notes
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_anglerfish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_anglerfish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_anglerfish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_anglerfish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_armored_catfish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_armored_catfish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_armored_catfish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_armored_catfish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_betta.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_betta_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_betta_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_betta_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_black_lion_fish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_black_lion_fish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_black_lion_fish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_black_lion_fish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blobfish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blobfish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blobfish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blobfish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blue_goldfish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blue_goldfish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blue_goldfish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blue_goldfish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blue_tang.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blue_tang_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blue_tang_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_blue_tang_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_butterfly_fish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_butterfly_fish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_butterfly_fish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_butterfly_fish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_cardinal_fish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_cardinal_fish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_cardinal_fish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_cardinal_fish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_clownfish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_clownfish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_clownfish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_clownfish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_coral_grouper.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_coral_grouper_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_coral_grouper_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_coral_grouper_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_cowfish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_cowfish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_cowfish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_cowfish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_flatfish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_flatfish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_flatfish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_flatfish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_flower_horn.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_flower_horn_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_flower_horn_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_flower_horn_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_goblin_shark.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_goblin_shark_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_goblin_shark_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_goblin_shark_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_goldfish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_goldfish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_goldfish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_goldfish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_humphead.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_humphead_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_humphead_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_humphead_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_koi.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_koi_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_koi_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_koi_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_lionfish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_lionfish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_lionfish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_lionfish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_mandarin_fish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_mandarin_fish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_mandarin_fish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_mandarin_fish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_moorish_idol.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_moorish_idol_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_moorish_idol_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_moorish_idol_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_parrot_fish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_parrot_fish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_parrot_fish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_parrot_fish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_piranha.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_piranha_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_piranha_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_piranha_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_puffer.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_puffer_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_puffer_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_puffer_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_red_snapper.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_red_snapper_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_red_snapper_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_red_snapper_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_royal_gramma.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_royal_gramma_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_royal_gramma_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_royal_gramma_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_shark.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_shark_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_shark_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_shark_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_sunfish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_sunfish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_sunfish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_sunfish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_swordfish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_swordfish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_swordfish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_swordfish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tang.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tang_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tang_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tang_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tetra.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tetra_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tetra_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tetra_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tuna.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tuna_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tuna_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_tuna_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_turbot.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_turbot_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_turbot_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_turbot_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_yellow_tang.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_yellow_tang_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_yellow_tang_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_yellow_tang_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_zebra_clown_fish.figure.r2b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_zebra_clown_fish_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_zebra_clown_fish_probe_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/fish_zebra_clown_fish_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/leviathan_emerald_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/leviathan_emerald_probe_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/rocket_shark_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/shark_white_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AQUA_R1/data/karten/whale_veil_probe_r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AUSDRUCK_R1/data/q_farmer_hut_ausdruck.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/AUSDRUCK_R1/data/q_farmer_hut_r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B10/data/brain_cyborg.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B11/data/toy_soldier_cop.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B11/data/toy_soldier_squad.figure.r3.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B11/data/toy_soldier_squad.figure.r4.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B12/data/man_in_black.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B12/data/suit_ct.figure.r3.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B12/data/suit_ct.figure.r4.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B13/data/4gtn_ceo.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B13/data/4gtn_forgotten.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B17/data/kayfabrick_bot.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B26/data/ninja_npc.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B31/data/kayfabrick_bot_one.figure.r2.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B31/data/kayfabrick_bot_one.figure.r3.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B31/data/kayfabrick_bot_two.figure.r2.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B31/data/kayfabrick_bot_two.figure.r3.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B31/data/lorekeeper_b31.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B32/data/witch_a.figure.b32.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B32/data/witch_b.figure.b32.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B33/data/monstrosity.figure.b33.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B33/data/monstrosity_b.figure.b33.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B33/data/vampire.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B40/data/agent_b40.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B40/data/agent_b40.r7.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B40/data/agent_b40_glasses.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B40/data/agent_b40_large.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B40/data/agent_b40_large.r7.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B40/data/agent_b40_large_glasses.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B40/data/b40_event.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B40/data/b40_event.r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B40/data/blobcorp_orb_eye.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B41/data/brick_fish.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B42/data/kaeptn_kayfa_bizarro.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B42/data/kaeptn_kayfa_bizarro_r2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B42/data/kaeptn_kayfa_bizarro_r2b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/data/cube_pet_chick.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/data/cube_pet_cow.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/data/cube_pet_pig.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/data/farmer_daumen.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/data/farmer_harke.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/data/farmer_hut.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/data/farmer_karre.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/scenelet/cube_pet_chick.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/scenelet/cube_pet_cow.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/scenelet/cube_pet_pig.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/scenelet/farmer_daumen.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/scenelet/farmer_harke.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/scenelet/farmer_hut.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B44/scenelet/farmer_karre.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B45/data/dark_knight.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B45/data/dark_knight_pose_block.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B45/data/dark_knight_pose_guard.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B45/data/kaeptn_kingcand.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B45/data/king_a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B45/data/king_b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B45/scenelet/dark_knight.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B45/scenelet/kaeptn_kingcand.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B45/scenelet/king_a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B45/scenelet/king_b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B46/data/eraser.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B46/data/pencil.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B46/scenelet/eraser.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B46/scenelet/pencil.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B47/data/flyer_bat.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B47/data/flyer_raven.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B47/data/panopticon_eye.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B47/data/warden.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B47/data/warden_pose_press.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B47/scenelet/flyer_bat.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B47/scenelet/flyer_raven.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B47/scenelet/panopticon_eye.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B47/scenelet/warden.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/barbarian_pose_camp.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/cleric.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/cleric_pose_camp.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/hoarder_a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/hoarder_a_pose_camp.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/hoarder_b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/hoarder_b_pose_camp.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/knight.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/knight_pose_camp.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/mage.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/mage_pose_camp.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/ranger.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/ranger_pose_camp.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/rogue.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/rogue_hooded.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/rogue_hooded_pose_camp.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/data/rogue_pose_camp.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/scenelet/barbarian.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/scenelet/cleric.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/scenelet/dark_knight.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/scenelet/hoarder_a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/scenelet/hoarder_b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/scenelet/knight.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/scenelet/mage.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/scenelet/ranger.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/scenelet/rogue.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B48/scenelet/rogue_hooded.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/_work/toysoldier_duel_r3b.figure.vor_r3c.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/clown/data/clown.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/clown/data/clown_pose_juggle.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/clown/scenelet/clown.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/combatmech_duel.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/combatmech_duel_pose_shoot.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/heroman_blue.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/heroman_blue_pose_shoot.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/heroman_red.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/heroman_red_pose_shoot.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_pose_idle.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_pose_shoot.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r2b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r2b_pose_shoot.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r2c.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r2c_pose_shoot.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r2d.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r2d_pose_idle.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r2d_pose_shoot.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r3.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r3_pose_run.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r3_pose_shoot.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r3b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r3c.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/data/toysoldier_duel_r3d.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_avian.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_avian_pose_dance.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_demon.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_demon_pose_dance.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_knight.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_knight_pose_dance.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_minion.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_minion_pose_dance.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_soldier.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_soldier_pose_dance.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_teen.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_teen_pose_dance.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_witch.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/data/disco_witch_pose_dance.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_avian.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_demon.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_knight.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_minion.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_soldier.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_teen.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_witch.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_mage.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_mage_cc0.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_mage_pose_dance.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion_cc0.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion_pose_dance.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion_pose_idle.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_rogue.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_rogue_cc0.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_rogue_pose_dance.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_rogue_pose_idle.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior_cc0.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior_pose_dance.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior_pose_idle.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/scenelet/gy_mage.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/scenelet/gy_minion.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/scenelet/gy_rogue.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/graveyard/scenelet/gy_warrior.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana_pose_stab.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual_pose_stab.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/ninja/scenelet/ninja_red_katana.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/ninja/scenelet/ninja_white_dual.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scenelet/combatmech_duel.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scenelet/heroman_blue.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scenelet/heroman_red.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scenelet/toysoldier_duel.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scenelet/toysoldier_duel_r2c.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scenelet/toysoldier_duel_r3b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scenelet/toysoldier_duel_r3c.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scenelet/toysoldier_duel_r3d.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/data/sf_BarbaraTheBee.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/data/sf_BarbaraTheBee_pose_idle.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/data/sf_FernandoTheFlamingo.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/data/sf_FernandoTheFlamingo_pose_idle.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/data/sf_FinnTheFrog.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/data/sf_FinnTheFrog_pose_idle.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/data/sf_RaeTheRedPanda.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/data/sf_RaeTheRedPanda_pose_idle.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/scenelet/sf_BarbaraTheBee.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/scenelet/sf_FernandoTheFlamingo.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/scenelet/sf_FinnTheFrog.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/scifi/scenelet/sf_RaeTheRedPanda.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/wrestling/data/fight_brute.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/wrestling/data/fight_brute_pose_box.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/wrestling/data/fight_raider.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/wrestling/data/fight_raider_pose_box.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/wrestling/hammer/fight_brute_hammer.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/wrestling/hammer/fight_raider_squash.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/wrestling/scenelet/fight_brute.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B50/wrestling/scenelet/fight_raider.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/data/b51_popouts.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/data/b51_popouts_orc.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/data/brawl_brute.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/data/brawl_raider.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/data/brawl_rogue.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/data/brawl_warrior.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/scenelet/b51_popouts.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/scenelet/b51_popouts_orc.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/scenelet/brawl_brute.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/scenelet/brawl_raider.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/scenelet/brawl_rogue.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/B51/scenelet/brawl_warrior.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/BOSS_R1/data/boss.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/BOSS_R1/data/boss.figure.r1h.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/BOSS_R1/data/boss_probe.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/BOSS_R1/data/boss_probe_r1h_kfb.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/BRICKFISH_R1/data/brick_fish.figure.r3.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/BRICKFISH_R1/data/brick_fish.figure.r4.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/CAST_FIX_R1/data/driver.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/CAST_FIX_R1/data/driver.figure.r2.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/CAST_FIX_R1/data/man_in_black.figure.r2.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/CAST_FIX_R1/data/man_in_black.figure.r3.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/CAST_FIX_R1/data/suit_ct.figure.r5.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/CCTV_R1/data/cctv_a.r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/CCTV_R1/data/cctv_b.r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/CCTV_R1/data/cctv_c.r1.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R5b/frizzlebob_r5b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R5b/frizzlebob_r5b_beide.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r6a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r6a2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r6a3.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r6a4.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r6a5.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r6a6.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r6b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r6b2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r6b3.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r6b4.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r7b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R6_ohr/frizzlebob_r5_r7b2.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R7/frizzlebob_r5_r7.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R8/frizzlebob_r5_r8a11.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/R8/frizzlebob_r5_r8b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/frizzlebob_r5.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/frizzlebob_r5_mund_a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/frizzlebob_r5_mund_b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/frizzlebob_r5_mund_c.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/stufe1/_diag/frizzlebob_r5_mund_a_diag_ontop.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/stufe1/_diag/frizzlebob_r5_mund_b_edge0.08.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/stufe1/_diag/frizzlebob_r5_mund_b_edge0.15.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5/stufe1/_diag/frizzlebob_r5_mund_b_edge0.25.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5b/frizzlebob_r5b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/R5b/frizzlebob_r5b_beide.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/data/frizzlebob.figure.kfbanchors.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FB/data/frizzlebob.figure.kfbanchors.vor_V804.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FIG_VIER_R1/data/brick_fish.figure.r2.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FIG_VIER_R1/data/heroman_blue.figure.r2.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FIG_VIER_R1/data/heroman_red.figure.r2.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FIG_VIER_R1/data/mannequin_medium.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FIG_VIER_R1/data/norman.figure.r2.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FIG_VIER_R1/data/norman.figure.r3.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/FIG_VIER_R1/data/norman.figure.r4.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K11/_work/lorekeeper.figure.vor_k11b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K11/data/lorekeeper.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K11/data/q_ghost.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K11/data/q_ghost_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K11/data/q_mushroom.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K11/data/q_mushroom_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K12/_work/disco_mc.figure.vor_floorlift.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K12/_work/disco_mc.figure.vor_k12b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K12/_work/disco_mc.figure.vor_k12c.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K12/data/disco_avian.k12.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K12/data/disco_demon.k12.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K12/data/disco_knight.k12.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K12/data/disco_mc.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K12/data/disco_minion.k12.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K12/data/disco_soldier.k12.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K12/data/disco_teen.k12.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K12/data/disco_witch.k12.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_angriff.pose.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_death.pose.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_idle.pose.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_angriff.pose.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_death.pose.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_idle.pose.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_angriff.pose.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_death.pose.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_idle.pose.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/_work/kfbeyes/q_crab_kfbeyes.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/_work/kfbeyes/q_cyclops_kfbeyes.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/_work/kfbeyes/q_demon_kfbeyes.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/_work/kfbeyes/q_mushroom_kfbeyes.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/_work/kfbeyes/q_panda_kfbeyes.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_alien.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_alien_tall.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_cactus.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_chicken.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_crab.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_cthulhu.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_cyclops.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_deer.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_demon.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_greendemon.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_mushroom.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_panda.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_penguin.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_pig.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_tree.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/kfb/q_yeti.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_alien.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_alien_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_alien_tall.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_alien_tall_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_cactus.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_cactus_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_chicken.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_chicken_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_crab.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_crab_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_cyclops.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_cyclops_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_deer.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_deer_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_demon.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_demon_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_greendemon.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_greendemon_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_mushroom.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_mushroom_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_panda.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_panda_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_penguin.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_penguin_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_pig.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_pig_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_tree.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_tree_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_yeti.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/K15/data/q_yeti_healed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/KFB_BOTS_R1/karten/q_xbot.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/KFB_BOTS_R1/karten/q_ybot.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/KICKER_R1/data/skeleton_minion_legacy.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/MICHELLE_R1/data/michelle.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/MICHELLE_R1/data/michelle_probe_r1b_a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/MICHELLE_R1/data/michelle_probe_r1b_b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/MIXAMO_R1/data/ortiz.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/MIXAMO_R1/data/ortiz_probe_r1b_kfb.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/MIXAMO_R1/data/vegas.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/MIXAMO_R1/data/vegas_probe_r1b_kfb.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/MIXAMO_R1/data/vegas_probe_r1c_kfb.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/MIXAMO_R1/data/vegas_probe_r1d_kfb.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/MIXAMO_R1/data/vegas_probe_r1e_kfb.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/N15/data/toysoldier_duel_r3d.n15.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/N35/data/farmer_harke.n35_gespraech.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORC/data/orc_brute.figure.orc.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORC/data/orc_brute_b.figure.orc.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORC/data/orc_raider.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORC/data/orc_raider_b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.proof.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/data/band_guitarist.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/data/band_guitarist.proof.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.proof.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.proof.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/scenelet/band_drummer.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/scenelet/band_guitarist.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/scenelet/band_leader.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/scenelet/band_trumpeter.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/scenelet/orc_brute.figure.orc.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/scenelet/orc_legacy_a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/scenelet/orc_legacy_b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/ORKBAND/scenelet/orc_raider.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_beaver.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_beaver.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_beaver.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_beaver.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_beaver.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_beaver.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_beaver.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_beaver.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bee.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1c.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1d.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1e.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1g.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1h.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1i.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1j_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1j_closed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1n.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1n_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1q.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1q_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1g.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1h.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1i.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1j_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1j_closed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1n.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1n_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1o.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1o_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1p.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1q.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1q_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_bunny_fbgelb.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1c.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1d.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1e.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1g.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1h.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1i.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1j.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1j_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1j_closed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1k.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1k_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1k_ohneBrauen.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1l.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1l_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1l_ohneBrauen.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1m.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1m_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1m_brauen.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1n.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1n_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cat.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_caterpillar.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_chick.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_cow.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_crab.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_deer.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_dog.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_elephant.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_elephant.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_elephant.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_elephant.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_elephant.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_elephant.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_elephant.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_elephant.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fish.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_fox.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_giraffe.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_hog.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_koala.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_lion.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_monkey.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_panda.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_parrot.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_penguin.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1a.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1b.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1c.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1d.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1e.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1fa.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1fb.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1fc.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1g.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1h.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1i.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1j.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1j_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1j_closed.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1n.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1n_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_pig.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_polar.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1r.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1r_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1s.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1s_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1t.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1t_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1u.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1u_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1w.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1w_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1x.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/PETS_R1/data/pet_tiger.r1x_ah.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/SNOWBEAST_R1/data/snowbeast.figure.r1.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/SNOWBEAST_R1/data/snowbeast.figure.r1b.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/SNOWBEAST_R1/data/snowbeast.figure.r1c.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/SNOWBEAST_R1/data/snowbeast.figure.r1f.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/SNOWBEAST_R1/data/snowbeast.figure.r1g.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/1_SOLDATEN/karten/plastic_army_soldier_beige.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/1_SOLDATEN/karten/plastic_army_soldier_blau.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/1_SOLDATEN/karten/plastic_army_soldier_grau.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/1_SOLDATEN/karten/plastic_army_soldier_gruen.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/1_SOLDATEN/r2/karten/plastic_army_soldier_beige.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/1_SOLDATEN/r2/karten/plastic_army_soldier_blau.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/1_SOLDATEN/r2/karten/plastic_army_soldier_grau.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/1_SOLDATEN/r2/karten/plastic_army_soldier_gruen.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_alien.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_alien_tall.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_cactus.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_chicken.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_crab.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_cyclops.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_deer.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_demon.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_greendemon.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_mushroom.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_panda.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_penguin.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_pig.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_tree.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/2_WUERFEL/karten/q_yeti.kitclay.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/4_FLUGMONSTER/karten/q_flyer_armabee.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/4_FLUGMONSTER/karten/q_flyer_dragon.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/4_FLUGMONSTER/karten/q_flyer_ghost.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/4_FLUGMONSTER/karten/q_flyer_glub.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/4_FLUGMONSTER/karten/q_flyer_hywirl.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/4_FLUGMONSTER/karten/q_flyer_pigeon.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/4_FLUGMONSTER/karten/q_flyer_squidle.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/4_FLUGMONSTER/r3/karten/q_flyer_dragon.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/6_SPY/karten/frizzlebob_kayfabe_agent.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/6_SPY/karten/kaykit_spy_schwarz.figure.json: Expecting value: line 1 column 1 (char 0)
+- unreadable card KFB_HUB/50_BLENDER/WSB_REIHE_R1/6_SPY/karten/kaykit_spy_weiss.figure.json: Expecting value: line 1 column 1 (char 0)
 
 ## Lose Enden
 ### Characters in lore, songs or Dramatis Personae without a figure card
@@ -276,99 +1049,62 @@ Wanted fields (V-394): `identity.name`, `story.background`, `personality.quirks`
 - `animatronic_creepy` (kit_character): songs 1
 - `animatronic_normal` (kit_character): songs 1
 - `caveman` (kit_character): songs 1
+- `cleric` (kit_character): songs 1
+- `clown` (kit_character): songs 1
 - `driver` (kit_character): songs 1
 - `farmer_a` (kit_character): songs 1
+- `lorekeeper` (kit_character): songs 1, lore
 - `magical_girl` (kit_character): songs 1
 - `monster` (kit_character): songs 1
+- `ninja` (kit_character): songs 1
 - `protagonist_b` (kit_character): songs 1
+- `toy_soldier` (faction_unit): songs 1, lore
+- `vampire` (kit_character): songs 1, lore
 - `werewolf_wolf` (kit_character): songs 1
 
 ### Characters with figure cards but without any lore (no seed story, no lore statements, no songs)
-- `adventurer_barbarian` (kit_character)
-- `adventurer_knight` (kit_character)
-- `adventurer_mage` (kit_character)
-- `adventurer_ranger` (kit_character)
-- `adventurer_rogue` (kit_character)
-- `adventurer_rogue_hooded` (kit_character)
-- `agent` (custom_rig)
-- `agent_large` (custom_rig)
-- `astronaut_barbarathebee` (kit_character)
-- `astronaut_fernandotheflamingo` (kit_character)
-- `astronaut_finnthefrog` (kit_character)
-- `astronaut_raetheredpanda` (kit_character)
-- `brick_fish` (custom_rig)
-- `chief_warden` (custom_rig)
-- `combat_mech` (kit_character)
+- `cube_pet_chick` (cube_pet)
+- `cube_pet_cow` (cube_pet)
+- `cube_pet_pig` (cube_pet)
+- `disco_soldier` (custom_rig)
 - `eraser` (prop_character)
 - `farmer_daumen` (custom_rig)
-- `farmer_hut` (custom_rig)
 - `farmer_karre` (custom_rig)
-- `flyer_bat` (custom_rig)
-- `flyer_raven` (custom_rig)
-- `hoarder` (kit_character)
-- `kaeptn_kayfa_bizarro` (custom_rig)
-- `kayfabrick_bot` (custom_rig)
-- `kayfabrick_bot_one` (custom_rig)
-- `kayfabrick_bot_two` (custom_rig)
-- `man_in_black` (custom_rig)
-- `orc_legacy_a` (kit_character)
-- `orc_legacy_b` (kit_character)
+- `kfb_astronaut_barbarathebee` (custom_rig)
+- `kfb_astronaut_fernandotheflamingo` (custom_rig)
+- `kfb_astronaut_finnthefrog` (custom_rig)
+- `kfb_astronaut_raetheredpanda` (custom_rig)
+- `kfb_farmer_hut` (custom_rig)
 - `orc_raider` (kit_character)
-- `pet_chick` (cube_pet)
-- `pet_cow` (cube_pet)
-- `pet_pig` (cube_pet)
-- `q_alien` (cube_pet)
-- `q_alien_tall` (cube_pet)
-- `q_cactus` (plant)
-- `q_chicken` (cube_pet)
-- `q_crab` (cube_pet)
-- `q_cyclops` (cube_pet)
-- `q_deer` (cube_pet)
-- `q_demon` (cube_pet)
-- `q_ghost` (cube_pet)
-- `q_greendemon` (cube_pet)
-- `q_mushroom` (plant)
-- `q_panda` (cube_pet)
-- `q_penguin` (cube_pet)
-- `q_pig` (cube_pet)
-- `q_tree` (plant)
-- `q_yeti` (cube_pet)
-- `suit_ct` (custom_rig)
-- `toy_soldier_cop` (custom_rig)
+- `toy_soldier_squad` (faction_unit)
 
 ## Per character
 ### `4gtn_ceo` · kit_character
-todo: `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `variants`, `performance.animations`, `songs`
+todo: `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `4gtn_forgotten` · kit_character
-todo: `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `variants`, `performance.animations`, `songs`
+todo: `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `action_figure` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `appearance.figureRefs`, `variants`, `performance.animations`
 
 ### `adventurer_barbarian` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `adventurer_knight` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `adventurer_mage` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `adventurer_ranger` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `adventurer_rogue` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `adventurer_rogue_hooded` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `agent` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `performance.animations`, `songs`
-
-### `agent_large` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `performance.animations`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `animal_beaver` · pet
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
@@ -446,79 +1182,79 @@ todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferenc
 todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `appearance.figureRefs`, `variants`, `performance.animations`
 
 ### `astronaut_barbarathebee` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `appearance.figureRefs`, `variants`, `songs`
 
 ### `astronaut_fernandotheflamingo` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `appearance.figureRefs`, `variants`, `songs`
 
 ### `astronaut_finnthefrog` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `appearance.figureRefs`, `variants`, `songs`
 
 ### `astronaut_raetheredpanda` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `appearance.figureRefs`, `variants`, `songs`
 
 ### `avian_swordsman` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `chatter.instrument`, `preferences.weapons`
 
 ### `black_knight` · kit_character
-todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.biome`
+todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`
 
-### `brain_cyborg` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `performance.animations`, `songs`
-
-### `brick_fish` · custom_rig
+### `brain_cyborg` · npc
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `performance.animations`, `songs`
 
 ### `caveman` · kit_character
 todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `variants`, `performance.animations`
 
-### `chief_warden` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `songs`
-
 ### `clanker` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `cleric` · kit_character
-todo: `story.background`, `personality.quirks`, `chatter.instrument`
+todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `performance.animations`
 
 ### `clown` · kit_character
-todo: `story.background`, `personality.quirks`, `chatter.instrument`, `variants`
+todo: `story.background`, `personality.quirks`, `chatter.instrument`, `appearance.figureRefs`, `variants`
 
 ### `combat_mech` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `performance.animations`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `appearance.figureRefs`, `performance.animations`, `songs`
+
+### `cube_pet_chick` · cube_pet
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `variants`, `songs`
+
+### `cube_pet_cow` · cube_pet
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `variants`, `songs`
+
+### `cube_pet_pig` · cube_pet
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `variants`, `songs`
 
 ### `demon_lord` · kit_character
 todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`
+
+### `disco_soldier` · custom_rig
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
 
 ### `driver` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`
 
 ### `eraser` · prop_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `songs`
 
 ### `farmer_a` · kit_character
 todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `variants`, `performance.animations`
 
 ### `farmer_b` · kit_character
-todo: `story.background`, `personality.quirks`, `variants`
+todo: `story.background`, `personality.quirks`
 
 ### `farmer_daumen` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `variants`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `songs`
 
-### `farmer_hut` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `variants`, `songs`
+### `farmer_hut` · npc
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `farmer_karre` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `variants`, `songs`
-
-### `flyer_bat` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `songs`
-
-### `flyer_raven` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `songs`
 
 ### `frizzlebob` · hero
-todo: `personality.quirks`, `preferences.weapons`, `preferences.biome`, `memory.relationships`
+todo: `personality.quirks`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `performance.animations`
 
 ### `frost_golem` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
@@ -539,22 +1275,22 @@ todo: `story.background`, `personality.quirks`, `chatter.instrument`
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `performance.animations`, `songs`
 
 ### `hoarder` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `performance.animations`, `songs`
 
-### `kaeptn_kayfa_bizarro` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `performance.animations`, `songs`
+### `kfb_astronaut_barbarathebee` · custom_rig
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
 
-### `kayfabrick_bot` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `performance.animations`, `songs`
+### `kfb_astronaut_fernandotheflamingo` · custom_rig
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
 
-### `kayfabrick_bot_one` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `performance.animations`, `songs`
+### `kfb_astronaut_finnthefrog` · custom_rig
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
 
-### `kayfabrick_bot_two` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `performance.animations`, `songs`
+### `kfb_astronaut_raetheredpanda` · custom_rig
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
 
-### `king_kayfabian` · custom_rig
-todo: `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `performance.animations`
+### `kfb_farmer_hut` · custom_rig
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `variants`, `songs`
 
 ### `lady_dory` · hero
 todo: `personality.quirks`, `preferences.weapons`, `preferences.biome`, `dioramas`, `variants`, `performance.animations`, `songs`
@@ -563,13 +1299,10 @@ todo: `personality.quirks`, `preferences.weapons`, `preferences.biome`, `diorama
 todo: `personality.quirks`, `preferences.weapons`, `preferences.biome`, `dioramas`, `variants`, `performance.animations`, `songs`
 
 ### `lorekeeper` · kit_character
-todo: `personality.quirks`
+todo: `personality.quirks`, `appearance.figureRefs`, `variants`
 
 ### `magical_girl` · kit_character
 todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`
-
-### `man_in_black` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `performance.animations`, `songs`
 
 ### `mannequin_medium` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
@@ -581,7 +1314,7 @@ todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voic
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `performance.animations`
 
 ### `monstrosity` · kit_character
-todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `performance.animations`
+todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `variants`, `performance.animations`
 
 ### `mummy_a` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `chatter.instrument`, `preferences.weapons`, `variants`, `performance.animations`
@@ -590,7 +1323,7 @@ todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `chat
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `chatter.instrument`, `preferences.weapons`, `variants`, `performance.animations`
 
 ### `ninja` · kit_character
-todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.biome`, `dioramas`, `memory.relationships`
+todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `performance.animations`
 
 ### `norman` · prop_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `variants`, `performance.animations`, `songs`
@@ -599,10 +1332,10 @@ todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voic
 todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`
 
 ### `orc_legacy_a` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `performance.animations`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `performance.animations`, `songs`
 
 ### `orc_legacy_b` · kit_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `performance.animations`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `performance.animations`, `songs`
 
 ### `orc_raider` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `songs`
@@ -611,16 +1344,16 @@ todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voic
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `performance.animations`, `songs`
 
 ### `pencil` · prop_character
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `songs`
 
-### `pet_chick` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `variants`, `songs`
+### `pet_chick` · npc
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
-### `pet_cow` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `variants`, `songs`
+### `pet_cow` · npc
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
-### `pet_pig` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `memory.relationships`, `variants`, `songs`
+### `pet_pig` · npc
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `plant_warrior` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `performance.animations`, `songs`
@@ -633,54 +1366,6 @@ todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferenc
 
 ### `prototype_pete` · npc
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
-
-### `q_alien` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_alien_tall` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_cactus` · plant
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_chicken` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_crab` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_cyclops` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_deer` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_demon` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_ghost` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_greendemon` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_mushroom` · plant
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_panda` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_penguin` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_pig` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_tree` · plant
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
-
-### `q_yeti` · cube_pet
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `songs`
 
 ### `robot_one` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
@@ -700,11 +1385,11 @@ todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferenc
 ### `skeleton_warrior` · kit_character
 todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`
 
+### `snowbeast` · npc
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `performance.animations`, `songs`
+
 ### `space_ranger` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `performance.animations`, `songs`
-
-### `suit_ct` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `performance.animations`, `songs`
 
 ### `superhero` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
@@ -716,13 +1401,13 @@ todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voic
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`
 
 ### `toy_soldier` · faction_unit
-todo: `personality.quirks`, `chatter.instrument`
+todo: `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `appearance.figureRefs`, `performance.animations`
 
-### `toy_soldier_cop` · custom_rig
-todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `performance.animations`, `songs`
+### `toy_soldier_squad` · faction_unit
+todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `memory.relationships`, `variants`, `songs`
 
 ### `vampire` · kit_character
-todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `variants`, `performance.animations`
+todo: `story.background`, `personality.quirks`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`
 
 ### `werewolf_man` · kit_character
 todo: `story.background`, `personality.quirks`, `dialogue.speechPatterns`, `voice.spec`, `chatter.instrument`, `preferences.weapons`, `preferences.biome`, `dioramas`, `memory.relationships`, `appearance.figureRefs`, `variants`, `performance.animations`, `songs`

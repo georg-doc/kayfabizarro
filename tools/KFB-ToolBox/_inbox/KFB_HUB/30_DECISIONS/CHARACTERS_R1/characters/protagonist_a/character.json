@@ -9,15 +9,9 @@
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json#actors.protagonist-a.label",
       "status": "SOURCE"
     },
-    "displayName": {
-      "v": "Protagonist A (Teen) · tanzt House",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json#displayName",
-      "status": "SOURCE"
-    },
     "aliases": {
       "v": [
         "kfb_disco_teen",
-        "kfb_disco_teen_k12",
         "protagonist-a"
       ],
       "src": "aliases.json",
@@ -26,15 +20,12 @@
   },
   "aliases": [
     "kfb_disco_teen",
-    "kfb_disco_teen_k12",
     "protagonist-a"
   ],
   "story": {
     "sceneNotes": {
-      "v": [
-        "B50 Disco (ra_disco_01): Straßenparty, bpm 100, HIT 1 alle Chicken Dance"
-      ],
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_teen.k12.figure.json#story",
+      "v": "B50 Disco (ra_disco_01): Straßenparty, bpm 100, HIT 1 alle Chicken Dance",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json#story",
       "status": "SOURCE"
     }
   },
@@ -152,11 +143,11 @@
   ],
   "variants": [
     {
-      "id": "kfb_disco_teen_k12",
+      "id": "kfb_disco_teen",
       "type": "scene_variant",
       "label": "Protagonist A (Teen) · tanzt House",
-      "card": "KFB_HUB/50_BLENDER/K12/data/disco_teen.k12.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K12/data/disco_teen.k12.figure.json#id"
+      "card": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json#id"
     },
     {
       "id": "resident-disco-01_teen",
@@ -180,32 +171,8 @@
       {
         "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json",
         "sha256": "fc01a19e09c15bc39a49697761a80e2f390e894fe16b44adbee692fbb6c2498a",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_teen"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_teen.figure.json",
-        "sha256": "fc01a19e09c15bc39a49697761a80e2f390e894fe16b44adbee692fbb6c2498a",
-        "kind": "canonical",
-        "cardId": "kfb_disco_teen"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_teen_pose_dance.figure.json",
-        "sha256": "f00ba69ca3bbe443be5175585ddd50c49d06aa640b2796cfe4a18130ae6587c0",
-        "kind": "pose",
-        "cardId": "kfb_disco_teen"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_teen.figure.json",
-        "sha256": "fc01a19e09c15bc39a49697761a80e2f390e894fe16b44adbee692fbb6c2498a",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_teen"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K12/data/disco_teen.k12.figure.json",
-        "sha256": "6ceaea6d98c3e0591d10d3039c399ac5d0f235d7ef5c3c91ea606c8d486db085",
         "kind": "scene_variant",
-        "cardId": "kfb_disco_teen_k12"
+        "cardId": "kfb_disco_teen"
       }
     ],
     "profileRefs": [],
@@ -216,28 +183,15 @@
       },
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
       "status": "SOURCE"
-    },
-    "licences": {
-      "v": {
-        "body": "KayKit Mystery (Kauf) → privat; Tanz-Clips Motion Library v2 (Mixamo-Ableitung, nur Laufzeit) → privat"
-      },
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json",
-      "status": "SOURCE"
     }
   },
   "performance": {
     "animations": {
       "v": [
         "Tanz-Clips aus ra_disco_01 (Motion Library v2, privat) + Idle_A",
-        "list",
-        "cues",
-        "runtimeOnly",
-        "floorLift",
-        "floorLiftNote",
-        "floorLiftReport",
         "kfb_dance_house_b"
       ],
-      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.protagonist_a.clips; KFB_HUB/50_BLENDER/K12/data/disco_teen.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.teen.clip",
+      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.protagonist_a.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.teen.clip",
       "status": "SOURCE"
     }
   },
@@ -289,10 +243,6 @@
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
       "tag": "SOURCE"
     },
-    "appearance.licences": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json",
-      "tag": "SOURCE"
-    },
     "chatter.instrument": {
       "source": null,
       "tag": "todo"
@@ -303,10 +253,6 @@
     },
     "dioramas": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-disco-01.json; KFB_HUB/65_SCENELETS/disco/concept.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json",
-      "tag": "SOURCE"
-    },
-    "identity.displayName": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json#displayName",
       "tag": "SOURCE"
     },
     "identity.name": {
@@ -322,7 +268,7 @@
       "tag": "SOURCE"
     },
     "performance.animations": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.protagonist_a.clips; KFB_HUB/50_BLENDER/K12/data/disco_teen.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.teen.clip",
+      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.protagonist_a.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.teen.clip",
       "tag": "SOURCE"
     },
     "personality.quirks": {
@@ -346,11 +292,11 @@
       "tag": "todo"
     },
     "story.sceneNotes": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_teen.k12.figure.json#story",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json#story",
       "tag": "SOURCE"
     },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/K12/data/disco_teen.k12.figure.json; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-disco-01.json",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_teen.figure.json; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-disco-01.json",
       "tag": "SOURCE"
     },
     "voice.castingReason": {

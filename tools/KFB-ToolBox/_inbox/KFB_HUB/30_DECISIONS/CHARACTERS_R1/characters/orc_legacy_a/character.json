@@ -9,36 +9,13 @@
       "src": "KFB_HUB/60_CAST/cast.r1.json#actors.orc_legacy_a.label",
       "status": "SOURCE"
     },
-    "displayName": {
-      "v": "Trompeter · Legacy Orc A",
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.figure.json#displayName",
-      "status": "SOURCE"
-    },
     "aliases": {
-      "v": [
-        "kfb_band_trumpeter",
-        "kfb_band_trumpeter_pose",
-        "kfb_orc_legacy_a"
-      ],
-      "src": "aliases.json",
-      "status": "SOURCE"
+      "v": null,
+      "status": "todo"
     }
   },
-  "aliases": [
-    "kfb_band_trumpeter",
-    "kfb_band_trumpeter_pose",
-    "kfb_orc_legacy_a"
-  ],
-  "story": {
-    "sceneNotes": {
-      "v": [
-        "The KayfaBizarros · Orc Band (RA resident-band-module-01) – Band-Darsteller mit Instrument an der Halterung",
-        "The KayfaBizarros · Orc Band (RA resident-band-module-01) – Trompeter (Erweiterung, optional)"
-      ],
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.figure.json#story; KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.proof.figure.json#story; KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_a.figure.json#story",
-      "status": "SOURCE"
-    }
-  },
+  "aliases": [],
+  "story": {},
   "lore": {},
   "personality": {},
   "dialogue": {},
@@ -90,20 +67,6 @@
   "songs": [],
   "variants": [
     {
-      "id": "kfb_band_trumpeter",
-      "type": "scene_variant",
-      "label": "Trompeter · Legacy Orc A",
-      "card": "KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.figure.json",
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.figure.json#id"
-    },
-    {
-      "id": "kfb_band_trumpeter_pose",
-      "type": "scene_variant",
-      "label": "Trompeter · Legacy Orc A",
-      "card": "KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.proof.figure.json",
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.proof.figure.json#id"
-    },
-    {
       "id": "resident-band-module-01_trumpeter",
       "type": "scene_variant",
       "label": "Trompeter · Legacy Orc A",
@@ -121,46 +84,8 @@
     }
   },
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.figure.json",
-        "sha256": "398488c6149c53fc1165e4c839eb585040a6daf18970c38fc21c3c52492a9461",
-        "kind": "scene_variant",
-        "cardId": "kfb_band_trumpeter"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/scenelet/band_trumpeter.figure.json",
-        "sha256": "398488c6149c53fc1165e4c839eb585040a6daf18970c38fc21c3c52492a9461",
-        "kind": "duplicate",
-        "cardId": "kfb_band_trumpeter"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.proof.figure.json",
-        "sha256": "f167f74e4c356ca70e4c8e5d4e21239be39ec65f802d933b77074b5cab8a2762",
-        "kind": "pose",
-        "cardId": "kfb_band_trumpeter_pose"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_a.figure.json",
-        "sha256": "872e8d491111a0bef9004f913325021649172eb3dc331c4cf4808cc47ce74556",
-        "kind": "scene_variant",
-        "cardId": "kfb_orc_legacy_a"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/scenelet/orc_legacy_a.figure.json",
-        "sha256": "872e8d491111a0bef9004f913325021649172eb3dc331c4cf4808cc47ce74556",
-        "kind": "canonical",
-        "cardId": "kfb_orc_legacy_a"
-      }
-    ],
-    "profileRefs": [],
-    "licences": {
-      "v": {
-        "body": "KayKit Orc Warband (legacy) – Kay Lousberg; lokal ohne Lizenzdatei → privat behandelt"
-      },
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_a.figure.json",
-      "status": "SOURCE"
-    }
+    "figureRefs": [],
+    "profileRefs": []
   },
   "performance": {},
   "views": {
@@ -185,7 +110,7 @@
     "preferences.biome": "filled",
     "dioramas": "filled",
     "memory.relationships": "filled",
-    "appearance.figureRefs": "filled",
+    "appearance.figureRefs": "todo",
     "variants": "filled",
     "performance.animations": "todo",
     "songs": "todo"
@@ -197,6 +122,7 @@
     "voice.spec",
     "chatter.instrument",
     "preferences.weapons",
+    "appearance.figureRefs",
     "performance.animations",
     "songs"
   ],
@@ -206,12 +132,8 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
-    },
-    "appearance.licences": {
-      "source": "KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_a.figure.json",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "chatter.instrument": {
       "source": null,
@@ -223,10 +145,6 @@
     },
     "dioramas": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-band-module-01.json; KFB_HUB/65_SCENELETS/band/concept.json",
-      "tag": "SOURCE"
-    },
-    "identity.displayName": {
-      "source": "KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.figure.json#displayName",
       "tag": "SOURCE"
     },
     "identity.name": {
@@ -265,12 +183,8 @@
       "source": null,
       "tag": "todo"
     },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.figure.json#story; KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.proof.figure.json#story; KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_a.figure.json#story",
-      "tag": "SOURCE"
-    },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.figure.json; KFB_HUB/50_BLENDER/ORKBAND/data/band_trumpeter.proof.figure.json; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-band-module-01.json",
+      "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-band-module-01.json",
       "tag": "SOURCE"
     },
     "voice.spec": {

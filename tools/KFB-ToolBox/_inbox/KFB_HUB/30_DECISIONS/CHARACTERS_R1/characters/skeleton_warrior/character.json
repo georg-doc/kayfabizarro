@@ -11,7 +11,6 @@
     },
     "aliases": {
       "v": [
-        "kfb_brawl_warrior",
         "kfb_skeleton_warrior",
         "skeleton-warrior"
       ],
@@ -20,16 +19,13 @@
     }
   },
   "aliases": [
-    "kfb_brawl_warrior",
     "kfb_skeleton_warrior",
     "skeleton-warrior"
   ],
   "story": {
     "sceneNotes": {
-      "v": [
-        "B50 Friedhof (ra_graveyard_01): tanzende Skelette, bpm 120, Zerfall und Zusammensetzen je 16 s"
-      ],
-      "src": "KFB_HUB/50_BLENDER/B51/data/brawl_warrior.figure.json#story; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json#story",
+      "v": "B50 Friedhof (ra_graveyard_01): tanzende Skelette, bpm 120, Zerfall und Zusammensetzen je 16 s",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json#story",
       "status": "SOURCE"
     },
     "inWorldRole": {
@@ -64,18 +60,12 @@
       "v": [
         {
           "text": "{\"collapse\": \"Death_A\", \"reassemble\": \"kfb_rise_reverse_a\", \"riseAlt\": \"Spawn_Ground\", \"dances\": [\"kfb_dance_chicken_a\", \"kfb_dance_house_a\", \"kfb_dance_samba_a\", \"kfb_dance_hip_hop_a\"], \"headgearDrop\": \"Helm fällt bei drop ab (KFB_*_Dropped), springt im Rückwärts-Clip bei pop_in zurück\"}",
-          "file": "KFB_HUB/50_BLENDER/B51/data/brawl_warrior.figure.json",
-          "line": null,
-          "heading": "behaviour"
-        },
-        {
-          "text": "{\"collapse\": \"Death_A\", \"reassemble\": \"kfb_rise_reverse_a\", \"riseAlt\": \"Spawn_Ground\", \"dances\": [\"kfb_dance_chicken_a\", \"kfb_dance_house_a\", \"kfb_dance_samba_a\", \"kfb_dance_hip_hop_a\"], \"headgearDrop\": \"Helm fällt bei drop ab (KFB_*_Dropped), springt im Rückwärts-Clip bei pop_in zurück\"}",
           "file": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json",
           "line": null,
           "heading": "behaviour"
         }
       ],
-      "src": "KFB_HUB/50_BLENDER/B51/data/brawl_warrior.figure.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json",
       "status": "PREFILL"
     }
   },
@@ -223,13 +213,6 @@
       "src": "KFB_HUB/60_CAST/cast.r1.json#actors.skeleton_warrior.variant_assets.cc0_ohne_tanz"
     },
     {
-      "id": "kfb_brawl_warrior",
-      "type": "scene_variant",
-      "label": "Skeleton Warrior · tanzt auf dem Friedhof",
-      "card": "KFB_HUB/50_BLENDER/B51/data/brawl_warrior.figure.json",
-      "src": "KFB_HUB/50_BLENDER/B51/data/brawl_warrior.figure.json#id"
-    },
-    {
       "id": "kfb_skeleton_warrior",
       "type": "scene_variant",
       "label": "Skeleton Warrior · tanzt auf dem Friedhof",
@@ -250,51 +233,9 @@
   "appearance": {
     "figureRefs": [
       {
-        "path": "KFB_HUB/50_BLENDER/B51/data/brawl_warrior.figure.json",
-        "sha256": "1745452f97a57b7fd13c090cb5830b0d44d26504b5999fa057e47158ffc938d4",
-        "kind": "scene_variant",
-        "cardId": "kfb_brawl_warrior"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B51/scenelet/brawl_warrior.figure.json",
-        "sha256": "1745452f97a57b7fd13c090cb5830b0d44d26504b5999fa057e47158ffc938d4",
-        "kind": "duplicate",
-        "cardId": "kfb_brawl_warrior"
-      },
-      {
         "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json",
         "sha256": "f0c4daf0ce1cb3fb1d6ff4ab9f08e03542f1213abed71f8d335d19234da52e28",
-        "kind": "duplicate",
-        "cardId": "kfb_skeleton_warrior"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior.figure.json",
-        "sha256": "01d201478141260943f5261b72bb30f2e96ef8aef1f84c9931f2b003df18adac",
-        "kind": "canonical",
-        "cardId": "kfb_skeleton_warrior"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior_cc0.figure.json",
-        "sha256": "c2c81e6b49e68060f34c58ba1567769690f9511c6388a45e102f0c9bfe2d48f9",
-        "kind": "duplicate",
-        "cardId": "kfb_skeleton_warrior"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior_pose_dance.figure.json",
-        "sha256": "1af062c34306f5a1eaf6f4e3c6ff1b73906cc48b130afafde32ad24935a87554",
-        "kind": "pose",
-        "cardId": "kfb_skeleton_warrior"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/data/gy_warrior_pose_idle.figure.json",
-        "sha256": "d1a52a4c5b9745401072f7e1c7ed8fa503579e94f3f90d756e124c1abc5abbb7",
-        "kind": "pose",
-        "cardId": "kfb_skeleton_warrior"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/scenelet/gy_warrior.figure.json",
-        "sha256": "01d201478141260943f5261b72bb30f2e96ef8aef1f84c9931f2b003df18adac",
-        "kind": "duplicate",
+        "kind": "scene_variant",
         "cardId": "kfb_skeleton_warrior"
       }
     ],
@@ -381,7 +322,7 @@
       "tag": "PREFILL"
     },
     "lore.mentions": {
-      "source": "KFB_HUB/50_BLENDER/B51/data/brawl_warrior.figure.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json",
       "tag": "PREFILL"
     },
     "memory.relationships": {
@@ -421,11 +362,11 @@
       "tag": "SOURCE"
     },
     "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/B51/data/brawl_warrior.figure.json#story; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json#story",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json#story",
       "tag": "SOURCE"
     },
     "variants": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json; KFB_HUB/50_BLENDER/B51/data/brawl_warrior.figure.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json",
+      "source": "KFB_HUB/60_CAST/cast.r1.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_warrior.figure.json",
       "tag": "SOURCE"
     },
     "voice.castingReason": {

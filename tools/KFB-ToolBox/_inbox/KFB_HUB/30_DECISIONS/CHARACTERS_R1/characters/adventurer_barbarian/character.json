@@ -11,24 +11,16 @@
     },
     "aliases": {
       "v": [
-        "adventurer-barbarian",
-        "kfb_camp_barbarian"
+        "adventurer-barbarian"
       ],
       "src": "aliases.json",
       "status": "SOURCE"
     }
   },
   "aliases": [
-    "adventurer-barbarian",
-    "kfb_camp_barbarian"
+    "adventurer-barbarian"
   ],
-  "story": {
-    "sceneNotes": {
-      "v": "B48 (V-556): RPG-Gruppe im Lager vor dem Dungeon-Portal, Alltag statt Heldentat",
-      "src": "KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json#story",
-      "status": "SOURCE"
-    }
-  },
+  "story": {},
   "lore": {},
   "personality": {},
   "dialogue": {},
@@ -49,12 +41,8 @@
   },
   "preferences": {
     "weapons": {
-      "v": [
-        "KFB_barbarian_axe_1handed",
-        "KFB_barbarian_shield_round_barbarian"
-      ],
-      "src": "KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json#props",
-      "status": "PREFILL"
+      "v": null,
+      "status": "todo"
     },
     "biome": {
       "v": null,
@@ -63,37 +51,10 @@
   },
   "dioramas": [],
   "songs": [],
-  "variants": [
-    {
-      "id": "kfb_camp_barbarian",
-      "type": "scene_variant",
-      "label": "Barbar · schleift die Axt",
-      "card": "KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json",
-      "src": "KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json#id"
-    }
-  ],
+  "variants": [],
   "memory": {},
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json",
-        "sha256": "6bfefa6d0140ad117e043b994207c6cc7740e26d69ac853dc69d6a0b159b6d68",
-        "kind": "canonical",
-        "cardId": "kfb_camp_barbarian"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/data/barbarian_pose_camp.figure.json",
-        "sha256": "77dc19b95d47eed42370ec44d951fc64845de19bcffe70d1e8d3fe0bec486c4d",
-        "kind": "pose",
-        "cardId": "kfb_camp_barbarian"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/scenelet/barbarian.figure.json",
-        "sha256": "6bfefa6d0140ad117e043b994207c6cc7740e26d69ac853dc69d6a0b159b6d68",
-        "kind": "duplicate",
-        "cardId": "kfb_camp_barbarian"
-      }
-    ],
+    "figureRefs": [],
     "profileRefs": [],
     "kitModel": {
       "v": {
@@ -104,16 +65,7 @@
       "status": "SOURCE"
     }
   },
-  "performance": {
-    "animations": {
-      "v": [
-        "kfb_camp_sharpen_a",
-        "Idle_A_camp"
-      ],
-      "src": "KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json#clips",
-      "status": "SOURCE"
-    }
-  },
+  "performance": {},
   "views": {
     "dramatis_personae": {
       "present": false,
@@ -131,13 +83,13 @@
     "dialogue.speechPatterns": "todo",
     "voice.spec": "todo",
     "chatter.instrument": "todo",
-    "preferences.weapons": "filled",
+    "preferences.weapons": "todo",
     "preferences.biome": "todo",
     "dioramas": "todo",
     "memory.relationships": "todo",
-    "appearance.figureRefs": "filled",
-    "variants": "filled",
-    "performance.animations": "filled",
+    "appearance.figureRefs": "todo",
+    "variants": "todo",
+    "performance.animations": "todo",
     "songs": "todo"
   },
   "todoFields": [
@@ -146,9 +98,13 @@
     "dialogue.speechPatterns",
     "voice.spec",
     "chatter.instrument",
+    "preferences.weapons",
     "preferences.biome",
     "dioramas",
     "memory.relationships",
+    "appearance.figureRefs",
+    "variants",
+    "performance.animations",
     "songs"
   ],
   "provenance": {
@@ -157,8 +113,8 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "appearance.kitModel": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/rig-medium-actors.v0.json",
@@ -189,8 +145,8 @@
       "tag": "todo"
     },
     "performance.animations": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json#clips",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "personality.quirks": {
       "source": null,
@@ -201,8 +157,8 @@
       "tag": "todo"
     },
     "preferences.weapons": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json#props",
-      "tag": "PREFILL"
+      "source": null,
+      "tag": "todo"
     },
     "songs": {
       "source": null,
@@ -212,13 +168,9 @@
       "source": null,
       "tag": "todo"
     },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json#story",
-      "tag": "SOURCE"
-    },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/barbarian.figure.json",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "voice.spec": {
       "source": null,

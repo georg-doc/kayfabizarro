@@ -9,29 +9,13 @@
       "src": "KFB_HUB/60_CAST/cast.r1.json#actors.astronaut_raetheredpanda.label",
       "status": "SOURCE"
     },
-    "displayName": {
-      "v": "Astronaut Rae the Red Panda",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_RaeTheRedPanda.figure.json#displayName",
-      "status": "SOURCE"
-    },
     "aliases": {
-      "v": [
-        "kfb_astronaut_raetheredpanda"
-      ],
-      "src": "aliases.json",
-      "status": "SOURCE"
+      "v": null,
+      "status": "todo"
     }
   },
-  "aliases": [
-    "kfb_astronaut_raetheredpanda"
-  ],
-  "story": {
-    "sceneNotes": {
-      "v": "B50 Sci-Fi (ra_scifi_01): Alien-Außenposten, Bewohner vor der Station",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_RaeTheRedPanda.figure.json#story",
-      "status": "SOURCE"
-    }
-  },
+  "aliases": [],
+  "story": {},
   "lore": {},
   "personality": {},
   "dialogue": {},
@@ -71,53 +55,14 @@
       "id": "scifi-pack-01",
       "role": "astronaut_raetheredpanda",
       "src": "KFB_HUB/65_SCENELETS/scifi/concept.json#cast"
-    },
-    {
-      "id": "ra_scifi_01",
-      "role": "resident",
-      "localId": "rae",
-      "note": "Rae the Red Panda",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01.json#actors.rae"
     }
   ],
   "songs": [],
   "variants": [],
   "memory": {},
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_RaeTheRedPanda.figure.json",
-        "sha256": "aa7f12aa0c5ae2a6b1b3809e63cd7c2a440ada44b6831ffb75683d6d9c5606ee",
-        "kind": "duplicate",
-        "cardId": "kfb_astronaut_raetheredpanda"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/scifi/data/sf_RaeTheRedPanda.figure.json",
-        "sha256": "aa7f12aa0c5ae2a6b1b3809e63cd7c2a440ada44b6831ffb75683d6d9c5606ee",
-        "kind": "canonical",
-        "cardId": "kfb_astronaut_raetheredpanda"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/scifi/data/sf_RaeTheRedPanda_pose_idle.figure.json",
-        "sha256": "95b6f69ce3c6297a8a1dedb226b5bc28254366619b557c60731def43ab9e83da",
-        "kind": "pose",
-        "cardId": "kfb_astronaut_raetheredpanda"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/scifi/scenelet/sf_RaeTheRedPanda.figure.json",
-        "sha256": "aa7f12aa0c5ae2a6b1b3809e63cd7c2a440ada44b6831ffb75683d6d9c5606ee",
-        "kind": "duplicate",
-        "cardId": "kfb_astronaut_raetheredpanda"
-      }
-    ],
-    "profileRefs": [],
-    "licences": {
-      "v": {
-        "body": "Quaternius Ultimate Space Kit, CC0 1.0; KFB-Augen-Anker und Boden-Korrektur eigen (WSB)"
-      },
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_RaeTheRedPanda.figure.json",
-      "status": "SOURCE"
-    }
+    "figureRefs": [],
+    "profileRefs": []
   },
   "performance": {
     "animations": {
@@ -136,7 +81,7 @@
         "HitReact",
         "Death"
       ],
-      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.astronaut_raetheredpanda.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_RaeTheRedPanda.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01.json#actors.rae.clip",
+      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.astronaut_raetheredpanda.clips",
       "status": "SOURCE"
     }
   },
@@ -161,7 +106,7 @@
     "preferences.biome": "todo",
     "dioramas": "filled",
     "memory.relationships": "todo",
-    "appearance.figureRefs": "filled",
+    "appearance.figureRefs": "todo",
     "variants": "todo",
     "performance.animations": "filled",
     "songs": "todo"
@@ -175,6 +120,7 @@
     "preferences.weapons",
     "preferences.biome",
     "memory.relationships",
+    "appearance.figureRefs",
     "variants",
     "songs"
   ],
@@ -184,12 +130,8 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
-    },
-    "appearance.licences": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_RaeTheRedPanda.figure.json",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "chatter.instrument": {
       "source": null,
@@ -200,11 +142,7 @@
       "tag": "todo"
     },
     "dioramas": {
-      "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/scifi-pack-01.json; KFB_HUB/65_SCENELETS/scifi/concept.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01.json",
-      "tag": "SOURCE"
-    },
-    "identity.displayName": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_RaeTheRedPanda.figure.json#displayName",
+      "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/scifi-pack-01.json; KFB_HUB/65_SCENELETS/scifi/concept.json",
       "tag": "SOURCE"
     },
     "identity.name": {
@@ -220,7 +158,7 @@
       "tag": "todo"
     },
     "performance.animations": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.astronaut_raetheredpanda.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_RaeTheRedPanda.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01.json#actors.rae.clip",
+      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.astronaut_raetheredpanda.clips",
       "tag": "SOURCE"
     },
     "personality.quirks": {
@@ -242,10 +180,6 @@
     "story.background": {
       "source": null,
       "tag": "todo"
-    },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_RaeTheRedPanda.figure.json#story",
-      "tag": "SOURCE"
     },
     "variants": {
       "source": null,

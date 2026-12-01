@@ -10,22 +10,12 @@
       "status": "SOURCE"
     },
     "aliases": {
-      "v": [
-        "kfb_camp_cleric"
-      ],
-      "src": "aliases.json",
-      "status": "SOURCE"
+      "v": null,
+      "status": "todo"
     }
   },
-  "aliases": [
-    "kfb_camp_cleric"
-  ],
+  "aliases": [],
   "story": {
-    "sceneNotes": {
-      "v": "B48 (V-556): RPG-Gruppe im Lager vor dem Dungeon-Portal, Alltag statt Heldentat",
-      "src": "KFB_HUB/50_BLENDER/B48/data/cleric.figure.json#story",
-      "status": "SOURCE"
-    },
     "inWorldRole": {
       "v": "Heil-Resident · Segen, Brunnen und Schriften",
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js#RESIDENTS.cleric.townRole",
@@ -36,14 +26,6 @@
     "activity": {
       "v": "Links die hellhäutige Variante mit Streitkolben und Schild, rechts die dunkelhäutige mit aufgeschlagenem Folianten in der Rechten",
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js#RESIDENTS.cleric.activity",
-      "status": "SOURCE"
-    },
-    "animations": {
-      "v": [
-        "kfb_camp_pray_a",
-        "Idle_A_camp"
-      ],
-      "src": "KFB_HUB/50_BLENDER/B48/data/cleric.figure.json#clips",
       "status": "SOURCE"
     }
   },
@@ -116,9 +98,8 @@
   },
   "preferences": {
     "weapons": {
-      "v": "KFB_cleric_cleric_mace",
-      "src": "KFB_HUB/50_BLENDER/B48/data/cleric.figure.json#props",
-      "status": "PREFILL"
+      "v": null,
+      "status": "todo"
     },
     "biome": {
       "v": "Weihbrunnen als Mittelpunkt, zwei Kleriker beidseits — die Aufstellung der Pack-Promo",
@@ -150,13 +131,6 @@
   ],
   "variants": [
     {
-      "id": "kfb_camp_cleric",
-      "type": "scene_variant",
-      "label": "Kleriker · betet am Brunnen",
-      "card": "KFB_HUB/50_BLENDER/B48/data/cleric.figure.json",
-      "src": "KFB_HUB/50_BLENDER/B48/data/cleric.figure.json#id"
-    },
-    {
       "id": "cleric",
       "type": "look",
       "label": "resident · helle Variante",
@@ -183,26 +157,7 @@
     }
   },
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/data/cleric.figure.json",
-        "sha256": "210818024c4b1768852323f52dbbbcda4698ec89686b4c1c2061f04649d11cce",
-        "kind": "canonical",
-        "cardId": "kfb_camp_cleric"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/data/cleric_pose_camp.figure.json",
-        "sha256": "1c2a90750b9390afda58428566997ab966b00699a530039a9162ba7c8efe0875",
-        "kind": "pose",
-        "cardId": "kfb_camp_cleric"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/scenelet/cleric.figure.json",
-        "sha256": "210818024c4b1768852323f52dbbbcda4698ec89686b4c1c2061f04649d11cce",
-        "kind": "duplicate",
-        "cardId": "kfb_camp_cleric"
-      }
-    ],
+    "figureRefs": [],
     "profileRefs": [],
     "kitModel": {
       "v": {
@@ -232,19 +187,22 @@
     "dialogue.speechPatterns": "filled",
     "voice.spec": "filled",
     "chatter.instrument": "todo",
-    "preferences.weapons": "filled",
+    "preferences.weapons": "todo",
     "preferences.biome": "filled",
     "dioramas": "filled",
     "memory.relationships": "filled",
-    "appearance.figureRefs": "filled",
+    "appearance.figureRefs": "todo",
     "variants": "filled",
-    "performance.animations": "filled",
+    "performance.animations": "todo",
     "songs": "filled"
   },
   "todoFields": [
     "story.background",
     "personality.quirks",
-    "chatter.instrument"
+    "chatter.instrument",
+    "preferences.weapons",
+    "appearance.figureRefs",
+    "performance.animations"
   ],
   "provenance": {
     "aliases": {
@@ -252,8 +210,8 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "appearance.kitModel": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
@@ -288,8 +246,8 @@
       "tag": "SOURCE"
     },
     "performance.animations": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/cleric.figure.json#clips",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "personality.quirks": {
       "source": null,
@@ -300,8 +258,8 @@
       "tag": "PREFILL"
     },
     "preferences.weapons": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/cleric.figure.json#props",
-      "tag": "PREFILL"
+      "source": null,
+      "tag": "todo"
     },
     "songs": {
       "source": "KFB_HUB/30_DECISIONS/replies/TRIPLET_SETS_R2/kayfabizarro_monomyth_mayhem.suno.txt",
@@ -315,12 +273,8 @@
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js#RESIDENTS.cleric.townRole",
       "tag": "SOURCE"
     },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/cleric.figure.json#story",
-      "tag": "SOURCE"
-    },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/cleric.figure.json; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js",
+      "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js",
       "tag": "SOURCE"
     },
     "voice.castingReason": {

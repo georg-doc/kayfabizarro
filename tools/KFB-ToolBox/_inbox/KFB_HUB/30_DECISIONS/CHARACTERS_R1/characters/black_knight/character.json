@@ -17,12 +17,7 @@
     "aliases": {
       "v": [
         "black-knight",
-        "kfb_dark_knight",
-        "kfb_dark_knight_k13_angriff",
-        "kfb_dark_knight_k13_death",
-        "kfb_dark_knight_k13_idle",
-        "kfb_disco_knight",
-        "kfb_disco_knight_k12"
+        "kfb_disco_knight"
       ],
       "src": "aliases.json",
       "status": "SOURCE"
@@ -30,20 +25,12 @@
   },
   "aliases": [
     "black-knight",
-    "kfb_dark_knight",
-    "kfb_dark_knight_k13_angriff",
-    "kfb_dark_knight_k13_death",
-    "kfb_dark_knight_k13_idle",
-    "kfb_disco_knight",
-    "kfb_disco_knight_k12"
+    "kfb_disco_knight"
   ],
   "story": {
     "sceneNotes": {
-      "v": [
-        "B45 (V-551) KFB-Castle: Verkündigung auf dem Turm, Kronen-Gag",
-        "B50 Disco (ra_disco_01): Straßenparty, bpm 100, HIT 1 alle Chicken Dance"
-      ],
-      "src": "KFB_HUB/50_BLENDER/B45/data/dark_knight.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_angriff.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_death.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_idle.pose.figure.json#story; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_knight.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_knight.k12.figure.json#story",
+      "v": "B50 Disco (ra_disco_01): Straßenparty, bpm 100, HIT 1 alle Chicken Dance",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_knight.figure.json#story",
       "status": "SOURCE"
     },
     "inWorldRole": {
@@ -60,17 +47,9 @@
     },
     "animations": {
       "v": [
-        "Guard_Idle",
-        "Block_Way",
-        "list",
-        "cues",
-        "runtimeOnly",
-        "floorLift",
-        "floorLiftNote",
-        "floorLiftReport",
         "kfb_dance_house_a"
       ],
-      "src": "KFB_HUB/50_BLENDER/B45/data/dark_knight.figure.json#clips; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_angriff.pose.figure.json#clips; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_death.pose.figure.json#clips; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_idle.pose.figure.json#clips; KFB_HUB/50_BLENDER/K12/data/disco_knight.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.knight.clip",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.knight.clip",
       "status": "SOURCE"
     }
   },
@@ -143,11 +122,8 @@
   },
   "preferences": {
     "weapons": {
-      "v": [
-        "zweihaender"
-      ],
-      "src": "KFB_HUB/50_BLENDER/B45/data/dark_knight.figure.json#props; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_angriff.pose.figure.json#props; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_death.pose.figure.json#props; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_idle.pose.figure.json#props",
-      "status": "PREFILL"
+      "v": null,
+      "status": "todo"
     },
     "biome": {
       "v": null,
@@ -199,39 +175,11 @@
       "src": "KFB_HUB/60_CAST/cast.r1.json#actors.black_knight.variant_assets.disco"
     },
     {
-      "id": "kfb_dark_knight_k13_angriff",
-      "type": "pose",
-      "label": "Dark Knight · Torwächter · K13 Pose angriff",
-      "card": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_angriff.pose.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_angriff.pose.figure.json#id"
-    },
-    {
-      "id": "kfb_dark_knight_k13_death",
-      "type": "pose",
-      "label": "Dark Knight · Torwächter · K13 Pose death",
-      "card": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_death.pose.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_death.pose.figure.json#id"
-    },
-    {
-      "id": "kfb_dark_knight_k13_idle",
-      "type": "pose",
-      "label": "Dark Knight · Torwächter · K13 Pose idle",
-      "card": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_idle.pose.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_idle.pose.figure.json#id"
-    },
-    {
       "id": "kfb_disco_knight",
       "type": "scene_variant",
       "label": "Black Knight · tanzt House/Slide (ohne Zweihänder, Umhang gekürzt)",
       "card": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_knight.figure.json",
       "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_knight.figure.json#id"
-    },
-    {
-      "id": "kfb_disco_knight_k12",
-      "type": "scene_variant",
-      "label": "Black Knight · tanzt House/Slide (ohne Zweihänder, Umhang gekürzt)",
-      "card": "KFB_HUB/50_BLENDER/K12/data/disco_knight.k12.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K12/data/disco_knight.k12.figure.json#id"
     }
   ],
   "memory": {
@@ -253,82 +201,10 @@
         "cardId": "black_knight"
       },
       {
-        "path": "KFB_HUB/50_BLENDER/B45/data/dark_knight.figure.json",
-        "sha256": "d2d0bded3d0a60291823c4493259ff592f6994f10ea572c133444111f7031561",
-        "kind": "scene_variant",
-        "cardId": "kfb_dark_knight"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B45/data/dark_knight_pose_block.figure.json",
-        "sha256": "f3bcdd36bbb2412899d0b959524abeb3c9b3d22f4410adb9ca068db3bcab3809",
-        "kind": "pose",
-        "cardId": "kfb_dark_knight"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B45/data/dark_knight_pose_guard.figure.json",
-        "sha256": "0247a88e55c0584c2560cbdf611463042a55d092097557f0c48d98f4d84b6c72",
-        "kind": "pose",
-        "cardId": "kfb_dark_knight"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B45/scenelet/dark_knight.figure.json",
-        "sha256": "d2d0bded3d0a60291823c4493259ff592f6994f10ea572c133444111f7031561",
-        "kind": "duplicate",
-        "cardId": "kfb_dark_knight"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/scenelet/dark_knight.figure.json",
-        "sha256": "d2d0bded3d0a60291823c4493259ff592f6994f10ea572c133444111f7031561",
-        "kind": "duplicate",
-        "cardId": "kfb_dark_knight"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_angriff.pose.figure.json",
-        "sha256": "624a9c903b60378d549db301235c2b2ac84a3a5037615949af39a2b46b9620d6",
-        "kind": "pose",
-        "cardId": "kfb_dark_knight_k13_angriff"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_death.pose.figure.json",
-        "sha256": "276816c107b8f4218a57f176499dde29c19626fa260ec11852e8b75bf3c3cd45",
-        "kind": "pose",
-        "cardId": "kfb_dark_knight_k13_death"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_idle.pose.figure.json",
-        "sha256": "775d84fba96eee5357e57c8600c47e32f3dd95dfb3722d3ac4d2346e83b2ae5a",
-        "kind": "pose",
-        "cardId": "kfb_dark_knight_k13_idle"
-      },
-      {
         "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_knight.figure.json",
         "sha256": "16799fe01e7cc43991a28cf3df044ecca69ca80a2e0bab29bc9875a29f2c96ca",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_knight"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_knight.figure.json",
-        "sha256": "16799fe01e7cc43991a28cf3df044ecca69ca80a2e0bab29bc9875a29f2c96ca",
         "kind": "scene_variant",
         "cardId": "kfb_disco_knight"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_knight_pose_dance.figure.json",
-        "sha256": "0565b1694787364ed270095d681acb5634f927911475c1189894910813aedec0",
-        "kind": "pose",
-        "cardId": "kfb_disco_knight"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_knight.figure.json",
-        "sha256": "16799fe01e7cc43991a28cf3df044ecca69ca80a2e0bab29bc9875a29f2c96ca",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_knight"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K12/data/disco_knight.k12.figure.json",
-        "sha256": "f43fe323d654fd2ab9f947426643719fac465ddecd0675bb0f99425c18693643",
-        "kind": "scene_variant",
-        "cardId": "kfb_disco_knight_k12"
       }
     ],
     "profileRefs": [],
@@ -338,13 +214,6 @@
         "rigClass": "Rig_Large"
       },
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "status": "SOURCE"
-    },
-    "licences": {
-      "v": {
-        "body": "KayKit Mystery Monthly S5 Black Knight (Kauf) → privat"
-      },
-      "src": "KFB_HUB/50_BLENDER/B45/data/dark_knight.figure.json",
       "status": "SOURCE"
     }
   },
@@ -373,7 +242,7 @@
     "dialogue.speechPatterns": "filled",
     "voice.spec": "filled",
     "chatter.instrument": "todo",
-    "preferences.weapons": "filled",
+    "preferences.weapons": "todo",
     "preferences.biome": "todo",
     "dioramas": "filled",
     "memory.relationships": "filled",
@@ -386,6 +255,7 @@
     "story.background",
     "personality.quirks",
     "chatter.instrument",
+    "preferences.weapons",
     "preferences.biome"
   ],
   "provenance": {
@@ -399,10 +269,6 @@
     },
     "appearance.kitModel": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "tag": "SOURCE"
-    },
-    "appearance.licences": {
-      "source": "KFB_HUB/50_BLENDER/B45/data/dark_knight.figure.json",
       "tag": "SOURCE"
     },
     "chatter.instrument": {
@@ -438,7 +304,7 @@
       "tag": "SOURCE"
     },
     "performance.animations": {
-      "source": "KFB_HUB/50_BLENDER/B45/data/dark_knight.figure.json#clips; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_angriff.pose.figure.json#clips; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_death.pose.figure.json#clips; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_idle.pose.figure.json#clips; KFB_HUB/50_BLENDER/K12/data/disco_knight.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.knight.clip",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.knight.clip",
       "tag": "SOURCE"
     },
     "personality.quirks": {
@@ -450,8 +316,8 @@
       "tag": "todo"
     },
     "preferences.weapons": {
-      "source": "KFB_HUB/50_BLENDER/B45/data/dark_knight.figure.json#props; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_angriff.pose.figure.json#props; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_death.pose.figure.json#props; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_idle.pose.figure.json#props",
-      "tag": "PREFILL"
+      "source": null,
+      "tag": "todo"
     },
     "songs": {
       "source": "KFB_HUB/30_DECISIONS/replies/TRIPLET_SETS_R2/kayfabizarro_monomyth_mayhem.suno.txt",
@@ -466,11 +332,11 @@
       "tag": "SOURCE"
     },
     "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/B45/data/dark_knight.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_angriff.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_death.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_idle.pose.figure.json#story; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_knight.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_knight.k12.figure.json#story",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_knight.figure.json#story",
       "tag": "SOURCE"
     },
     "variants": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_angriff.pose.figure.json; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_death.pose.figure.json; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/knight_idle.pose.figure.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_knight.figure.json; KFB_HUB/50_BLENDER/K12/data/disco_knight.k12.figure.json",
+      "source": "KFB_HUB/60_CAST/cast.r1.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_knight.figure.json",
       "tag": "SOURCE"
     },
     "voice.castingReason": {

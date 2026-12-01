@@ -10,30 +10,12 @@
       "status": "SOURCE"
     },
     "aliases": {
-      "v": [
-        "kfb_ninja_red_katana",
-        "kfb_ninja_white_dual",
-        "ninja_npc"
-      ],
-      "src": "aliases.json",
-      "status": "SOURCE"
+      "v": null,
+      "status": "todo"
     }
   },
-  "aliases": [
-    "kfb_ninja_red_katana",
-    "kfb_ninja_white_dual",
-    "ninja_npc"
-  ],
-  "story": {
-    "sceneNotes": {
-      "v": [
-        "B50 Ninja-Schwertkampf (Backlog P3): zwei Ninjas im Duell, KayKit-Nahkampf-Set",
-        "Ninja-Wirte und -Händler rund um das Bento-Diorama (B26, 26. Nachtrag WS0)."
-      ],
-      "src": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json#story; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json#story; KFB_HUB/50_BLENDER/B26/data/ninja_npc.figure.r1.json#story",
-      "status": "SOURCE"
-    }
-  },
+  "aliases": [],
+  "story": {},
   "lore": {},
   "personality": {},
   "dialogue": {
@@ -103,25 +85,8 @@
   },
   "preferences": {
     "weapons": {
-      "v": [
-        "kaykit_melee_candidate (q136)",
-        {
-          "kind": "katana",
-          "hold": "KayKit-Haltung am handslot.r (Klinge quer zur Faust, wie die Melee-Clips animiert) – V-536-Ausnahme beantragt (q136)",
-          "anchors": {
-            "KFB_Grip": "hand.r, Faustmitte",
-            "KFB_Tip": "Klingenspitze"
-          },
-          "hidden_in": {
-            "kfb_action_flying_kick_a": "Hammer-Space (pop_out/pop_in)"
-          },
-          "drop_in": {
-            "Death_A": "Marke drop: Hand-Katana aus, KFB_Katana_Dropped liegt am Boden"
-          }
-        },
-        "kaykit_melee_candidate"
-      ],
-      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.ninja.weaponRule; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json#weapon; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json#weaponRule; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json#weapon; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json#weaponRule",
+      "v": "kaykit_melee_candidate (q136)",
+      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.ninja.weaponRule",
       "status": "SOURCE"
     },
     "biome": {
@@ -165,75 +130,11 @@
       "card": "50_BLENDER/B26/data/ninja_npc.figure.r1.json",
       "note": null,
       "src": "KFB_HUB/60_CAST/cast.r1.json#actors.ninja.variant_assets.npc_b26"
-    },
-    {
-      "id": "kfb_ninja_red_katana",
-      "type": "scene_variant",
-      "label": "Ninja rot · Katana",
-      "card": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json",
-      "src": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json#id"
-    },
-    {
-      "id": "kfb_ninja_white_dual",
-      "type": "scene_variant",
-      "label": "Ninja weiß · Katana + Shuriken",
-      "card": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json",
-      "src": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json#id"
-    },
-    {
-      "id": "ninja_npc",
-      "type": "scene_variant",
-      "label": "Ninja-NPCs (KayKit Mystery Series 4 · Ninja): rot/Katana · blau/Shuriken · grün/Stirnband · weiß/beides",
-      "card": "KFB_HUB/50_BLENDER/B26/data/ninja_npc.figure.r1.json",
-      "src": "KFB_HUB/50_BLENDER/B26/data/ninja_npc.figure.r1.json#id"
     }
   ],
   "memory": {},
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json",
-        "sha256": "ba2c37d41d2d5940ab12419999d38546fcc3aee0bc000d42e6a53e05fb23427b",
-        "kind": "canonical",
-        "cardId": "kfb_ninja_red_katana"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana_pose_stab.figure.json",
-        "sha256": "22170aae4e6829549adc6d8e837f4760aa26424493ef2154e5fd93e7c80197fc",
-        "kind": "pose",
-        "cardId": "kfb_ninja_red_katana"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/ninja/scenelet/ninja_red_katana.figure.json",
-        "sha256": "ba2c37d41d2d5940ab12419999d38546fcc3aee0bc000d42e6a53e05fb23427b",
-        "kind": "duplicate",
-        "cardId": "kfb_ninja_red_katana"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json",
-        "sha256": "9177eb06564544036ed0ac77a8262d44632a2186f43ea3a257244b64defc9862",
-        "kind": "scene_variant",
-        "cardId": "kfb_ninja_white_dual"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual_pose_stab.figure.json",
-        "sha256": "4c795c56278c519ffc65734d78a35921dd1f2bc6bf0ae08f6c429f6df57707cb",
-        "kind": "pose",
-        "cardId": "kfb_ninja_white_dual"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/ninja/scenelet/ninja_white_dual.figure.json",
-        "sha256": "9177eb06564544036ed0ac77a8262d44632a2186f43ea3a257244b64defc9862",
-        "kind": "duplicate",
-        "cardId": "kfb_ninja_white_dual"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B26/data/ninja_npc.figure.r1.json",
-        "sha256": "033249fbe4e32ba504e4bf4607bf7718634eb8ac684a63c695cd17bc9979ec2c",
-        "kind": "scene_variant",
-        "cardId": "ninja_npc"
-      }
-    ],
+    "figureRefs": [],
     "profileRefs": [],
     "kitModel": {
       "v": {
@@ -244,20 +145,7 @@
       "status": "SOURCE"
     }
   },
-  "performance": {
-    "animations": {
-      "v": [
-        "kfb_action_flying_kick_a",
-        "Melee_1H_Attack_Stab",
-        "Melee_1H_Attack_Chop",
-        "Melee_1H_Attack_Slice_Horizontal",
-        "Melee_1H_Attack_Slice_Diagonal",
-        "Death_A"
-      ],
-      "src": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json#clips; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json#clips",
-      "status": "SOURCE"
-    }
-  },
+  "performance": {},
   "views": {
     "dramatis_personae": {
       "present": false,
@@ -281,9 +169,9 @@
     "preferences.biome": "todo",
     "dioramas": "todo",
     "memory.relationships": "todo",
-    "appearance.figureRefs": "filled",
+    "appearance.figureRefs": "todo",
     "variants": "filled",
-    "performance.animations": "filled",
+    "performance.animations": "todo",
     "songs": "filled"
   },
   "todoFields": [
@@ -292,7 +180,9 @@
     "chatter.instrument",
     "preferences.biome",
     "dioramas",
-    "memory.relationships"
+    "memory.relationships",
+    "appearance.figureRefs",
+    "performance.animations"
   ],
   "provenance": {
     "aliases": {
@@ -300,8 +190,8 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "appearance.kitModel": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
@@ -332,8 +222,8 @@
       "tag": "todo"
     },
     "performance.animations": {
-      "source": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json#clips; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json#clips",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "personality.quirks": {
       "source": null,
@@ -344,7 +234,7 @@
       "tag": "todo"
     },
     "preferences.weapons": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.ninja.weaponRule; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json#weapon; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json#weaponRule; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json#weapon; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json#weaponRule",
+      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.ninja.weaponRule",
       "tag": "SOURCE"
     },
     "songs": {
@@ -355,12 +245,8 @@
       "source": null,
       "tag": "todo"
     },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json#story; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json#story; KFB_HUB/50_BLENDER/B26/data/ninja_npc.figure.r1.json#story",
-      "tag": "SOURCE"
-    },
     "variants": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_red_katana.figure.json; KFB_HUB/50_BLENDER/B50/ninja/data/ninja_white_dual.figure.json; KFB_HUB/50_BLENDER/B26/data/ninja_npc.figure.r1.json",
+      "source": "KFB_HUB/60_CAST/cast.r1.json",
       "tag": "SOURCE"
     },
     "voice.castingReason": {

@@ -334,27 +334,11 @@
       "status": "todo",
       "note": "per-world costume variants proposed in CS-44 (kfb.character-card/1 'variants'), none authored"
     },
-    "baseModel": {
-      "v": {
-        "head": "MeshyModels/Meshy Community/bodyparts3d-brain-review.glb (local Dropbox)",
-        "headSha256": "01c5271f3110c09ff97785b3e8e28f9a27bbb2aa054683fd73420b6223b2527c",
-        "licence": "BodyParts3D, CC BY-SA – attribution DBCLS in the asset README (V-349)",
-        "body": "KayKit Space Ranger suit (as Lord Hunky / Lady Dory, collar visible)"
-      },
-      "src": "KFB_HUB/50_BLENDER/B10/data/brain_cyborg.figure.r1.json#body.rawSource",
-      "status": "SOURCE"
-    },
     "figureRefs": [
       {
         "path": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/figures/brain_cyborg.figure.json",
         "sha256": "8de8b413abe18f25004c52efcaa24582822ff342b38771a06bd345f90fd629e8",
         "kind": "canonical",
-        "cardId": "brain_cyborg"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B10/data/brain_cyborg.figure.r1.json",
-        "sha256": "406a78bdfb3b370da397aa982ce40c198e64af339696d81d577910ebc5a8afb6",
-        "kind": "scene_variant",
         "cardId": "brain_cyborg"
       }
     ],
@@ -431,7 +415,7 @@
     "everything except the V-349 build intent: story, personality, dialogue, voice, cards (V-349 TBD after aliens PASS)"
   ],
   "seedSchema": "kfb.character/1",
-  "kind": "custom_rig",
+  "kind": "npc",
   "aliases": [
     "brain-cyborg"
   ],
@@ -519,10 +503,6 @@
       "source": "aliases.json (evidence per alias)",
       "tag": "SOURCE"
     },
-    "appearance.baseModel": {
-      "source": "KFB_HUB/50_BLENDER/B10/data/brain_cyborg.figure.r1.json#body.rawSource",
-      "tag": "SOURCE"
-    },
     "appearance.colours": {
       "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/brain_cyborg.character.json (seed; src V-349)",
       "tag": "GEORG",
@@ -590,7 +570,7 @@
       "seedStatus": "SOURCE"
     },
     "kind": {
-      "source": "own figure card without kit identity",
+      "source": "no figure card and no kit identity",
       "tag": "PREFILL"
     },
     "memory.beliefSources": {

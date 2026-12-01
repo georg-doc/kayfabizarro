@@ -235,31 +235,7 @@
       {
         "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_mage.figure.json",
         "sha256": "d380dd8ea3c2b8d2e3229022fa095ea84fa913b74b5652e898fbeab9d7237c82",
-        "kind": "duplicate",
-        "cardId": "kfb_skeleton_mage"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/data/gy_mage.figure.json",
-        "sha256": "cdff178aac5033567de8c0b7ad37b18f1de60f05437ded41e53a9943d84cb6df",
-        "kind": "canonical",
-        "cardId": "kfb_skeleton_mage"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/data/gy_mage_cc0.figure.json",
-        "sha256": "1211cb701e368e1b9be2fdcedec940971173f27948bbc00317e2f9618651e18c",
-        "kind": "duplicate",
-        "cardId": "kfb_skeleton_mage"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/data/gy_mage_pose_dance.figure.json",
-        "sha256": "fe2d2076213bee3233b20df8fb19375823b2e3e6c075d642dbfa7fcc79c445ec",
-        "kind": "pose",
-        "cardId": "kfb_skeleton_mage"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/scenelet/gy_mage.figure.json",
-        "sha256": "cdff178aac5033567de8c0b7ad37b18f1de60f05437ded41e53a9943d84cb6df",
-        "kind": "duplicate",
+        "kind": "scene_variant",
         "cardId": "kfb_skeleton_mage"
       }
     ],

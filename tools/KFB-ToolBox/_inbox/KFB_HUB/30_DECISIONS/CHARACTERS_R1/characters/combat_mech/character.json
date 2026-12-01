@@ -9,30 +9,18 @@
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json#actors.combat-mech.label",
       "status": "SOURCE"
     },
-    "displayName": {
-      "v": "Combat Mech · Minigun",
-      "src": "KFB_HUB/50_BLENDER/B50/data/combatmech_duel.figure.json#displayName",
-      "status": "SOURCE"
-    },
     "aliases": {
       "v": [
-        "combat-mech",
-        "kfb_combatmech_minigun"
+        "combat-mech"
       ],
       "src": "aliases.json",
       "status": "SOURCE"
     }
   },
   "aliases": [
-    "combat-mech",
-    "kfb_combatmech_minigun"
+    "combat-mech"
   ],
   "story": {
-    "sceneNotes": {
-      "v": "B50 Gunfight r2: Combat Mech mit Minigun einhändig auf der Unterarmachse (Rückseite hinter dem Griff ×0,45 gekürzt)",
-      "src": "KFB_HUB/50_BLENDER/B50/data/combatmech_duel.figure.json#story",
-      "status": "SOURCE"
-    },
     "inWorldRole": {
       "v": [
         "Mech-Resident · Hangar-Wache in zwei Zuständen",
@@ -72,14 +60,8 @@
   },
   "preferences": {
     "weapons": {
-      "v": [
-        "Minigun einhändig an lowerarm.r (KFB_Muzzle, V-536)",
-        {
-          "kind": "minigun",
-          "attach": "lowerarm.r"
-        }
-      ],
-      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.combat_mech.weapon; KFB_HUB/50_BLENDER/B50/data/combatmech_duel.figure.json#weapon",
+      "v": "Minigun einhändig an lowerarm.r (KFB_Muzzle, V-536)",
+      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.combat_mech.weapon",
       "status": "SOURCE"
     },
     "biome": {
@@ -199,26 +181,7 @@
     }
   },
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/data/combatmech_duel.figure.json",
-        "sha256": "da0b90f14e2b5f9b1e6d8439ae4240414b65bc45f7b030ef58c24d000d15bcde",
-        "kind": "canonical",
-        "cardId": "kfb_combatmech_minigun"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/data/combatmech_duel_pose_shoot.figure.json",
-        "sha256": "4cdbe7ec19fe876fb471b9bbe638940b42c415541d6e0edf06a72811c619f9b7",
-        "kind": "pose",
-        "cardId": "kfb_combatmech_minigun"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/scenelet/combatmech_duel.figure.json",
-        "sha256": "da0b90f14e2b5f9b1e6d8439ae4240414b65bc45f7b030ef58c24d000d15bcde",
-        "kind": "duplicate",
-        "cardId": "kfb_combatmech_minigun"
-      }
-    ],
+    "figureRefs": [],
     "profileRefs": [],
     "kitModel": {
       "v": {
@@ -226,13 +189,6 @@
         "rigClass": "Rig_Medium"
       },
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "status": "SOURCE"
-    },
-    "licences": {
-      "v": {
-        "body": "Mystery S5 Combat Mech: KayKit Mystery (Kauf → privat); Clips KayKit Character Animations 1.1 (Georg 17.10.: wie Kauf-Asset → privat)"
-      },
-      "src": "KFB_HUB/50_BLENDER/B50/data/combatmech_duel.figure.json",
       "status": "SOURCE"
     }
   },
@@ -260,7 +216,7 @@
     "preferences.biome": "filled",
     "dioramas": "filled",
     "memory.relationships": "filled",
-    "appearance.figureRefs": "filled",
+    "appearance.figureRefs": "todo",
     "variants": "filled",
     "performance.animations": "todo",
     "songs": "todo"
@@ -271,6 +227,7 @@
     "dialogue.speechPatterns",
     "voice.spec",
     "chatter.instrument",
+    "appearance.figureRefs",
     "performance.animations",
     "songs"
   ],
@@ -280,15 +237,11 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "appearance.kitModel": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "tag": "SOURCE"
-    },
-    "appearance.licences": {
-      "source": "KFB_HUB/50_BLENDER/B50/data/combatmech_duel.figure.json",
       "tag": "SOURCE"
     },
     "chatter.instrument": {
@@ -301,10 +254,6 @@
     },
     "dioramas": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/gunfight-duel-01.json; KFB_HUB/65_SCENELETS/combat_mech/concept.json; KFB_HUB/65_SCENELETS/duel/concept.json",
-      "tag": "SOURCE"
-    },
-    "identity.displayName": {
-      "source": "KFB_HUB/50_BLENDER/B50/data/combatmech_duel.figure.json#displayName",
       "tag": "SOURCE"
     },
     "identity.name": {
@@ -336,7 +285,7 @@
       "tag": "PREFILL"
     },
     "preferences.weapons": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.combat_mech.weapon; KFB_HUB/50_BLENDER/B50/data/combatmech_duel.figure.json#weapon",
+      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.combat_mech.weapon",
       "tag": "SOURCE"
     },
     "songs": {
@@ -349,10 +298,6 @@
     },
     "story.inWorldRole": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js#RESIDENTS.combat-mech.townRole; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js#RESIDENTS.combat-mech-alt.townRole",
-      "tag": "SOURCE"
-    },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/B50/data/combatmech_duel.figure.json#story",
       "tag": "SOURCE"
     },
     "variants": {

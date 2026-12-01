@@ -12,7 +12,6 @@
     "aliases": {
       "v": [
         "kfb_disco_minion",
-        "kfb_disco_minion_k12",
         "kfb_skeleton_minion",
         "skeleton-minion"
       ],
@@ -22,7 +21,6 @@
   },
   "aliases": [
     "kfb_disco_minion",
-    "kfb_disco_minion_k12",
     "kfb_skeleton_minion",
     "skeleton-minion"
   ],
@@ -32,7 +30,7 @@
         "B50 Disco (ra_disco_01): Straßenparty, bpm 100, HIT 1 alle Chicken Dance",
         "B50 Friedhof (ra_graveyard_01): tanzende Skelette, bpm 120, Zerfall und Zusammensetzen je 16 s"
       ],
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_minion.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_minion.k12.figure.json#story; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_minion.figure.json#story",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_minion.figure.json#story; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_minion.figure.json#story",
       "status": "SOURCE"
     }
   },
@@ -210,13 +208,6 @@
       "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_minion.figure.json#id"
     },
     {
-      "id": "kfb_disco_minion_k12",
-      "type": "scene_variant",
-      "label": "Skeleton Minion · hüpft",
-      "card": "KFB_HUB/50_BLENDER/K12/data/disco_minion.k12.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K12/data/disco_minion.k12.figure.json#id"
-    },
-    {
       "id": "kfb_skeleton_minion",
       "type": "scene_variant",
       "label": "Skeleton Minion · tanzt auf dem Friedhof",
@@ -230,67 +221,13 @@
       {
         "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_minion.figure.json",
         "sha256": "d43a1c4397675c314231cdc324d62e268ec20b93ce01a41ce6258dcac6ba614e",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_minion"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_minion.figure.json",
-        "sha256": "d43a1c4397675c314231cdc324d62e268ec20b93ce01a41ce6258dcac6ba614e",
         "kind": "scene_variant",
         "cardId": "kfb_disco_minion"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_minion_pose_dance.figure.json",
-        "sha256": "19f406081f67dbc3d232770d617268925922400856c78239610026cea8effa27",
-        "kind": "pose",
-        "cardId": "kfb_disco_minion"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_minion.figure.json",
-        "sha256": "d43a1c4397675c314231cdc324d62e268ec20b93ce01a41ce6258dcac6ba614e",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_minion"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K12/data/disco_minion.k12.figure.json",
-        "sha256": "191ee40e53d9f2c12ccef472078812a137e5a2e6d3b4141310dbbce4cdfd8023",
-        "kind": "scene_variant",
-        "cardId": "kfb_disco_minion_k12"
       },
       {
         "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_minion.figure.json",
         "sha256": "0686689aa77f7818f3d07c8edb0d01895cf3ec27d7deb9dcc1e1707ff9c89092",
-        "kind": "duplicate",
-        "cardId": "kfb_skeleton_minion"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion.figure.json",
-        "sha256": "380d9054da77f31d3b586bf339eb5d98bb8a890d15d992899d9232f2605d1eb8",
-        "kind": "canonical",
-        "cardId": "kfb_skeleton_minion"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion_cc0.figure.json",
-        "sha256": "dd9b756fc44365ca81fee737e242ed2eedb2b7d739dbd55e1e6289114674f9b3",
-        "kind": "duplicate",
-        "cardId": "kfb_skeleton_minion"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion_pose_dance.figure.json",
-        "sha256": "96fca567cefce883519cf2d0c4c7e83e446f1646f3735681014a0f43c2b48a1d",
-        "kind": "pose",
-        "cardId": "kfb_skeleton_minion"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/data/gy_minion_pose_idle.figure.json",
-        "sha256": "80753a02de29826fa4b6cffda974ed97781abbb213b00d5ca192385f555e7be6",
-        "kind": "pose",
-        "cardId": "kfb_skeleton_minion"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/graveyard/scenelet/gy_minion.figure.json",
-        "sha256": "380d9054da77f31d3b586bf339eb5d98bb8a890d15d992899d9232f2605d1eb8",
-        "kind": "duplicate",
+        "kind": "scene_variant",
         "cardId": "kfb_skeleton_minion"
       }
     ],
@@ -315,15 +252,9 @@
         "Death_A",
         "kfb_rise_reverse_a",
         "Spawn_Ground",
-        "list",
-        "cues",
-        "runtimeOnly",
-        "floorLift",
-        "floorLiftNote",
-        "floorLiftReport",
         "bounce"
       ],
-      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.skeleton_minion.clips; KFB_HUB/50_BLENDER/K12/data/disco_minion.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.minion.clip; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01.json#actors.minion.clip",
+      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.skeleton_minion.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.minion.clip; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01.json#actors.minion.clip",
       "status": "SOURCE"
     }
   },
@@ -408,7 +339,7 @@
       "tag": "todo"
     },
     "performance.animations": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.skeleton_minion.clips; KFB_HUB/50_BLENDER/K12/data/disco_minion.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.minion.clip; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01.json#actors.minion.clip",
+      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.skeleton_minion.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.minion.clip; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01.json#actors.minion.clip",
       "tag": "SOURCE"
     },
     "personality.quirks": {
@@ -432,11 +363,11 @@
       "tag": "todo"
     },
     "story.sceneNotes": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_minion.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_minion.k12.figure.json#story; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_minion.figure.json#story",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_minion.figure.json#story; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_minion.figure.json#story",
       "tag": "SOURCE"
     },
     "variants": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_minion.figure.json; KFB_HUB/50_BLENDER/K12/data/disco_minion.k12.figure.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_minion.figure.json",
+      "source": "KFB_HUB/60_CAST/cast.r1.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_minion.figure.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_graveyard_01/gy_minion.figure.json",
       "tag": "SOURCE"
     },
     "voice.castingReason": {

@@ -9,11 +9,6 @@
       "src": "KFB_HUB/60_CAST/cast.r1.json#actors.eraser.label",
       "status": "SOURCE"
     },
-    "displayName": {
-      "v": "Radiergummi",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/b46_pencil_eraser_01/eraser.figure.json#displayName",
-      "status": "SOURCE"
-    },
     "aliases": {
       "v": [
         "kfb_eraser_b46"
@@ -70,38 +65,26 @@
     }
   ],
   "songs": [],
-  "variants": [],
+  "variants": [
+    {
+      "id": "kfb_eraser_b46",
+      "type": "scene_variant",
+      "label": "Radiergummi",
+      "card": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/b46_pencil_eraser_01/eraser.figure.json",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/b46_pencil_eraser_01/eraser.figure.json#id"
+    }
+  ],
   "memory": {},
   "appearance": {
     "figureRefs": [
       {
         "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/b46_pencil_eraser_01/eraser.figure.json",
         "sha256": "778bcf776527d04cdb5971f2dcfc81ee48b704be1b55bf3dcee83792d8c72287",
-        "kind": "duplicate",
-        "cardId": "kfb_eraser_b46"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B46/data/eraser.figure.json",
-        "sha256": "778bcf776527d04cdb5971f2dcfc81ee48b704be1b55bf3dcee83792d8c72287",
         "kind": "scene_variant",
-        "cardId": "kfb_eraser_b46"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B46/scenelet/eraser.figure.json",
-        "sha256": "778bcf776527d04cdb5971f2dcfc81ee48b704be1b55bf3dcee83792d8c72287",
-        "kind": "canonical",
         "cardId": "kfb_eraser_b46"
       }
     ],
-    "profileRefs": [],
-    "licences": {
-      "v": {
-        "body": "Eigenbau WSB (Knet-Block, kein lokales CC0-Asset)",
-        "mouth": "KFB R3 eigen"
-      },
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/b46_pencil_eraser_01/eraser.figure.json",
-      "status": "SOURCE"
-    }
+    "profileRefs": []
   },
   "performance": {
     "animations": {
@@ -138,7 +121,7 @@
     "dioramas": "filled",
     "memory.relationships": "todo",
     "appearance.figureRefs": "filled",
-    "variants": "todo",
+    "variants": "filled",
     "performance.animations": "filled",
     "songs": "todo"
   },
@@ -151,7 +134,6 @@
     "preferences.weapons",
     "preferences.biome",
     "memory.relationships",
-    "variants",
     "songs"
   ],
   "provenance": {
@@ -161,10 +143,6 @@
     },
     "appearance.figureRefs": {
       "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
-    },
-    "appearance.licences": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/b46_pencil_eraser_01/eraser.figure.json",
       "tag": "SOURCE"
     },
     "chatter.instrument": {
@@ -177,10 +155,6 @@
     },
     "dioramas": {
       "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/b46_pencil_eraser_01.json",
-      "tag": "SOURCE"
-    },
-    "identity.displayName": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/b46_pencil_eraser_01/eraser.figure.json#displayName",
       "tag": "SOURCE"
     },
     "identity.name": {
@@ -224,8 +198,8 @@
       "tag": "SOURCE"
     },
     "variants": {
-      "source": null,
-      "tag": "todo"
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/b46_pencil_eraser_01/eraser.figure.json",
+      "tag": "SOURCE"
     },
     "voice.spec": {
       "source": null,

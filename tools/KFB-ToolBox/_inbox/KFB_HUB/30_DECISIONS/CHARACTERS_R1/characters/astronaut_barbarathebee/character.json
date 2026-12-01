@@ -9,29 +9,13 @@
       "src": "KFB_HUB/60_CAST/cast.r1.json#actors.astronaut_barbarathebee.label",
       "status": "SOURCE"
     },
-    "displayName": {
-      "v": "Astronaut Barbara the Bee",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_BarbaraTheBee.figure.json#displayName",
-      "status": "SOURCE"
-    },
     "aliases": {
-      "v": [
-        "kfb_astronaut_barbarathebee"
-      ],
-      "src": "aliases.json",
-      "status": "SOURCE"
+      "v": null,
+      "status": "todo"
     }
   },
-  "aliases": [
-    "kfb_astronaut_barbarathebee"
-  ],
-  "story": {
-    "sceneNotes": {
-      "v": "B50 Sci-Fi (ra_scifi_01): Alien-Außenposten, Bewohner vor der Station",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_BarbaraTheBee.figure.json#story",
-      "status": "SOURCE"
-    }
-  },
+  "aliases": [],
+  "story": {},
   "lore": {},
   "personality": {},
   "dialogue": {},
@@ -71,53 +55,14 @@
       "id": "scifi-pack-01",
       "role": "astronaut_barbarathebee",
       "src": "KFB_HUB/65_SCENELETS/scifi/concept.json#cast"
-    },
-    {
-      "id": "ra_scifi_01",
-      "role": "resident",
-      "localId": "barbara",
-      "note": "Barbara the Bee",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01.json#actors.barbara"
     }
   ],
   "songs": [],
   "variants": [],
   "memory": {},
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_BarbaraTheBee.figure.json",
-        "sha256": "a24918f136f34f1776e1d3f9c82b17a6f1f78cbbc1c3bebdb8957d7769df5155",
-        "kind": "duplicate",
-        "cardId": "kfb_astronaut_barbarathebee"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/scifi/data/sf_BarbaraTheBee.figure.json",
-        "sha256": "a24918f136f34f1776e1d3f9c82b17a6f1f78cbbc1c3bebdb8957d7769df5155",
-        "kind": "canonical",
-        "cardId": "kfb_astronaut_barbarathebee"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/scifi/data/sf_BarbaraTheBee_pose_idle.figure.json",
-        "sha256": "771a494b969179a3cacdc46691c5615598b2fefa9999d51a86727fbd51c7b5e6",
-        "kind": "pose",
-        "cardId": "kfb_astronaut_barbarathebee"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/scifi/scenelet/sf_BarbaraTheBee.figure.json",
-        "sha256": "a24918f136f34f1776e1d3f9c82b17a6f1f78cbbc1c3bebdb8957d7769df5155",
-        "kind": "duplicate",
-        "cardId": "kfb_astronaut_barbarathebee"
-      }
-    ],
-    "profileRefs": [],
-    "licences": {
-      "v": {
-        "body": "Quaternius Ultimate Space Kit, CC0 1.0; KFB-Augen-Anker und Boden-Korrektur eigen (WSB)"
-      },
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_BarbaraTheBee.figure.json",
-      "status": "SOURCE"
-    }
+    "figureRefs": [],
+    "profileRefs": []
   },
   "performance": {
     "animations": {
@@ -136,7 +81,7 @@
         "HitReact",
         "Death"
       ],
-      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.astronaut_barbarathebee.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_BarbaraTheBee.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01.json#actors.barbara.clip",
+      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.astronaut_barbarathebee.clips",
       "status": "SOURCE"
     }
   },
@@ -161,7 +106,7 @@
     "preferences.biome": "todo",
     "dioramas": "filled",
     "memory.relationships": "todo",
-    "appearance.figureRefs": "filled",
+    "appearance.figureRefs": "todo",
     "variants": "todo",
     "performance.animations": "filled",
     "songs": "todo"
@@ -175,6 +120,7 @@
     "preferences.weapons",
     "preferences.biome",
     "memory.relationships",
+    "appearance.figureRefs",
     "variants",
     "songs"
   ],
@@ -184,12 +130,8 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
-    },
-    "appearance.licences": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_BarbaraTheBee.figure.json",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "chatter.instrument": {
       "source": null,
@@ -200,11 +142,7 @@
       "tag": "todo"
     },
     "dioramas": {
-      "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/scifi-pack-01.json; KFB_HUB/65_SCENELETS/scifi/concept.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01.json",
-      "tag": "SOURCE"
-    },
-    "identity.displayName": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_BarbaraTheBee.figure.json#displayName",
+      "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/scifi-pack-01.json; KFB_HUB/65_SCENELETS/scifi/concept.json",
       "tag": "SOURCE"
     },
     "identity.name": {
@@ -220,7 +158,7 @@
       "tag": "todo"
     },
     "performance.animations": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.astronaut_barbarathebee.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_BarbaraTheBee.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01.json#actors.barbara.clip",
+      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.astronaut_barbarathebee.clips",
       "tag": "SOURCE"
     },
     "personality.quirks": {
@@ -242,10 +180,6 @@
     "story.background": {
       "source": null,
       "tag": "todo"
-    },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/ra_scifi_01/sf_BarbaraTheBee.figure.json#story",
-      "tag": "SOURCE"
     },
     "variants": {
       "source": null,

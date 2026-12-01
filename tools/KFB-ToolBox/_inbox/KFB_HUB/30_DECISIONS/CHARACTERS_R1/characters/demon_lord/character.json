@@ -17,11 +17,7 @@
     "aliases": {
       "v": [
         "demon-lord",
-        "kfb_disco_demon",
-        "kfb_disco_demon_k12",
-        "kfb_disco_demon_k13_angriff",
-        "kfb_disco_demon_k13_death",
-        "kfb_disco_demon_k13_idle"
+        "kfb_disco_demon"
       ],
       "src": "aliases.json",
       "status": "SOURCE"
@@ -29,18 +25,12 @@
   },
   "aliases": [
     "demon-lord",
-    "kfb_disco_demon",
-    "kfb_disco_demon_k12",
-    "kfb_disco_demon_k13_angriff",
-    "kfb_disco_demon_k13_death",
-    "kfb_disco_demon_k13_idle"
+    "kfb_disco_demon"
   ],
   "story": {
     "sceneNotes": {
-      "v": [
-        "B50 Disco (ra_disco_01): Straßenparty, bpm 100, HIT 1 alle Chicken Dance"
-      ],
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_demon.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_demon.k12.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_angriff.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_death.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_idle.pose.figure.json#story",
+      "v": "B50 Disco (ra_disco_01): Straßenparty, bpm 100, HIT 1 alle Chicken Dance",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_demon.figure.json#story",
       "status": "SOURCE"
     },
     "inWorldRole": {
@@ -58,15 +48,9 @@
     "animations": {
       "v": [
         "Tanz-Clips aus ra_disco_01 (Motion Library v2, privat) + Idle_A",
-        "list",
-        "cues",
-        "runtimeOnly",
-        "floorLift",
-        "floorLiftNote",
-        "floorLiftReport",
         "kfb_dance_hip_hop_a"
       ],
-      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.demon_lord.clips; KFB_HUB/50_BLENDER/K12/data/disco_demon.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.demon.clip",
+      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.demon_lord.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.demon.clip",
       "status": "SOURCE"
     }
   },
@@ -204,32 +188,11 @@
   ],
   "variants": [
     {
-      "id": "kfb_disco_demon_k12",
+      "id": "kfb_disco_demon",
       "type": "scene_variant",
       "label": "Demon Lord · tanzt Hip Hop",
-      "card": "KFB_HUB/50_BLENDER/K12/data/disco_demon.k12.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K12/data/disco_demon.k12.figure.json#id"
-    },
-    {
-      "id": "kfb_disco_demon_k13_angriff",
-      "type": "pose",
-      "label": "Demon Lord · tanzt Hip Hop · K13 Pose angriff",
-      "card": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_angriff.pose.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_angriff.pose.figure.json#id"
-    },
-    {
-      "id": "kfb_disco_demon_k13_death",
-      "type": "pose",
-      "label": "Demon Lord · tanzt Hip Hop · K13 Pose death",
-      "card": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_death.pose.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_death.pose.figure.json#id"
-    },
-    {
-      "id": "kfb_disco_demon_k13_idle",
-      "type": "pose",
-      "label": "Demon Lord · tanzt Hip Hop · K13 Pose idle",
-      "card": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_idle.pose.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_idle.pose.figure.json#id"
+      "card": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_demon.figure.json",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_demon.figure.json#id"
     }
   ],
   "memory": {
@@ -254,50 +217,8 @@
       {
         "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_demon.figure.json",
         "sha256": "fc148f8519f6200aa9c0402820b20ec9e0ad1f1380e99895512fad7d3c52f95f",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_demon"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_demon.figure.json",
-        "sha256": "fc148f8519f6200aa9c0402820b20ec9e0ad1f1380e99895512fad7d3c52f95f",
         "kind": "scene_variant",
         "cardId": "kfb_disco_demon"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_demon_pose_dance.figure.json",
-        "sha256": "8d7483e42581f920a758adeaeb3f4410482d872cd013a32ae919a8c18a187b59",
-        "kind": "pose",
-        "cardId": "kfb_disco_demon"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_demon.figure.json",
-        "sha256": "fc148f8519f6200aa9c0402820b20ec9e0ad1f1380e99895512fad7d3c52f95f",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_demon"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K12/data/disco_demon.k12.figure.json",
-        "sha256": "dfcd6d6654aa828fb2d03d096cd521af2ec6e4691fcc1cf7e26b336e0cbcc4f0",
-        "kind": "scene_variant",
-        "cardId": "kfb_disco_demon_k12"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_angriff.pose.figure.json",
-        "sha256": "c773f97a0ff25c8609ed260c37d7658b86fcd73d3929f4a6743e96d276545054",
-        "kind": "pose",
-        "cardId": "kfb_disco_demon_k13_angriff"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_death.pose.figure.json",
-        "sha256": "c40f5646571fa2f9965506ef2c10e41baf244efff37bcee264d8969e16705b03",
-        "kind": "pose",
-        "cardId": "kfb_disco_demon_k13_death"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_idle.pose.figure.json",
-        "sha256": "b0090dfd935c3c27f3bae381c903ccfa07ed6fb90aa0dfd58b198a05f8347b2f",
-        "kind": "pose",
-        "cardId": "kfb_disco_demon_k13_idle"
       }
     ],
     "profileRefs": [],
@@ -307,13 +228,6 @@
         "rigClass": "Rig_Large"
       },
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "status": "SOURCE"
-    },
-    "licences": {
-      "v": {
-        "body": "KayKit Mystery (Kauf) → privat; Tanz-Clips Motion Library v2 (Mixamo-Ableitung, nur Laufzeit) → privat"
-      },
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_demon.figure.json",
       "status": "SOURCE"
     }
   },
@@ -370,10 +284,6 @@
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
       "tag": "SOURCE"
     },
-    "appearance.licences": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_demon.figure.json",
-      "tag": "SOURCE"
-    },
     "chatter.instrument": {
       "source": null,
       "tag": "todo"
@@ -411,7 +321,7 @@
       "tag": "SOURCE"
     },
     "performance.animations": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.demon_lord.clips; KFB_HUB/50_BLENDER/K12/data/disco_demon.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.demon.clip",
+      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.demon_lord.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.demon.clip",
       "tag": "SOURCE"
     },
     "personality.quirks": {
@@ -439,11 +349,11 @@
       "tag": "SOURCE"
     },
     "story.sceneNotes": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_demon.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_demon.k12.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_angriff.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_death.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_idle.pose.figure.json#story",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_demon.figure.json#story",
       "tag": "SOURCE"
     },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/K12/data/disco_demon.k12.figure.json; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_angriff.pose.figure.json; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_death.pose.figure.json; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/demon_idle.pose.figure.json",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_demon.figure.json",
       "tag": "SOURCE"
     },
     "voice.castingReason": {

@@ -79,11 +79,8 @@
       "status": "SOURCE"
     },
     "sceneNotes": {
-      "v": [
-        "The KayfaBizarros · Orc Band (RA resident-band-module-01) – Band-Darsteller mit Instrument an der Halterung",
-        "B50 Wrestling (ra_fight_01 / Backlog P3): Raider gegen Brute im Ring mit Gummiseilen"
-      ],
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.figure.json#story; KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.proof.figure.json#story; KFB_HUB/50_BLENDER/B51/data/brawl_brute.figure.json#story; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/wrestling_ring_01/fight_brute.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_angriff.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_death.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_idle.pose.figure.json#story",
+      "v": "B50 Wrestling (ra_fight_01 / Backlog P3): Raider gegen Brute im Ring mit Gummiseilen",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/wrestling_ring_01/fight_brute.figure.json#story",
       "status": "SOURCE"
     }
   },
@@ -393,119 +390,18 @@
       "status": "todo",
       "note": "per-world costume variants proposed in CS-44 (kfb.character-card/1 'variants'), none authored"
     },
-    "baseModel": {
-      "v": {
-        "path": "media/3D_Assets/KayKit_Mystery_Series6/2 - August 2025 - Orc Brute/OrcBrute.glb",
-        "ref": "main",
-        "blob": "1b56aac3d98cc978bd1311ddc61f1260a870494d",
-        "sha256": "ee4aecd0c60d72ab49e4028dc4a30b8445a00f8401988463bab5589f4be27c94",
-        "note": "NEVER load directly (F8); V-345.3 source of truth"
-      },
-      "src": "KFB_HUB/50_BLENDER/ORC/data/orc_brute.figure.orc.json#body.rawSource",
-      "status": "SOURCE"
-    },
     "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.figure.json",
-        "sha256": "b8bbe889fb8477ee0f87c604ccb08cc5c62f28c5df713cda2acddc6f91b81c50",
-        "kind": "scene_variant",
-        "cardId": "kfb_band_drummer"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/scenelet/band_drummer.figure.json",
-        "sha256": "b8bbe889fb8477ee0f87c604ccb08cc5c62f28c5df713cda2acddc6f91b81c50",
-        "kind": "duplicate",
-        "cardId": "kfb_band_drummer"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.proof.figure.json",
-        "sha256": "bede6e12b9ce3dcabd75b7d7604d5a57f48bbe0cde372d892b09ab682038bad9",
-        "kind": "pose",
-        "cardId": "kfb_band_drummer_pose"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B51/data/brawl_brute.figure.json",
-        "sha256": "70307b776bc8fed0dca1ce94bf7428b12b165dd2c27d25601d69a3fe1e55acda",
-        "kind": "scene_variant",
-        "cardId": "kfb_brawl_brute"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B51/scenelet/brawl_brute.figure.json",
-        "sha256": "70307b776bc8fed0dca1ce94bf7428b12b165dd2c27d25601d69a3fe1e55acda",
-        "kind": "duplicate",
-        "cardId": "kfb_brawl_brute"
-      },
       {
         "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/wrestling_ring_01/fight_brute.figure.json",
         "sha256": "eecc6f16fe12f78705cf6ce140bc4d69b537e019125e2e20ce909d7092a36742",
-        "kind": "duplicate",
-        "cardId": "kfb_fight_brute"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/wrestling/data/fight_brute.figure.json",
-        "sha256": "eecc6f16fe12f78705cf6ce140bc4d69b537e019125e2e20ce909d7092a36742",
         "kind": "scene_variant",
         "cardId": "kfb_fight_brute"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/wrestling/data/fight_brute_pose_box.figure.json",
-        "sha256": "f0ce1a93724b353d60c12c1caa6d3a5aade89beedd60afe8a1dd7a6de9e52880",
-        "kind": "pose",
-        "cardId": "kfb_fight_brute"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/wrestling/hammer/fight_brute_hammer.figure.json",
-        "sha256": "e0ea956495ee11a81b46e83332952f5fcb1b7ba1bfe39e521a5a1414f15ba0f4",
-        "kind": "duplicate",
-        "cardId": "kfb_fight_brute"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/wrestling/scenelet/fight_brute.figure.json",
-        "sha256": "eecc6f16fe12f78705cf6ce140bc4d69b537e019125e2e20ce909d7092a36742",
-        "kind": "duplicate",
-        "cardId": "kfb_fight_brute"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_angriff.pose.figure.json",
-        "sha256": "b9f2db5761fad3a2b083be22cd8d89a29face9dfff2dc9f84ae61d49fbb21532",
-        "kind": "pose",
-        "cardId": "kfb_fight_brute_k13_angriff"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_death.pose.figure.json",
-        "sha256": "6ac40ca9c880a74bced8dc52c9ab1317f14caeb3648aceb8f996665d6660946e",
-        "kind": "pose",
-        "cardId": "kfb_fight_brute_k13_death"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_idle.pose.figure.json",
-        "sha256": "a489ff26fbe31f6d8e98d2ad46a4146483e737f0a8c40eb039f8f726d4fbeddf",
-        "kind": "pose",
-        "cardId": "kfb_fight_brute_k13_idle"
       },
       {
         "path": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/figures/orc_brute.figure.json",
         "sha256": "fdb1973916e1d053baf699db8fd4a5d9f25276231acef128ffcaa1ddbd7c6478",
         "kind": "canonical",
         "cardId": "orc_brute"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORC/data/orc_brute.figure.orc.json",
-        "sha256": "0dff36135c4d45b314c089e59aba946db4777d3050a5b63a9e25a42ca019b212",
-        "kind": "scene_variant",
-        "cardId": "orc_brute"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/scenelet/orc_brute.figure.orc.json",
-        "sha256": "0dff36135c4d45b314c089e59aba946db4777d3050a5b63a9e25a42ca019b212",
-        "kind": "duplicate",
-        "cardId": "orc_brute"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORC/data/orc_brute_b.figure.orc.json",
-        "sha256": "532b1b6f763a3a787104dc87e89ab5caaca6596d22d10ea71bdad9389c9d6425",
-        "kind": "state",
-        "cardId": "orc_brute_b"
       }
     ],
     "profileRefs": [],
@@ -515,13 +411,6 @@
         "rigClass": "Rig_Large"
       },
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "status": "SOURCE"
-    },
-    "licences": {
-      "v": {
-        "body": null
-      },
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.figure.json",
       "status": "SOURCE"
     }
   },
@@ -655,15 +544,8 @@
     "Orc",
     "OrcBrute.kfb-eyes.r1",
     "brute",
-    "kfb_band_drummer",
-    "kfb_band_drummer_pose",
-    "kfb_brawl_brute",
     "kfb_fight_brute",
-    "kfb_fight_brute_k13_angriff",
-    "kfb_fight_brute_k13_death",
-    "kfb_fight_brute_k13_idle",
     "orc-brute",
-    "orc_brute_b",
     "orcbrute"
   ],
   "additions": {
@@ -807,53 +689,11 @@
       "src": "KFB_HUB/60_CAST/cast.r1.json#actors.orc_brute.variant_assets.fight"
     },
     {
-      "id": "kfb_band_drummer_pose",
-      "type": "scene_variant",
-      "label": "Trommler · Orc Brute A",
-      "card": "KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.proof.figure.json",
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.proof.figure.json#id"
-    },
-    {
-      "id": "kfb_brawl_brute",
-      "type": "scene_variant",
-      "label": "Orc Brute · Ringer",
-      "card": "KFB_HUB/50_BLENDER/B51/data/brawl_brute.figure.json",
-      "src": "KFB_HUB/50_BLENDER/B51/data/brawl_brute.figure.json#id"
-    },
-    {
       "id": "kfb_fight_brute",
       "type": "scene_variant",
       "label": "Orc Brute · Ringer",
       "card": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/wrestling_ring_01/fight_brute.figure.json",
       "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/wrestling_ring_01/fight_brute.figure.json#id"
-    },
-    {
-      "id": "kfb_fight_brute_k13_angriff",
-      "type": "pose",
-      "label": "Orc Brute · Ringer · K13 Pose angriff",
-      "card": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_angriff.pose.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_angriff.pose.figure.json#id"
-    },
-    {
-      "id": "kfb_fight_brute_k13_death",
-      "type": "pose",
-      "label": "Orc Brute · Ringer · K13 Pose death",
-      "card": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_death.pose.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_death.pose.figure.json#id"
-    },
-    {
-      "id": "kfb_fight_brute_k13_idle",
-      "type": "pose",
-      "label": "Orc Brute · Ringer · K13 Pose idle",
-      "card": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_idle.pose.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_idle.pose.figure.json#id"
-    },
-    {
-      "id": "orc_brute_b",
-      "type": "texture",
-      "label": "Orc Brute",
-      "card": "KFB_HUB/50_BLENDER/ORC/data/orc_brute_b.figure.orc.json",
-      "src": "KFB_HUB/50_BLENDER/ORC/data/orc_brute_b.figure.orc.json#id"
     },
     {
       "id": "resident-band-module-01_drummer",
@@ -945,10 +785,6 @@
       "source": "aliases.json (evidence per alias)",
       "tag": "SOURCE"
     },
-    "appearance.baseModel": {
-      "source": "KFB_HUB/50_BLENDER/ORC/data/orc_brute.figure.orc.json#body.rawSource",
-      "tag": "SOURCE"
-    },
     "appearance.colours": {
       "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/orc_brute.character.json (seed; src CS-42 eyesOf; Lab figures-b2/catalog.json)",
       "tag": "SOURCE",
@@ -970,10 +806,6 @@
     },
     "appearance.kitModel": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "tag": "SOURCE"
-    },
-    "appearance.licences": {
-      "source": "KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.figure.json",
       "tag": "SOURCE"
     },
     "appearance.renderStyle.clayProfile": {
@@ -1191,7 +1023,7 @@
       "seedStatus": "SOURCE"
     },
     "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.figure.json#story; KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.proof.figure.json#story; KFB_HUB/50_BLENDER/B51/data/brawl_brute.figure.json#story; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/wrestling_ring_01/fight_brute.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_angriff.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_death.pose.figure.json#story; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_idle.pose.figure.json#story",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/wrestling_ring_01/fight_brute.figure.json#story",
       "tag": "SOURCE"
     },
     "story.worldLogicRule": {
@@ -1200,7 +1032,7 @@
       "seedStatus": "DESIGN"
     },
     "variants": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json; KFB_HUB/50_BLENDER/ORKBAND/data/band_drummer.proof.figure.json; KFB_HUB/50_BLENDER/B51/data/brawl_brute.figure.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/wrestling_ring_01/fight_brute.figure.json; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_angriff.pose.figure.json; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_death.pose.figure.json; KFB_HUB/50_BLENDER/K13/_privat_kauf_asset/pose/brute_idle.pose.figure.json; KFB_HUB/50_BLENDER/ORC/data/orc_brute_b.figure.orc.json; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-band-module-01.json",
+      "source": "KFB_HUB/60_CAST/cast.r1.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/wrestling_ring_01/fight_brute.figure.json; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-band-module-01.json",
       "tag": "SOURCE"
     },
     "voice.castingReason": {

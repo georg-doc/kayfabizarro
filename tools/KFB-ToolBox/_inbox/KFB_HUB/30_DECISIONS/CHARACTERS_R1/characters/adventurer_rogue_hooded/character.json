@@ -11,24 +11,16 @@
     },
     "aliases": {
       "v": [
-        "adventurer-rogue-hooded",
-        "kfb_camp_rogue_hooded"
+        "adventurer-rogue-hooded"
       ],
       "src": "aliases.json",
       "status": "SOURCE"
     }
   },
   "aliases": [
-    "adventurer-rogue-hooded",
-    "kfb_camp_rogue_hooded"
+    "adventurer-rogue-hooded"
   ],
-  "story": {
-    "sceneNotes": {
-      "v": "B48 (V-556): RPG-Gruppe im Lager vor dem Dungeon-Portal, Alltag statt Heldentat",
-      "src": "KFB_HUB/50_BLENDER/B48/data/rogue_hooded.figure.json#story",
-      "status": "SOURCE"
-    }
-  },
+  "story": {},
   "lore": {},
   "personality": {},
   "dialogue": {},
@@ -59,37 +51,10 @@
   },
   "dioramas": [],
   "songs": [],
-  "variants": [
-    {
-      "id": "kfb_camp_rogue_hooded",
-      "type": "scene_variant",
-      "label": "Schurke mit Kapuze · döst",
-      "card": "KFB_HUB/50_BLENDER/B48/data/rogue_hooded.figure.json",
-      "src": "KFB_HUB/50_BLENDER/B48/data/rogue_hooded.figure.json#id"
-    }
-  ],
+  "variants": [],
   "memory": {},
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/data/rogue_hooded.figure.json",
-        "sha256": "f3400f8ebc679efb267b5b019985d69106d665e66cdc98958bd3dece3dc8a098",
-        "kind": "canonical",
-        "cardId": "kfb_camp_rogue_hooded"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/data/rogue_hooded_pose_camp.figure.json",
-        "sha256": "aa948e3accd91fc2ab7c59dd701ebb2ae12edc02eb1ccf7085c52ee7c1793d41",
-        "kind": "pose",
-        "cardId": "kfb_camp_rogue_hooded"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/scenelet/rogue_hooded.figure.json",
-        "sha256": "f3400f8ebc679efb267b5b019985d69106d665e66cdc98958bd3dece3dc8a098",
-        "kind": "duplicate",
-        "cardId": "kfb_camp_rogue_hooded"
-      }
-    ],
+    "figureRefs": [],
     "profileRefs": [],
     "kitModel": {
       "v": {
@@ -100,16 +65,7 @@
       "status": "SOURCE"
     }
   },
-  "performance": {
-    "animations": {
-      "v": [
-        "kfb_camp_doze_a",
-        "Idle_A_camp"
-      ],
-      "src": "KFB_HUB/50_BLENDER/B48/data/rogue_hooded.figure.json#clips",
-      "status": "SOURCE"
-    }
-  },
+  "performance": {},
   "views": {
     "dramatis_personae": {
       "present": false,
@@ -131,9 +87,9 @@
     "preferences.biome": "todo",
     "dioramas": "todo",
     "memory.relationships": "todo",
-    "appearance.figureRefs": "filled",
-    "variants": "filled",
-    "performance.animations": "filled",
+    "appearance.figureRefs": "todo",
+    "variants": "todo",
+    "performance.animations": "todo",
     "songs": "todo"
   },
   "todoFields": [
@@ -146,6 +102,9 @@
     "preferences.biome",
     "dioramas",
     "memory.relationships",
+    "appearance.figureRefs",
+    "variants",
+    "performance.animations",
     "songs"
   ],
   "provenance": {
@@ -154,8 +113,8 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "appearance.kitModel": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/rig-medium-actors.v0.json",
@@ -186,8 +145,8 @@
       "tag": "todo"
     },
     "performance.animations": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/rogue_hooded.figure.json#clips",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "personality.quirks": {
       "source": null,
@@ -209,13 +168,9 @@
       "source": null,
       "tag": "todo"
     },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/rogue_hooded.figure.json#story",
-      "tag": "SOURCE"
-    },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/rogue_hooded.figure.json",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "voice.spec": {
       "source": null,

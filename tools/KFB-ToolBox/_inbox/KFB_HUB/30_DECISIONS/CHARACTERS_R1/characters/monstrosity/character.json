@@ -16,16 +16,14 @@
     },
     "aliases": {
       "v": [
-        "monster",
-        "monstrosity_b"
+        "monster"
       ],
       "src": "aliases.json",
       "status": "SOURCE"
     }
   },
   "aliases": [
-    "monster",
-    "monstrosity_b"
+    "monster"
   ],
   "story": {
     "inWorldRole": {
@@ -42,48 +40,6 @@
     }
   },
   "lore": {},
-  "appearance": {
-    "baseModel": {
-      "v": {
-        "path": "media/3D_Assets/KayKit_Mystery_Series6/4 - October 2025 - Monstrosity/Monstrosity.glb",
-        "ref": "main",
-        "blob": "ff8e7d74026b808a3bedeab4bece830df116a4bc",
-        "sha256": "612439d9496d1008abe2abf3b5f609fd3be59c00958def4f1b59adfcabb0d51f",
-        "note": "NEVER load directly"
-      },
-      "src": "KFB_HUB/50_BLENDER/B33/data/monstrosity.figure.b33.json#body.rawSource",
-      "status": "SOURCE"
-    },
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/figures/monstrosity.figure.json",
-        "sha256": "05201305bff09a590e18c36e7425ddf080992912076a4e41f3a0fa8859839ead",
-        "kind": "canonical",
-        "cardId": "monstrosity"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B33/data/monstrosity.figure.b33.json",
-        "sha256": "40a096d85fde8a7d4cb8243e26707094332fafe2e02ae9d6bd31ed18a5abcad4",
-        "kind": "scene_variant",
-        "cardId": "monstrosity"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B33/data/monstrosity_b.figure.b33.json",
-        "sha256": "792ddb669c7af4421bbee02cc49c529a94b283cd8b65d66d98155d8fafb22386",
-        "kind": "state",
-        "cardId": "monstrosity_b"
-      }
-    ],
-    "profileRefs": [],
-    "kitModel": {
-      "v": {
-        "path": "media/3D_Assets/KayKit_Mystery_Series6/4 - October 2025 - Monstrosity/Monstrosity.glb",
-        "rigClass": "Rig_Large"
-      },
-      "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "status": "SOURCE"
-    }
-  },
   "personality": {},
   "dialogue": {
     "speechPatterns": {
@@ -199,15 +155,7 @@
       "src": "KFB_HUB/30_DECISIONS/replies/voice_casting.r1.json#figures[monstrosity].goldenLine"
     }
   ],
-  "variants": [
-    {
-      "id": "monstrosity_b",
-      "type": "texture",
-      "label": "Monstrosity",
-      "card": "KFB_HUB/50_BLENDER/B33/data/monstrosity_b.figure.b33.json",
-      "src": "KFB_HUB/50_BLENDER/B33/data/monstrosity_b.figure.b33.json#id"
-    }
-  ],
+  "variants": [],
   "memory": {
     "relationships": {
       "v": [
@@ -215,6 +163,25 @@
         "Bauernwerkzeug als Waffe — Gegenstück zur Farmers-Vignette"
       ],
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js#RESIDENTS.monstrosity.relationships",
+      "status": "SOURCE"
+    }
+  },
+  "appearance": {
+    "figureRefs": [
+      {
+        "path": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/figures/monstrosity.figure.json",
+        "sha256": "05201305bff09a590e18c36e7425ddf080992912076a4e41f3a0fa8859839ead",
+        "kind": "canonical",
+        "cardId": "monstrosity"
+      }
+    ],
+    "profileRefs": [],
+    "kitModel": {
+      "v": {
+        "path": "media/3D_Assets/KayKit_Mystery_Series6/4 - October 2025 - Monstrosity/Monstrosity.glb",
+        "rigClass": "Rig_Large"
+      },
+      "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
       "status": "SOURCE"
     }
   },
@@ -247,7 +214,7 @@
     "dioramas": "filled",
     "memory.relationships": "filled",
     "appearance.figureRefs": "filled",
-    "variants": "filled",
+    "variants": "todo",
     "performance.animations": "todo",
     "songs": "filled"
   },
@@ -257,15 +224,12 @@
     "chatter.instrument",
     "preferences.weapons",
     "preferences.biome",
+    "variants",
     "performance.animations"
   ],
   "provenance": {
     "aliases": {
       "source": "aliases.json (evidence per alias)",
-      "tag": "SOURCE"
-    },
-    "appearance.baseModel": {
-      "source": "KFB_HUB/50_BLENDER/B33/data/monstrosity.figure.b33.json#body.rawSource",
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
@@ -337,8 +301,8 @@
       "tag": "SOURCE"
     },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/B33/data/monstrosity_b.figure.b33.json",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "voice.castingReason": {
       "source": "KFB_HUB/30_DECISIONS/replies/voice_casting.r1.json#figures[monstrosity].reason",

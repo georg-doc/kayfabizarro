@@ -17,10 +17,7 @@
     "aliases": {
       "v": [
         "Witch_NoEyes",
-        "kfb_disco_witch",
-        "kfb_disco_witch_k12",
-        "witch_a",
-        "witch_b"
+        "kfb_disco_witch"
       ],
       "src": "aliases.json",
       "status": "SOURCE"
@@ -28,17 +25,12 @@
   },
   "aliases": [
     "Witch_NoEyes",
-    "kfb_disco_witch",
-    "kfb_disco_witch_k12",
-    "witch_a",
-    "witch_b"
+    "kfb_disco_witch"
   ],
   "story": {
     "sceneNotes": {
-      "v": [
-        "B50 Disco (ra_disco_01): Straßenparty, bpm 100, HIT 1 alle Chicken Dance"
-      ],
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_witch.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_witch.k12.figure.json#story",
+      "v": "B50 Disco (ra_disco_01): Straßenparty, bpm 100, HIT 1 alle Chicken Dance",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_witch.figure.json#story",
       "status": "SOURCE"
     },
     "inWorldRole": {
@@ -56,15 +48,9 @@
     "animations": {
       "v": [
         "Tanz-Clips aus ra_disco_01 (Motion Library v2, privat) + Idle_A",
-        "list",
-        "cues",
-        "runtimeOnly",
-        "floorLift",
-        "floorLiftNote",
-        "floorLiftReport",
         "kfb_dance_samba_a"
       ],
-      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.witch.clips; KFB_HUB/50_BLENDER/K12/data/disco_witch.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.witch.clip",
+      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.witch.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.witch.clip",
       "status": "SOURCE"
     }
   },
@@ -195,25 +181,11 @@
   ],
   "variants": [
     {
-      "id": "kfb_disco_witch_k12",
+      "id": "kfb_disco_witch",
       "type": "scene_variant",
       "label": "Hexe · tanzt Samba",
-      "card": "KFB_HUB/50_BLENDER/K12/data/disco_witch.k12.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K12/data/disco_witch.k12.figure.json#id"
-    },
-    {
-      "id": "witch_a",
-      "type": "scene_variant",
-      "label": "Hexe A (Duo, Textur A)",
-      "card": "KFB_HUB/50_BLENDER/B32/data/witch_a.figure.b32.json",
-      "src": "KFB_HUB/50_BLENDER/B32/data/witch_a.figure.b32.json#id"
-    },
-    {
-      "id": "witch_b",
-      "type": "texture",
-      "label": "Hexe B (Duo, Textur B)",
-      "card": "KFB_HUB/50_BLENDER/B32/data/witch_b.figure.b32.json",
-      "src": "KFB_HUB/50_BLENDER/B32/data/witch_b.figure.b32.json#id"
+      "card": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_witch.figure.json",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_witch.figure.json#id"
     }
   ],
   "memory": {
@@ -231,50 +203,14 @@
       {
         "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_witch.figure.json",
         "sha256": "6963b18d34cb48f75514f0e3d0781d7c7fc34ab02695dc081490e964d0e5555d",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_witch"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_witch.figure.json",
-        "sha256": "6963b18d34cb48f75514f0e3d0781d7c7fc34ab02695dc081490e964d0e5555d",
         "kind": "scene_variant",
         "cardId": "kfb_disco_witch"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_witch_pose_dance.figure.json",
-        "sha256": "d7d4631e67eeb4b2c3f12707ca677df53d8084d439b98515d69ee341208dd7aa",
-        "kind": "pose",
-        "cardId": "kfb_disco_witch"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_witch.figure.json",
-        "sha256": "6963b18d34cb48f75514f0e3d0781d7c7fc34ab02695dc081490e964d0e5555d",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_witch"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K12/data/disco_witch.k12.figure.json",
-        "sha256": "eae25af8fdadc74e4774a1fa82926472e7e913828fc35ebe21f7c4ffd26c55d1",
-        "kind": "scene_variant",
-        "cardId": "kfb_disco_witch_k12"
       },
       {
         "path": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/figures/witch.figure.json",
         "sha256": "7edbbe007532d6459879c6afb721a810c69568c4bc66112ae7901574c294653b",
         "kind": "canonical",
         "cardId": "witch"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B32/data/witch_a.figure.b32.json",
-        "sha256": "db800b8186938bfd8b388a513c52b84c8a4abdfb65c7c966555a08f19a4f4c8d",
-        "kind": "scene_variant",
-        "cardId": "witch_a"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B32/data/witch_b.figure.b32.json",
-        "sha256": "a3045c809159e00fbd04f688d979356fbd8a2da5c69dfbd92095ddbdfe315324",
-        "kind": "state",
-        "cardId": "witch_b"
       }
     ],
     "profileRefs": [],
@@ -284,13 +220,6 @@
         "rigClass": "Rig_Medium"
       },
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "status": "SOURCE"
-    },
-    "licences": {
-      "v": {
-        "body": "KayKit Mystery (Kauf) → privat; Tanz-Clips Motion Library v2 (Mixamo-Ableitung, nur Laufzeit) → privat"
-      },
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_witch.figure.json",
       "status": "SOURCE"
     }
   },
@@ -347,10 +276,6 @@
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
       "tag": "SOURCE"
     },
-    "appearance.licences": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_witch.figure.json",
-      "tag": "SOURCE"
-    },
     "chatter.instrument": {
       "source": null,
       "tag": "todo"
@@ -388,7 +313,7 @@
       "tag": "SOURCE"
     },
     "performance.animations": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.witch.clips; KFB_HUB/50_BLENDER/K12/data/disco_witch.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.witch.clip",
+      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.witch.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.witch.clip",
       "tag": "SOURCE"
     },
     "personality.quirks": {
@@ -416,11 +341,11 @@
       "tag": "SOURCE"
     },
     "story.sceneNotes": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_witch.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_witch.k12.figure.json#story",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_witch.figure.json#story",
       "tag": "SOURCE"
     },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/K12/data/disco_witch.k12.figure.json; KFB_HUB/50_BLENDER/B32/data/witch_a.figure.b32.json; KFB_HUB/50_BLENDER/B32/data/witch_b.figure.b32.json",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_witch.figure.json",
       "tag": "SOURCE"
     },
     "voice.castingReason": {

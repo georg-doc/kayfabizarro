@@ -9,28 +9,13 @@
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json#actors.clown.label",
       "status": "SOURCE"
     },
-    "displayName": {
-      "v": "Clown · jongliert vor dem Zirkuszelt",
-      "src": "KFB_HUB/50_BLENDER/B50/clown/data/clown.figure.json#displayName",
-      "status": "SOURCE"
-    },
     "aliases": {
-      "v": [
-        "kfb_clown"
-      ],
-      "src": "aliases.json",
-      "status": "SOURCE"
+      "v": null,
+      "status": "todo"
     }
   },
-  "aliases": [
-    "kfb_clown"
-  ],
+  "aliases": [],
   "story": {
-    "sceneNotes": {
-      "v": "B50 Clown (Backlog P2): J5-Jonglage (Kaskade, Stopp, Reden, Weiter) mit Keulen, Donuts oder Süßigkeiten",
-      "src": "KFB_HUB/50_BLENDER/B50/clown/data/clown.figure.json#story",
-      "status": "SOURCE"
-    },
     "inWorldRole": {
       "v": "Performer · Zirkus / Jahrmarkt",
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js#RESIDENTS.clown.townRole",
@@ -44,15 +29,8 @@
       "status": "SOURCE"
     },
     "animations": {
-      "v": [
-        "J5-Jonglage (cascade3_d, stop, talk, resume) + Idle_A; Requisiten-Spuren pin/donut/candy",
-        "kfb_clown_juggle_cascade3_d",
-        "kfb_clown_juggle_stop_j5",
-        "kfb_clown_juggle_talk_j5",
-        "kfb_clown_juggle_resume_j5",
-        "Idle_A"
-      ],
-      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.clown.clips; KFB_HUB/50_BLENDER/B50/clown/data/clown.figure.json#clips",
+      "v": "J5-Jonglage (cascade3_d, stop, talk, resume) + Idle_A; Requisiten-Spuren pin/donut/candy",
+      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.clown.clips",
       "status": "SOURCE"
     }
   },
@@ -166,26 +144,7 @@
     }
   },
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/clown/data/clown.figure.json",
-        "sha256": "bb3d4dcbead0e72293566ec777daa17246b0fca79ce37f949a1d0f8e5ea2097c",
-        "kind": "canonical",
-        "cardId": "kfb_clown"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/clown/data/clown_pose_juggle.figure.json",
-        "sha256": "f792711f21b27ea13496b9ae7aeef556438836b0ab723f05ccd44db6deb16c21",
-        "kind": "pose",
-        "cardId": "kfb_clown"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/clown/scenelet/clown.figure.json",
-        "sha256": "bb3d4dcbead0e72293566ec777daa17246b0fca79ce37f949a1d0f8e5ea2097c",
-        "kind": "duplicate",
-        "cardId": "kfb_clown"
-      }
-    ],
+    "figureRefs": [],
     "profileRefs": [],
     "kitModel": {
       "v": {
@@ -193,13 +152,6 @@
         "rigClass": "Rig_Medium"
       },
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "status": "SOURCE"
-    },
-    "licences": {
-      "v": {
-        "body": "KayKit Mystery S4 Clown (Kauf) → privat; J5-Clips eigen (Motion Forge #381)"
-      },
-      "src": "KFB_HUB/50_BLENDER/B50/clown/data/clown.figure.json",
       "status": "SOURCE"
     }
   },
@@ -227,7 +179,7 @@
     "preferences.biome": "filled",
     "dioramas": "filled",
     "memory.relationships": "filled",
-    "appearance.figureRefs": "filled",
+    "appearance.figureRefs": "todo",
     "variants": "todo",
     "performance.animations": "filled",
     "songs": "filled"
@@ -236,6 +188,7 @@
     "story.background",
     "personality.quirks",
     "chatter.instrument",
+    "appearance.figureRefs",
     "variants"
   ],
   "provenance": {
@@ -244,15 +197,11 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "appearance.kitModel": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "tag": "SOURCE"
-    },
-    "appearance.licences": {
-      "source": "KFB_HUB/50_BLENDER/B50/clown/data/clown.figure.json",
       "tag": "SOURCE"
     },
     "chatter.instrument": {
@@ -265,10 +214,6 @@
     },
     "dioramas": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js",
-      "tag": "SOURCE"
-    },
-    "identity.displayName": {
-      "source": "KFB_HUB/50_BLENDER/B50/clown/data/clown.figure.json#displayName",
       "tag": "SOURCE"
     },
     "identity.name": {
@@ -288,7 +233,7 @@
       "tag": "SOURCE"
     },
     "performance.animations": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.clown.clips; KFB_HUB/50_BLENDER/B50/clown/data/clown.figure.json#clips",
+      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.clown.clips",
       "tag": "SOURCE"
     },
     "personality.quirks": {
@@ -313,10 +258,6 @@
     },
     "story.inWorldRole": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js#RESIDENTS.clown.townRole",
-      "tag": "SOURCE"
-    },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/B50/clown/data/clown.figure.json#story",
       "tag": "SOURCE"
     },
     "variants": {

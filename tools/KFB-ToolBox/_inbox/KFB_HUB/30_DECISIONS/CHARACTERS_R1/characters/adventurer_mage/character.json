@@ -11,24 +11,16 @@
     },
     "aliases": {
       "v": [
-        "adventurer-mage",
-        "kfb_camp_mage"
+        "adventurer-mage"
       ],
       "src": "aliases.json",
       "status": "SOURCE"
     }
   },
   "aliases": [
-    "adventurer-mage",
-    "kfb_camp_mage"
+    "adventurer-mage"
   ],
-  "story": {
-    "sceneNotes": {
-      "v": "B48 (V-556): RPG-Gruppe im Lager vor dem Dungeon-Portal, Alltag statt Heldentat",
-      "src": "KFB_HUB/50_BLENDER/B48/data/mage.figure.json#story",
-      "status": "SOURCE"
-    }
-  },
+  "story": {},
   "lore": {},
   "personality": {},
   "dialogue": {},
@@ -49,9 +41,8 @@
   },
   "preferences": {
     "weapons": {
-      "v": "KFB_mage_staff",
-      "src": "KFB_HUB/50_BLENDER/B48/data/mage.figure.json#props",
-      "status": "PREFILL"
+      "v": null,
+      "status": "todo"
     },
     "biome": {
       "v": null,
@@ -60,37 +51,10 @@
   },
   "dioramas": [],
   "songs": [],
-  "variants": [
-    {
-      "id": "kfb_camp_mage",
-      "type": "scene_variant",
-      "label": "Magierin · studiert die Karte",
-      "card": "KFB_HUB/50_BLENDER/B48/data/mage.figure.json",
-      "src": "KFB_HUB/50_BLENDER/B48/data/mage.figure.json#id"
-    }
-  ],
+  "variants": [],
   "memory": {},
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/data/mage.figure.json",
-        "sha256": "e7b230339ecd34d8fb32bb076c529cdb9ecf1cfe58a782a6c0fc15898d35039e",
-        "kind": "canonical",
-        "cardId": "kfb_camp_mage"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/data/mage_pose_camp.figure.json",
-        "sha256": "7b245d613f66e4de9c4d6ac409a464b354fb0d56bd63411863e21f23dcf55876",
-        "kind": "pose",
-        "cardId": "kfb_camp_mage"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/scenelet/mage.figure.json",
-        "sha256": "e7b230339ecd34d8fb32bb076c529cdb9ecf1cfe58a782a6c0fc15898d35039e",
-        "kind": "duplicate",
-        "cardId": "kfb_camp_mage"
-      }
-    ],
+    "figureRefs": [],
     "profileRefs": [],
     "kitModel": {
       "v": {
@@ -101,18 +65,7 @@
       "status": "SOURCE"
     }
   },
-  "performance": {
-    "animations": {
-      "v": [
-        "kfb_camp_map_a",
-        "kfb_spell_frostbolt_a",
-        "kfb_spell_fireball_a",
-        "Idle_A_camp"
-      ],
-      "src": "KFB_HUB/50_BLENDER/B48/data/mage.figure.json#clips",
-      "status": "SOURCE"
-    }
-  },
+  "performance": {},
   "views": {
     "dramatis_personae": {
       "present": false,
@@ -130,13 +83,13 @@
     "dialogue.speechPatterns": "todo",
     "voice.spec": "todo",
     "chatter.instrument": "todo",
-    "preferences.weapons": "filled",
+    "preferences.weapons": "todo",
     "preferences.biome": "todo",
     "dioramas": "todo",
     "memory.relationships": "todo",
-    "appearance.figureRefs": "filled",
-    "variants": "filled",
-    "performance.animations": "filled",
+    "appearance.figureRefs": "todo",
+    "variants": "todo",
+    "performance.animations": "todo",
     "songs": "todo"
   },
   "todoFields": [
@@ -145,9 +98,13 @@
     "dialogue.speechPatterns",
     "voice.spec",
     "chatter.instrument",
+    "preferences.weapons",
     "preferences.biome",
     "dioramas",
     "memory.relationships",
+    "appearance.figureRefs",
+    "variants",
+    "performance.animations",
     "songs"
   ],
   "provenance": {
@@ -156,8 +113,8 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "appearance.kitModel": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/rig-medium-actors.v0.json",
@@ -188,8 +145,8 @@
       "tag": "todo"
     },
     "performance.animations": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/mage.figure.json#clips",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "personality.quirks": {
       "source": null,
@@ -200,8 +157,8 @@
       "tag": "todo"
     },
     "preferences.weapons": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/mage.figure.json#props",
-      "tag": "PREFILL"
+      "source": null,
+      "tag": "todo"
     },
     "songs": {
       "source": null,
@@ -211,13 +168,9 @@
       "source": null,
       "tag": "todo"
     },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/mage.figure.json#story",
-      "tag": "SOURCE"
-    },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/mage.figure.json",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "voice.spec": {
       "source": null,

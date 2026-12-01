@@ -9,36 +9,13 @@
       "src": "KFB_HUB/60_CAST/cast.r1.json#actors.orc_legacy_b.label",
       "status": "SOURCE"
     },
-    "displayName": {
-      "v": "Bandleader · Legacy Orc B",
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.figure.json#displayName",
-      "status": "SOURCE"
-    },
     "aliases": {
-      "v": [
-        "kfb_band_leader",
-        "kfb_band_leader_pose",
-        "kfb_orc_legacy_b"
-      ],
-      "src": "aliases.json",
-      "status": "SOURCE"
+      "v": null,
+      "status": "todo"
     }
   },
-  "aliases": [
-    "kfb_band_leader",
-    "kfb_band_leader_pose",
-    "kfb_orc_legacy_b"
-  ],
-  "story": {
-    "sceneNotes": {
-      "v": [
-        "The KayfaBizarros · Orc Band (RA resident-band-module-01) – Band-Darsteller mit Instrument an der Halterung",
-        "The KayfaBizarros · Orc Band (RA resident-band-module-01) – Bandleader mit Mikro, tanzt „bounce“"
-      ],
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.figure.json#story; KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.proof.figure.json#story; KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_b.figure.json#story",
-      "status": "SOURCE"
-    }
-  },
+  "aliases": [],
+  "story": {},
   "lore": {},
   "personality": {},
   "dialogue": {},
@@ -90,20 +67,6 @@
   "songs": [],
   "variants": [
     {
-      "id": "kfb_band_leader",
-      "type": "scene_variant",
-      "label": "Bandleader · Legacy Orc B",
-      "card": "KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.figure.json",
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.figure.json#id"
-    },
-    {
-      "id": "kfb_band_leader_pose",
-      "type": "scene_variant",
-      "label": "Bandleader · Legacy Orc B",
-      "card": "KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.proof.figure.json",
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.proof.figure.json#id"
-    },
-    {
       "id": "resident-band-module-01_leader",
       "type": "scene_variant",
       "label": "Bandleader · Legacy Orc B",
@@ -121,46 +84,8 @@
     }
   },
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.figure.json",
-        "sha256": "03eba7c50934026acee1396864e2e786dbca1db3e67a599b9208e57ae885fd55",
-        "kind": "scene_variant",
-        "cardId": "kfb_band_leader"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/scenelet/band_leader.figure.json",
-        "sha256": "4994b3be48b557b4b4696ff3a44957cf319877321f577666c348119da2ae2510",
-        "kind": "duplicate",
-        "cardId": "kfb_band_leader"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.proof.figure.json",
-        "sha256": "dfc93d2a47d88ff32beca7f098ff1ca11ceb9877c9816047d73d578d9b144a8d",
-        "kind": "pose",
-        "cardId": "kfb_band_leader_pose"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_b.figure.json",
-        "sha256": "00a68f36866fe66efac2e49e75b093991d7355f148f31abd2337869ddd29f3bb",
-        "kind": "scene_variant",
-        "cardId": "kfb_orc_legacy_b"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/ORKBAND/scenelet/orc_legacy_b.figure.json",
-        "sha256": "00a68f36866fe66efac2e49e75b093991d7355f148f31abd2337869ddd29f3bb",
-        "kind": "canonical",
-        "cardId": "kfb_orc_legacy_b"
-      }
-    ],
-    "profileRefs": [],
-    "licences": {
-      "v": {
-        "body": "KayKit Orc Warband (legacy) – Kay Lousberg; lokal ohne Lizenzdatei → privat behandelt"
-      },
-      "src": "KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_b.figure.json",
-      "status": "SOURCE"
-    }
+    "figureRefs": [],
+    "profileRefs": []
   },
   "performance": {},
   "views": {
@@ -185,7 +110,7 @@
     "preferences.biome": "filled",
     "dioramas": "filled",
     "memory.relationships": "filled",
-    "appearance.figureRefs": "filled",
+    "appearance.figureRefs": "todo",
     "variants": "filled",
     "performance.animations": "todo",
     "songs": "todo"
@@ -197,6 +122,7 @@
     "voice.spec",
     "chatter.instrument",
     "preferences.weapons",
+    "appearance.figureRefs",
     "performance.animations",
     "songs"
   ],
@@ -206,12 +132,8 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
-    },
-    "appearance.licences": {
-      "source": "KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_b.figure.json",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "chatter.instrument": {
       "source": null,
@@ -223,10 +145,6 @@
     },
     "dioramas": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-band-module-01.json; KFB_HUB/65_SCENELETS/band/concept.json",
-      "tag": "SOURCE"
-    },
-    "identity.displayName": {
-      "source": "KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.figure.json#displayName",
       "tag": "SOURCE"
     },
     "identity.name": {
@@ -265,12 +183,8 @@
       "source": null,
       "tag": "todo"
     },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.figure.json#story; KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.proof.figure.json#story; KFB_HUB/50_BLENDER/ORKBAND/data/orc_legacy_b.figure.json#story",
-      "tag": "SOURCE"
-    },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.figure.json; KFB_HUB/50_BLENDER/ORKBAND/data/band_leader.proof.figure.json; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-band-module-01.json",
+      "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-band-module-01.json",
       "tag": "SOURCE"
     },
     "voice.spec": {

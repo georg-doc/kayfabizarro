@@ -2,36 +2,20 @@
   "schema": "kfb.character/1.1",
   "id": "pet_chick",
   "status": "draft-r1",
-  "kind": "cube_pet",
+  "kind": "npc",
   "identity": {
     "name": {
       "v": "Cube Pet Küken",
       "src": "KFB_HUB/60_CAST/cast.r1.json#actors.pet_chick.label",
       "status": "SOURCE"
     },
-    "displayName": {
-      "v": "Küken (Cube Pet)",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/cube_pet_chick.figure.json#displayName",
-      "status": "SOURCE"
-    },
     "aliases": {
-      "v": [
-        "cube_pet_chick_b44"
-      ],
-      "src": "aliases.json",
-      "status": "SOURCE"
+      "v": null,
+      "status": "todo"
     }
   },
-  "aliases": [
-    "cube_pet_chick_b44"
-  ],
-  "story": {
-    "sceneNotes": {
-      "v": "B44 (V-549): Kenney Cube Pet als Hoftier, KFB-Augen statt aufgemalter Augenscheiben, kein Mund.",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/cube_pet_chick.figure.json#story",
-      "status": "SOURCE"
-    }
-  },
+  "aliases": [],
+  "story": {},
   "lore": {},
   "personality": {},
   "dialogue": {},
@@ -56,62 +40,19 @@
       "status": "todo"
     },
     "biome": {
-      "v": "biom_03_Backyard",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01.json#palette.entry",
-      "status": "PREFILL"
+      "v": null,
+      "status": "todo"
     }
   },
-  "dioramas": [
-    {
-      "id": "fluff_farm_01",
-      "role": "idle",
-      "localId": "kueken",
-      "note": null,
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01.json#actors.kueken"
-    }
-  ],
+  "dioramas": [],
   "songs": [],
   "variants": [],
   "memory": {},
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/cube_pet_chick.figure.json",
-        "sha256": "1519f6b29dc30a820ac4ba7e5b2c711708cab573c348544ede3317036256c4c4",
-        "kind": "duplicate",
-        "cardId": "cube_pet_chick_b44"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B44/data/cube_pet_chick.figure.json",
-        "sha256": "1519f6b29dc30a820ac4ba7e5b2c711708cab573c348544ede3317036256c4c4",
-        "kind": "scene_variant",
-        "cardId": "cube_pet_chick_b44"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B44/scenelet/cube_pet_chick.figure.json",
-        "sha256": "1519f6b29dc30a820ac4ba7e5b2c711708cab573c348544ede3317036256c4c4",
-        "kind": "canonical",
-        "cardId": "cube_pet_chick_b44"
-      }
-    ],
-    "profileRefs": [],
-    "licences": {
-      "v": {
-        "body": "Kenney Cube Pets 1.0 – CC0"
-      },
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/cube_pet_chick.figure.json",
-      "status": "SOURCE"
-    }
+    "figureRefs": [],
+    "profileRefs": []
   },
-  "performance": {
-    "animations": {
-      "v": [
-        "idle"
-      ],
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01.json#actors.kueken.clip",
-      "status": "SOURCE"
-    }
-  },
+  "performance": {},
   "views": {
     "dramatis_personae": {
       "present": false,
@@ -130,12 +71,12 @@
     "voice.spec": "todo",
     "chatter.instrument": "todo",
     "preferences.weapons": "todo",
-    "preferences.biome": "filled",
-    "dioramas": "filled",
+    "preferences.biome": "todo",
+    "dioramas": "todo",
     "memory.relationships": "todo",
-    "appearance.figureRefs": "filled",
+    "appearance.figureRefs": "todo",
     "variants": "todo",
-    "performance.animations": "filled",
+    "performance.animations": "todo",
     "songs": "todo"
   },
   "todoFields": [
@@ -145,8 +86,12 @@
     "voice.spec",
     "chatter.instrument",
     "preferences.weapons",
+    "preferences.biome",
+    "dioramas",
     "memory.relationships",
+    "appearance.figureRefs",
     "variants",
+    "performance.animations",
     "songs"
   ],
   "provenance": {
@@ -155,12 +100,8 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
-    },
-    "appearance.licences": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/cube_pet_chick.figure.json",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "chatter.instrument": {
       "source": null,
@@ -171,19 +112,15 @@
       "tag": "todo"
     },
     "dioramas": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01.json",
-      "tag": "SOURCE"
-    },
-    "identity.displayName": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/cube_pet_chick.figure.json#displayName",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "identity.name": {
       "source": "KFB_HUB/60_CAST/cast.r1.json#actors.pet_chick.label",
       "tag": "SOURCE"
     },
     "kind": {
-      "source": "Kenney Cube Pets licence",
+      "source": "no figure card and no kit identity",
       "tag": "PREFILL"
     },
     "memory.relationships": {
@@ -191,16 +128,16 @@
       "tag": "todo"
     },
     "performance.animations": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01.json#actors.kueken.clip",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "personality.quirks": {
       "source": null,
       "tag": "todo"
     },
     "preferences.biome": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01.json#palette.entry",
-      "tag": "PREFILL"
+      "source": null,
+      "tag": "todo"
     },
     "preferences.weapons": {
       "source": null,
@@ -213,10 +150,6 @@
     "story.background": {
       "source": null,
       "tag": "todo"
-    },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/fluff_farm_01/cube_pet_chick.figure.json#story",
-      "tag": "SOURCE"
     },
     "variants": {
       "source": null,

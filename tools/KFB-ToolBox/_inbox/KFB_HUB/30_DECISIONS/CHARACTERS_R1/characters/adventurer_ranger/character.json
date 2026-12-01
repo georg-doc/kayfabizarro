@@ -11,24 +11,16 @@
     },
     "aliases": {
       "v": [
-        "adventurer-ranger",
-        "kfb_camp_ranger"
+        "adventurer-ranger"
       ],
       "src": "aliases.json",
       "status": "SOURCE"
     }
   },
   "aliases": [
-    "adventurer-ranger",
-    "kfb_camp_ranger"
+    "adventurer-ranger"
   ],
-  "story": {
-    "sceneNotes": {
-      "v": "B48 (V-556): RPG-Gruppe im Lager vor dem Dungeon-Portal, Alltag statt Heldentat",
-      "src": "KFB_HUB/50_BLENDER/B48/data/ranger.figure.json#story",
-      "status": "SOURCE"
-    }
-  },
+  "story": {},
   "lore": {},
   "personality": {},
   "dialogue": {},
@@ -59,37 +51,10 @@
   },
   "dioramas": [],
   "songs": [],
-  "variants": [
-    {
-      "id": "kfb_camp_ranger",
-      "type": "scene_variant",
-      "label": "Ranger · schaut ungeduldig den Weg hinunter",
-      "card": "KFB_HUB/50_BLENDER/B48/data/ranger.figure.json",
-      "src": "KFB_HUB/50_BLENDER/B48/data/ranger.figure.json#id"
-    }
-  ],
+  "variants": [],
   "memory": {},
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/data/ranger.figure.json",
-        "sha256": "6e5dfeea4d57f72808cdb65e8a37e09464fa4266240334c160b85446a27e5c7c",
-        "kind": "canonical",
-        "cardId": "kfb_camp_ranger"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/data/ranger_pose_camp.figure.json",
-        "sha256": "e834a4e1c23c737730c4fbc1bd0ba290dc1cd14884080be91e5337e8ad9c1f54",
-        "kind": "pose",
-        "cardId": "kfb_camp_ranger"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B48/scenelet/ranger.figure.json",
-        "sha256": "6e5dfeea4d57f72808cdb65e8a37e09464fa4266240334c160b85446a27e5c7c",
-        "kind": "duplicate",
-        "cardId": "kfb_camp_ranger"
-      }
-    ],
+    "figureRefs": [],
     "profileRefs": [],
     "kitModel": {
       "v": {
@@ -100,16 +65,7 @@
       "status": "SOURCE"
     }
   },
-  "performance": {
-    "animations": {
-      "v": [
-        "kfb_camp_lookout_a",
-        "Idle_A_camp"
-      ],
-      "src": "KFB_HUB/50_BLENDER/B48/data/ranger.figure.json#clips",
-      "status": "SOURCE"
-    }
-  },
+  "performance": {},
   "views": {
     "dramatis_personae": {
       "present": false,
@@ -131,9 +87,9 @@
     "preferences.biome": "todo",
     "dioramas": "todo",
     "memory.relationships": "todo",
-    "appearance.figureRefs": "filled",
-    "variants": "filled",
-    "performance.animations": "filled",
+    "appearance.figureRefs": "todo",
+    "variants": "todo",
+    "performance.animations": "todo",
     "songs": "todo"
   },
   "todoFields": [
@@ -146,6 +102,9 @@
     "preferences.biome",
     "dioramas",
     "memory.relationships",
+    "appearance.figureRefs",
+    "variants",
+    "performance.animations",
     "songs"
   ],
   "provenance": {
@@ -154,8 +113,8 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "appearance.kitModel": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/rig-medium-actors.v0.json",
@@ -186,8 +145,8 @@
       "tag": "todo"
     },
     "performance.animations": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/ranger.figure.json#clips",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "personality.quirks": {
       "source": null,
@@ -209,13 +168,9 @@
       "source": null,
       "tag": "todo"
     },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/ranger.figure.json#story",
-      "tag": "SOURCE"
-    },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/B48/data/ranger.figure.json",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "voice.spec": {
       "source": null,

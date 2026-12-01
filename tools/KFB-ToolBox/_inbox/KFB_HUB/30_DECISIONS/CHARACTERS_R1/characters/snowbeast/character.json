@@ -1,0 +1,320 @@
+{
+  "schema": "kfb.character/1.1",
+  "id": "snowbeast",
+  "status": "draft-r1",
+  "date": "2026-12-01",
+  "vRef": [
+    "V-2471"
+  ],
+  "fieldFormat": "leaf = {v, src, status}; status GEORG | SOURCE | DESIGN | PREFILL | todo",
+  "identity": {
+    "name": {
+      "v": "The Snowbeast",
+      "src": "WSB SNOWBEAST_R1 (KayKit Monthly Mystery Dez. 2026, Character 6)",
+      "status": "SOURCE"
+    },
+    "displayName": {
+      "v": "The Snowbeast",
+      "src": "WSB SNOWBEAST_R1",
+      "status": "SOURCE"
+    },
+    "aliases": {
+      "v": [
+        "Snowbeast",
+        "Schneemann"
+      ],
+      "src": "WSB SNOWBEAST_R1",
+      "status": "SOURCE"
+    },
+    "voiceInputMishearings": {
+      "v": null,
+      "status": "todo",
+      "note": "z. B. 'Snow Beast', 'Schneebiest'"
+    },
+    "tier": {
+      "v": "boss",
+      "src": "Georg 01.12.2026 (Chat an WS0); WSB SNOWBEAST_R1 r1g + SNOWBEAST_BOSS_R1 + SNOWBEAST_MIMIC_R1",
+      "status": "GEORG"
+    },
+    "series": {
+      "v": [
+        "Aquarium-Bosse (mit Big Vegas, Ortiz, The Boss)"
+      ],
+      "src": "Georg 01.12.2026 (Chat an WS0); WSB SNOWBEAST_R1 r1g + SNOWBEAST_BOSS_R1 + SNOWBEAST_MIMIC_R1",
+      "status": "GEORG"
+    }
+  },
+  "story": {
+    "background": {
+      "v": null,
+      "status": "todo"
+    },
+    "worldKnowledge": {
+      "v": null,
+      "status": "todo"
+    },
+    "inWorldRole": {
+      "v": "Boss im Aquarium (Tanzbewegung, Aggro-Auslöser, dann Kampf); ebenso als Boss in der offenen Welt und als Gegner im Dungeon-Crawler von WSA Rooms",
+      "src": "Georg 01.12.2026 (Chat an WS0); WSB SNOWBEAST_R1 r1g + SNOWBEAST_BOSS_R1 + SNOWBEAST_MIMIC_R1",
+      "status": "GEORG"
+    },
+    "worldLogicRule": {
+      "v": null,
+      "status": "todo"
+    }
+  },
+  "personality": {
+    "archetype": {
+      "journeyFunction": {
+        "v": null,
+        "status": "todo"
+      },
+      "personalityType": {
+        "v": null,
+        "status": "todo"
+      },
+      "castRole": {
+        "v": "boss",
+        "src": "Georg 01.12.2026 (Chat an WS0); WSB SNOWBEAST_R1 r1g + SNOWBEAST_BOSS_R1 + SNOWBEAST_MIMIC_R1",
+        "status": "GEORG"
+      }
+    }
+  },
+  "performance": {
+    "look": {
+      "v": "Schneemann mit Hakenarm, Zylinder und Sack; große KFB-Augen mit Knetlidern in abgedunkelter Schneefarbe, FBs Blockbrauen, Pfeife wie im Original",
+      "src": "WSB SNOWBEAST_R1 r1g",
+      "status": "SOURCE"
+    },
+    "combatVibe": {
+      "v": "Frost, Schnee und Wasser: Schneebälle, Eisspeer, Eiswand, Blizzard, Schneewelle, Wasserstrahl, Frostblitz-Flächen; Zuckerstangen-Hieb; ruft beißende Geschenke (Mimics)",
+      "src": "Georg 01.12.2026 (Chat an WS0); WSB SNOWBEAST_R1 r1g + SNOWBEAST_BOSS_R1 + SNOWBEAST_MIMIC_R1",
+      "status": "GEORG"
+    },
+    "moves": {
+      "v": [
+        "kfb_boss_* (8 Clips: Schneeball, Eisspeer, Eiswand, Blizzard, Geschenke rufen, Durchschnaufen, Brüllen, Zuckerstangen-Hieb)",
+        "mimic_beissen/lauern/huepfen (Geschenke)"
+      ],
+      "src": "WSB SNOWBEAST_BOSS_R1, SNOWBEAST_MIMIC_R1",
+      "status": "SOURCE"
+    },
+    "dance": {
+      "v": null,
+      "status": "todo",
+      "note": "Tanzbewegung vor dem Aggro-Auslöser (WS1)"
+    }
+  },
+  "dialogue": {
+    "goldenLine": {
+      "v": null,
+      "status": "todo"
+    }
+  },
+  "todo": [
+    "Persönlichkeit und Hintergrund von Georg",
+    "Stimme",
+    "Tanzbewegung (WS1)"
+  ],
+  "seedSchema": "kfb.character/1",
+  "kind": "npc",
+  "aliases": [
+    "Schneemann",
+    "Snowbeast"
+  ],
+  "lore": {},
+  "voice": {},
+  "chatter": {
+    "family": {
+      "v": null,
+      "status": "todo"
+    },
+    "instrument": {
+      "v": null,
+      "status": "todo"
+    },
+    "style": {
+      "v": null,
+      "status": "todo"
+    }
+  },
+  "preferences": {
+    "weapons": {
+      "v": null,
+      "status": "todo"
+    },
+    "biome": {
+      "v": null,
+      "status": "todo"
+    }
+  },
+  "dioramas": [],
+  "songs": [],
+  "variants": [],
+  "memory": {},
+  "appearance": {
+    "figureRefs": [
+      {
+        "path": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/figures/snowbeast.figure.json",
+        "sha256": "affedf836f874c369cf3536fa888fba40e582c96a4b04ce6eec14f55272d136d",
+        "kind": "canonical",
+        "cardId": "snowbeast"
+      }
+    ],
+    "profileRefs": []
+  },
+  "views": {
+    "dramatis_personae": {
+      "present": false,
+      "cacheId": null,
+      "src": "KFB_HUB/30_DECISIONS/replies/WSA_DRAMATIS_PERSONAE_R1_SOURCE/data/dramatis-personae-cache.json"
+    }
+  },
+  "sourcesRead": [
+    "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/snowbeast.character.json",
+    "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/figures/snowbeast.figure.json"
+  ],
+  "fieldStatus": {
+    "identity.name": "filled",
+    "story.background": "todo",
+    "personality.quirks": "todo",
+    "dialogue.speechPatterns": "todo",
+    "voice.spec": "todo",
+    "chatter.instrument": "todo",
+    "preferences.weapons": "todo",
+    "preferences.biome": "todo",
+    "dioramas": "todo",
+    "memory.relationships": "todo",
+    "appearance.figureRefs": "filled",
+    "variants": "todo",
+    "performance.animations": "todo",
+    "songs": "todo"
+  },
+  "todoFields": [
+    "story.background",
+    "personality.quirks",
+    "dialogue.speechPatterns",
+    "voice.spec",
+    "chatter.instrument",
+    "preferences.weapons",
+    "preferences.biome",
+    "dioramas",
+    "memory.relationships",
+    "variants",
+    "performance.animations",
+    "songs"
+  ],
+  "provenance": {
+    "_seedProvenanceCS": null,
+    "aliases": {
+      "source": "aliases.json (evidence per alias)",
+      "tag": "SOURCE"
+    },
+    "appearance.figureRefs": {
+      "source": "figure card files (sha256 at build time)",
+      "tag": "SOURCE"
+    },
+    "chatter.instrument": {
+      "source": null,
+      "tag": "todo"
+    },
+    "dialogue.speechPatterns": {
+      "source": null,
+      "tag": "todo"
+    },
+    "dioramas": {
+      "source": null,
+      "tag": "todo"
+    },
+    "identity.aliases": {
+      "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/snowbeast.character.json (seed; src WSB SNOWBEAST_R1)",
+      "tag": "SOURCE",
+      "seedStatus": "SOURCE"
+    },
+    "identity.displayName": {
+      "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/snowbeast.character.json (seed; src WSB SNOWBEAST_R1)",
+      "tag": "SOURCE",
+      "seedStatus": "SOURCE"
+    },
+    "identity.name": {
+      "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/snowbeast.character.json (seed; src WSB SNOWBEAST_R1 (KayKit Monthly Mystery Dez. 2026, Character 6))",
+      "tag": "SOURCE",
+      "seedStatus": "SOURCE"
+    },
+    "identity.series": {
+      "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/snowbeast.character.json (seed; src Georg 01.12.2026 (Chat an WS0); WSB SNOWBEAST_R1 r1g + SNOWBEAST_BOSS_R1 + SNOWBEAST_MIMIC_R1)",
+      "tag": "GEORG",
+      "seedStatus": "GEORG"
+    },
+    "identity.tier": {
+      "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/snowbeast.character.json (seed; src Georg 01.12.2026 (Chat an WS0); WSB SNOWBEAST_R1 r1g + SNOWBEAST_BOSS_R1 + SNOWBEAST_MIMIC_R1)",
+      "tag": "GEORG",
+      "seedStatus": "GEORG"
+    },
+    "kind": {
+      "source": "no figure card and no kit identity",
+      "tag": "PREFILL"
+    },
+    "memory.relationships": {
+      "source": null,
+      "tag": "todo"
+    },
+    "performance.animations": {
+      "source": null,
+      "tag": "todo"
+    },
+    "performance.combatVibe": {
+      "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/snowbeast.character.json (seed; src Georg 01.12.2026 (Chat an WS0); WSB SNOWBEAST_R1 r1g + SNOWBEAST_BOSS_R1 + SNOWBEAST_MIMIC_R1)",
+      "tag": "GEORG",
+      "seedStatus": "GEORG"
+    },
+    "performance.look": {
+      "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/snowbeast.character.json (seed; src WSB SNOWBEAST_R1 r1g)",
+      "tag": "SOURCE",
+      "seedStatus": "SOURCE"
+    },
+    "performance.moves": {
+      "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/snowbeast.character.json (seed; src WSB SNOWBEAST_BOSS_R1, SNOWBEAST_MIMIC_R1)",
+      "tag": "SOURCE",
+      "seedStatus": "SOURCE"
+    },
+    "personality.archetype.castRole": {
+      "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/snowbeast.character.json (seed; src Georg 01.12.2026 (Chat an WS0); WSB SNOWBEAST_R1 r1g + SNOWBEAST_BOSS_R1 + SNOWBEAST_MIMIC_R1)",
+      "tag": "GEORG",
+      "seedStatus": "GEORG"
+    },
+    "personality.quirks": {
+      "source": null,
+      "tag": "todo"
+    },
+    "preferences.biome": {
+      "source": null,
+      "tag": "todo"
+    },
+    "preferences.weapons": {
+      "source": null,
+      "tag": "todo"
+    },
+    "songs": {
+      "source": null,
+      "tag": "todo"
+    },
+    "story.background": {
+      "source": null,
+      "tag": "todo"
+    },
+    "story.inWorldRole": {
+      "source": "KFB_HUB/30_DECISIONS/replies/FIGURES_R1/characters/snowbeast.character.json (seed; src Georg 01.12.2026 (Chat an WS0); WSB SNOWBEAST_R1 r1g + SNOWBEAST_BOSS_R1 + SNOWBEAST_MIMIC_R1)",
+      "tag": "GEORG",
+      "seedStatus": "GEORG"
+    },
+    "variants": {
+      "source": null,
+      "tag": "todo"
+    },
+    "voice.spec": {
+      "source": null,
+      "tag": "todo"
+    }
+  }
+}

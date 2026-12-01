@@ -9,33 +9,13 @@
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json#actors.lorekeeper.label",
       "status": "SOURCE"
     },
-    "displayName": {
-      "v": "Lorekeeper · Hüter des Wissens",
-      "src": "KFB_HUB/50_BLENDER/K11/_work/lorekeeper.figure.vor_k11b.json#displayName",
-      "status": "SOURCE"
-    },
     "aliases": {
-      "v": [
-        "kfb_lorekeeper",
-        "lorekeeper_b31"
-      ],
-      "src": "aliases.json",
-      "status": "SOURCE"
+      "v": null,
+      "status": "todo"
     }
   },
-  "aliases": [
-    "kfb_lorekeeper",
-    "lorekeeper_b31"
-  ],
+  "aliases": [],
   "story": {
-    "sceneNotes": {
-      "v": [
-        "K11 (V-583/V-585): KayKit Mystery S6 „1 – July 2025 – Lorekeeper“ für WS-NPC Phase A; Rolle laut Writer's Room: Guide, Mentor, Questgeber (Bibliothek / Kontrollpult). Basis B31-Arbeitsstand (Pillenaugen entfernt, eye_anchor.l/r), Geometrie sonst gleich dem Original.",
-        "B31 (V-463 Punkt 3): Beispiel, dass jede Rig_Medium-Figur das Arbeits-Set nutzt (Kugel rollen, Fluff-Eimer tragen, Block-Karre). Clips per Knotenname."
-      ],
-      "src": "KFB_HUB/50_BLENDER/K11/_work/lorekeeper.figure.vor_k11b.json#story; KFB_HUB/50_BLENDER/B31/data/lorekeeper_b31.figure.json#story",
-      "status": "SOURCE"
-    },
     "inWorldRole": {
       "v": "Archiv-Resident · Wissen und Aufzeichnung",
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js#RESIDENTS.lorekeeper.townRole",
@@ -61,16 +41,12 @@
       "status": "SOURCE"
     },
     "animations": {
-      "v": [
-        {
-          "lesen": "Holding_C",
-          "nachschlagen": "Holding_B",
-          "umblaettern": "kfb_npc_read_page_turn_a"
-        },
-        "list",
-        "note"
-      ],
-      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.lorekeeper.npcClips; KFB_HUB/50_BLENDER/K11/_work/lorekeeper.figure.vor_k11b.json#clips",
+      "v": {
+        "lesen": "Holding_C",
+        "nachschlagen": "Holding_B",
+        "umblaettern": "kfb_npc_read_page_turn_a"
+      },
+      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.lorekeeper.npcClips",
       "status": "SOURCE"
     }
   },
@@ -194,15 +170,7 @@
       "src": "KFB_HUB/30_DECISIONS/replies/voice_casting.r1.json#figures[lorekeeper].goldenLine"
     }
   ],
-  "variants": [
-    {
-      "id": "lorekeeper_b31",
-      "type": "scene_variant",
-      "label": "Lorekeeper (B31 Arbeits-Set)",
-      "card": "KFB_HUB/50_BLENDER/B31/data/lorekeeper_b31.figure.json",
-      "src": "KFB_HUB/50_BLENDER/B31/data/lorekeeper_b31.figure.json#id"
-    }
-  ],
+  "variants": [],
   "memory": {
     "relationships": {
       "v": [
@@ -214,26 +182,7 @@
     }
   },
   "appearance": {
-    "figureRefs": [
-      {
-        "path": "KFB_HUB/50_BLENDER/K11/_work/lorekeeper.figure.vor_k11b.json",
-        "sha256": "b9af3f2641713f71dc2d0fcbebfd1d5e1df9ea5b6ecd323883bcf57ce882d42f",
-        "kind": "duplicate",
-        "cardId": "kfb_lorekeeper"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K11/data/lorekeeper.figure.json",
-        "sha256": "71950170c7331197d516d45ba80babf8201087440db3fed10cd839febdc8c780",
-        "kind": "canonical",
-        "cardId": "kfb_lorekeeper"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B31/data/lorekeeper_b31.figure.json",
-        "sha256": "bd5d68692be6f3576f6b72026bc0789d707241481590a86ebef693e555c775ed",
-        "kind": "scene_variant",
-        "cardId": "lorekeeper_b31"
-      }
-    ],
+    "figureRefs": [],
     "profileRefs": [],
     "kitModel": {
       "v": {
@@ -241,13 +190,6 @@
         "rigClass": "Rig_Medium"
       },
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "status": "SOURCE"
-    },
-    "licences": {
-      "v": {
-        "body": "KayKit Mystery Series 6 (Kauf) → privat; Clips KayKit Character Animations 1.1 (Georg 17.10.: wie Kauf-Asset → privat)"
-      },
-      "src": "KFB_HUB/50_BLENDER/K11/_work/lorekeeper.figure.vor_k11b.json",
       "status": "SOURCE"
     }
   },
@@ -275,13 +217,15 @@
     "preferences.biome": "filled",
     "dioramas": "filled",
     "memory.relationships": "filled",
-    "appearance.figureRefs": "filled",
-    "variants": "filled",
+    "appearance.figureRefs": "todo",
+    "variants": "todo",
     "performance.animations": "filled",
     "songs": "filled"
   },
   "todoFields": [
-    "personality.quirks"
+    "personality.quirks",
+    "appearance.figureRefs",
+    "variants"
   ],
   "provenance": {
     "aliases": {
@@ -289,15 +233,11 @@
       "tag": "SOURCE"
     },
     "appearance.figureRefs": {
-      "source": "figure card files (sha256 at build time)",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "appearance.kitModel": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "tag": "SOURCE"
-    },
-    "appearance.licences": {
-      "source": "KFB_HUB/50_BLENDER/K11/_work/lorekeeper.figure.vor_k11b.json",
       "tag": "SOURCE"
     },
     "chatter.family": {
@@ -314,10 +254,6 @@
     },
     "dioramas": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js; KFB_HUB/65_SCENELETS/npc_a/concept.json",
-      "tag": "SOURCE"
-    },
-    "identity.displayName": {
-      "source": "KFB_HUB/50_BLENDER/K11/_work/lorekeeper.figure.vor_k11b.json#displayName",
       "tag": "SOURCE"
     },
     "identity.name": {
@@ -337,7 +273,7 @@
       "tag": "SOURCE"
     },
     "performance.animations": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.lorekeeper.npcClips; KFB_HUB/50_BLENDER/K11/_work/lorekeeper.figure.vor_k11b.json#clips",
+      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.lorekeeper.npcClips",
       "tag": "SOURCE"
     },
     "personality.quirks": {
@@ -364,13 +300,9 @@
       "source": "KFB_HUB/30_DECISIONS/replies/WS0_GLOBAL_INTENT_ROLE_CONSCIOUS_RESIDENTS_R1_2026-10-15.md:51",
       "tag": "PREFILL"
     },
-    "story.sceneNotes": {
-      "source": "KFB_HUB/50_BLENDER/K11/_work/lorekeeper.figure.vor_k11b.json#story; KFB_HUB/50_BLENDER/B31/data/lorekeeper_b31.figure.json#story",
-      "tag": "SOURCE"
-    },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/B31/data/lorekeeper_b31.figure.json",
-      "tag": "SOURCE"
+      "source": null,
+      "tag": "todo"
     },
     "voice.castingReason": {
       "source": "KFB_HUB/30_DECISIONS/replies/voice_casting.r1.json#figures[lorekeeper].reason",

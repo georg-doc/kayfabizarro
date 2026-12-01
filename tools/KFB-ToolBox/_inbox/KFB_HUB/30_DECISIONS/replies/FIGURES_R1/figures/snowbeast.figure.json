@@ -1,0 +1,98 @@
+{
+ "schema": "kfb.figure/1",
+ "id": "snowbeast",
+ "displayName": "The Snowbeast (Schneemann, Hakenarm, Zylinder, Sack)",
+ "role": "KayKit Monthly Mystery Dez. 2026, Character 6; Rig_Large; Spieler- und NPC-Figur",
+ "eyeRig": {
+  "required": true,
+  "none": null,
+  "version": "pet-eye-rig.v6",
+  "module": {
+   "path": "tools/KFB-ToolBox/kfb-rigs-embed-v3/petstudio-v9/studio-v12/pet-eye-rig.v6.js",
+   "ref": "main",
+   "blob": "853bcf5fb090dd6564fda8bc83d0b4cb527e6b26"
+  },
+  "seat": "anchor",
+  "anchors": {
+   "L": "KFB_Eye_L_anchor",
+   "R": "KFB_Eye_R_anchor",
+   "from": "WSB SNOWBEAST_R1 r1g: Kohle entfernt; Augen symmetrisch x ±0,25, z 3,484 (Blender), Mitte 0,4 R hinter der Schneefläche, Kopfknochen head"
+  },
+  "lid": {
+   "type": "skin",
+   "colour": "#bdc5cc",
+   "colourMode": "Grundfarbe Schnee (Median Textur um die Augen #f0f5fa) in OKLab 15 % dunkler, Farbton bleibt (Georg 01.12.: Lider = Base Color des Gesichts, etwas abgedunkelt)",
+   "fit": 0.9,
+   "clay": true,
+   "futureE2": {
+    "module": "tools/KFB-ToolBox/eye-actor-studio-v1/clay-eyelid/clay-eyelid.v2.js",
+    "ref": "eyes/kfb-clay-eyelid-e2-2026-10-16",
+    "commit": "e1e60edff3973a396e120c2206e559981154b3be"
+   }
+  },
+  "irisColour": null,
+  "pupil": {
+   "style": "matte-cute",
+   "size": 0.42,
+   "gloss": 0.1,
+   "form": null
+  },
+  "settings": {
+   "R": 0.107,
+   "pupilStyle": "matte-cute",
+   "pupilSize": 0.42,
+   "gloss": 0.1,
+   "lidFit": 0.9,
+   "converge": 0.2,
+   "inset": 0,
+   "life": {
+    "on": true
+   }
+  },
+  "source": "r1g (Georg 01.12.: Platz für größere Augen): sichtbares Auge = Knetlid-Schale 1,16 R (Augapfel = R, gemessen test/_wsb-auge-teile.mjs); R 0,107 = größtes Auge mit 1 cm Luft zu den Mundwinkeln und 1 cm zu den Brauen. converge 0,2 statt Augen-R2-Standard 0,45 (Patch data/augenR2_snowbeast.patch)"
+ },
+ "brows": {
+  "type": "block",
+  "color": "#17130f",
+  "nodes": {
+   "L": "Carl_Brow_L",
+   "R": "Carl_Brow_R"
+  },
+  "parent": "head",
+  "source": "FBs Blockbrauen Carl_Brow_L/R (FB_TEMPLATE_LOOK_v5b), gleichmäßig skaliert (Breite 0,177 u) und 12 % länger (Georg r1g), über dem Auge mit 1 cm Lücke, gut 2/3 der Tiefe vor der Stirn, Rest im Kopf; Lage aus Fassung B",
+  "default": "on"
+ },
+ "mouth": {
+  "owner": "original-mesh",
+  "note": "KayKit-Original: Pfeife und Karotte, kein Mund"
+ },
+ "material": {
+  "clay": "character",
+  "note": "Knete zur Laufzeit wie die übrigen Kartenfiguren (applyClay Profil character); Original-Textur bleibt die Farbquelle"
+ },
+ "originals": {
+  "remove": [
+   "2 Kohle-Augen (lose Teile im Kopf-Netz, 132 Dreiecke)"
+  ],
+  "keep": [
+   "Zylinder, Schal, Pfeife, Karotte, Knöpfe, Sack, Hakenarm",
+   "Original-Textur snowbeast_texture.png"
+  ],
+  "method": "nur die Augen entfernt (Muster B13)"
+ },
+ "body": {
+  "rig": "Rig_Large",
+  "file": "KFB_Snowbeast_RigLarge.r1g.glb",
+  "path": "50_BLENDER/SNOWBEAST_R1/_privat_kauf_asset/KFB_Snowbeast_RigLarge.r1g.glb",
+  "sha256": "94e8861f90044366e20712dddf87cb2fc7a4f348e36a34ef63d3fefdc788359f",
+  "bytes": 365152,
+  "private": true,
+  "clips": [
+   "Idle_A"
+  ]
+ },
+ "travel": {
+  "family": "large",
+  "note": "Reisezustände wie die übrigen Rig_Large-Figuren (FIGUREN_REISE_R1): Laufen, Jetpack-Flug, Badewanne; Gehen/Sprint/Sprung über Rückfall"
+ }
+}

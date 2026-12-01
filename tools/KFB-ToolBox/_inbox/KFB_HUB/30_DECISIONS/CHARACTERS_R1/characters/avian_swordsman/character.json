@@ -9,16 +9,10 @@
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json#actors.avian.label",
       "status": "SOURCE"
     },
-    "displayName": {
-      "v": "Avian Swordsman · tanzt Wave Hip Hop",
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json#displayName",
-      "status": "SOURCE"
-    },
     "aliases": {
       "v": [
         "avian",
-        "kfb_disco_avian",
-        "kfb_disco_avian_k12"
+        "kfb_disco_avian"
       ],
       "src": "aliases.json",
       "status": "SOURCE"
@@ -26,15 +20,12 @@
   },
   "aliases": [
     "avian",
-    "kfb_disco_avian",
-    "kfb_disco_avian_k12"
+    "kfb_disco_avian"
   ],
   "story": {
     "sceneNotes": {
-      "v": [
-        "B50 Disco (ra_disco_01): Straßenparty, bpm 100, HIT 1 alle Chicken Dance"
-      ],
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_avian.k12.figure.json#story",
+      "v": "B50 Disco (ra_disco_01): Straßenparty, bpm 100, HIT 1 alle Chicken Dance",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json#story",
       "status": "SOURCE"
     },
     "inWorldRole": {
@@ -52,15 +43,9 @@
     "animations": {
       "v": [
         "Tanz-Clips aus ra_disco_01 (Motion Library v2, privat) + Idle_A",
-        "list",
-        "cues",
-        "runtimeOnly",
-        "floorLift",
-        "floorLiftNote",
-        "floorLiftReport",
         "kfb_dance_wave_hip_hop_a"
       ],
-      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.avian_swordsman.clips; KFB_HUB/50_BLENDER/K12/data/disco_avian.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.avian.clip",
+      "src": "KFB_HUB/60_CAST/cast.r1.json#actors.avian_swordsman.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.avian.clip",
       "status": "SOURCE"
     }
   },
@@ -165,11 +150,11 @@
   ],
   "variants": [
     {
-      "id": "kfb_disco_avian_k12",
+      "id": "kfb_disco_avian",
       "type": "scene_variant",
       "label": "Avian Swordsman · tanzt Wave Hip Hop",
-      "card": "KFB_HUB/50_BLENDER/K12/data/disco_avian.k12.figure.json",
-      "src": "KFB_HUB/50_BLENDER/K12/data/disco_avian.k12.figure.json#id"
+      "card": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json",
+      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json#id"
     }
   ],
   "memory": {
@@ -187,32 +172,8 @@
       {
         "path": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json",
         "sha256": "df93f299f7f25ae0708e51e5016387cca59f9e04058e55903d45535286c44883",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_avian"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_avian.figure.json",
-        "sha256": "df93f299f7f25ae0708e51e5016387cca59f9e04058e55903d45535286c44883",
-        "kind": "canonical",
-        "cardId": "kfb_disco_avian"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/data/disco_avian_pose_dance.figure.json",
-        "sha256": "1d94c3c5900e4fc75514e41b96acd883f138efca448225c8ed55201fcfb5218f",
-        "kind": "pose",
-        "cardId": "kfb_disco_avian"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/B50/disco/scenelet/disco_avian.figure.json",
-        "sha256": "df93f299f7f25ae0708e51e5016387cca59f9e04058e55903d45535286c44883",
-        "kind": "duplicate",
-        "cardId": "kfb_disco_avian"
-      },
-      {
-        "path": "KFB_HUB/50_BLENDER/K12/data/disco_avian.k12.figure.json",
-        "sha256": "fd094d2021b081b26a58726a135c5855f089d1ef1aa0b7b8b6cf674629c40b91",
         "kind": "scene_variant",
-        "cardId": "kfb_disco_avian_k12"
+        "cardId": "kfb_disco_avian"
       }
     ],
     "profileRefs": [],
@@ -222,13 +183,6 @@
         "rigClass": "Rig_Medium"
       },
       "src": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
-      "status": "SOURCE"
-    },
-    "licences": {
-      "v": {
-        "body": "KayKit Mystery (Kauf) → privat; Tanz-Clips Motion Library v2 (Mixamo-Ableitung, nur Laufzeit) → privat"
-      },
-      "src": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json",
       "status": "SOURCE"
     }
   },
@@ -281,10 +235,6 @@
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/eye-rig/mystery-monthly-character-coverage.v1.json",
       "tag": "SOURCE"
     },
-    "appearance.licences": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json",
-      "tag": "SOURCE"
-    },
     "chatter.instrument": {
       "source": null,
       "tag": "todo"
@@ -295,10 +245,6 @@
     },
     "dioramas": {
       "source": "KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/cast.js; KFB_HUB/30_DECISIONS/replies/RESIDENT_ATLAS_S17_1to1/data/resident-disco-01.json; KFB_HUB/65_SCENELETS/disco/concept.json; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json",
-      "tag": "SOURCE"
-    },
-    "identity.displayName": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json#displayName",
       "tag": "SOURCE"
     },
     "identity.name": {
@@ -318,7 +264,7 @@
       "tag": "SOURCE"
     },
     "performance.animations": {
-      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.avian_swordsman.clips; KFB_HUB/50_BLENDER/K12/data/disco_avian.k12.figure.json#clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.avian.clip",
+      "source": "KFB_HUB/60_CAST/cast.r1.json#actors.avian_swordsman.clips; KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01.json#actors.avian.clip",
       "tag": "SOURCE"
     },
     "personality.quirks": {
@@ -346,11 +292,11 @@
       "tag": "SOURCE"
     },
     "story.sceneNotes": {
-      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json#story; KFB_HUB/50_BLENDER/K12/data/disco_avian.k12.figure.json#story",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json#story",
       "tag": "SOURCE"
     },
     "variants": {
-      "source": "KFB_HUB/50_BLENDER/K12/data/disco_avian.k12.figure.json",
+      "source": "KFB_HUB/30_DECISIONS/replies/BUEHNE_R2/scenelets/disco_street_01/disco_avian.figure.json",
       "tag": "SOURCE"
     },
     "voice.castingReason": {
