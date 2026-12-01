@@ -1,3 +1,8 @@
+
+## 2026-12-01 · GEORG CORRECTION · EMBERWICK / FAL R1 · NO AUDIO-FIRST PILOT
+**CURRENT — supersedes audio-first next action below.** Georg rejects audio as major KFB pain point. [Additive Return / corrected pilot](https://github.com/georg-doc/kayfabizarro/blob/08a71f22ef9e738620726e6f86974316e2258b86/skills/chat/workflows/KFB_WEB_DESIGN_ORCHESTRATION_R0_2026-11-30/EMBERWICK_FAL_BENCHMARK_R1.md). WS0 routes proposed coherent playable visual environment through existing Open World Art Direction #479/#480: real camera, full target, donor inventory, actual visual gap, read-only fal model/price comparison. No audio pilot, new runtime, spend or deployment. Existing gates and audio owner unchanged. Historical R1 audit retained. Docs only, 0 runtime tests.
+
+---
 ## 2026-11-23 · KFB SOP R1 · ONE ENTRY FOR EVERY SESSION (V-2097)
 
 **Read first, before anything below:** [KFB_SOP_R1.md](https://github.com/georg-doc/kayfabizarro/blob/docs/kfb-decisions-register-2026-10-11/tools/KFB-ToolBox/_inbox/KFB_HUB/30_DECISIONS/KFB_SOP_R1.md) (the single maintained version, on the register mirror branch; this block is only a pointer).
