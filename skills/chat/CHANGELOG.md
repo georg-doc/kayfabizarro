@@ -1,3 +1,8 @@
+## 2026-12-01 · EMBERWICK / FAL MCP · WS0 workflow research R1
+
+- [Full audit, source evidence, model/setup/cost comparison, KFB transfer and execution brief](https://github.com/georg-doc/kayfabizarro/blob/b8732fc126e144b27c3e76e8d346a659aa79a1a4/skills/chat/workflows/KFB_WEB_DESIGN_ORCHESTRATION_R0_2026-11-30/EMBERWICK_FAL_WORKFLOW_R1.md); main router updated. Actual source blob decoded: 168 modules, native WebGL2, 15 room definitions, 202 MP3 blocks, no LICENSE in root. One-day claim and exact fal workflow/cost not independently reproducible; no playthrough.
+- Proposed native full card/diorama loop, existing owners and SOP R3 retained. OAuth read-only lookup first, optional capped fal batch only with authorization; no new renderer, audio host, registry or Site. Game stem 02fd2bb32eb9542d4c53532581471c32db4ee25d. 0 runtime tests / model calls / spend, 10 proposed NOT_RUN; no Stage/Live/merge. Next WS0 chooses one existing loop and compares real source gaps.
+
 ## 2026-11-22 · KFB REALITY REMIX COMPLETE WS0 CHAT META HANDOFF · Main hub routing updated
 
 - Complete chat meta-handoff persisted in the game owner Draft PR #155 as `META_HANDOFF_WS0_2026-11-22.md`, `WS0_EXECUTION_PROMPT_2026-11-22.md`, and `SOURCE_EVIDENCE_INDEX_2026-11-22.md` alongside 17 prior scoped docs. Covers Gray Swan KFB adversarial QA idea, player-selected gameplay loops and dynamic MiB/NPC/system state, modular No-Code/Git/MCP, Asset Librarian/Patch discovery, license-aware Credits, social forks/crossovers and opt-in verified Community Evolution. Source pin `0b364921358257286b4bbe6531807fa62d1ee178`.
