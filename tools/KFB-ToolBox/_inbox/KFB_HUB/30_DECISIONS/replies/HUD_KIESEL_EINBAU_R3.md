@@ -133,3 +133,14 @@ Mit `buehne=r1` am Handy (844 × 390) gemessen: Der Knopf „Bühne (J)“ liegt
 - Commit `87da50453` auf `hud/kiesel-r8-einbau` (gepusht): `src/world/buehne/buehnePanel.js` – Breite < 900 (quer oder hoch): `left:55px; top:214px; transform:none`, Desktop unverändert (`left:12px; top:50%`). Die Lage folgt der Fenstergröße, `dispose` meldet den Hörer ab.
 - Beleg `p_16_buehne_j_nachher.png` (844 × 390, `buehne=r1`): Knopf bei x 55–141, y 214–246; keine Überlappung mit Rucksack (y bis 200), Kopf, Almanach oder Joystick-Ring (ab y 263); liegt rechts der Sperrzone (≥ 47). `d_16_buehne_j_desktop_unveraendert.png`: Desktop wie vorher (x 12–98, mittig), ohne Überlappung.
 - Hinweis: Das aufgeklappte Prüfblatt hängt jetzt am Handy unter dem Knopf statt mittig, längere Inhalte reichen nach unten. Es ist ein reines Prüfpanel, ich habe es so gelassen.
+
+## NACHTRAG 01.12.2026 · Rucksack und Rezepte aus der Fluff-Ökonomie R1 (WS0-Auftrag)
+- Commit `cf9d09dca` auf `hud/kiesel-r8-einbau` (gepusht, auf `87da50453`). Geändert ist nur `src/hud/kiesel/HudKiesel.jsx`. Der Zweig ist **nicht** auf `ws0/fluff-oekonomie-r1` gesetzt: Der Code liest `host.fluff`, `host.backpackPages()` und `host.addBackpackPage()`, sobald sie da sind; ohne sie bleibt alles wie in R3.
+- „+20 slots“ kostet `host.fluff.kosten('backpack_page')` je Stufe (Seite 2 = 3/3/0/3/3/3 wie bisher, Seite 3 = 3/3/3/3/3/3 usw.). Das Ergebnis zeigt den Titel der gerade gekauften Stufe (Extra Pocket … Pocket Multiverse).
+- Bei 5 Seiten zeigen die gesperrte Seite („full size“) und das Rezept „Backpack is full size“ statt des Rezepts.
+- Kapazität = Seiten × 20. Belegt = Waffen + Stapel (gleicher key = ein Platz). Die Paint-Menge kommt aus der Ökonomie (6 einer Sorte).
+- Beleg im echten Spiel aus einem lokalen Probe-Merge (`ws0/fluff-oekonomie-r1` @209159f6 + dieser Zweig; nur lokal, nicht gepusht, danach gelöscht). Je Sorte 30 Fluff gutgeschrieben (180), dann Seiten 2 → 5 gekauft: 180 → 165 → 147 → 117 → 69 Fluff, Rucksack 4/100.
+  - `d_17_eco_rezept_seite3.png`: Rezept für Seite 3 mit 3/3/3/3/3/3.
+  - `d_18_eco_rezept_voll.png`: Rezept bei 5 Seiten.
+  - `d_19_eco_rucksack_voll.png`: Seite 6 „full size“, Kopfzeile „4 / 100 slots“.
+  - Konsole: nur die bekannten 404 der Kartenpakete.
