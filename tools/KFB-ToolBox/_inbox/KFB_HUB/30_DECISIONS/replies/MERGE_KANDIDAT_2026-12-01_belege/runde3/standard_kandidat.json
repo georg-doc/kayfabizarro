@@ -1,0 +1,174 @@
+{
+ "label": "nachher",
+ "readyS": 14.4,
+ "ls": {
+  "kfb.spielstand": {
+   "len": 999,
+   "pfade": [
+    " : object",
+    ".aktiv : string",
+    ".profile : object",
+    ".profile.frisch : object",
+    ".profile.frisch.erstellt : string",
+    ".profile.frisch.gesichert : string",
+    ".profile.frisch.grund : string",
+    ".profile.frisch.id : string",
+    ".profile.frisch.name : string",
+    ".profile.frisch.quelle : null",
+    ".profile.frisch.teile : object",
+    ".profile.frisch.teile.position : object",
+    ".profile.frisch.teile.position.modus : string",
+    ".profile.frisch.teile.position.saat : string",
+    ".profile.frisch.teile.position.t : number",
+    ".profile.frisch.teile.position.x : number",
+    ".profile.frisch.teile.position.yaw : number",
+    ".profile.frisch.teile.position.z : number",
+    ".profile.frisch.teile.rucksack : object",
+    ".profile.frisch.teile.rucksack.items : array",
+    ".profile.frisch.teile.rucksack.seiten : number",
+    ".profile.frisch.teile.rucksack.v : number",
+    ".profile.frisch.teile.settings : object",
+    ".profile.frisch.teile.settings.ereignisdichte : number",
+    ".profile.frisch.teile.settings.reisetempo : number",
+    ".profile.frisch.teile.slopAlbum : string",
+    ".profile.langlauf_a : object",
+    ".profile.langlauf_a.erstellt : string",
+    ".profile.langlauf_a.gesichert : null",
+    ".profile.langlauf_a.grund : null",
+    ".profile.langlauf_a.id : string",
+    ".profile.langlauf_a.name : string",
+    ".profile.langlauf_a.quelle : null",
+    ".profile.langlauf_a.teile : object",
+    ".profile.langlauf_b : object",
+    ".profile.langlauf_b.erstellt : string",
+    ".profile.langlauf_b.gesichert : null",
+    ".profile.langlauf_b.grund : null",
+    ".profile.langlauf_b.id : string",
+    ".profile.langlauf_b.name : string",
+    ".profile.langlauf_b.quelle : null",
+    ".profile.langlauf_b.teile : object",
+    ".profile.testlauf : object",
+    ".profile.testlauf.erstellt : string",
+    ".profile.testlauf.gesichert : null",
+    ".profile.testlauf.grund : null",
+    ".profile.testlauf.id : string",
+    ".profile.testlauf.name : string",
+    ".profile.testlauf.quelle : null",
+    ".profile.testlauf.teile : object",
+    ".schema : string",
+    ".version : number"
+   ]
+  },
+  "kfb.rec.last": {
+   "len": 140054,
+   "pfade": [
+    " : object",
+    ".bounds : object",
+    ".bounds.limits : object",
+    ".bounds.limits.events : number",
+    ".bounds.limits.hitches : number",
+    ".bounds.limits.loads : number",
+    ".bounds.limits.longtasks : number",
+    ".bounds.limits.path : number",
+    ".bounds.limits.performance : number",
+    ".bounds.limits.recent : number",
+    ".bounds.limits.windows : number",
+    ".bounds.overwritten : object",
+    ".bounds.overwritten.events : number",
+    ".bounds.overwritten.hitches : number",
+    ".bounds.overwritten.loads : number",
+    ".bounds.overwritten.longtasks : number",
+    ".bounds.overwritten.path : number",
+    ".bounds.overwritten.performance : number",
+    ".bounds.overwritten.recent : number",
+    ".bounds.overwritten.windows : number",
+    ".dpr : number",
+    ".dur : number",
+    ".events : array",
+    ".frameSource : string",
+    ".hash : string",
+    ".heapMeaning : string",
+    ".hitches : array",
+    ".loads : array",
+    ".longtasks : array",
+    ".measurement : object",
+    ".measurement.frames : number",
+    ".measurement.persistErrors : number",
+    ".measurement.persistedBytes : number",
+    ".measurement.saves : number",
+    ".measurement.steps : number",
+    ".path : array",
+    ".performance : array",
+    ".persistence : string",
+    ".recorderVersion : string",
+    ".savedAt : string",
+    ".schema : string",
+    ".screen : array",
+    ".start : string",
+    ".ua : string",
+    ".windows : array"
+   ]
+  },
+  "kfb.cam.r1": {
+   "len": 36,
+   "pfade": [
+    " : object",
+    ".walk : object",
+    ".walk.pitch : number",
+    ".walk.zoom : number"
+   ]
+  },
+  "kfb.slop-album": {
+   "len": 131,
+   "pfade": [
+    " : object",
+    ".schema : string",
+    ".seen : object",
+    ".spots : object",
+    ".spots.ib:510:-404:588097806 : array"
+   ]
+  },
+  "kfb-ws1-pool-cache": {
+   "len": 17182,
+   "pfade": [
+    " : object",
+    ".content : string",
+    ".rev : string",
+    ".sha : string",
+    ".t : number"
+   ]
+  }
+ },
+ "sp": {
+  "aktiv": "frisch",
+  "teile": [
+   "position",
+   "rucksack",
+   "settings",
+   "slopAlbum"
+  ],
+  "rucksack": {
+   "v": 1,
+   "seiten": 1,
+   "items": []
+  }
+ },
+ "save": {
+  "keys": []
+ },
+ "programme": 303,
+ "ohneLink": 0,
+ "washi": true,
+ "kiesel": false,
+ "buehne": {
+  "left": "12px",
+  "top": "50%",
+  "transform": "translateY(-50%)"
+ },
+ "pageErrors": [],
+ "consoleErrorN": 3,
+ "http4xx": [
+  "404 /card-packs/forget_utopia/manifest.json",
+  "404 /card-packs/ignore_dystopia/manifest.json"
+ ]
+}

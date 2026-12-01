@@ -46,7 +46,7 @@ q875-Abgleich: Pfiff kurz/lang, Jubel, Ooh, Netz und Kick hat **Kickoff** schon 
 ## Lücken → ElevenLabs (nicht erzeugt, Georgs Ja nötig)
 
 - **Gruppe A · Kickoff (echte Lücke):** Sprechchöre G01 „BIN-GO!“, G02 „BOG-GLE!“, G03 „BLOED-SINN!“, je 2 Varianten à 4 s, Crowd-Bus → **960 Credits**. Wortwahl vor der Bestellung kurz mit dem Writers Room abgleichen (Kicker-Liste nennt diese Ruf-Skala).
-- **Gruppe B · optional, Kicker/Bibliothek:** Schiri-Pfiff kurz/lang, Jubel, Ooh, Trommelwirbel, Ball ins Netz, Kick (16 Dateien) → **1.280 Credits**. Für Kickoff nicht nötig.
+- **Gruppe B · optional, Kicker/Bibliothek:** Schiri-Pfiff kurz/lang, Jubel, Ooh, Trommelwirbel, Ball ins Netz, Kick (15 Dateien; die frühere Angabe „16“ war ein Zählfehler, die Credits stimmen) → **1.280 Credits**. Für Kickoff nicht nötig.
 - Lauf nach Ja: `python3 ../elevenlabs_r1/sfx_gen.py luecken_elevenlabs.json` (erzeugt nur Gruppe A; Gruppe B steht unter `optional_items`), danach `lufs_set.py`. Schlüssel nur aus dem Schlüsselbund.
 
 ## Für WSA Kickoff (nach dem Bubble-FM-Fix)
@@ -56,3 +56,12 @@ q875-Abgleich: Pfiff kurz/lang, Jubel, Ooh, Netz und Kick hat **Kickoff** schon 
 ## Nachweisgrenze
 
 Codeprüfung plus Messung der Cue-Dateien und offline gerenderte Motor-Mischungen. Keine Aufnahme der laufenden privaten Site, kein subjektiver Hör-PASS. HOERPROBE-Verweise auf der Platte geprüft, nicht im Browser durchgeklickt (Vorschau-Fenster zeigt lokale Seiten nur als Kopie). Abnahme bleibt die pegelangeglichene A/B-Szene aus `followup-r52/AUDIO_RESPAWN.md`.
+
+## Nachtrag 01.12.2026 · Bestellung q985 (Georg: B) · BLOCKIERT, nichts erzeugt
+
+- Georgs Antwort im Hub geprüft: q985 „B · Sprechchöre und Bibliothek“.
+- Vorbereitet: `elevenlabs_r1/kickoff_crowd_r1.json` (G01–G03, 6 Dateien, 24 s, 960 Credits) und `elevenlabs_r1/kicker_lib_r1.json` (K01–K07, **15** Dateien, 32 s, 1.280 Credits). Prompts genau wie in `luecken_elevenlabs.json`. `sfx_gen.py --dry` für beide geprüft. Hinweis: WS0 nannte 19 Bibliotheksdateien; die bestätigte Liste hat 15.
+- **Blockiert:** Der ElevenLabs-Schlüssel steht nicht im macOS-Schlüsselbund (Eintrag `kfb-elevenlabs`, Konto `georg`: nicht gefunden). `sfx_gen.py` würde dann auf eine Schlüsseldatei außerhalb des Schlüsselbunds ausweichen, laut Auftrag nicht erlaubt. Eine weitere Suche wurde von der Rechteprüfung dieser Sitzung abgelehnt. Deshalb **nicht gestartet: verbrauchte Credits 0**, keine Dateien, keine _norm/_lufs-Ordner.
+- Erledigt ohne Schlüssel: `kickoff_audio_r1.mapping.json` E29 trägt jetzt die Chöre (Tor → BINGO, Parade/knapp vorbei → BOGGLE, Eigentor/dummes Zerlegen → BLÖDSINN) mit Dateinamen und Set.
+- Weiter geht es, sobald der Eintrag `kfb-elevenlabs` (Konto `georg`) wieder im Anmelde-Schlüsselbund steht (App „Schlüsselbundverwaltung“), oder sobald Georg die Schlüsseldatei als Quelle ausdrücklich erlaubt. Dann: Erzeugen, Prüfen, _norm/_lufs, Manifeste, HOERPROBE, Credits hier eintragen.
+- Nachtrag 2: Georg hat laut WS0 die Schlüsseldatei für genau diese Bestellung freigegeben. Der Start von `sfx_gen.py` wurde trotzdem von der Rechteprüfung der Audio-Sitzung abgelehnt (Schlüsselzugriff). Weiterhin **0 Credits, keine Dateien**. Für den Start muss Georg den Lauf in dieser Sitzung selbst freigeben (Rechte-Einstellung), nicht über eine andere Sitzung.

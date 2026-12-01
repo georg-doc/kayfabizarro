@@ -1,0 +1,25 @@
+Start: Fluff 0,0,0,0,0,0 · gespeichert {"fluff":null,"total":null,"seiten":null,"items":null}
+Nach Gutschrift (Spielereignis kfb:fluff-gutschrift): Fluff 3,3,0,15,3,3 · gespeichert {"fluff":{"tragic":3,"comic":3,"absurd":0,"heroic":15,"mystical":3,"forbidden":3},"total":27,"seiten":null,"items":null}
+klick Fluff-Panel
+klick Kayfabrication
+klick Rezept Paint
+klick Fill from recipe
+  Knopf: Kayfabricate
+klick Kayfabricate
+  danach: Make another
+klick Make another (Make another)
+klick Fill from recipe
+  Knopf: Kayfabricate
+klick Kayfabricate
+  danach: Make another
+Nach 2× Paint: Fluff 3,3,0,3,3,3 · gespeichert {"fluff":{"tragic":3,"comic":3,"absurd":0,"heroic":3,"mystical":3,"forbidden":3},"total":27,"seiten":1,"items":["paint:heroic","paint:heroic"]}
+klick Rezept +20 slots
+klick Fill from recipe
+  Knopf: Kayfabricate
+klick Kayfabricate
+  danach: Make another
+Nach +20 slots: Fluff 0,0,0,0,0,0 · Seiten im Spiel 2 · gespeichert {"fluff":{"tragic":0,"comic":0,"absurd":0,"heroic":0,"mystical":0,"forbidden":0},"total":27,"seiten":2,"items":["paint:heroic","paint:heroic"]}
+Nach Neuladen: Fluff 0,0,0,0,0,0 · gespeichert {"fluff":{"tragic":0,"comic":0,"absurd":0,"heroic":0,"mystical":0,"forbidden":0},"total":27,"seiten":2,"items":["paint:heroic","paint:heroic"]}
+Rucksack im Spiel nach Neuladen: ["paint:heroic","paint:heroic"] · Seiten 2
+klick Rucksack öffnen
+ERGEBNIS: erhalten · Seitenfehler 0 · Konsolenfehler (ohne 404) 0
