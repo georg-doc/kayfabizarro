@@ -1,4 +1,9 @@
 
+## 2026-12-02 · WS0 DIRECT INTAKE · WATCHFUL WALLY R0
+**DOCS ONLY / SOURCE INVENTORY VERIFIED.** [Brief / Return / additive changelog](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/178) · [WS0 queue](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7329886901). Existing robot for game, news, narrator, video and DocCheck; six Dropbox files, heavy FBX/PNG; optimize GLB, one actor mixer, dynamic pixel face synchronized to existing speech/captions, deterministic video cue track. Existing WSB #163/#138, cinematic #170. Stem @02fd2bb32eb9542d4c53532581471c32db4ee25d. No binary/visual/code audit, 0 runtime tests, 16 NOT_RUN, no Stage/Live/merge or actual dispatch. Next: WS0 routes donor isolation and first optimized actor/speech proof. No new audio-first priority.
+
+---
+
 ## 2026-12-01 · GEORG CORRECTION · EMBERWICK / FAL R1 · NO AUDIO-FIRST PILOT
 **CURRENT — supersedes audio-first next action below.** Georg rejects audio as major KFB pain point. [Additive Return / corrected pilot](https://github.com/georg-doc/kayfabizarro/blob/08a71f22ef9e738620726e6f86974316e2258b86/skills/chat/workflows/KFB_WEB_DESIGN_ORCHESTRATION_R0_2026-11-30/EMBERWICK_FAL_BENCHMARK_R1.md). WS0 routes proposed coherent playable visual environment through existing Open World Art Direction #479/#480: real camera, full target, donor inventory, actual visual gap, read-only fal model/price comparison. No audio pilot, new runtime, spend or deployment. Existing gates and audio owner unchanged. Historical R1 audit retained. Docs only, 0 runtime tests.
 
