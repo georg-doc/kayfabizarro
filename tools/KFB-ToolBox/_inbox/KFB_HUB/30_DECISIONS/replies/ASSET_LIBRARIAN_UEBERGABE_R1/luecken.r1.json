@@ -1,0 +1,86 @@
+[
+ {
+  "art": "Ablage",
+  "was": "KayKit Mixed Bag 2 (30 Modelle)",
+  "detail": "Liegt nur lokal in Dropbox (_inbox, vollständig synchron, 223 Dateien, 9,2 MB). Für eine Git-Referenz muss WS0 das Paket in assets/private ablegen (z. B. kaykit/KayKit_Mixed_Bag_2_FREE/). Die sha256 im Paket gelten für die lokalen Dateien.",
+  "wer": "WS0"
+ },
+ {
+  "art": "Bild",
+  "was": "KayKit Mixed Bag 2 · Einzelbilder (30)",
+  "detail": "Nur die zwei Pack-Übersichten contents_A/B.png vorhanden. Einzelbilder per Hero-Bühne nachziehen.",
+  "wer": "WSB"
+ },
+ {
+  "art": "Bild",
+  "was": "Dieselpunk-Wagen R1–R3 · Hero-Bilder (34)",
+  "detail": "Für die neuen Wagen gibt es nur Vergleichsbilder (Original|Blau|Orange|Maske) bzw. Anker-Prüfbilder; die 14 Kickoff-Wagen haben HUD-Bilder. Einheitliche Hero-Bilder per WSB-Hero-Bühne nachziehen.",
+  "wer": "WSB"
+ },
+ {
+  "art": "Bild",
+  "was": "Mechanodon, Rasteland Rythm",
+  "detail": "Nur im Gruppenbild neben dem Flame Dragster; Einzelbild fehlt.",
+  "wer": "WSB"
+ },
+ {
+  "art": "Herkunft",
+  "was": "Creator je Wagen (Kickoff-Flotte, R1, R2)",
+  "detail": "WSB nennt bitstyler als Urheber der meisten Wagen, aber ohne Zuordnung je Wagen; nur R3 ist belegt (Sammlung Dieselpunk Flightworks, CC0). Keine Lizenzrecherche gemacht.",
+  "wer": "WSB"
+ },
+ {
+  "art": "Bild",
+  "was": "Kenney Blaster Diesel (18)",
+  "detail": "Nur die Waffen-Tafel GESCHUETZTURM_R1B_waffen.jpg; Einzelbilder fehlen.",
+  "wer": "WSB"
+ },
+ {
+  "art": "Bild",
+  "was": "Snowbeast Candy Shiv",
+  "detail": "Kein Einzelbild der Waffe.",
+  "wer": "WSB"
+ },
+ {
+  "art": "Bild",
+  "was": "Alien-Biom (34)",
+  "detail": "Nur Sammelbilder der Biom-Seeds; Einzelbilder fehlen.",
+  "wer": "WSB"
+ },
+ {
+  "art": "Ablage",
+  "was": "Quaternius-Natur (354 Quellen)",
+  "detail": "Die Modelle liegen nur als Blend/glTF-Quellen in Dropbox (quelle/), nicht im privaten Zweig, und noch nicht spielfertig (GLB). sha256 fehlt bei 66 Quellen, weil sie nur online in Dropbox liegen. Spielfertige GLBs baut WSB laut Rückgabe nach Georgs Biom-Wahl.",
+  "wer": "WSB"
+ },
+ {
+  "art": "Bild",
+  "was": "Clips ohne Bild",
+  "detail": "2505 von 2961 Clips haben weder Skelett-Bild noch Spiel-Pose. Werkstattbilder (Skelett) per vorhandenem Skript nachziehen.",
+  "wer": "WSB"
+ },
+ {
+  "art": "Metadaten",
+  "was": "Clips ohne Katalogeintrag",
+  "detail": "1021 Clips stammen aus Paketen ohne Motion-Katalog (z. B. r6, Bots, Kulturtechniken, Fahrhaltungen); Name, Dauer und Rig sind aus der GLB gelesen, Gruppe/Beschreibung fehlen.",
+  "wer": "WSB"
+ },
+ {
+  "art": "Fassungen",
+  "was": "Ältere Fassungen von Clip-Paketen (10 Dateien)",
+  "detail": "Clips vollständig in einer neueren Fassung enthalten; im Paket mit fassung=alt markiert und nicht in der Projektion: KFB_Motion_cabrio_r1a.RigLarge.glb, KFB_Motion_cabrio_r1d.RigMedium.glb, KFB_Motion_cabrio_r1i.RigMedium.glb, KFB_Motion_kart_r1a.RigMedium.glb, KFB_Motion_kart_r1b.RigMedium.glb, KFB_Motion_tub_hop_r7c.RigMedium.glb, KFB_Motion_tub_hop_r7d.RigLarge.glb, KFB_Motion_tub_r6b.RigLarge.glb, KFB_Motion_tub_r6d.RigMedium.glb, KFB_Motion_tub_r6e.RigLarge.glb. Die Zuordnung „neueste Fassung“ ist aus der Versionsnummer im Dateinamen abgeleitet; WS0 bestätigt.",
+  "wer": "WS0"
+ },
+ {
+  "art": "Abgrenzung",
+  "was": "Mixamo-Bibliotheken library/ und library_r2/",
+  "detail": "Nicht einzeln aufgenommen: library_r3 enthält alle Clips aus r1 und r2 (548 Einträge im r3-Katalog). Ebenso nicht aufgenommen: Armraum-Proben (library_r7/armspace_probe), B9- und N35-Sonderbibliotheken, die öffentliche KFB Motion Library (schon im Librarian).",
+  "wer": "WS0"
+ },
+ {
+  "art": "Sichtbarkeit",
+  "was": "Kaufpack-Einträge (217)",
+  "detail": "Dateien unter _privat_kauf_asset (u. a. Snowbeast, Snowbeast-Requisiten und -Boss-Clips, Laufstufen, Fahrhaltungen) sind Kaufpack-Material. Die Librarian-Site ist öffentlich ohne Anmeldung und liefert laut UPDATE.md kein Kaufpack-Inventar aus. Diese Einträge stehen nur in uebergabe.r1.json (kaufpack=true), nicht in der öffentlichen Projektion. Ob und wie sie im Librarian erscheinen (privater Bereich, nur Name ohne Bild), entscheidet WS0 bzw. Georg.",
+  "wer": "WS0"
+ }
+]

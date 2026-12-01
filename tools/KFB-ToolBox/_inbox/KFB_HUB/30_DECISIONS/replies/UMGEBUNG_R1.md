@@ -1,0 +1,65 @@
+# Umgebung R1 · Alien-Biom im Spiel, Hersteller-Nachbarn, Kontaktschatten (WS0-Untersitzung, 02.12.2026)
+
+```text
+FÜR GEORG
+1. Was ist jetzt anders: In der Endlos-Welt gibt es Alien-Zonen. Dort stehen an den Plätzen der bisherigen Bäume, Büsche, Felsen und Blumen die 34 Alien-Pflanzen und -Felsen von WSB, in einer Farbpalette je Karte, mit weichem Kontaktschatten am Boden.
+2. Wo: nur intern, noch nicht veröffentlicht (eigener Zweig, Schalter aus).
+3. Veröffentlicht: nein, weil der Schalter erst nach deiner Bildwahl in den Spielstand soll; danach baut WS0 ihn ein und WSA Stage veröffentlicht.
+4. Wer macht als Nächstes was: WS0 übernimmt den Zweig in den Stamm (Schalter bleibt aus) und legt dir die zwei Bildfragen in den Hub. WSB baut danach das nächste Biom mit denselben Regeln.
+5. Was Georg tun muss: nichts sofort. Später im Hub zwei Bilder wählen: welche Alien-Paletten bleiben (Tafel A–F) und welches Biom als Nächstes kommt.
+```
+
+## Bilder (alle selbst angesehen)
+
+- `UMGEBUNG_R1/TAFEL_vorher_nachher.jpg`: derselbe Ort, dasselbe Licht, FB von vorn. Links KayKit-Wald wie heute, rechts dieselben Plätze mit Alien-Bäumen. Erhöht und auf Augenhöhe, dazu ein zweiter Ort in einem dunklen Biom.
+- `UMGEBUNG_R1/TAFEL_paletten.jpg`: dieselbe Stelle in allen sechs Alien-Paletten von WSB (A nebula, B gift, C koralle, D eismond, E lava, F tiefsee). **Bildfrage für Georg:** welche bleiben?
+- `UMGEBUNG_R1/PRUEF_kontaktrunden_rot.jpg`: Prüfbild mit dem bestehenden Schalter `schattendbg=1`. Die Kontaktrunden sind rot gefärbt und liegen unter jedem Alien-Baum, -Busch und -Felsen.
+- `UMGEBUNG_R1/einzel/`: alle Einzelbilder (vorher/nachher × 2 Orte × erhöht/Augenhöhe × vorn/seitlich, sechs Paletten).
+
+Aufnahme nach SOP Ast 4: nur `SLICE1_HASH` + `umgebung=r1` plus die Prüfschalter `debug,mute,tod=11,drivepanel=0`. Tag, Kamera vorn bzw. seitlich auf FB (FB-Blick festgehalten), erhöhte 3/4-Sicht und Augenhöhe. Kein Schweben und kein Steckenbleiben gesehen, auch keine Geländefehler an den Belegorten.
+
+## Für WS0
+
+**Zweig:** `ws0/umgebung-r1` @b25faaba auf `game/integration-r2` @02fd2bb3, gepusht. Zwei Commits, nur Code (kein `src/private`, `diff-tree` geprüft). Worktree `~/kfb-ws0/umgebung-wt` mit eigener privater Sicht `~/kfb-ws0/umgebung-private`: Symlinks auf `kfb-mvp/src/private`, die WSB-Ordner `WSB_ALIEN_BIOM_R1` und `WSB_QUATERNIUS_NATUR_R1` per `git archive` aus `assets/private` @7febd23c. `node_modules` zeigt auf `kfb-mvp/node_modules`, weil `mergecheck-wt` während des Laufs verschwand.
+
+**Schalter:** `umgebung=r1`, englisch `environment`, in `flags.js` als `pruefen` eingetragen. Standard unverändert. `test:static` grün, darin auch `flags` und `flagsEn`.
+Nur für Belege: `umgebungpal=<name>` legt die Palette fest. Der Parameter ist nicht in `flags.js` eingetragen; flagsEn verlangt für jeden Alias einen Eintrag.
+Hinweis: Laut SOP Ast 15 sollen neue Schalter englisch heißen. Ich habe den Namen aus Chip und Register V-2500 genommen. Der englische Alias deckt die Anzeige ab.
+
+### Was gebaut ist (Bestand zuerst)
+1. **Alien-Zone** (`src/world/umgebungR1.js`). Es gibt keine eigene Streuung. Der Verteiler setzt seine Plätze wie bisher: Kaskade, Wald R1b, Belegungsreihenfolge, Freiflächen, Gruppen und Hang-Wache. In einer Zone nimmt `placeVeg` am selben Platz das Alien-Modell derselben Rolle: Baum → Alien-Baum (eine Familie je Gruppe wie im Wald R1), Busch → Busch, `stone_L` → großer Fels, Gras → Alien-Gras (jedes zweite Büschel), Blume/Pilz → Alien-Pflanze. Strünke fallen weg, Kiesel, kleine Steine und Materialcodes bleiben.
+   - Zonen liegen auf einem weltfesten 640-m-Raster, belegt sind 45 % der Felder. Radius 110–170 m, der Rand ist gewellt, ein Saum von 14 m wird gemischt. Um den Start bleiben 230 m frei.
+   - Farben: `biomFarben` (WSB-Referenz, unverändert nach `src/vendor/umgebung/`) je Exemplar, Palette je Karten-Seed (`SEED_HASH` bzw. Biom-Saat). Ohne `seed=` zieht die Standardkarte **eismond**.
+   - COLOR_0 (AO × Höhe) dient als Vertex-Farbe, die Instanzfarbe wird damit multipliziert. Jedes Material eines Modells ist eine eigene Instanz in einem BatchedMesh, so bekommen Stamm und Krone eigene Farben.
+   - Zwei BatchedMeshes: `gross` für Baum, Busch und Fels mit Schatten, `klein` für Gras und Pflanzen ohne Schattenwurf. Dazu Wind (`sway`), Tagesordnung (`applyGroundGrade`) und Kontakt-Material.
+2. **Kontaktschatten aus dem Bestand.** Die eine Kontaktrunde (`look/kontaktSchatten.js`, Werte q659, Schalter `schatten=r1` aus dem Slice) läuft über den Kontakt-Haken mit `fuss_r_m × Skala`. Bäume nutzen Art `baum` mit Stammradius, Felsen `stein`, Büsche und Kleinpflanzen die flache Runde `busch` als Klecks. Dazu kommt der Fuß-Verlauf (KS_FUSS, q944) an Bäumen, Büschen und Felsen. Am Prüfort zählt das Spiel nachher 2.468 Runden, vorher 1.576.
+3. **Hersteller-Nachbarn** (`src/world/kreatorNachbarn.js`, Worker nach der Kaskade). Gewichte 1,0 für gleiche Hersteller, 0,35 für fremde, laut WSB-Katalog.
+   - **Befund:** Der Katalog kennt bisher nur die 354 neuen Quaternius-Modelle, und davon ist noch keines spielfertig. Die Kits im Spiel deckt er nicht ab. Ihre Hersteller stehen deshalb in `kreatorVon` (KayKit, Tiny Treats, Kenney, Quaternius, eigene Steine).
+   - Gemischt wird heute nur an einer Stelle: bei den Blumen der Kaskade (weiß/blau von Tiny Treats, stern/rot/pfirsich von Quaternius). Bäume, Büsche, Felsen und Gras sind je Biom alle von KayKit, dort ändert die Regel nichts.
+   - Ablauf als WFC-Schritt: Zuerst wird der Hersteller gezogen, und zwar nur aus Arten, die das Artfeld dort schon zeigt. Die Art wechselt nur, wenn der Hersteller wechselt. Die Größe kommt aus demselben Radius der Kaskade.
+   - Ergebnis: 5.187 Blumen, 582 getauscht. Fremde Nachbarpaare (≤ 6 m) sinken von 16,4 % auf 11,8 %. Eine erste Fassung erhöhte die Mischung, weil sie neue Arten zuließ; das ist behoben.
+
+### Maßstab der Alien-Bäume (offener Punkt WSB)
+Gemessen im Spiel (Prüfort, 202 Bäume): Die ersetzten KayKit-Bäume sind im Mittel 4,6 m hoch, die Alien-Bäume 4,2 m (2,4 bis 6,8 m). FB misst 1,812 m (`FB_HEIGHT_M`). Alien-Bäume sind also 1,3- bis 3,8-mal so hoch wie FB, im Mittel 2,3-mal.
+Entscheid: Die Höhe übernimmt das ersetzte Modell, geklemmt auf 70–115 % der Space-Kit-Höhe; das ergibt die 3–7 m des Kits. Zu sehen im Bild auf Augenhöhe: FB steht 18 m vor der Gruppe.
+Weitere Gruppen: Busch 1,35 m (KayKit 1,07 m), Fels 1,85 m (1,42 m), Gras 0,56 m (0,24 m), Pflanze 0,73 m (0,28 m). Die Alien-Kleinpflanzen werden nur bis auf 30–35 % ihrer Kit-Höhe verkleinert, sonst würden sie zu Krümeln.
+
+### Leistung (GPU-Lock, Metal, 1600×900, Testbrowser; gleicher Ort und gleicher Weg in beiden Läufen)
+| | Aufrufe | Dreiecke | Bildzeit p50 / p95 |
+|---|---|---|---|
+| vorher | 368 | 597 k | 91 / 168 ms |
+| nachher | 369 | 637 k | 62 / 103 ms |
+
+Gemessen sind +1 Aufruf und +7 % Dreiecke am Waldort. Die Bildzeit liegt im Rauschen des Testbrowsers (vorher zufällig langsamer); ein Mehraufwand ist nicht messbar. In einem früheren Lauf am selben Ort waren es +34 % Dreiecke bei gleicher Bildzeit, weil dort mehr Alien-Bäume mit bis zu 6.100 Dreiecken nah standen. Ein Fernmodell für Alien-Bäume gibt es nicht; vielleicht eine Aufgabe für WSB.
+
+### Befunde und Grenzen
+- **Belegung hängt vom Ladeweg ab.** Derselbe Ort zeigt je nach Anreise 2 oder 33 Bäume. Das liegt im Verteiler, nicht in Umgebung R1. Belege sind nur vergleichbar, wenn jeder Lauf denselben Weg nimmt. Das Skript macht es so: erst die Zonenmitte, 30 s warten, dann der Belegort. Das ist ein eigener Prüfpunkt für den Verteiler.
+- **Spielkamera dreht FB in ihre Blickrichtung.** Belege von vorn klappen nur mit festem FB-Blick (`player().face` alle 30 ms). Das Skript macht das jetzt.
+- **Stämme sehr dunkel.** Das liegt an den WSB-Stammfarben (L ≈ 0,1–0,25) mal AO mal Fuß-Verlauf, im Abendlicht dieses Bioms fast schwarz. Ich habe nichts geändert (keine Überkorrektur). Falls Georg es so sieht: kleinster Schritt wäre, den Fuß-Verlauf bei Alien-Modellen wegzulassen, denn COLOR_0 trägt den Verlauf schon.
+- **Boden der Alien-Zone** bleibt der Biom-Boden; die `boden`-Farbe der Palette ist noch nicht verdrahtet. Das wäre der nächste Schritt in `biomeTerrain`.
+- Fernwald-Ersatz (prozedurale Fernbäume) gilt nicht für Alien-Bäume; sie stehen in Stufe 0 als echte Modelle.
+- Zonen über Zellgrenzen: Die Hersteller-Nachbarn sehen nur ihre eigene Zelle.
+
+### Dateien
+- Code: `src/world/umgebungR1.js`, `src/world/kreatorNachbarn.js`, `src/vendor/umgebung/kfb_biom_farbe.r1.mjs`, Einbau in `src/world/placeVeg.js` (+9) und `src/world/placeWorker.js` (+5), Schalter in `src/flags.js` und `src/flagsEn.js`.
+- Beleg: `test/_umgebung-r1-beleg.mjs`. Aufruf mit `PW_GPU=1 PERF=1 PAL=nebula,gift,koralle,eismond,lava,tiefsee` (optional `SCHATTENDBG=1`), unter dem GPU-Lock `/tmp/kfb_gpu.lock`. Messwerte in `UMGEBUNG_R1/werte.json`.
