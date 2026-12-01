@@ -9,7 +9,7 @@ ZIEL:
   - Rucksack R11 (Reiter, Use auf den Betten) PASS.
   - Ruf-Kreismenü TUNE: „passt so und ohne Kontext gar nicht, zudem der wilde Stil-Mix“.
   - Schalter und Regler aus seinem Bogen.
-- Georgs drei Bögen vom 01.12. (liegen im Vorlage-Paket; Teile mit Bogen und ID laut HUD_BESTAND_R1):
+- Georgs drei Bögen vom 01.12. (im Vorlage-Paket unter `georg_boegen/`, mit nummerierten Teilekarten; Teile mit Bogen und ID laut HUD_BESTAND_R1, z. B. HB-GB-03/rund_check_gruen):
   - `georg_01_knopf_betten_blanko` (deine Betten aus R11);
   - `georg_02_washi_panels_schalter_leisten` (Schalter gespiegelt für an/aus und farbcodiert, Regler, Leisten, Rahmen);
   - `georg_03_icons_rund_eckig_wimpel_pille_badges_racer` (✓ ✗ ↻ ⚙ i ? ★ ♥ 👍 👎 in rund, eckig, Wimpel und Pille; Badges; Füllbalken).
@@ -24,6 +24,8 @@ FERTIG: Prüfmatrix §5 bestanden; Gate Ast 1 (HUD).
    - Der FB-Kopf unten links ist der echte aus dem Spiel; dein eigener FB-Kopf ist seit 30.11. gestrichen.
    - Belege ohne Rahmenfehler: kein schwarzer Balken unten, kein weißes Rechteck rechts unten.
    - Was in deinem Projekt vom Spiel abweicht, gleichst du an das Spiel an, nicht umgekehrt.
+   - Annehmen, Ablehnen und die Ruf-Gesichter kommen aus georg_03 (z. B. HB-GB-03/rund_check_gruen, rund_x_rot, rund_frage_lila), nicht aus den runden smooth_r2-Knöpfen der Vorlage.
+   - Der Kickoff-Hintergrund ist vorerst die Kicker-Bühne aus dem Stamm (die Arena liegt noch im Kickoff-Zweig).
 1. **Rufe im Kontext:**
    - Das Menü öffnet nur dort, wo ein Ruf Sinn hat: im Gespräch mit einer Figur oder nach einer Behauptung bzw. Karte. Es sitzt am Gesprächskasten bzw. bei der eigenen Figur, nicht frei im Bild.
    - Nach der Wahl spricht die eigene Figur den Ruf in ihrer Blase.
