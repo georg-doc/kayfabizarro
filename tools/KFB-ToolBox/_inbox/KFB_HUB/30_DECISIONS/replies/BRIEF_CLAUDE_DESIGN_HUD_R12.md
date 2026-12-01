@@ -24,22 +24,24 @@ FERTIG: Prüfmatrix §5 bestanden; Gate Ast 1 (HUD).
    - Der FB-Kopf unten links ist der echte aus dem Spiel; dein eigener FB-Kopf ist seit 30.11. gestrichen.
    - Belege ohne Rahmenfehler: kein schwarzer Balken unten, kein weißes Rechteck rechts unten.
    - Was in deinem Projekt vom Spiel abweicht, gleichst du an das Spiel an, nicht umgekehrt.
-   - Annehmen, Ablehnen und die Ruf-Gesichter kommen aus georg_03 (z. B. HB-GB-03/rund_check_gruen, rund_x_rot, rund_frage_lila), nicht aus den runden smooth_r2-Knöpfen der Vorlage.
+   - Annehmen, Ablehnen und die Ruf-Gesichter kommen aus georg_03 (z. B. HB-GB-03/rund_check_gruen, rund_x_rot, rund_frage_lila), nicht aus den runden smooth_r2-Knöpfen der Vorlage. rund_x_rot ist nur Ablehnen; Schließen bleibt das freistehende X (V-1317).
    - Der Kickoff-Hintergrund ist vorerst die Kicker-Bühne aus dem Stamm (die Arena liegt noch im Kickoff-Zweig).
 1. **Rufe im Kontext:**
    - Das Menü öffnet nur dort, wo ein Ruf Sinn hat: im Gespräch mit einer Figur oder nach einer Behauptung bzw. Karte. Es sitzt am Gesprächskasten bzw. bei der eigenen Figur, nicht frei im Bild.
+   - Es bleibt ein Kreismenü und öffnet wie bisher über den Ruf-Knopf, die Taste R oder langes Drücken (V-334). Es entsteht kein neuer HUD-Platz.
    - Nach der Wahl spricht die eigene Figur den Ruf in ihrer Blase.
    - Beleg: eine Bildfolge Gespräch → Ruf-Menü offen → Figur sagt „KayfaBINGO!“.
 2. **Ein Stil:**
    - Alle vier Ruf-Gesichter aus einer Familie in georg_03 (eine Reihe, gleiche Form), in den Ruf-Farben.
    - Unterscheidbar auch ohne Farbe über Zeichen und Beschriftung (HUD R4 G3). Welches Zeichen welcher Ruf trägt, ist eine Datenzeile mit deinem Vorschlag. Fehlt ein passendes Zeichen, markiere es als „fehlt im Kit“; nicht zeichnen.
-   - „Eigener Text“ als Bett mit Textfeld.
-3. **Schalter und Regler in den Einstellungen:** aus georg_02, an = farbig, aus = gespiegelt, wie im Bogen. Keine eigenen Formen.
+   - „Own words“ (eigener Text) als Bett mit Textfeld.
+3. **Schalter und Regler in den Einstellungen:** aus georg_02 in Originalfarbe und -form, wie Georg sie farbcodiert hat (an = Knopf rechts wie im Bogen, aus = gespiegelt). Kein Umfärben in den Kiesel-Skin, keine eigenen Formen.
 4. **Zustände überall:** Jeder bedienbare Teil hat Hover, Klick und Aktiv mit Cartoon-Deformer (V-1519, HUD_UX_STATES_R1), dazu Hinweise und Rückmeldung nach denselben Regeln. Das gilt auch für die neuen Schalter und Ruf-Gesichter.
 5. **Sprachzeile:** „日本語“ zeigt am Handy kaputte Zeichen (die Schrift hat kein Japanisch). Bitte eine passende Ausweichschrift nur für diese Zeile, oder die Sprache als Wort „Japanese“ (wie die anderen Sprachen in ihrer eigenen Schrift bleiben, entscheidest du nach Lesbarkeit; Beleg am Handy).
 6. Belege: Gespräch mit Ruf-Menü (Desktop, Handy quer) und Einstellungen mit Schaltern (Handy), je großes Bild mit einem Satz und der Definition daneben. Zustände der neuen Teile (Schalter, Regler, Ruf-Gesichter) als Bewegung: kurzes Video Ruhe → Hover → Klick → Aktiv mit Deformer (V-1519, Stamm §4 D).
 GRENZEN:
-- Nur Bestand und Georgs Bögen, ausschneiden statt nachzeichnen, nicht über- oder ungleichmäßig skalieren. Fehlendes als „fehlt im Kit“ sammeln.
+- Nur Bestand und Georgs Bögen, ausschneiden statt nachzeichnen, im Ruhezustand 1:1, nicht über- oder ungleichmäßig skalieren; ausgenommen sind nur die kurzen Zustands-Deformer (HUD_UX_STATES_R1). Fehlendes als „fehlt im Kit“ sammeln.
+- Im MANIFEST je neuem Teil eine Spalte Teil → Bogen/ID (Schalter, Regler, alle vier Ruf-Gesichter, Annehmen/Ablehnen).
 - Rucksack und Betten bleiben, wie sie sind (PASS).
 - Spieltext auf Englisch. Die Ruf-Namen KayfaBINGO, KayfaBONGO, KayfaBOGGLE und Blödsinn! bleiben als Eigennamen (V-334); „Eigener Text“ heißt im Spiel „Own words“. Beschriftungen, Tooltips und Bedeutungen kommen als Daten mit Schlüsseln, nicht ins Bild gebacken.
 DETAIL: Rückmeldung in RUECKMELDUNG_FUER_GEORG_R1.md im Paket, beginnend mit dem Block FÜR GEORG nach replies/RUECKMELDUNG_FUER_GEORG_R1.md, neueste Runde oben.
