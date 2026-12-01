@@ -9,7 +9,7 @@ ZIEL:
   - Rucksack R11 (Reiter, Use auf den Betten) PASS.
   - Ruf-Kreismenü TUNE: „passt so und ohne Kontext gar nicht, zudem der wilde Stil-Mix“.
   - Schalter und Regler aus seinem Bogen.
-- Georgs drei Bögen vom 01.12. (lädt Georg mit hoch; Index folgt in HUD_BESTAND_R1):
+- Georgs drei Bögen vom 01.12. (liegen im Vorlage-Paket; Teile mit Bogen und ID laut HUD_BESTAND_R1):
   - `georg_01_knopf_betten_blanko` (deine Betten aus R11);
   - `georg_02_washi_panels_schalter_leisten` (Schalter gespiegelt für an/aus und farbcodiert, Regler, Leisten, Rahmen);
   - `georg_03_icons_rund_eckig_wimpel_pille_badges_racer` (✓ ✗ ↻ ⚙ i ? ★ ♥ 👍 👎 in rund, eckig, Wimpel und Pille; Badges; Füllbalken).
@@ -35,9 +35,9 @@ FERTIG: Prüfmatrix §5 bestanden; Gate Ast 1 (HUD).
 3. **Schalter und Regler in den Einstellungen:** aus georg_02, an = farbig, aus = gespiegelt, wie im Bogen. Keine eigenen Formen.
 4. **Zustände überall:** Jeder bedienbare Teil hat Hover, Klick und Aktiv mit Cartoon-Deformer (V-1519, HUD_UX_STATES_R1), dazu Hinweise und Rückmeldung nach denselben Regeln. Das gilt auch für die neuen Schalter und Ruf-Gesichter.
 5. **Sprachzeile:** „日本語“ zeigt am Handy kaputte Zeichen (die Schrift hat kein Japanisch). Bitte eine passende Ausweichschrift nur für diese Zeile, oder die Sprache als Wort „Japanese“ (wie die anderen Sprachen in ihrer eigenen Schrift bleiben, entscheidest du nach Lesbarkeit; Beleg am Handy).
-6. Belege: Gespräch mit Ruf-Menü (Desktop, Handy quer), Einstellungen mit Schaltern (Handy), Zustandsblatt der neuen Teile. Je großes Bild mit einem Satz und der Definition daneben.
+6. Belege: Gespräch mit Ruf-Menü (Desktop, Handy quer) und Einstellungen mit Schaltern (Handy), je großes Bild mit einem Satz und der Definition daneben. Zustände der neuen Teile (Schalter, Regler, Ruf-Gesichter) als Bewegung: kurzes Video Ruhe → Hover → Klick → Aktiv mit Deformer (V-1519, Stamm §4 D).
 GRENZEN:
 - Nur Bestand und Georgs Bögen, ausschneiden statt nachzeichnen, nicht über- oder ungleichmäßig skalieren. Fehlendes als „fehlt im Kit“ sammeln.
 - Rucksack und Betten bleiben, wie sie sind (PASS).
-- Spieltext auf Englisch.
+- Spieltext auf Englisch. Die Ruf-Namen KayfaBINGO, KayfaBONGO, KayfaBOGGLE und Blödsinn! bleiben als Eigennamen (V-334); „Eigener Text“ heißt im Spiel „Own words“. Beschriftungen, Tooltips und Bedeutungen kommen als Daten mit Schlüsseln, nicht ins Bild gebacken.
 DETAIL: Rückmeldung in RUECKMELDUNG_FUER_GEORG_R1.md im Paket, beginnend mit dem Block FÜR GEORG nach replies/RUECKMELDUNG_FUER_GEORG_R1.md, neueste Runde oben.
