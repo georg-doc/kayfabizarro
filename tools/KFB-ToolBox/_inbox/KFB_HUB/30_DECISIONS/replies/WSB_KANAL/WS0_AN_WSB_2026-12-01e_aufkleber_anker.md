@@ -1,4 +1,4 @@
-# WS0 → WSB · Aufkleberplätze an allen Dieselpunk-Wagen, 14 Marken-Wagen neutral (01.12.2026, Georg q980)
+# WS0 → WSB · Aufkleber- und Anbauplätze an allen Dieselpunk-Wagen, 14 Marken-Wagen neutral (01.12.2026, Georg q980)
 
 PFAD: Stamm › 11b Fahren und Cockpit + 2 3D/Material + 10 Beschaffung (Meshy privat) + 4 Belege
 ABSICHT: Jeder Dieselpunk-Wagen trägt eigene Aufkleber: Startnummer im Kreis, Glyphen, später Parodie-Logos und Slogans zum Ad-Busting. Echte Markenzeichen verschwinden. Georg q980: „Neutral machen + eigene Aufkleber“.
@@ -14,6 +14,11 @@ FERTIG:
    - Plätze `door_l`, `door_r`, `hood`, `roof`, optional `rear`;
    - je Platz `pos`, `normal` und `up` im GLB-Ortsraum, `size` [Breite, Höhe] in Metern (größte ebene Fläche ohne Kante oder Düse), `curv` (grob: flach, leicht gewölbt, stark gewölbt);
    - ein Prüfbild je Wagen mit Probe-Aufkleber „07“ im Kreis auf allen Plätzen.
+   - Nachtrag WS0 (Georg 01.12., Plan replies/FAHRKERN_BATTLECARS_R1.md): Im selben Durchgang **Anbauplätze** für Geschütztürme und Anbauteile im Schema `kfb.vehicle-mount-slots/1`:
+     - Plätze `roof`, `hood`, optional `side_l` und `side_r`;
+     - je Platz `pos`, `normal`, `up`, Grundfläche `size`, `fwd` (Schussrichtung nach vorn) und Freiraum nach oben;
+     - ein Prüfbild mit einem Platzhalter-Turm.
+     Die Türme selbst kommen später aus Georgs Modellen (50_BLENDER/BATTLECARS_R1/geschuetze_eingang).
 2. Die 14 Marken-Wagen neutral:
    - Schriftzüge und Logos übermalen, in der Textur des Wagens;
    - markentypische Grills umformen: BMW-Niere, Jeep-Grill mit sieben Schlitzen, Rolls-Royce-Grill;
