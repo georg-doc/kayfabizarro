@@ -65,3 +65,22 @@ Codeprüfung plus Messung der Cue-Dateien und offline gerenderte Motor-Mischunge
 - Erledigt ohne Schlüssel: `kickoff_audio_r1.mapping.json` E29 trägt jetzt die Chöre (Tor → BINGO, Parade/knapp vorbei → BOGGLE, Eigentor/dummes Zerlegen → BLÖDSINN) mit Dateinamen und Set.
 - Weiter geht es, sobald der Eintrag `kfb-elevenlabs` (Konto `georg`) wieder im Anmelde-Schlüsselbund steht (App „Schlüsselbundverwaltung“), oder sobald Georg die Schlüsseldatei als Quelle ausdrücklich erlaubt. Dann: Erzeugen, Prüfen, _norm/_lufs, Manifeste, HOERPROBE, Credits hier eintragen.
 - Nachtrag 2: Georg hat laut WS0 die Schlüsseldatei für genau diese Bestellung freigegeben. Der Start von `sfx_gen.py` wurde trotzdem von der Rechteprüfung der Audio-Sitzung abgelehnt (Schlüsselzugriff). Weiterhin **0 Credits, keine Dateien**. Für den Start muss Georg den Lauf in dieser Sitzung selbst freigeben (Rechte-Einstellung), nicht über eine andere Sitzung.
+
+## Nachtrag 3 · 01.12.2026 · Bestellung q985 erzeugt
+
+Georg hat den Lauf in der Audio-Sitzung selbst freigegeben („Ja, hier freigeben“). Erzeugt mit `sfx_gen.py`, Prompts unverändert aus `luecken_elevenlabs.json`.
+
+**Credits tatsächlich verbraucht (Kosten-Header von ElevenLabs): 570** · Sprechchöre 240 · Bibliothek 330 (darin 10 für eine Nachbestellung). Die Schätzung 2.240 aus `sfx_gen.py` (40 je Sekunde) lag deutlich zu hoch, ElevenLabs berechnete hier 10 je Sekunde.
+
+| Set | Dateien | Ordner |
+|---|---|---|
+| `elevenlabs_r1/kickoff_crowd_r1/` | G01_crowd_chant_bingo_a/b · G02_crowd_chant_boggle_a/b · G03_crowd_chant_bloedsinn_a/b | `_norm/` (wav, Spitze −1 dBFS), `_lufs/` (m4a, −16 LUFS), `manifest.json` (id, prompt, duration, sha256, Messwerte) |
+| `elevenlabs_r1/kicker_lib_r1/` | K01_ref_whistle_short_a/b · K02_ref_whistle_long_a/b · K03_crowd_cheer_a/b · K04_crowd_ooh_a/b · K05_drum_roll_a/b · K06_ball_net_a/b · K07_ball_kick_b/c | dito |
+
+**Prüfung je Datei (Spitze, Lautheit, Länge, Stille, Spektrum, Tonanteil):** 20 von 21 brauchbar.
+- **K07_ball_kick_a unbrauchbar:** Beide Takes (erster und eine Nachbestellung) sind fast stumm, nur tiefes Grummeln (Spitze um −30 dBFS, fast alles unter 120 Hz). Nach der erlaubten einen Nachbestellung verworfen, beide liegen in `kicker_lib_r1/_verworfen/`. Kick hat damit zwei Varianten (b, c).
+- K07_ball_kick_b: brauchbar, aber dumpf (fast nur Tiefe); auf Laptop-Lautsprechern mit Obertonschicht einsetzen.
+- K02_ref_whistle_long_b, K06_ball_net_b, G01_b, G03_b, K05_a/b: wenige übersteuerte Einzel-Samples im Rohklang, durch die Normalisierung entfernt.
+- Sprechchöre: rhythmisch, Energie im Stimmbereich, kein Dauerton. Ob die Wörter verständlich BIN-GO / BOG-GLE / BLOED-SINN sind, ist **nicht per Ohr geprüft**, das bitte in der Hörprobe entscheiden.
+
+**Eingetragen:** `kickoff_audio_r1.mapping.json` E29 (Tor → BINGO, Parade/knapp vorbei → BOGGLE, Eigentor/dummes Zerlegen → BLÖDSINN, mit Dateinamen und Set) · `HOERPROBE.html` Zeile „Sprechchöre“ plus neuer Abschnitt „Kicker-Bibliothek“ (alle Verweise auf der Platte vorhanden) · `luecken_elevenlabs.json` Status „erzeugt“ mit Kosten. Nichts veröffentlicht, kein Commit.
