@@ -90,7 +90,7 @@ Neues Feld ab R3: **Standard-Builds** = fertige Module, Skripte und Builds, die 
 
 ## 4 · Regie, Kamera, Belege
 - **Regeln:**
-  - `R/BELEG_STANDARD_R1.md` (V-1609).
+  - `R/BELEG_STANDARD_R1.md` (V-1609). Aufnahmen aus dem Spiel immer mit dem aktuellen Site-Start `SLICE1_HASH` (src/siteHash.js) plus nur den nötigen Schaltern, nie mit alten Test-Hashes (z. B. langer m1-Hash mit start=wfc → gestrichenes Amphitheater, V-2498). Wer Bilder weitergibt, sieht jedes vorher selbst an.
   - Eine Bühne für Abnahmen (V-1887, Kampfbühne `T/lib/buehne.mjs`, Konzept `R/KAMPFBUEHNE_R1/`).
   - Die Proof-Bühne `R/PROOF_STAGE_R1/` ist Werkstatt für Blender-Look.
   - Kameras nur von vorn oder von der Seite, nie von hinten.
