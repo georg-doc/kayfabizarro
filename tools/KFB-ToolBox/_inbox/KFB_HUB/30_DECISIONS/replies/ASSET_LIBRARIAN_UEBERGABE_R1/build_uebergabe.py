@@ -250,8 +250,10 @@ for a in qn['assets']:
     f = {'name': os.path.basename(src), 'mime': 'application/x-blender' if src.endswith('.blend') else 'model/gltf+json',
          'sizeBytes': None, 'sha256': None, 'inboxFileId': None, 'privateRef': None, 'localRef': ('~/Dropbox/CLAUDE/' + src) if lp else src}
     if lp and os.path.exists(lp):
-        st = os.stat(lp); f['sizeBytes'] = st.st_size
-        if st.st_blocks * 512 >= st.st_size * 0.9:
+        st = os.stat(lp)
+        placeholder = st.st_size == 0 or 'com.dropbox.placeholder' in (os.listxattr(lp) if hasattr(os, 'listxattr') else [])
+        if not placeholder and st.st_blocks * 512 >= st.st_size * 0.9:
+            f['sizeBytes'] = st.st_size
             f['sha256'] = hashlib.sha256(open(lp, 'rb').read()).hexdigest()
         else:
             q_online += 1
@@ -263,7 +265,7 @@ for a in qn['assets']:
         creditText=a.get('pack', '') + ' by Quaternius', creditUrl=None, roleTags=['quaternius', a.get('kategorie')] + list(a.get('biome') or []),
         files=[f], thumbnail=th, storage='Quelle nur in Georgs Dropbox (KFB_HUB/50_BLENDER/WSB_QUATERNIUS_NATUR_R1/quelle), nicht im privaten Zweig',
         extra={'hoehe_m': a.get('hoehe_m'), 'tris': a.get('tris'), 'biome': a.get('biome')})
-gap('Ablage', 'Quaternius-Natur (354 Quellen)', 'Die Modelle liegen nur als Blend/glTF-Quellen in Dropbox (quelle/), nicht im privaten Zweig, und noch nicht spielfertig (GLB). sha256 fehlt bei %d Quellen, weil sie nur online in Dropbox liegen. Spielfertige GLBs baut WSB laut Rückgabe nach Georgs Biom-Wahl.' % q_online, 'WSB')
+gap('Ablage', 'Quaternius-Natur (354 Quellen)', 'Die Modelle liegen nur als Blend/glTF-Quellen in Dropbox (quelle/), nicht im privaten Zweig, und noch nicht spielfertig (GLB). sha256 und Größe fehlen bei %d von 354 Quellen, weil sie in Dropbox nur als Platzhalter (online, 0 Byte lokal) liegen; deshalb stehen sie nicht in der öffentlichen Projektion. Spielfertige GLBs baut WSB laut Rückgabe nach Georgs Biom-Wahl.' % q_online, 'WSB')
 
 # ---------- 7. Clips ----------
 CAT_FILES = ['50_BLENDER/MIXAMO_R1/library_r3/kfb_motion_catalog.mixamo.r3.json',
@@ -358,6 +360,7 @@ for lp in lib_paths:
         no_anim.append(lp); continue
     rig = rig_of(lp, g)
     lib_slug = re.sub(r'\.glb$', '', os.path.basename(lp))
+    lib_id = (lp.split('/')[1] + '.' if lp.startswith('50_BLENDER/') else '') + lib_slug
     fam = lp.split('/')[1] if lp.startswith('50_BLENDER/') else lp.split('/')[0].upper()
     for a in anims:
         name = a.get('name') or 'clip_%d' % anims.index(a)
@@ -382,7 +385,7 @@ for lp in lib_paths:
             th = thumb_git(R7SHEET, 'sammelbild', 'Werkstattbild Nahkampf R7 (Skelett, 27 Clips)')
         if not th: th = dict(FEHLT)
         clip_count[fam] += 1
-        add(assetKey='clip:%s:%s' % (lib_slug, key), assetClass='ANIMATION', title=(m or {}).get('name') or title(re.sub(r'^kfb_', '', key)),
+        add(assetKey='clip:%s:%s' % (lib_id, key), assetClass='ANIMATION', title=(m or {}).get('name') or title(re.sub(r'^kfb_', '', key)),
             fassung=fassung,
             category='clip/' + ('mixamo' if 'Mixamo' in rig else 'kaykit' if 'KayKit' in rig else 'kfb'), categoryDe='Clip · ' + rig,
             collection='KFB Motion Library · ' + fam + ' · ' + lib_slug,
@@ -424,24 +427,29 @@ env_ = {'schema': 'kfb.asset-librarian-uebergabe/1', 'targetSchema': 'kfb.asset-
         'assets': ASSETS}
 json.dump(env_, open(os.path.join(OUT, 'uebergabe.r1.json'), 'w'), ensure_ascii=False, indent=1)
 
-with open(os.path.join(OUT, 'projection.public-safe.r1.jsonl'), 'w') as fo:
-    for a in ASSETS:
-        if a.get('fassung') == 'alt' or a.get('kaufpack'): continue
-        f0 = a['files'][0]
-        key = re.sub(r'[^a-z0-9]+', '-', a['assetKey'].lower()).strip('-')
-        row = {'schema': 'kfb.asset-private-projection.v1', 'assetId': 'private:' + key, 'assetKey': key, 'name': a['title'],
-               'path': 'private://' + key, 'root': 'private://kfb-private-assets', 'folder': 'private://kfb-private-assets/' + a['category'],
-               'kind': 'animation' if a['assetClass'] == 'ANIMATION' else 'model-3d',
-               'format': (f0['name'].rsplit('.', 1)[-1] if '.' in f0['name'] else None), 'sizeBytes': f0.get('sizeBytes'),
-               'packId': re.sub(r'[^a-z0-9]+', '-', a['collection'].lower()).strip('-'), 'collectionPath': a['collection'],
-               'source': {'private': True, 'visibility': 'PRIVATE', 'assetKey': key, 'owner': 'KFB assets/private'},
-               'delivery': {'previewUrl': None, 'runtimeUrl': None, 'previewStatus': 'PENDING'},
-               'provenance': {'identity': 'private-metadata-projection', 'kind': 'curated-intake', 'intakeId': 'asset-librarian-uebergabe-r1'},
-               'artist': a.get('artist'), 'collection': a['collection'], 'creditText': a.get('creditText'), 'creditUrl': None,
-               'license': a.get('license'), 'tags': a.get('roleTags', []), 'integrity': {'sha256': f0.get('sha256')}}
-        if a['assetClass'] == 'ANIMATION':
-            c = a['clip']; row['animation'] = {'clipName': c['name'], 'rig': c['rig'], 'durationSec': c['durationSec'], 'library': os.path.basename(c['library'])}
-        fo.write(json.dumps(row, ensure_ascii=False) + '\n')
+# Projektion mit dem Projektor aus PR georg-doc/kayfabizarro#380 (tools/asset_registry/private_projection.py, Kopf bd4c99b5)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kfb_private_projection_pr380 as PJ
+proj_rows, proj_err = [], []
+for a in ASSETS:
+    if a.get('fassung') == 'alt' or a.get('kaufpack'): continue
+    key = re.sub(r'[^a-z0-9]+', '-', a['assetKey'].lower()).strip('-')
+    intake = {k: a.get(k) for k in ('schema', 'intakeId', 'assetClass', 'sourceVisibility', 'title', 'artist', 'collection', 'creditText', 'creditUrl', 'license', 'roleTags')}
+    intake['files'] = [{'name': f['name'], 'mime': f['mime'], 'sizeBytes': f.get('sizeBytes'), 'sha256': f.get('sha256')} for f in a['files'][:1]]
+    intake['sourceOwner'] = 'KFB assets/private (privater Git-Zweig)'
+    try:
+        row = PJ.project_intake(intake, asset_key=key)
+    except PJ.ProjectionError as e:
+        proj_err.append((a['assetKey'], str(e))); continue
+    row['category'] = a['category']
+    if a['assetClass'] == 'ANIMATION':
+        c = a['clip']; row['animation'] = {'clipName': c['name'], 'rig': c['rig'], 'durationSec': c['durationSec'], 'library': os.path.basename(c['library'])}
+    proj_rows.append(PJ.validate_projection_record(row))
+ids = [r['assetId'] for r in proj_rows]
+DUPS = [k for k, n in collections.Counter(ids).items() if n > 1]; print('DUPS', len(DUPS), DUPS[:10])
+PJ.write_jsonl(__import__('pathlib').Path(os.path.join(OUT, 'projection.public-safe.r1.jsonl')), sorted(proj_rows, key=lambda r: r['assetId']))
+if proj_err:
+    gap('Projektion', 'Einträge ohne Projektion (%d)' % len(proj_err), 'Der Projektor aus PR #380 lehnt sie ab, meist weil die Dateigröße fehlt (Quelle nur online): ' + '; '.join('%s: %s' % x for x in proj_err[:8]), 'WS0')
 
 with open(os.path.join(OUT, 'clips.r1.tsv'), 'w') as fo:
     fo.write('clip\trig\tdauer_s\tbibliothek\tfassung\ttags\tbild\tsha256_bibliothek\n')
@@ -461,4 +469,4 @@ with open(os.path.join(OUT, 'assets.r1.tsv'), 'w') as fo:
 json.dump(GAPS, open(os.path.join(OUT, 'luecken.r1.json'), 'w'), ensure_ascii=False, indent=1)
 print(json.dumps({'total': len(ASSETS), 'counts': dict(summary), 'clips': dict(clip_count),
                   'thumbs': collections.Counter(a['thumbnail']['status'] for a in ASSETS), 'gaps': len(GAPS), 'q_online': q_online,
-                  'noAnim': no_anim, 'oldVersions': len(old_versions), 'kaufpack': n_kauf, 'missingMeta': missing_meta}, ensure_ascii=False, indent=1, default=str))
+                  'noAnim': no_anim, 'oldVersions': len(old_versions), 'kaufpack': n_kauf, 'projection': len(proj_rows), 'projErr': len(proj_err), 'missingMeta': missing_meta}, ensure_ascii=False, indent=1, default=str))

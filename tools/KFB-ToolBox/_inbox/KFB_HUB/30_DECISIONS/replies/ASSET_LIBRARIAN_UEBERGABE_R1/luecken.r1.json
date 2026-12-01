@@ -50,7 +50,7 @@
  {
   "art": "Ablage",
   "was": "Quaternius-Natur (354 Quellen)",
-  "detail": "Die Modelle liegen nur als Blend/glTF-Quellen in Dropbox (quelle/), nicht im privaten Zweig, und noch nicht spielfertig (GLB). sha256 fehlt bei 66 Quellen, weil sie nur online in Dropbox liegen. Spielfertige GLBs baut WSB laut Rückgabe nach Georgs Biom-Wahl.",
+  "detail": "Die Modelle liegen nur als Blend/glTF-Quellen in Dropbox (quelle/), nicht im privaten Zweig, und noch nicht spielfertig (GLB). sha256 und Größe fehlen bei 354 von 354 Quellen, weil sie in Dropbox nur als Platzhalter (online, 0 Byte lokal) liegen; deshalb stehen sie nicht in der öffentlichen Projektion. Spielfertige GLBs baut WSB laut Rückgabe nach Georgs Biom-Wahl.",
   "wer": "WSB"
  },
  {
@@ -81,6 +81,12 @@
   "art": "Sichtbarkeit",
   "was": "Kaufpack-Einträge (217)",
   "detail": "Dateien unter _privat_kauf_asset (u. a. Snowbeast, Snowbeast-Requisiten und -Boss-Clips, Laufstufen, Fahrhaltungen) sind Kaufpack-Material. Die Librarian-Site ist öffentlich ohne Anmeldung und liefert laut UPDATE.md kein Kaufpack-Inventar aus. Diese Einträge stehen nur in uebergabe.r1.json (kaufpack=true), nicht in der öffentlichen Projektion. Ob und wie sie im Librarian erscheinen (privater Bereich, nur Name ohne Bild), entscheidet WS0 bzw. Georg.",
+  "wer": "WS0"
+ },
+ {
+  "art": "Projektion",
+  "was": "Einträge ohne Projektion (354)",
+  "detail": "Der Projektor aus PR #380 lehnt sie ab, meist weil die Dateigröße fehlt (Quelle nur online): quaternius-natur:q_crops_apple_1: files[0].sizeBytes must be positive; quaternius-natur:q_crops_apple_2: files[0].sizeBytes must be positive; quaternius-natur:q_crops_apple_3: files[0].sizeBytes must be positive; quaternius-natur:q_crops_apple_4: files[0].sizeBytes must be positive; quaternius-natur:q_crops_apple_crop: files[0].sizeBytes must be positive; quaternius-natur:q_crops_apple_harvested: files[0].sizeBytes must be positive; quaternius-natur:q_crops_bamboo_1: files[0].sizeBytes must be positive; quaternius-natur:q_crops_bamboo_2: files[0].sizeBytes must be positive",
   "wer": "WS0"
  }
 ]
