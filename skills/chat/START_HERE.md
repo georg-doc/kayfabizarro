@@ -12,6 +12,12 @@
 
 ---
 
+## 2026-12-01 · WS0 DIRECT INTAKE · EMBERWICK / FAL MCP WORKFLOW R1
+
+**RESEARCH / PROPOSAL · DOCS ONLY.** [Full source audit, setup, pricing, transfer and copy-ready WS0 brief](https://github.com/georg-doc/kayfabizarro/blob/b8732fc126e144b27c3e76e8d346a659aa79a1a4/skills/chat/workflows/KFB_WEB_DESIGN_ORCHESTRATION_R0_2026-11-30/EMBERWICK_FAL_WORKFLOW_R1.md) · [WS0 queue #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153). Upstream main @4bb37e759fa641f1f7154f3ab2af61da4b113302: actual 11.44 MB HTML blob decoded, 168 embedded JS modules, WebGL2 custom engine, 15 authored room definitions, 202 MP3 data URLs (159 SFX IDs, 9 music/stingers, 2 ambience); not all audio procedural at runtime, actual fal model calls/time/cost unknown. Transfer whole playable native KFB jobs, seeded authored recipes, adaptive quality, event-driven sound and reproducible evidence, NOT a new renderer or genre reset. Existing Web Design Studio / Work Art Direction / WSB Meshy / Audio #168 / WS0 SOP R3 retained. fal OAuth endpoint mcp-relay, free connector + paid inference; proposed zero-spend lookup then optional capped $5 batch only after authorization. Stem verified game/integration-r2 @02fd2bb32eb9542d4c53532581471c32db4ee25d. No asset imports, 0 runtime tests, 10 NOT_RUN, no fal spend, no Site/Stage/merge. Next: WS0 selects one actual card/diorama loop and compares existing sources vs read-only fal model discovery; no dispatch/ack claimed.
+
+---
+
 
 
 ## 2026-12-01 · WS0 DIRECT INTAKE · RACER TRACK CORRECTION + ROCKET LEAGUE BENCHMARK R1
