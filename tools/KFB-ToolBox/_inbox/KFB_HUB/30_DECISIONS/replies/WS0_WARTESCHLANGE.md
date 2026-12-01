@@ -6,7 +6,12 @@ Hier stehen Aufträge, die noch nicht dran sind. Georg sieht im Hub nur, was er 
 Alles Offene steckt im Sammelauftrag (Hub b661, replies/BRIEF_WSA_KICKOFF_SAMMEL_R1.md); die Startbedingungen für Aufkleber und Fahrkern prüft der Chat selbst.
 
 ## WSB (läuft über den WSB-Kanal; Georg muss nichts einfügen)
-Reihenfolge: Messung Prüflink (2026-12-01h) → FB Kragen + Krawatte (b639) → Lack-Flasche (b653) → Lorekeeper-Porträt (b654) → Aufkleber- und Anbauplätze (b645) → Strecken-Übergänge R4 (b641) → Flame-Dragster-Bruchteile (b640).
+Erledigt 01.12.: Messung Prüflink, FB Kragen (wsb/fb-kragen-r1, Einbau offen). Reihenfolge: Lack-Flasche (b653) → Lorekeeper-Porträt (b654) → Aufkleber- und Anbauplätze (b645) → Strecken-Übergänge R4 (b641) → Flame-Dragster-Bruchteile (b640).
+
+## WS0 als Nächstes
+- Nächste Merge-Runde: wsa-rooms/dungeon-r4 @1d54a408 (R10-Handy-HUD; zwei Item-Grafiken aus R10d privat bereitstellen), hud/kiesel-r8-einbau @bc713108, Ziel „Stage“ aus HUD_GOALS nehmen, FB-Kragen einbauen.
+- Mixamo R7 (258 Clips) in die Bewegungsbibliothek.
+- Neue Hintergründe Claude Design (HUD-Sitzung nimmt mit SLICE1_HASH auf), dann ZIP neu und Folgerunde R12b.
 
 ## Backlog WS0 (erst bei Bedarf)
 - Himmelsaugen R2 (ehem. b623)
