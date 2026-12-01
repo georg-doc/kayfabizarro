@@ -33,5 +33,5 @@ GRENZEN:
 - Linien gehören immer zu ihrem Belag.
 - Kein eigener Straßen- oder Markierungs-Renderer neben Track Core und Strecken-Skin.
 - Meshy und gekaufte Assets bleiben privat.
-- Reihenfolge: zuerst b639 (Kragen/Krawatte), dann diese Runde, die Bruchteile (b640) danach.
+- Reihenfolge: b639 (Kragen/Krawatte), dann b645 (Aufkleberplätze), dann diese Runde, die Bruchteile (b640) danach.
 DETAIL: Rückweg über diesen Kanal und `50_BLENDER/STATUS.md`, beginnend mit dem Block FÜR GEORG nach replies/RUECKMELDUNG_FUER_GEORG_R1.md.
