@@ -1,0 +1,202 @@
+{
+ "laeufe": [
+  {
+   "lauf": 1,
+   "lastVorher": 7.63,
+   "zeiten": {
+    "s1": 3139,
+    "s2": 11771,
+    "s3": 14293,
+    "s4": 36638,
+    "s5": 38216,
+    "s6": 48726,
+    "fertig": 55686
+   },
+   "s4Warten": {
+    "welt": true,
+    "startfenster": true,
+    "streaming": true,
+    "leerlauf": false,
+    "programme": 326,
+    "s": 19.5
+   },
+   "s4Notlauf": false,
+   "ruhig": {
+    "ok": true,
+    "folge": 90,
+    "beste": 90,
+    "n": 90,
+    "ms": 20,
+    "wartS": 1.5
+   },
+   "kompiliertMs": 121,
+   "startfenster": {
+    "t": 28219,
+    "warum": "ladeplan leer, leerlauf"
+   },
+   "takt": {
+    "bpm": 112.35,
+    "zeit": 9.6,
+    "titel": "Bouncing Busker Groove"
+   },
+   "ton": {
+    "cue": "intro.curtain",
+    "musik": {
+     "liste": "suno",
+     "datei": "bouncing_busker_groove.m4a",
+     "ms": 0
+    },
+    "versuche": 1
+   },
+   "fenster_s5": {
+    "bilder": 422,
+    "p50": 16.7,
+    "p95": 33.4,
+    "max": 83.3,
+    "ueber33": 154,
+    "ueber50": 7
+   },
+   "fenster_nachUebergabe": {
+    "bilder": 292,
+    "p50": 33.3,
+    "p95": 66.6,
+    "max": 99.9,
+    "ueber33": 207,
+    "ueber50": 33
+   },
+   "fehler": []
+  },
+  {
+   "lauf": 2,
+   "lastVorher": 7.42,
+   "zeiten": {
+    "s1": 1813,
+    "s2": 9019,
+    "s3": 11147,
+    "s4": 34431,
+    "s5": 36413,
+    "s6": 46920,
+    "fertig": 53873
+   },
+   "s4Warten": {
+    "welt": true,
+    "startfenster": true,
+    "streaming": true,
+    "leerlauf": false,
+    "programme": 318,
+    "s": 20.3
+   },
+   "s4Notlauf": false,
+   "ruhig": {
+    "ok": true,
+    "folge": 90,
+    "beste": 90,
+    "n": 90,
+    "ms": 20,
+    "wartS": 1.5
+   },
+   "kompiliertMs": 139,
+   "startfenster": {
+    "t": 26394,
+    "warum": "ladeplan leer, leerlauf"
+   },
+   "takt": {
+    "bpm": 112.35,
+    "zeit": 10,
+    "titel": "Bouncing Busker Groove"
+   },
+   "ton": {
+    "cue": "intro.curtain",
+    "musik": {
+     "liste": "suno",
+     "datei": "bouncing_busker_groove.m4a",
+     "ms": 0
+    },
+    "versuche": 1
+   },
+   "fenster_s5": {
+    "bilder": 411,
+    "p50": 16.7,
+    "p95": 49.9,
+    "max": 66.7,
+    "ueber33": 165,
+    "ueber50": 4
+   },
+   "fenster_nachUebergabe": {
+    "bilder": 318,
+    "p50": 33.3,
+    "p95": 50.1,
+    "max": 133.3,
+    "ueber33": 198,
+    "ueber50": 24
+   },
+   "fehler": []
+  },
+  {
+   "lauf": 3,
+   "lastVorher": 8,
+   "zeiten": {
+    "s1": 1865,
+    "s2": 9225,
+    "s3": 11699,
+    "s4": 33563,
+    "s5": 35421,
+    "s6": 45929,
+    "fertig": 52862
+   },
+   "s4Warten": {
+    "welt": true,
+    "startfenster": true,
+    "streaming": true,
+    "leerlauf": false,
+    "programme": 326,
+    "s": 19
+   },
+   "s4Notlauf": false,
+   "ruhig": {
+    "ok": true,
+    "folge": 90,
+    "beste": 90,
+    "n": 90,
+    "ms": 20,
+    "wartS": 1.5
+   },
+   "kompiliertMs": 111,
+   "startfenster": {
+    "t": 25310,
+    "warum": "ladeplan leer, leerlauf"
+   },
+   "takt": {
+    "bpm": 112.35,
+    "zeit": 9.8,
+    "titel": "Bouncing Busker Groove"
+   },
+   "ton": {
+    "cue": "intro.curtain",
+    "musik": {
+     "liste": "suno",
+     "datei": "bouncing_busker_groove.m4a",
+     "ms": 0
+    },
+    "versuche": 1
+   },
+   "fenster_s5": {
+    "bilder": 398,
+    "p50": 16.7,
+    "p95": 33.4,
+    "max": 66.6,
+    "ueber33": 187,
+    "ueber50": 5
+   },
+   "fenster_nachUebergabe": {
+    "bilder": 406,
+    "p50": 16.7,
+    "p95": 33.4,
+    "max": 83.2,
+    "ueber33": 176,
+    "ueber50": 7
+   },
+   "fehler": []
+  }
+ ]
+}

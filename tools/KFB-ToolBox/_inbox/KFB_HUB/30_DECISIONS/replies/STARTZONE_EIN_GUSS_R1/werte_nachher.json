@@ -127,7 +127,7 @@
   },
   "foto": {
    "path": "test/out/startzone/beleg_nachher/02_kolosseum.jpg",
-   "luma": 122,
+   "luma": 120,
    "licht": {
     "modus": "sonne",
     "seite": 0.76,
@@ -151,7 +151,7 @@
   },
   "foto": {
    "path": "test/out/startzone/beleg_nachher/03_turm.jpg",
-   "luma": 128,
+   "luma": 127,
    "licht": {
     "modus": "sonne",
     "seite": 0.94,
@@ -165,7 +165,7 @@
    "hoehe": 2.484,
    "abstand": 15.37,
    "azimut": 20,
-   "lichtSeite": -0.19,
+   "lichtSeite": -0.2,
    "rect": [
     0.005,
     0.28,
@@ -176,10 +176,10 @@
   },
   "foto": {
    "path": "test/out/startzone/beleg_nachher/04_garage.jpg",
-   "luma": 157,
+   "luma": 156,
    "licht": {
     "modus": "frei",
-    "seite": -0.19,
+    "seite": -0.2,
     "azimut": 20
    }
   }
@@ -200,7 +200,7 @@
   },
   "foto": {
    "path": "test/out/startzone/beleg_nachher/05_buehne.jpg",
-   "luma": 125,
+   "luma": 129,
    "licht": {
     "modus": "sonne",
     "seite": 0.9,
@@ -230,7 +230,7 @@
   },
   "foto": {
    "path": "test/out/startzone/beleg_nachher/06_fuss_kolosseum.jpg",
-   "luma": 77,
+   "luma": 79,
    "licht": {
     "modus": "sonne",
     "seite": 1,
@@ -260,7 +260,7 @@
   },
   "foto": {
    "path": "test/out/startzone/beleg_nachher/07_fuss_turm.jpg",
-   "luma": 151,
+   "luma": 150,
    "licht": {
     "modus": "sonne",
     "seite": 0.62,
@@ -290,7 +290,7 @@
   },
   "foto": {
    "path": "test/out/startzone/beleg_nachher/08_fuss_garage.jpg",
-   "luma": 178,
+   "luma": 177,
    "licht": {
     "modus": "sonne",
     "seite": 0.99,
@@ -320,7 +320,7 @@
   },
   "foto": {
    "path": "test/out/startzone/beleg_nachher/09_fuss_buehne.jpg",
-   "luma": 140,
+   "luma": 131,
    "licht": {
     "modus": "sonne",
     "seite": 0.85,
@@ -329,8 +329,8 @@
   }
  },
  "placeLog": {
-  "startSaum": 561,
-  "instances": 38762,
+  "startSaum": 871,
+  "instances": 34459,
   "cells": 57
  },
  "dioLicht": {
@@ -359,5 +359,51 @@
   },
   "fehler": []
  },
- "fehler_bilder": []
+ "fehler_bilder": [],
+ "turmwahl_grau": {
+  "kamera": {
+   "hoehe": 7.623,
+   "abstand": 12.45,
+   "azimut": -20,
+   "lichtSeite": 0.94,
+   "rect": [
+    0.388,
+    0.078,
+    0.639,
+    0.833
+   ]
+  },
+  "foto": {
+   "path": "test/out/startzone/beleg_nachher/03_turm_grau.jpg",
+   "luma": 127,
+   "licht": {
+    "modus": "sonne",
+    "seite": 0.94,
+    "azimut": -20
+   }
+  }
+ },
+ "turmwahl_schwarz": {
+  "kamera": {
+   "hoehe": 7.623,
+   "abstand": 12.45,
+   "azimut": -20,
+   "lichtSeite": 0.94,
+   "rect": [
+    0.388,
+    0.078,
+    0.639,
+    0.833
+   ]
+  },
+  "foto": {
+   "path": "test/out/startzone/beleg_nachher/03_turm_schwarz.jpg",
+   "luma": 124,
+   "licht": {
+    "modus": "sonne",
+    "seite": 0.94,
+    "azimut": -20
+   }
+  }
+ }
 }
