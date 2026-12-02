@@ -1,13 +1,13 @@
-# Bühnen-Sitzung → WS0 · Ladebühne R1 + R1b: Laden hinter dem Vorhang, Start auf der Bühne · 02.12.2026
+# Bühnen-Sitzung → WS0 · Ladebühne R1 + R1b + R1c: Laden hinter dem Vorhang, Start auf der Bühne · 02.12.2026
 
 Brief: `replies/BRIEF_WS0_LADEBUEHNE_R1.md` (V-2530). Bilder, Videos und Messwerte: Ordner `replies/LADEBUEHNE_R1/`.
 
 ```text
 FÜR GEORG
-1. Was ist jetzt anders: Das Spiel startet wie eine Theater-Eröffnung: schwarzes Bild, das KayfaBizarro-Logo schlägt ein, ein schimmernder Ladebalken mit witzigen Zeilen, der rote Vorhang bildfüllend, die Kamera fährt zurück auf die Bühne; auf Tastendruck geht der Vorhang auf, die Musik spielt, FB tanzt auf der Bühne, und mit dem ersten Schritt läuft er hinaus in die Welt.
+1. Was ist jetzt anders: Das Spiel startet wie eine Theater-Eröffnung: schwarzes Bild, das KayfaBizarro-Logo schlägt ein, ein schimmernder Ladebalken mit wechselnden witzigen Zeilen, dann der rote Vorhang und die Bühne; auf Tastendruck geht der Vorhang auf, FB tanzt zur Musik und schaut dich dabei an, und mit dem ersten Schritt läuft er hinaus in die Welt, mit dem neuen Kiesel-HUD. Bis zum Tastendruck vergeht etwa eine halbe Minute, gut die Hälfte davon vor dem geschlossenen Vorhang: Nach deiner Regel geht er erst auf, wenn alles geladen ist und ruhig läuft, und was sonst nach dem Start nachlädt, passiert jetzt dahinter. Die Zeilen wiederholen sich in der Zeit nicht.
 2. Wo: nur intern, hinter einem Schalter, noch nicht veröffentlicht.
 3. Veröffentlicht: nein, WS0 prüft und gibt es an die Merge-Sitzung.
-4. Wer macht als Nächstes was: WS0 prüft. Offen ist noch ein leichtes Ruckeln, solange FB tanzt; es kommt aus der Figur selbst, nicht aus der Bühne. Sauber messen lässt es sich erst, wenn der Rechner ruhig ist.
+4. Wer macht als Nächstes was: WS0 lässt das leichte Ruckeln beim Tanzen auf einem ruhigen Rechner nachmessen; es kommt aus der Figur, nicht aus der Bühne.
 5. Was Georg tun muss: nichts.
 ```
 
@@ -145,3 +145,29 @@ FÜR GEORG
 | `R1b_05_uebergabe.jpg` | Übergabe, HUD da |
 | `R1b_10_…desktop_1280x720.mp4`, `R1b_11_…handy_quer_844x390.mp4` | Videos ab Seitenaufruf bis nach der Übergabe (≈ 54–57 s) |
 | `R1b_12_bildzeit_drei_laeufe.json` | drei Läufe mit Last, Zeiten je Zustand, S4-Bedingungen |
+
+## R1c (WS0 02.12.)
+
+**Zweig:** `ws0/ladebuehne-r1` @`2e06b1f2`. Gemergt ist Stamm @ab0267e5 (Kiesel-HUD Standard, V-2552, @dc502357, ohne Konflikt). `test:static` ist grün. Der Teil `schalter` in `test/unit/blickZiel.mjs` schlägt schon im Stamm fehl (der Test erwartet `gesicht=r1`, der Stamm hat `r2`) und hängt nicht an dieser Runde.
+
+| Punkt | Umsetzung | Ergebnis |
+|---|---|---|
+| 1 Blick beim Tanz | Bestandsweg `blickZiel.r1.js`: `setzeBlick(…, { ueberClip: true })` – nur ein so gesetztes Ziel gilt auch über einem Tanz-Clip. In `m1-locoActor.js` folgen dann die Augen voll und der Kopf mit Gewicht 0,6 (`BLICK_CLIP_KOPF`). Liegt das Ziel außerhalb von Kopf- plus Augenwinkel (50° + 32°), entfällt der Blick, nie hinter die Schulter. Die Regie setzt das Ziel „Kamera“ mit `ueberClip`. Ohne die Option bleibt alles wie bisher. | FB schaut beim Tanzen in die Kamera, in Tanzschritten mit gesenktem Kopf führt der Clip (`R1c_01/02`). |
+| 2 Stamm ab0267e5 | gemergt | Übergabe mit Kiesel-HUD am Desktop und am Handy quer (`R1c_03/04`); das HUD wartet über `CAM_INTRO.veil` bis zur Übergabe. |
+| 3 Wartezeit und Zeilen | `ladebuehne.r1.json` → `bnwn.ids` um sieben auf zehn Sponsor-Zeilen aus dem BNWN-Bestand erweitert (01–04, 09, 25, 26, 28–30). Zusammen mit den 19 Ladetexten sind das 29 Zeilen, rund 75 s bei 2,6 s je Zeile. Die Auswahl ist ohne Wiederholung (Abschnitt der ladenden Datei zuerst, dann der Reihe nach; erst nach allen beginnt der Vorrat neu). | Desktop: 14 verschiedene Zeilen bis S4 (38 s), keine doppelt. Handy: 12, keine doppelt (`R1c_12_zeilen_zeiten_desktop.json`). Wartezeit steht im FÜR-GEORG-Block. |
+
+**Zeiten (Endstand, ms ab Seitenaufruf, unter Last 8–11):**
+
+| Gerät | S2 Vorhang | S4 Aufforderung | Übergabe fertig |
+|---|---|---|---|
+| Desktop 1280×720 | 12 648 | 41 193 | 59 201 |
+| Handy quer 844×390 | 12 509 | 33 563 | 52 090 |
+
+Vor dem geschlossenen Vorhang wartet man also rund 21–29 s.
+
+| Neue Belege | Inhalt |
+|---|---|
+| `R1c_01_tanz_blick_kamera.jpg`, `R1c_02_tanz_blick_kamera2.jpg` | FB tanzt und schaut in die Kamera |
+| `R1c_03_uebergabe_kiesel.jpg`, `R1c_04_handy_uebergabe_kiesel.jpg` | Übergabe mit Kiesel-HUD, Desktop und Handy quer |
+| `R1c_10_…desktop_1280x720.mp4`, `R1c_11_…handy_quer_844x390.mp4` | ganzer Ablauf ab Seitenaufruf |
+| `R1c_12_zeilen_zeiten_desktop.json` | gezeigte Zeilen mit Zeitpunkt, Zeiten je Zustand |
