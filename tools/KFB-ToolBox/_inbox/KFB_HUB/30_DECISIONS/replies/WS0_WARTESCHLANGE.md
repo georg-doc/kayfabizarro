@@ -35,3 +35,4 @@ Erledigt, Einbau durch WS0 offen: FB Kragen R1 + R1b (wsb/fb-kragen-r1, wsb/fb-k
 - host.gameMode / host.ability für das Kiesel-HUD
 
 - 02.12. Vorgemerkt (Georg): `blender-simulation` (Starrkörper, Stoff, kopflos gebacken) für den Ladebühnen-Vorhang (Kollision beim Aufziehen) und spätere Zerstörung; erst nach Ladebühne R1b. (V-2545)
+- 02.12. Idee (Georg): Sonnenuhr-Diorama mit Simulation, später Zeitreise mit animiertem Sonnen- und Mondlauf, stufenlos vor/zurück, in der Multiversum/Timeline-Logik der Decks (auf V-1213, ChronoLoom V-1559). Setzt auf `setSkyTime` aus Wetter-Pass R1b auf. (V-2546)
