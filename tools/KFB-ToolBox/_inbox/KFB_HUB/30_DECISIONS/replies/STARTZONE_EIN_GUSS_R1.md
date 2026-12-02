@@ -13,7 +13,7 @@ FÜR GEORG
 
 ## Für WS0
 
-**Zweig:** `ws0/startzone-r1` @`b9fb7497`, gepusht, kein Merge in den Stamm.
+**Zweig:** `ws0/startzone-r1` @`9822848c` (R1b), gepusht, kein Merge in den Stamm.
 - Basis: `game/integration-r2` @698c1bc4 + Bühne `ws0/buehne-arches-r1` @fccd2ce2 (nur in diesen Zweig).
 - Danach Stamm Runde 5 @4cf74463 nachgemergt (Konflikt nur in `flagsEn.js`).
 - `src/private` nie im Commit. Eigene private Sicht `~/kfb-ws0/startzone-private` (APFS-Klon der Umgebungssicht + Kiesel-HUD + `WSB_BUEHNE_ARCHES_R1`); `kfb-mvp/src/private` nicht berührt.
@@ -134,6 +134,27 @@ Offen nach Runde 2 (kein schneller Fix, deshalb hier gestoppt):
 2. **Kügelchen auf dem Hub-Boden:** Sie lesen halbtransparent und teils fremdfarbig (rosa auf Blau). Der Band-Farbweg der Kügelchen (`groundBandHook`) trifft den Hub-Boden nicht. Prüfen, bevor die Karte an Georg geht.
 3. **Rückwand der Bühne:** matschig und gedehnt (Meshy-LOD1-Textur), dazu ein dünner Spalt am Fuß. Gehört an WSB, siehe Liste unten.
 4. **Waldrand nicht durchgehend:** Am steilen Hügel hinter dem Kolosseum setzt Wald R1b wegen der Hanggrenze ≤ 28° keine Bäume.
+
+### R1b (WS0-Auftrag nach dem Kritiker-FAIL, gleiche Fuß-Kameras)
+1. **Kügelchen auf dem Hub-Boden:** Die Fremdfarbe kam aus der Biomwahl. Der Saum nahm das Biom der Zellmitte, die Kaskade das stärkste Biom-Gewicht aus dem Worker. Der Boden wählt sein Biom aber je Fleck (`gBioSel`, biomeTerrain).
+   - Jetzt nimmt jede Kugel im Startbereich (140 m um den Hub, 60 m um die Bühne) das Biom aus `look/bandColorAt.js`. Das ist der JS-Zwilling des Boden-Shaders, mit denselben Uniforms und Gewichten. Kein Sonderweg.
+   - Die Kugeln sind deckend (der Shader verwirft ihre Ränder hart). Der „halbtransparente“ Eindruck kam vom falschen Ton.
+   - Bild `nachher/07_fuss_turm.jpg`: violett auf violett. `08`: orange/violett. `06`: blau auf blau.
+2. **Turm und Garage, Ecken nackt:** Ja, der Ortskreis hatte die Kaskade gesperrt (V-2542). Das ist seit R1 behoben, auf dem Hub-Platz ist die Kaskade aber dünn. Darum läuft der Fuß-Saum jetzt am echten Umriss:
+   - Turm: an der gemessenen Basis-Box (`fussMelden` aus `Starthub.jsx`), Tür ±1,2 m frei.
+   - Garage: an den Grundrissen der Stücke (`garageEcken`) und um die Drehbühne.
+   - Abstand der Kugeln zum Umriss 0,05–0,95 m.
+   - In den Fuß-Zonen darf die Kaskade jetzt auch innerhalb der Ellipse Steine setzen, im Startblick liegen Felsen am Fuß von Turm und Kolosseum.
+3. **Kolosseum-Fuß:** Mit dem Bestand gebrochen. Kügelchen und Steinchen liegen jetzt auch vor der Bildkante, Toröffnung ±1,6 m frei.
+   - Die harte Kante bleibt. **Ursache:** `src/world/popupClayCore.js`, `make()`: Das Pop-up ist ein flaches Bild, die Fußlinie sitzt per `insertFussY` und `t.sink` (Anteil der Bildhöhe) im Gelände. Wo die Ebene das Gelände schneidet, entsteht eine gerade, aus der Nähe schräge Kante.
+   - Der Kontaktfleck `popupSchatten` liest aus der Nähe kaum.
+   - Der Fix gehört ins Pop-up-System (Fuß-Wulst aus Knete bzw. Fußstreifen nach V-1701 am Bildrand). Zur Vergabe bei WS0.
+4. Bühnen-Rückwand: Warteliste WS0/WSB. Hang ohne Wald: ok.
+
+**Blinder Kritiker Runde 3:** FAIL, Mittel 6,25 (A 7, B 6, C 5, E 7; vorher 4,75 → 5,8). Restmängel:
+- Kolosseum-Kante (siehe 3).
+- Turm noch dunkelgrau: Ziel 115. Weiter aufhellen macht aus dem MiB-Schwarz ein Grau, das ist eine Gestaltungsfrage, Vorschlag Bildoption für Georg.
+- Bühnen-Seitenwand unscharf, dazu Bäume am Bildrand von `05_buehne.jpg`. Der Vorplatz-Fächer selbst ist frei; die Bäume stehen seitlich vor der Kamera bei 20°.
 
 ### Texturen für WSB (neu entlichtet backen, gleiche Farben)
 Albedo unter 100, die Zahl ist die gemessene Albedo-Luma:
