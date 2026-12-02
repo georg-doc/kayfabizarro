@@ -43,7 +43,7 @@ Neues Feld ab R3: **Standard-Builds** = fertige Module, Skripte und Builds, die 
   - `R/LIGHT_MODEL_R2.md` (ein Rig, ein Tonweg, V-382/385).
   - `R/COLOR_CONCEPT_R1.md`.
   - `D/STYLE_GUIDE_3D_R1.md` (Hintergrund).
-  - Clay im Vordergrund, realistischer Hintergrund (V-1171).
+  - Clay im Vordergrund, realistischer Hintergrund (V-1171). Hero-Shots und Renders immer mit der Spiel-Knete (kfb-clay v1.1); Items auf der Item-Bühne `50_BLENDER/HERO_R1/stage/item-clay-stage.html` (V-2509).
   - Keine gemalten Glanzpunkte.
   - Gerade gegen Rund auf jeder Größe.
   - Bilder fertig zusammensetzen, nicht neu beleuchten.
