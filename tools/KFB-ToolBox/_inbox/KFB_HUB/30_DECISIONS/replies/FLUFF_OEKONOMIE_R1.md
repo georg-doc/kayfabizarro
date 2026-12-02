@@ -36,6 +36,22 @@ Rucksack im Spielstand: Wirt-Teil `rucksack` = `{ v: 1, seiten, items[] }` (Feld
 4. Aufgehobene Fundstücke liegen nach dem Neuladen auch wieder in der Welt (Fundstellen merken sich das Aufheben nicht). Doppeln möglich; bei Chill & Fun harmlos, nicht angefasst.
 5. Ausdauer-Regeln nicht Teil dieser Runde (WSA Rooms, b655).
 
+## Nachtrag · Rucksack-Zählung im inneren Rucksack (02.12.2026, für Merge-Runde 4)
+- **Anlass:** HUD-Nachtrag in `replies/HUD_LACKFLASCHE_R1/HUD_LACKFLASCHE_R1.md`. `HudR5f.addItem` sperrte ohne `bagCap` bei 20 einzelnen Items.
+- **Fix:** Commit `1697d6a6` auf `ws0/fluff-oekonomie-r1`, gepusht.
+  - `addItem` prüft jetzt immer mit `passtInRucksack(weapons, items, it, cap)` aus `src/world/fluffOekonomie.js`.
+  - Regel R3, gleiche Zählung wie das Kiesel-HUD: belegt = Waffen + Stapel. Gleicher `key` (sonst `id`) ist ein Platz, bis 99 Stück.
+  - Nur ein neuer Stapel kostet einen Platz. Ohne `bagCap` gilt eine Seite (20 Plätze), mit `bagCap` die Plätze aus dem Spielstand (+20 je Rezept).
+  - Dazu `rucksackBelegt(weapons, items)` als gemeinsame Zählung. Debug: `__kfbFluffKonto.hud()`.
+- **Test:** `rucksackNichtVollBei20Items` und `rucksackVollBei20Plaetzen` in `test/unit/fluffOekonomie.mjs` (17 Prüfungen). `npm run test:static` grün.
+- **Beleg im Spiel:** Start mit `SLICE1_HASH` + `debug`, frischer Speicher. Skript und Log liegen in `FLUFF_OEKONOMIE_R1/rucksack_zaehlung/`.
+  - 4 Waffen + 10 Lack-Gläser in 6 Stapeln = belegt 10.
+  - 20 weitere Gläser in vorhandene Stapel: alle angenommen, 34 Dinge, belegt 10.
+  - Danach 10 neue Stapel angenommen, abgelehnt bei belegt 20 (44 Dinge). Ein vorhandener Stapel geht bei 20/20 noch.
+  - `addBackpackPage()` → 40 Plätze, danach geht ein neuer Stapel wieder.
+  - Konsole: nur 404 für `card-packs/*/manifest.json`. Die Kartenpakete fehlen in der Worktree, das hat mit dem Fix nichts zu tun.
+- **Hinweis:** Das Washi-Rucksackfenster (Slice-1-HUD) zeichnet weiter jedes Item als eigene Zelle (`beleg_rucksack_zaehlung.png`). Gestapelt zeigt erst das Kiesel-HUD; nicht angefasst.
+
 ## Begründung (eine Seite)
 **Leitlinie:** Georg will Chill & Fun und satirisches Hochleveln, kein kompetitives Balancing (FAHRKERN_BATTLECARS_R1). Deshalb: nichts verfällt, nichts wird bestraft, das erste Rezept geht nach wenigen Minuten, spätere Stufen klingen übertrieben teuer, bleiben aber in einer Sitzung erreichbar.
 
