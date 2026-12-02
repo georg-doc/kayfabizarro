@@ -82,3 +82,9 @@ DETAIL: Rückweg im Kickoff-Return, beginnend mit dem Block FÜR GEORG nach repl
 
 ## D · Kiesel-HUD-Daten (Teil von C, Punkt 6b; darf vorgezogen werden, sobald A fertig ist)
 Siehe C Punkt 6b.
+
+## F · HyperNorm-Banden-Ticker und neuer Regen (Nachtrag WS0 02.12.; F1 jetzt möglich, F2 erst nach WS0-Freigabe)
+PFAD: 11b Fahren (Kickoff) + 3 Szene + 6 VFX + 8 Text + 4 Belege
+Startbedingung F1 erfüllt: Der Stamm `game/integration-r2` steht auf **4cf74463** (Runde 5, V-2547), darin `src/modules/hnTicker/` mit `INTEGRATION.md` und die Kiesel-Stände aus Runde 5.
+1. **F1 Banden-Ticker** (Georg 01.12.: „Kickoff-Banden-Ticker inkl. Text-Inject, Card-Seed, kontextuell, BNWN-Reactions“): Stamm in deinen Zweig mergen und den Ticker nach `src/modules/hnTicker/INTEGRATION.md` an der Arena-Bande einbauen. Teamnamen und Spielstand über `inject()` mit i18n-Schlüsseln, Ereignisse `goal`/`win`/`fail`/`save`/`demolition`/`card` über `reagiere()`. Zeilen nur aus dem BNWN-Bestand; fehlende Zeilen bleiben Platzhalter, bis WSR sie liefert (nichts erfinden). Schalter: der Ticker lädt nur unter `kickoff=r1` (zusätzlich unter `hn=r1`, wenn du willst), aus; ohne Schalter bitgleich. `T.update(dt, { sichtbar, abstand })` einmal je Bild (Sichtbarkeit aus dem Frustum der Bande), Handy-Budget `HN_BUDGET`; der Ticker gibt den HN-Kern im Startfenster selbst frei (R1c). Beleg: kurzes Video Tor + Ticker-Reaktion aus der Spielkamera, ohne Debug-Text (V-2532).
+2. **F2 Regen R2** (V-2545): Der alte Regen in Kickoff wird ersetzt. WS0 baut ihn auf `ws0/wetter-r1` mit derselben Schnittstelle `createDriveWeather`, die `tools/kickoff/site/arena-environment.js` heute importiert, hinter `rainfx=r2`. Erst wenn WS0 ihn freigibt (eigener Hinweis mit `INTEGRATION.md`), schaltest du ihn in Kickoff ein. Bis dahin nichts am Regen ändern.

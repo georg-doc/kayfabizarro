@@ -16,19 +16,19 @@ Erledigt, Einbau durch WS0 offen: FB Kragen R1 + R1b (wsb/fb-kragen-r1, wsb/fb-k
 - Ladebühne R1 läuft (Bühnen-Sitzung, ws0/ladebuehne-r1, V-2530); danach WSV: vorgerenderte HyperNorm-Schleife (≤ 2 MB) als Lade-Hintergrund aus der echten Engine.
 - Merge-Runde 5 bestellt (V-2536). Früher geplant: hud/kiesel-r8-einbau @3d344ed3 (Kiesel R4 = CD R12c, Ruf-Menü), Pin assets/private ≥ @11ad9b66; ws0/buehne-arches-r1 nach R1b (theater=arches, Nacht-Fix, q991); später ws0/bloedsinn-bot-r1; WS1 ws1/aquarium-erlebnis-r1 @87f4cc932 (K1).
 - Merge-Runde 4, sobald HyperNorm R1b und der Rucksack-Zähler-Fix da sind (V-2511): wsa-rooms/dungeon-r4 @1d54a408 (R10-Handy-HUD; die zwei Item-Grafiken powerup.png/heiltrank aus cd/hud-r10-modi @40cb9566 liegen privat in 70_HUD/kiesel_r1), hud/kiesel-r8-einbau @3bff4287 (Zähler-Fix drin), ws0/fluff-oekonomie-r1 @1697d6a6 (addItem zählt Plätze, rucksackBelegt als gemeinsame Zählung; HUD-readBag darauf umstellen beim Merge), ws0/hypernorm-r1 (nach R1b; startdome=0 und hn=r1 in SLICE1, Neurendern nach Geländestart Standard), ws0/pack-r2 @6283dfc5, ws0/umgebung-r1 @15c1550c (Schalter aus), Ziel „Stage“ aus HUD_GOALS nehmen, FB-Kragen R1b einbauen (mibCast AG1–AG3 → r7d, BLOB-sha).
-- Nach dem Merge: Ticker-API (src/modules/hnTicker + INTEGRATION.md) an WSA Kickoff; Notiz replies/HYPERNORM_R1/NOTIZ_WS1_AQUARIUM.md an WS1; neuer Prüflink.
+- Runde 5 im Stamm @4cf74463 (V-2547). Ticker an WSA Kickoff als Teil F im Sammelauftrag b661 (Gate läuft; Georg muss die Karte nicht neu einfügen, wenn der Chat den Auftrag neu liest); Aquarium-Notiz an WS1 als N-331 (erledigt); Prüflink bei der Prüflink-Sitzung bestellt.
 - WSR Z-011 (BNWN-Reaktionen Kickoff) zurück → Hub-Karte an Georg (Ton-Urteil), danach Audio-Sitzung für die Aufnahme.
 - Mixamo R7 (258 Clips) in die Bewegungsbibliothek.
 - Blödsinn Bot: R1b läuft (Bühne, Wally R3b, WSR Z-012), danach R2 (V-2533, Rezitieren + LLM-Pult); danach WSV Remotion mit derselben Zeitleiste; später Mikro-Haltepunkt, Facecam/Mocap/Livestream.
 - Audio-Auftrag Boss-Klänge (Riss, Fangblase, Wasserstrahl, Schneeball, Blizzard; WS1 N-329), mit Georgs Ja für ElevenLabs.
-- WS1 fragen: Aquarium-Fische out_fische_r2 in Spiel-Knete neu (Georg q990-Notiz „wie alles“)?
+- WS1 gefragt (N-331): Aquarium-Fische out_fische_r2 in Spiel-Knete? Antwort mit Bild abwarten → Bildkarte.
 - HUD: private Dateien der Runde ICON_KNETE-Folge übernehmen (por ×13, knete_* ×8, QUELLE, agent__bust) – hud/kiesel-r8-einbau @c8d341e0.
 - Bühne Whispering Arches: Einbau-Chip (BRIEF_WS0_BUEHNE_ARCHES_EINBAU_R1, PASS); danach Ladeschirm/Moderator/Pausen-Clown mit Modi-Rahmen bzw. CD R13.
 - Umgebung: q990 Paletten abwarten; nächstes Biom erst mit WSB-Kandidatenbildern; WSB-Hinweis Stammtöne heller.
 - q989 beantwortet (A, Librarian privat, plus externe Chats brauchen Zugriff auf 3D-Suche, Props, Slops, Figuren-SSOT, Motion) → Librarian-Brief Gate PASS, Hub b663 (wartet auf Georgs Einfügen bei WSA Asset Librarian).
 
 ## Backlog WS0 (erst bei Bedarf)
-- Aufräumen nach Georgs Ja: hnc-vorher-wt, hnc-alt-wt, hnc-private, buehne-wt-Reste, merge-wt-c nach Runde 5.
+- Aufräumen (Georg 02.12.: proaktiv, nur Wiederherstellbares): hnc-alt-wt entfernt, alte dist in kiesel-wt/stamm-wt/verteiler-wt entfernt. hnc-vorher-wt räumt die HN-Sitzung nach R1d selbst; merge-wt-c bleibt für Runde 6; cdvorlage-wt hat ungesicherte Änderungen (HudKiesel.jsx, fb_kopf_r1.py) → nicht löschen, Owner fragen.
 - Himmelsaugen R2 (ehem. b623)
 - Ruf als Fahndungsstufe, Umlackieren, Fluff-Lack (ehem. b647)
 - Filz-Bogen für fehlende HUD-Teile (ehem. b660, q988)

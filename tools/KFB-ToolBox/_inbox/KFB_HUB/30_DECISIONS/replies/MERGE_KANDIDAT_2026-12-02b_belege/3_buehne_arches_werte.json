@@ -1,0 +1,128 @@
+{
+ "site": {
+  "id": "arches",
+  "name": "Whispering Arches",
+  "buehne": true,
+  "arches": true,
+  "x": 497.69,
+  "z": -455.02,
+  "yaw": -0.8029,
+  "r": 12,
+  "plaza": 12,
+  "plazaSkirt": 14,
+  "fy": -7.163443946599947
+ },
+ "status": {
+  "lod": "lod1",
+  "lod0": false,
+  "vorhang": "ruhe_zu",
+  "lage": "vorn",
+  "zeit": 0.07,
+  "anker": 16,
+  "kollision": 12,
+  "practicals": 8,
+  "ereignisse": {
+   "buehne:treppe": 0,
+   "buehne:tuer": 0
+  },
+  "clips": [
+   "ruhe_zu:0.07",
+   "aufziehen:4.50",
+   "ruhe_offen:0.07",
+   "schliessen:5.00"
+  ],
+  "rev": "r1"
+ },
+ "kanteZ": 3.638,
+ "footprint": {
+  "name": "kfb_footprint",
+  "pos": [
+   0.036,
+   0,
+   0
+  ],
+  "footprint": {
+   "typ": "rechteck",
+   "groesse_m_xz": [
+    7.37,
+    9.52
+   ],
+   "mitte_m_xz": [
+    0.036,
+    0
+   ],
+   "boden_y": 0,
+   "hinweis": "Geländeanschluss V-396/V-341: Terrain bis an diese Kante, Bühnenkante 0,28 m"
+  }
+ },
+ "fov": 55,
+ "annaeherung": {
+  "hoehe": 7.8,
+  "abstand": 28.64,
+  "azimut": 20,
+  "lichtSeite": 1,
+  "rect": [
+   0.362,
+   0.294,
+   0.667,
+   0.656
+  ],
+  "foto": {
+   "path": "test/out/buehne-arches/annaeherung.jpg",
+   "luma": 163,
+   "licht": {
+    "modus": "sonne",
+    "seite": 1,
+    "azimut": 20
+   }
+  }
+ },
+ "fb_kante": {
+  "hoehe": 1.814,
+  "abstand": 4.18,
+  "azimut": 0,
+  "lichtSeite": 0.99,
+  "rect": [
+   0.413,
+   0.38,
+   0.587,
+   0.873
+  ],
+  "foto": {
+   "path": "test/out/buehne-arches/fb_kante.jpg",
+   "luma": 63,
+   "licht": {
+    "modus": "sonne",
+    "seite": 0.99,
+    "azimut": 0
+   }
+  },
+  "fuss": [
+   495.56658935546875,
+   -6.88311518321179,
+   -452.4136047363281
+  ]
+ },
+ "vorhang_hinten": {
+  "hoehe": 3.4,
+  "abstand": 7.76,
+  "azimut": 20,
+  "lichtSeite": 0.98,
+  "rect": [
+   0.257,
+   0,
+   0.855,
+   0.871
+  ],
+  "foto": {
+   "path": "test/out/buehne-arches/vorhang_hinten.jpg",
+   "luma": 105,
+   "licht": {
+    "modus": "sonne",
+    "seite": 0.98,
+    "azimut": 20
+   }
+  }
+ },
+ "fehler_bilder": []
+}

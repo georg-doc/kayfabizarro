@@ -8,7 +8,7 @@
    "t": 0.8,
    "file": "still_lade_01_0.8s.png",
    "frame": 24,
-   "clip": "Idle",
+   "clip": "MX_IdleBreath",
    "curtain": "ruhe_zu",
    "cover": -1,
    "display": {
@@ -16,6 +16,10 @@
     "pose": "warten",
     "mouth": "neutral",
     "hash": "2680bc01"
+   },
+   "fussKontakt": {
+    "fuss": 0.2812,
+    "buehne": 0.28
    }
   },
   {
@@ -30,6 +34,10 @@
     "pose": "kameraL",
     "mouth": "ee",
     "hash": "f1cb6c75"
+   },
+   "fussKontakt": {
+    "fuss": 0.28,
+    "buehne": 0.28
    }
   },
   {
@@ -44,13 +52,17 @@
     "pose": "entdecken",
     "mouth": "oh",
     "hash": "140c643e"
+   },
+   "fussKontakt": {
+    "fuss": 0.28,
+    "buehne": 0.28
    }
   },
   {
    "t": 9.8,
    "file": "still_lade_04_9.8s.png",
    "frame": 294,
-   "clip": "Talk",
+   "clip": "MX_PresentHappy",
    "curtain": "ruhe_offen",
    "cover": 0,
    "display": {
@@ -58,13 +70,17 @@
     "pose": "triumph",
     "mouth": "f",
     "hash": "e0805076"
+   },
+   "fussKontakt": {
+    "fuss": 0.2805,
+    "buehne": 0.28
    }
   },
   {
    "t": 16,
    "file": "still_lade_05_16.0s.png",
    "frame": 480,
-   "clip": "React",
+   "clip": "MX_Dismiss",
    "curtain": "ruhe_offen",
    "cover": 1,
    "display": {
@@ -72,13 +88,17 @@
     "pose": "kameraR",
     "mouth": "ee",
     "hash": "826e7e25"
+   },
+   "fussKontakt": {
+    "fuss": 0.2803,
+    "buehne": 0.28
    }
   },
   {
    "t": 21.8,
    "file": "still_lade_06_21.8s.png",
    "frame": 654,
-   "clip": "Talk",
+   "clip": "MX_Acknowledge",
    "curtain": "ruhe_offen",
    "cover": 2,
    "display": {
@@ -86,6 +106,10 @@
     "pose": "besorgt",
     "mouth": "ah",
     "hash": "934d2629"
+   },
+   "fussKontakt": {
+    "fuss": 0.2803,
+    "buehne": 0.28
    }
   },
   {
@@ -96,10 +120,14 @@
    "curtain": "ruhe_offen",
    "cover": 2,
    "display": {
-    "mode": "broadcast",
+    "mode": "face",
     "pose": "triumph",
-    "mouth": "smile",
-    "hash": "ae8a53fd"
+    "mouth": "ah",
+    "hash": "3a7ae375"
+   },
+   "fussKontakt": {
+    "fuss": 0.28,
+    "buehne": 0.28
    }
   },
   {
@@ -114,13 +142,17 @@
     "pose": "mund_smile",
     "mouth": "smile",
     "hash": "3b88312d"
+   },
+   "fussKontakt": {
+    "fuss": 0.28,
+    "buehne": 0.28
    }
   },
   {
    "t": 30,
    "file": "still_lade_09_30.0s.png",
    "frame": 900,
-   "clip": "Idle",
+   "clip": "MX_Sigh",
    "curtain": "schliessen",
    "cover": 2,
    "display": {
@@ -128,6 +160,10 @@
     "pose": null,
     "mouth": "neutral",
     "hash": "1af7378d"
+   },
+   "fussKontakt": {
+    "fuss": 0.2802,
+    "buehne": 0.28
    }
   }
  ],
@@ -149,71 +185,71 @@
   "vorwaerts": {
    "0.9": {
     "display": "2680bc01",
-    "bild": "2a5099ba",
-    "clip": "Idle",
+    "bild": "c2e31434",
+    "clip": "MX_IdleBreath",
     "cover": -1,
     "curtain": "ruhe_zu"
    },
    "2.5": {
     "display": "2604c079",
-    "bild": "bdf85442",
+    "bild": "74f64f9",
     "clip": "Talk",
     "cover": -1,
     "curtain": "ruhe_zu"
    },
    "4.9": {
     "display": "140c643e",
-    "bild": "5851a0aa",
+    "bild": "713e574e",
     "clip": "Wave",
     "cover": -1,
     "curtain": "aufziehen"
    },
    "7.5": {
     "display": "30542af6",
-    "bild": "ae1eaed9",
-    "clip": "Talk",
+    "bild": "c6dea388",
+    "clip": "MX_PresentHappy",
     "cover": 0,
     "curtain": "aufziehen"
    },
    "13.9": {
-    "display": "94eba3d3",
-    "bild": "56f6420f",
-    "clip": "React",
+    "display": "638e2c72",
+    "bild": "369b2c7f",
+    "clip": "MX_Dismiss",
     "cover": 1,
     "curtain": "ruhe_offen"
    },
    "19.9": {
     "display": "20db29ba",
-    "bild": "8432b4ff",
-    "clip": "Talk",
+    "bild": "b03bfa21",
+    "clip": "MX_Acknowledge",
     "cover": 2,
     "curtain": "ruhe_offen"
    },
    "25.5": {
-    "display": "ae8a53fd",
-    "bild": "c217cf82",
+    "display": "3a7ae375",
+    "bild": "dabecf94",
     "clip": "ThumbsUp",
     "cover": 2,
     "curtain": "ruhe_offen"
    },
    "27.3": {
     "display": "3b88312d",
-    "bild": "1ce9a215",
+    "bild": "e8179ba8",
     "clip": "Wave",
     "cover": 2,
     "curtain": "schliessen"
    },
    "29.9": {
     "display": "c1f1d2dd",
-    "bild": "a8a0232d",
-    "clip": "Idle",
+    "bild": "ca98467b",
+    "clip": "MX_Sigh",
     "cover": 2,
     "curtain": "schliessen"
    },
    "30.7": {
     "display": "c7ded7f3",
-    "bild": "7ee4cf50",
-    "clip": "Idle",
+    "bild": "c0bfeca3",
+    "clip": "MX_Sigh",
     "cover": 2,
     "curtain": "schliessen"
    }
@@ -221,71 +257,71 @@
   "rueckwaerts": {
    "30.7": {
     "display": "c7ded7f3",
-    "bild": "7ee4cf50",
-    "clip": "Idle",
+    "bild": "c0bfeca3",
+    "clip": "MX_Sigh",
     "cover": 2,
     "curtain": "schliessen"
    },
    "29.9": {
     "display": "c1f1d2dd",
-    "bild": "a8a0232d",
-    "clip": "Idle",
+    "bild": "ca98467b",
+    "clip": "MX_Sigh",
     "cover": 2,
     "curtain": "schliessen"
    },
    "27.3": {
     "display": "3b88312d",
-    "bild": "1ce9a215",
+    "bild": "e8179ba8",
     "clip": "Wave",
     "cover": 2,
     "curtain": "schliessen"
    },
    "25.5": {
-    "display": "ae8a53fd",
-    "bild": "c217cf82",
+    "display": "3a7ae375",
+    "bild": "dabecf94",
     "clip": "ThumbsUp",
     "cover": 2,
     "curtain": "ruhe_offen"
    },
    "19.9": {
     "display": "20db29ba",
-    "bild": "8432b4ff",
-    "clip": "Talk",
+    "bild": "b03bfa21",
+    "clip": "MX_Acknowledge",
     "cover": 2,
     "curtain": "ruhe_offen"
    },
    "13.9": {
-    "display": "94eba3d3",
-    "bild": "56f6420f",
-    "clip": "React",
+    "display": "638e2c72",
+    "bild": "369b2c7f",
+    "clip": "MX_Dismiss",
     "cover": 1,
     "curtain": "ruhe_offen"
    },
    "7.5": {
     "display": "30542af6",
-    "bild": "ae1eaed9",
-    "clip": "Talk",
+    "bild": "c6dea388",
+    "clip": "MX_PresentHappy",
     "cover": 0,
     "curtain": "aufziehen"
    },
    "4.9": {
     "display": "140c643e",
-    "bild": "5851a0aa",
+    "bild": "713e574e",
     "clip": "Wave",
     "cover": -1,
     "curtain": "aufziehen"
    },
    "2.5": {
     "display": "2604c079",
-    "bild": "bdf85442",
+    "bild": "74f64f9",
     "clip": "Talk",
     "cover": -1,
     "curtain": "ruhe_zu"
    },
    "0.9": {
     "display": "2680bc01",
-    "bild": "2a5099ba",
-    "clip": "Idle",
+    "bild": "c2e31434",
+    "clip": "MX_IdleBreath",
     "cover": -1,
     "curtain": "ruhe_zu"
    }
@@ -293,71 +329,71 @@
   "gemischt": {
    "19.9": {
     "display": "20db29ba",
-    "bild": "8432b4ff",
-    "clip": "Talk",
+    "bild": "b03bfa21",
+    "clip": "MX_Acknowledge",
     "cover": 2,
     "curtain": "ruhe_offen"
    },
    "0.9": {
     "display": "2680bc01",
-    "bild": "2a5099ba",
-    "clip": "Idle",
+    "bild": "c2e31434",
+    "clip": "MX_IdleBreath",
     "cover": -1,
     "curtain": "ruhe_zu"
    },
    "30.7": {
     "display": "c7ded7f3",
-    "bild": "7ee4cf50",
-    "clip": "Idle",
+    "bild": "c0bfeca3",
+    "clip": "MX_Sigh",
     "cover": 2,
     "curtain": "schliessen"
    },
    "7.5": {
     "display": "30542af6",
-    "bild": "ae1eaed9",
-    "clip": "Talk",
+    "bild": "c6dea388",
+    "clip": "MX_PresentHappy",
     "cover": 0,
     "curtain": "aufziehen"
    },
    "27.3": {
     "display": "3b88312d",
-    "bild": "1ce9a215",
+    "bild": "e8179ba8",
     "clip": "Wave",
     "cover": 2,
     "curtain": "schliessen"
    },
    "2.5": {
     "display": "2604c079",
-    "bild": "bdf85442",
+    "bild": "74f64f9",
     "clip": "Talk",
     "cover": -1,
     "curtain": "ruhe_zu"
    },
    "29.9": {
     "display": "c1f1d2dd",
-    "bild": "a8a0232d",
-    "clip": "Idle",
+    "bild": "ca98467b",
+    "clip": "MX_Sigh",
     "cover": 2,
     "curtain": "schliessen"
    },
    "4.9": {
     "display": "140c643e",
-    "bild": "5851a0aa",
+    "bild": "713e574e",
     "clip": "Wave",
     "cover": -1,
     "curtain": "aufziehen"
    },
    "25.5": {
-    "display": "ae8a53fd",
-    "bild": "c217cf82",
+    "display": "3a7ae375",
+    "bild": "dabecf94",
     "clip": "ThumbsUp",
     "cover": 2,
     "curtain": "ruhe_offen"
    },
    "13.9": {
-    "display": "94eba3d3",
-    "bild": "56f6420f",
-    "clip": "React",
+    "display": "638e2c72",
+    "bild": "369b2c7f",
+    "clip": "MX_Dismiss",
     "cover": 1,
     "curtain": "ruhe_offen"
    }
@@ -366,56 +402,61 @@
  "video": {
   "frames": 930,
   "fps": 30,
-  "renderS": 183.3,
+  "renderS": 184.6,
   "datei": "poc_szene_kamera_lade.mp4",
-  "bytes": 1512009,
-  "sha256": "bd530b385ac059413c664ccca3e5146d64ccf4949e1084fc0fff9ae5bbe19147"
+  "bytes": 1446790,
+  "sha256": "d9d115150735f60afb22ea5bc9ac631eeb0c2e917c91d9cb8d8f37cf1ddf0fa1"
  },
  "zeit": {
-  "bereitMs": 5930,
-  "stimmeMs": 43233,
-  "gesamtS": 234.2
+  "bereitMs": 5847,
+  "stimmeMs": 49027,
+  "gesamtS": 241.2
  },
  "stimme": {
   "ok": "1",
   "timing": {
-   "bootMs": 5728,
+   "bootMs": 5656,
    "voice": {
-    "loadMs": 1161,
-    "fetchMs": 300,
-    "firstSoundMs": 12922
+    "loadMs": 1636,
+    "fetchMs": 418,
+    "firstSoundMs": 16591
    },
    "tts": [
     {
      "key": "bot|1|Hold up a future so polished the visitor sees their own face in it. Sell the reflection.",
      "durS": 5.92,
-     "ms": 12923,
+     "ms": 16593,
      "backend": "wasm"
     },
     {
      "key": "bot|1|Set a public timer near midnight and move the hands by announcement, never by event.",
      "durS": 5.65,
-     "ms": 12070,
+     "ms": 13622,
      "backend": "wasm"
     },
     {
      "key": "bot|1|Picture the future as a page with room left on it, not a poster on a wall.",
      "durS": 5.17,
-     "ms": 11070,
+     "ms": 11208,
      "backend": "wasm"
     }
    ]
   }
  },
  "kamera": "lade",
+ "fussKontakt": {
+  "tiefsterFussUnterBuehne_m": 0,
+  "hoechsterFussUeberBuehne_m": 0.0012,
+  "bilder": 930
+ },
  "protokoll": [
-  "Szene: Bühne arches, Bot 1.75 m, 16 Clips",
+  "Szene: Bühne arches, Bot 1.75 m, 33 Clips",
   "HyperNorm: 57 Bilder, 1 Absicht(en), Herkunft lokal",
   "Mensch-Modus: Wireface bereit (marcus, sarah, hologram) in 3.5 s",
   "Bereit in 5.7 s",
-  "Kokoro geladen: wasm, 92 MB Modell, Abruf 0.3 s, gesamt 1.2 s",
-  "Kokoro: 5.9 s Ton in 12.9 s (wasm, Echtzeitfaktor 2.18)",
-  "Kokoro: 5.7 s Ton in 12.1 s (wasm, Echtzeitfaktor 2.14)",
-  "Kokoro: 5.2 s Ton in 11.1 s (wasm, Echtzeitfaktor 2.14)"
+  "Kokoro geladen: wasm, 92 MB Modell, Abruf 0.4 s, gesamt 1.6 s",
+  "Kokoro: 5.9 s Ton in 16.6 s (wasm, Echtzeitfaktor 2.80)",
+  "Kokoro: 5.7 s Ton in 13.6 s (wasm, Echtzeitfaktor 2.41)",
+  "Kokoro: 5.2 s Ton in 11.2 s (wasm, Echtzeitfaktor 2.17)"
  ]
 }

@@ -1,12 +1,12 @@
-# Blödsinn Bot R1 · Display-Kern + Bühnen-Regiepult (Proof of Concept) · Rückweg an WS0 · 02.12.2026
+# Blödsinn Bot R1 + R1b · Display-Kern + Bühnen-Regiepult (Proof of Concept) · Rückweg an WS0 · 02.12.2026
 
 ```text
 FÜR GEORG
-1. Was ist jetzt anders: Der Blödsinn Bot hat ein eigenes Pixel-Gesicht nach deinen Vorlagen und ein Regiepult. Darin begrüßt er, kommentiert drei Karten mit ihren gedruckten Sätzen (live gesprochen), spielt kurz „Mensch“ und ruft KayfaBINGO!
-2. Wo: https://claude.ai/artifact/THwfkfi2X9oK4sCsJvgTSy (privat). Bilder und Video liegen im Ordner BLOEDSINN_BOT_R1 neben dieser Datei.
+1. Was ist jetzt anders: Der Blödsinn Bot steht jetzt auf der echten Bühne Whispering Arches, im neuen cremefarbenen Wally. Der Vorhang geht auf und zu, die Karten stehen dahinter, und zu jeder Karte macht er eine eigene Geste. Seine Füße stehen in jedem Bild sauber auf den Brettern.
+2. Wo: https://claude.ai/artifact/THwfkfi2X9oK4sCsJvgTSy (privat). Videos und Bilder liegen im Ordner BLOEDSINN_BOT_R1/r1b neben dieser Datei.
 3. Veröffentlicht: ja, privat, von dieser Sitzung selbst.
-4. Wer macht als Nächstes was: Die Prüfung ohne Vorwissen sagt: noch nicht gut genug. Der Bot liest die Kartensätze vor, statt sie zu kommentieren, und der „Mensch“-Moment ist zu brav. WS0 holt eigene Kommentarzeilen (Writers Room). Die Einbau-Sitzung „Bühne Whispering Arches“ liefert Bühne und Vorhang; danach setzt diese Sitzung sie ins Pult und bessert das Bild nach.
-5. Was Georg tun muss: nichts. Wer mag: im Pult „Abspielen“ drücken und sagen, ob Gesicht und Bild passen.
+4. Wer macht als Nächstes was: Der Writers Room schreibt die Begrüßung und je Karte einen Kommentar. Bis dahin sagt der Bot die gedruckten Kartensätze. Sobald die Zeilen da sind, setzt diese Sitzung sie ein und macht danach Runde 2 (Platon und das Pult mit KI).
+5. Was Georg tun muss: nichts.
 ```
 
 ---
@@ -137,3 +137,36 @@ Alle Bilder und das Video wurden aus dem fertigen Pack aufgenommen, so wie das A
 - **WSB:** UV/Achse von `KFB_Display` gegenprüfen; Halswahl B/C beeinflusst die Display-Lage nicht.
 - **WSV:** Dieselbe Spur (`kfb.performance/1` + `sidecars.display`) nach Remotion übernehmen. Kokoro-Sätze dort als vorab erzeugte Dateien (V-285).
 - **Kern R2:** Emanata und fehlende Augen/Münder aus §6; Abbruch/Dedupe-Test; 1/5/20-Messung.
+
+---
+
+## 10 · Nachtrag R1b (Bühne, Wally R4b, Fußkontakt, Nachbesserung nach Blind-Kritik)
+**Stand:** Zweig `ws0/bloedsinn-bot-r1` @cceb75ab, Artefakt Version 12. Tests 16/16. Belege in `BLOEDSINN_BOT_R1/r1b/`; die R1-Bilder im Hauptordner sind der alte Stand.
+- **Bühne:** `src/world/buehne/archesBuehne.js` unverändert aus ws0/buehne-arches-r1 @fccd2ce2 (nur genutzt). GLBs aus assets/private @7af20acc in der eigenen privaten Sicht; LOD1 und Vorhang. LOD0 (15 MB) passt nicht in ein Pack-Bündel, die Ladekamera zeigt LOD1.
+  - Vorhang in der hinteren Lage, weil die Spielfläche vor dem Vorhang nur dort besteht (Anker `buehne_vorn` 5,77 × 2,875 m). Vorhang-Clips über die Zeitleiste.
+  - Bot auf `buehne_vorn`, nach links versetzt; Karten zwischen Vorhang und Rückwand.
+  - Practical-Licht des Moduls mit Nachtwert 0,6 (Material-Zusatz, keine Lampe).
+- **Kameras:** `kamera_lade` (Anker, fov 34; feste Kamera der Belege), Bühnenkante (Arbeitsansicht im Pult) und Seite auf Bühnenhöhe (Fußkontakt).
+- **HN:** nur im `kfb_screen_slot` (1,79 × 1 m über Tür 2), entsättigt und kontrastarm, beim Sprechen weiter gedimmt. Die Engine ist unverändert.
+- **Modus human:** Das Gesicht füllt das Display. Mehr Stottern (220-ms-Stufen in 60 % der Schlitze), Zeilenrisse bis 6 LEDs, Blockausfälle, höchstens 3 Blitze je Sekunde (Test), Dauer 2,6 s. Nahbild: `r1b/display_nah_human_modus.png`.
+- **Ruf:** kein Lauftext mehr auf dem Display; das Gesicht mit Ruf-Pose und offenem Mund bleibt, der Ruf steht in der Blase.
+- **Bot:** Wally R4b Broadcast (wsb/wally-r1-r4b @490be746, 33 Clips). Gesten je Karte: MX_PresentHappy, MX_Dismiss, MX_Acknowledge. Dazu MX_IdleBreath zwischen den Beats und MX_Sigh zum Sendeschluss. Der Halter `hand_r_halt` ist vorhanden (Mikro erst später).
+- **Fußkontakt:** Je Clip wird beim Laden der tiefste Punkt der Fuß-Meshes über den ganzen Clip gemessen. Die Wurzel wird so gesetzt, dass er auf der Bühnenhöhe liegt, beim Überblenden gewichtet. Daten im Pult unter `status.bot.fuss`.
+  - Rest-Korrekturen mit R4b: Mixamo höchstens 1,6 cm, ältere Quaternius-Clips bis 4,4 cm (Walking).
+  - PoC-Szene über alle 930 Bilder: tiefster Fuß 0,0 mm, höchster 1,2 mm über den Brettern. Seitenansicht: `r1b/still_seite_*`.
+- **Sprungtest:** 10/10 bitgleich (ganzes Bild) mit Bühne und R4b.
+- **Videos:** `r1b/poc_szene_kamera_lade.mp4` (Beleg, kamera_lade) und `r1b/poc_szene_kamera_nah.mp4` (Bühnenkante), je 31 s, 930 Bilder, mit Ton.
+- **Panne und Absicherung:** Version 9 lud nicht, weil ein Kommentar in `scene.js` eine Deklaration verschluckt hatte. Behoben in Version 10. Seitdem lädt `pack-pult.sh` den fertigen Pack wie im Artefakt und bricht ohne „bereit“ ab.
+- **Blind-Kritik R1b:** **FAIL**, Mittel ca. 5,4 (unabhängiger Durchgang; der Kritiker konnte das Video nicht abspielen und hat Bewegung nur aus den Kontaktbögen bewertet). Bestätigt: Fußkontakt (0–1,2 mm, auch in der Seitenansicht) und Sprungtest 10/10. Befunde:
+  - D 4, C 5: Die drei Gesten-Clips (MX_PresentHappy, MX_Dismiss, MX_Acknowledge) lesen sich gleich, als Hocke mit den Unterarmen über den Oberschenkeln; in der Seitenansicht stecken die Unterarme womöglich in den Beinen (`r1b/still_seite_05`). Das ist Sache des Retargets bei WSB (Rig und Clips bleiben bei WSB) und wird hier nicht im Pult geflickt. **Bitte an WSB über WS0:** Arm-Offset der MX_*-Clips prüfen.
+  - B 5: Die Screen-Fläche zeigt trotz Dämpfung lesbare Collage-Schrift und am Ende „NO SIGNAL“ (Inhalt der HN-Absicht `fassade-ring`). Vorschlag: eine schriftfreie HN-Absicht für die Bühne; die Wahl liegt bei der HN-Eigentümerin.
+  - E 6: Der Mensch-Moment wirkt aus der Nähe stark, auf der Bühne klein; keines der Beat-Standbilder trifft ihn (Beat-Mitte liegt nach den 2,6 s).
+  - C 5: Ein dunkles Bühnenteil rechts verdeckt die rechte Seitenkarte; Kartentitel sind am Rand angeschnitten (Bildzuschnitt der Card-Packs).
+  - B/E: Der orange Gang hinten ist heller als die Front, die Knete liest sich auf der Bühne nicht (WSB-Holztexturen). In der Ladekamera hat die Blase keinen Bezug zum kleinen Bot.
+  - H 6: ein 404 ohne Adresse; Kokoro ist langsamer als Echtzeit (bewusst vorab gesprochen, WS0-Entscheid).
+  Nicht weiter nachgebessert (keine Überkorrektur); Gesten und HN-Inhalt liegen bei WSB bzw. der HN-Eigentümerin, die Zeilen beim Writers Room.
+- **Offen:**
+  - Writers-Room-Zeilen (Begrüßung, drei Kartenkommentare): die Kritik verlangt das, die Kartensätze sind Platzhalter;
+  - Sprechblase in der Ladekamera ohne Bezug zum kleinen Bot;
+  - Knete-Lesbarkeit der Bühne: die WSB-Holztexturen dominieren.
+- **Danach:** R2 nach `replies/BRIEF_WS0_BLOEDSINN_BOT_R2.md` (Platon, Höhlengleichnis in grc/en/de; LLM-Pult über `sample`; Charakterdatei), erst wenn die Zeilen da sind.
