@@ -1,0 +1,72 @@
+{
+ "zeiten": {
+  "s1": 3620,
+  "s2": 13806,
+  "s3": 16427,
+  "s4": 25231,
+  "s5": 27200,
+  "s6": 36444,
+  "fertig": 45120
+ },
+ "ruhig": {
+  "ok": true,
+  "folge": 90,
+  "beste": 90,
+  "n": 90,
+  "ms": 20,
+  "wartS": 1.4
+ },
+ "kompiliertMs": 85,
+ "fortschritt": 1,
+ "ton": {
+  "cue": "intro.curtain",
+  "musik": {
+   "liste": "cozy",
+   "datei": "Gentle Breeze.ogg",
+   "ms": 0
+  },
+  "versuche": 1
+ },
+ "austritt": {
+  "z": 11.52,
+  "s": 4.78
+ },
+ "spur": {
+  "bilder": 517,
+  "p50": 33.4,
+  "p95": 150,
+  "max": 666.7,
+  "haengerUeber33": 430
+ },
+ "jePhase": {
+  "s4": {
+   "bilder": 1,
+   "p50": -9.1,
+   "p95": -9.1,
+   "max": 0,
+   "haengerUeber33": 0
+  },
+  "s5": {
+   "bilder": 94,
+   "p50": 83.2,
+   "p95": 216.6,
+   "max": 566.6,
+   "haengerUeber33": 90
+  },
+  "s6": {
+   "bilder": 124,
+   "p50": 33.4,
+   "p95": 216.6,
+   "max": 666.7,
+   "haengerUeber33": 92
+  },
+  "fertig": {
+   "bilder": 298,
+   "p50": 33.3,
+   "p95": 50,
+   "max": 483.3,
+   "haengerUeber33": 248
+  }
+ },
+ "fehler": []
+}
