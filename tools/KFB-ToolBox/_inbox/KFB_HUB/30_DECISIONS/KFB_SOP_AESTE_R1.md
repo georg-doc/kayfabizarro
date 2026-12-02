@@ -73,6 +73,7 @@ Neues Feld ab R3: **Standard-Builds** = fertige Module, Skripte und Builds, die 
   - Steine folgen der Fußkontur, nicht radial.
   - Pop-ups sitzen, sinken nicht.
   - KayKit als Zonen, nicht als Streugut.
+  - Ein Diorama gilt erst als eingebaut, wenn es im Spiel integriert ist: Helligkeit wie im Studio, Materialcodes und Kontaktschatten am Fuß, Geländeanschluss, umgebender Bewuchs bzw. Waldrand und Wege. Ein frei stehendes Diorama auf blankem Gelände ist ein Prüfstand-Zwischenstand, kein PASS (V-2540, Georg: „totaler Fremdkörper“). Ein Kontaktsaum ist nie heller als der Boden; jede helle Linie an einer Kante (Saum, Fuß, Bühnenkante) ist ein Fehler und wird vor der Abgabe im Nahbild geprüft (V-2541, „wieder der Schatten-Saum-Bug“).
 - **Golden:**
   - `R/DIOBODEN_R1/` (q648/649).
   - `R/LOOKCAL_R2/`.
