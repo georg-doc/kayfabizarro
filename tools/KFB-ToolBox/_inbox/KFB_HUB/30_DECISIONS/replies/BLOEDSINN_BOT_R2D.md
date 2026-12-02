@@ -60,3 +60,10 @@ Kein Umbau nötig.
 ### 6 · Grenzen
 - Unterarme im Rumpf im Seitenbild: Wallys Bau, bleibt (WS0).
 - Schlurfen bei Schritten bleibt; kein Verbeugungs-Clip; Writers-Room-Einlagen fehlen; dunkle Bühne bis `dioramalight=r1`.
+
+### 7 · Nachtrag: Tanzschritt weich in die Ruhe (Version 24, 3a4236ad8)
+- Der Tanzschritt bricht nicht mehr hart ab. Er blendet über 0,3 s in MX_IdleBreath über (Überblendzeit je Plan-Clip, `fade`). Danach atmet der Bot 0,7 s, bevor die Gesten kommen.
+- **Ruhige Schnittstelle:** Sie wird beim Laden je langem Clip gemessen, im Fenster 1,8–3,0 s an der Stelle, an der die Hüfte dem Start am nächsten ist und sich wenig bewegt (`clipSchnitt`). Bei Silly liegt der Schnitt bei 2,93 s.
+- **Geprüft an Bildern** (`uebergang/tut_ueberblendung.png`, `uebergang/silly_ueberblendung.png`, je 6 Bilder um den Schnitt): Der Bot bleibt in beiden Fällen an seiner Stelle, kein Rutschen. Bei Tut senkt sich ein erhobener Arm in 0,3 s in die Ruhe.
+- **Sprungtest:** 8 von 10 bitgleich wie bisher. Tests 26/26.
+- Bis Georgs Antwort auf q1005 wird nichts weiter gebaut.
