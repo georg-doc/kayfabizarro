@@ -1,5 +1,41 @@
 # HyperNorm R1 · Rückweg an WS0 · 02.12.2026
 
+## R1b (WS0-Prüfung 02.12., sieben Punkte)
+
+```text
+FÜR GEORG
+1. Was ist jetzt anders: Die Mindscape-Kuppel steht sauber auf ebenem Grund (der schwarze Hang war eine alte Brandspur im Boden und ist weg). Echo-Sätze stehen jetzt genau einmal: auf der Kuppel nur auf der Seite, die du ansiehst, an einem Haus auf einer Seite, in den Infinite Rooms an einer Wand je Raum, nie auf dem Boden, nie abgeschnitten. Außerdem laden HN-Viertel, Kuppel im Gelände, Genius Loci und Straßentafeln wieder – das war ein Fehler im Spiel, unabhängig von HyperNorm.
+2. Wo: nur intern (Zweig ws0/hypernorm-r1). Bilder und ein Video: replies/HYPERNORM_R1/belege_r1b.
+3. Veröffentlicht: nein. Den Prüflink baut die Prüflink-Sitzung über WS0.
+4. Wer macht als Nächstes was: WS0 prüft R1b und nimmt den Zweig mit der Merge-Sitzung in den Stamm (Start ohne Kuppel und HyperNorm sind im Spielstand eingetragen).
+5. Was Georg tun muss: nichts. Wenn du magst: video_kuppel_anweg.webm ansehen.
+```
+
+**Gepusht:** `ws0/hypernorm-r1` @`88aa7967` (vier R1b-Commits auf @`2a6905ec`). Belege mit SLICE1_HASH (jetzt mit `startdome=0,hn=r1`), nur Prüfzugang `hosttest`, `tod=12`, `mute`; jedes Bild selbst angesehen.
+
+1. **Kuppel im Gelände – schwarzer Hang, gezackter Schnitt.** Ursache per Strahl im Bild gefunden: die schwarzen Flächen sind Gelände-Kacheln (`endless:*`) im Saum um die Kuppel, eingefärbt von der alten Einschlag-Narbe `look/impactScar.js` (V-843, verkohlter Stern um die Kuppel); den Schnitt machten die Kugel-Mulde im Gelände (Boden folgte dem Kugelboden) plus das Ruß-Sprenkelband der Haut. Mit `hn=r1`: keine Narbe um die Kuppel (`addScar` für andere Einschläge bleibt), ebener Platz auf Höhe der Mitte bis 4 m vor der Haut mit weichem Saum (×3) ins Gelände (`endlessTerrain.domeHeight`, wie die Loci-Plätze), deckender Fuß der Haut wie die Hub-Kuppel, Kontaktsaum (`kontaktSaum.js`). Das Sprungziel `kuppel:*` sucht jetzt die Richtung mit dem freiesten Anweg und stellt FB 40 m vor die Haut, Kamera hinter FB. Beleg: `01_kuppel_anweg_fern.jpg`, `02_kuppel_nah_ein_satz.jpg`, `video_kuppel_anweg.webm` (FB läuft 12 s auf die Kuppel zu, Einzelbilder `video_kuppel_anweg_bilder.jpg`). Hinweis: Die Spielkamera blieb im Prüflauf nach dem Sprung zum Boden geneigt (gemerkte Neigung); die Belege nutzen darum eine Verfolgerkamera an derselben Stelle (5 m hinter FB, 2,2 m hoch) mit waagerechtem Blick.
+2. **Echo auf der Kuppel ohne Geister.** Das Echo steht nicht mehr im HN-Bild (das zeigt auch die Innenwand, durch die Haut gespiegelt), sondern auf einer eigenen Tafel (`src/world/hn/hnEchoTafel.js`). Der Haut-Shader (`SKIN_FS_ECHO`, nur `hn=r1`) legt sie nur auf die Außenseite, zur Kamera gedreht, Breite 1,25 rad, im oberen Drittel. Je Blickrichtung genau ein Satz, die Rückseite zeigt keinen Text.
+3. **Fassaden: ein Echo je Gebäude.** Das Echo im geteilten Fassadenbild ist raus. Neu: `src/world/hn/hnFassadenEcho.js` (in `ViertelZone`, ein Echo je Viertel und damit höchstens eins je Haus): Aufkleber auf der Seite des nächsten stehenden Kartenhauses, die zur Kamera zeigt, Höhe nach `lage` (0,35) aus `hn-echo.r1.json`, Breite 0,86 × Seite. Per Strahl gegen die sichtbaren Meshes des Viertels vor die echte Fassade gesetzt (in der ersten Fassung verdeckte ein Vorbau den Satzanfang). Beleg: `03_viertel_echo_spielerkamera.jpg` (Spielerkamera, Satz zweizeilig auf einer Hausseite), `04_viertel_echo_nah.jpg` („Paint the Streets.“).
+4. **Infinite Rooms: ein Echo je Raum, nie auf dem Boden.** Jede Papierfläche des Pakets ist eine zusammengeführte Geometrie über Wände und Boden des ganzen Prüfaufbaus (Box 42 × 6 × 12 m), einzelne Wände lassen sich daran nicht wählen. Darum: die Papierflächen zeigen nur noch das HN-Bild, das Echo kommt als Aufkleber auf eine Längswand je Raum (A und B wie `spawnPoints('A'|'B')` im Paket, gegenüberliegende Seiten; an der Stirnwand von B liegt der Ausgang). Beleg: `05_infinite_rooms_raum_A.jpg`, `06_infinite_rooms_raum_B.jpg` („Please do not look at it directly.“), `infinite_rooms.json` (2 Räume, 2 Echo-Wände). **Die dunkelgraue Wand rechts** ist `ir3-long_wall`, die Rohbauwand des Prüfaufbaus ohne Bildfläche (Material ohne Karte). Keine fehlende Fläche; die Papierflächen decken dort nur einen Teil ab.
+5. **Kein Wort abgeschnitten.** Die Tafel passt den Satz in 84 % × 76 % ein und bricht um (Sender-Ebene `einpassen`). Schriftgröße 0,24 der Tafel, damit zwei Zeilen passen und der ganze Satz auf einmal steht; sehr lange News-Zeilen laufen als nacheinander getippte Einblendungen, ebenfalls ohne Schnitt.
+6. **M1World-Neurendern ohne Schalter (Bugfix).** Belegt mit SLICE1_HASH (`laden_slice1.json`): Kuppel im Gelände da, Genius Locus „The Existentialist Café“ da, HN-Viertel `1:-6` lädt nach dem Sprung. Bildzeit am Start (300 Bilder, 10 s nach „bereit“, zweimal; Stamm @02fd2bb3 in eigenem Vergleichs-Worktree gegen diesen Zweig, Rohdaten `bildzeit/`):
+
+   | Lauf | Stamm (vorher) Bild/s · P50/P95 ms | Zweig (nachher) Bild/s · P50/P95 ms |
+   |---|---|---|
+   | 1, erste Messung | 33,2 · 18,8 / 79,8 | 30,9 · 19,4 / 85,1 |
+   | 1, zweite Messung | 39,6 · 23,4 / 37,9 | 43,9 · 20,1 / 35,0 |
+   | 2, erste Messung | 23,4 · 23,6 / 95,0 | 36,5 · 16,8 / 86,0 |
+   | 2, zweite Messung | 45,5 · 19,0 / 36,5 | 50,3 · 17,3 / 35,0 |
+
+   „bereit“: vorher 28,1 / 29,0 s, nachher 22,7 / 20,6 s (ohne Kuppel-Austritt). Kein Rückschritt messbar; die Maschine war durch andere Sitzungen belastet.
+7. **SLICE1_HASH:** `startdome=0` und `hn=r1` stehen in `src/siteHash.js` (SLICE1_SCHALTER). `flags.js`: `startdome` Status standard, `hn` prüfen. Unit `flags`, `flagsEn`, `hnR1` PASS.
+
+**Offen:** Spielkamera-Neigung nach Sprüngen (siehe 1). Die Echo-Tafel auf der Kuppel ist breiter als kurze Sätze (Satz links im Band). Den Prüflink-Pack (524 > 512) macht die Prüflink-Sitzung.
+
+---
+
+## R1 (erste Rückmeldung)
+
 ```text
 FÜR GEORG
 1. Was ist jetzt anders: HyperNorm läuft wieder überall animiert, wo es eingebaut ist – auf der Mindscape-Kuppel, auf den Kartenhaus-Fassaden und dem Boden der HN-Viertel, an der Kicker-Bande, und neu in den Infinite Rooms. Auf Kuppel und Fassaden laufen BNWN-Echo-Sätze als Band über dem Bild. Mit dem neuen Schalter startet FB nicht mehr aus der Kuppel, sondern steht gleich vor Kolosseum und Blob-Corp-Turm; die Mindscape steht als Kuppel im Gelände.

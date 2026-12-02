@@ -1,0 +1,125 @@
+{
+ "fehler": [],
+ "status": {
+  "ready": true,
+  "hn": "hypernorm",
+  "fehler": null,
+  "ort": {
+   "origin": {
+    "x": 503.86092855485543,
+    "y": -21.014130429181407,
+    "z": -82.30931472623213
+   },
+   "yaw": 443.1639883267949,
+   "spanne": 1.06,
+   "lukeY": -13.014130429181405,
+   "flach": true
+  }
+ },
+ "hn": [
+  {
+   "name": "infinite-rooms",
+   "uploads": 113
+  },
+  {
+   "name": "fassade",
+   "uploads": 0
+  }
+ ],
+ "echo": {
+  "id": "bnwn01_035",
+  "text": "the adverse thoughts of doubt and fear."
+ },
+ "meshes": {
+  "ir3-floor|MeshPhysicalMaterial|ohne": 1,
+  "ir3-long_wall|MeshPhysicalMaterial|ohne": 2,
+  "ir3-end_wall|MeshPhysicalMaterial|ohne": 1,
+  "ir3-exit_jamb|MeshPhysicalMaterial|ohne": 2,
+  "ir3-exit_header|MeshPhysicalMaterial|ohne": 1,
+  "ir3-roof_left|MeshPhysicalMaterial|ohne": 1,
+  "ir3-roof_right|MeshPhysicalMaterial|ohne": 1,
+  "ir3-roof_front|MeshPhysicalMaterial|ohne": 2,
+  "ir3-shaft_x|MeshPhysicalMaterial|ohne": 2,
+  "ir3-shaft_z|MeshPhysicalMaterial|ohne": 2,
+  "ir3-frame_x|MeshPhysicalMaterial|ohne": 2,
+  "ir3-frame_z|MeshPhysicalMaterial|ohne": 2,
+  "ir3-contact|MeshPhysicalMaterial|ohne": 1,
+  "ir3-hatch-cover|MeshPhysicalMaterial|ohne": 1,
+  "(ohne)|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-0,0,0|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-1,0,0|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-2,0,0|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-3,0,0|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-4,0,0|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-0,0,1|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-1,0,1|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-2,0,1|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-3,0,1|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-4,0,1|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-0,0,2|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-1,0,2|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-2,0,2|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-3,0,2|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-4,0,2|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-0,1,0|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-1,1,0|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-2,1,0|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-3,1,0|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-4,1,0|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-0,1,1|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-1,1,1|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-2,1,1|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-3,1,1|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-4,1,1|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-0,1,2|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-1,1,2|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-2,1,2|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-3,1,2|MeshPhysicalMaterial|ohne": 1,
+  "voxel-chunk-4,1,2|MeshPhysicalMaterial|ohne": 1,
+  "ir3-paper|MeshStandardMaterial|map": 12,
+  "hn-echo-raum|MeshBasicMaterial|map": 2
+ },
+ "ir": {
+  "flaechen": 12,
+  "raeume": 2,
+  "echoWaende": 2,
+  "aktiv": true,
+  "echo": {
+   "kanal": "kammer",
+   "gezeigt": 2,
+   "letzte": "bnwn01_035",
+   "reaktionen": 0,
+   "zeilen": 187
+  },
+  "waende": [
+   [
+    -6,
+    3.6,
+    -5.91
+   ],
+   [
+    24,
+    3.6,
+    5.91
+   ]
+  ]
+ },
+ "kamera": [
+  {
+   "aufkleber": 2,
+   "pos": [
+    510.9,
+    -17.4,
+    -77.7
+   ]
+  },
+  {
+   "aufkleber": 2,
+   "pos": [
+    479.2,
+    -17.4,
+    -83.3
+   ]
+  }
+ ]
+}

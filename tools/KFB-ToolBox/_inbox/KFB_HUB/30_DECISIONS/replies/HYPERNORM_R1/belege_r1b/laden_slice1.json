@@ -1,0 +1,109 @@
+{
+ "hash": [
+  "startdome=0",
+  "hn=r1"
+ ],
+ "fehler": [],
+ "t": {
+  "bereit": 48068
+ },
+ "st": {
+  "start": {
+   "mess": {
+    "p50": 108.7,
+    "p95": 186.9,
+    "fps": 7.9,
+    "heapMB": 750
+   },
+   "mess2": {
+    "p50": 114.4,
+    "p95": 196.4,
+    "fps": 8,
+    "heapMB": 761
+   }
+  },
+  "laden": {
+   "mindsphere": true,
+   "locus": true,
+   "locusSite": {
+    "id": "cafe",
+    "name": "The Existentialist Café",
+    "x": 39.05265313621965,
+    "z": -84.61408179514257,
+    "r": 5.857897970432947,
+    "plaza": 8.461408179514256,
+    "plazaSkirt": 7.810530627243929,
+    "fy": -20.93874486198205,
+    "set": "soul/genius_loci_cafe_r1/",
+    "color": "#2b3a67",
+    "skip": [
+     "gl_cafe_ankunft_04"
+    ]
+   },
+   "viertel": true,
+   "viertelSite": "1:-6"
+  },
+  "viertel": {
+   "echo": {
+    "id": "S078",
+    "text": "Spray First, Ask Questions Later."
+   },
+   "status": {
+    "haus": "vault-1",
+    "seite": [
+     0,
+     1
+    ],
+    "gezeigt": 3,
+    "aktiv": true,
+    "letzte": "S078"
+   },
+   "mess": {
+    "p50": 133.9,
+    "p95": 212.3,
+    "fps": 7.1,
+    "heapMB": 789
+   }
+  },
+  "kuppel": {
+   "echo": {
+    "id": "S067",
+    "text": "Graffiti the Future You Want."
+   },
+   "state": {
+    "inside": false,
+    "enters": 0,
+    "pops": 0,
+    "bounces": 0,
+    "engine": "läuft",
+    "name": "Mindscape",
+    "every": 2,
+    "frame": 929,
+    "sichtbar": true
+   },
+   "feet": [
+    -78.10601043701172,
+    -19.38777537370105,
+    7.74008321762085
+   ],
+   "mess": {
+    "p50": 126,
+    "p95": 163.8,
+    "fps": 7.9,
+    "heapMB": 872
+   },
+   "hn": [
+    [
+     "fassade",
+     302,
+     null
+    ],
+    [
+     "mindsphere",
+     285,
+     6
+    ]
+   ]
+  }
+ }
+}
