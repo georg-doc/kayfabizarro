@@ -1,5 +1,74 @@
 # HyperNorm R1 · Rückweg an WS0 · 02.12.2026
 
+## R1c (Merge-Befund Runde 4: Hänger nach dem Start)
+
+```text
+FÜR GEORG
+1. Was ist jetzt anders: Die ersten Sekunden nach dem Start ruckeln nicht mehr stärker als vor Runde 4. Kuppel, Viertel und das Café im Gelände tauchen dafür ein paar Sekunden nach dem Start auf statt sofort; HyperNorm lädt erst, wenn man in die Nähe kommt oder das Spiel frei ist.
+2. Wo: nur intern (Zweig ws0/hypernorm-r1c). Bilder und Videos: replies/HYPERNORM_R1/belege_r1c.
+3. Veröffentlicht: nein.
+4. Wer macht als Nächstes was: WS0 prüft R1c und nimmt es in Merge-Runde 5.
+5. Was Georg tun muss: nichts.
+```
+
+**Gepusht:** `ws0/hypernorm-r1c` @`52cf45f1` (ein Commit auf Stamm `game/integration-r2` @`698c1bc4`). Worktree `~/kfb-ws0/hnc-wt`, `node_modules` → `../kfb-mvp/node_modules`, `src/private` als eigenes Overlay (Kopie des Merge-Overlays, Pin `02ee727d`).
+
+### Ursache: nicht das HN-Laden
+
+Gemessen am gebauten Stand (`KFB_SPLIT=1`), gleiche Messung wie die Merge-Sitzung (SLICE1_HASH + `tod=12,drivepanel=0,mute,hosttest`, 1280 × 720, ab „bereit“ 10 s Ruhe, dann 300 Frames, Bilder > 33 ms gezählt). Werkzeug: `test/_hn-r1c-start.mjs`.
+
+- Stamm @698c1bc4 **ohne** `hn=r1`, ohne `hnkern=1,hn=r1` oder ohne `viertel=1`: jedes Mal 17–21 Hänger. HN war also nicht der Treiber.
+- Alter Stamm @02fd2bb3: 3–6 Hänger im Fenster. **In den ersten 20 s nach „bereit“ haben beide gleich viele** (77–102). Die Hänger sind im neuen Stamm nur später.
+- Das CPU-Profil und eine Zählung der Textur-Uploads zeigen den Schub: vier Slop-Atlanten (`slop_atlas.r1*.webp`, je 3072 × 4032) samt SDF. Das Hochladen kostet etwa 230–320 ms je Bild, zusammen etwa 1,3 s. Im alten Stamm geschieht das bei +6,7 bis +9 s, im neuen bei +10,4 bis +11,6 s.
+- Warum später: Der Ladeplan gibt zurückgehaltene Dateien nach „bereit“ alle 120 ms einzeln aus. Im neuen Stamm stehen 18 zusätzliche `PARIS_*`-Bilder vor den Slop-Atlanten (`ladeplan_alt_02fd2bb3.txt` gegen `ladeplan_stamm_698c1bc4.txt`). Sie gehören zur Genius-Locus-Kulisse (`PopupKulisse.jsx`). Diese hängt seit meinem R1b-Neurendern schon beim Start ein.
+
+### Was R1c ändert
+
+1. **Startfenster** (`src/start/startFenster.js`, `nachStartfenster()`): „bereit“, dann den Ladeplan leeren (spätestens nach 20 s), dann `requestIdleCallback`.
+   - Das M1World-Neurendern, das Kuppel, Viertel und Genius Loci einhängt, kommt erst danach, ohne Schalter, weil der R1b-Fix ohne Schalter läuft.
+   - Die Orte erscheinen gemessen 9,3–10,8 s nach „bereit“.
+2. **HN-Kern hinter einer Freigabe** (nur `hn=r1`): Der Adapter hat die neue Option `freigabe` (`fassade.mjs`; ohne die Option bleibt alles wie bisher). `kernOpts` gibt sie allen Flächen mit.
+   - Frei wird der Kern bei der ersten Fläche in Reichweite nach „bereit“: Kuppel, Viertel, Dungeon, Plakatwand oder Infinite Rooms.
+   - Sonst wird er frei, sobald das Startfenster zu Ende ist.
+   - Der Ticker gibt den Kern selbst frei (`sofort`), auch ohne „bereit“. So läuft er in Kickoff weiter; ein Satz dazu steht in `INTEGRATION.md`.
+   - Vorher zeigen die Flächen ihre Ersatzhaut. Der Stand steht in `__kfbHn.status().freigabe`.
+3. **Atlas in kleinen Schritten** (`material.mjs`): ein Atlas nach dem anderen, die Zellen einzeln mit einer Pause dazwischen, jeder Atlas gleich nach seiner letzten Zelle freigegeben. Vorher liefen 8 Ladevorgänge parallel über alle Atlanten.
+   - Im CPU-Profil von „bereit“ bis +15 s ist kein HN-Kern-Code unter den 25 teuersten Dateien im Hauptfaden.
+
+### Beleg: Bildzeit am Start, Stamm gegen Zweig
+
+Drei Runden im Wechsel. Jeder Lauf wartete, bis die Systemlast unter 9 lag. Rohdaten liegen in `belege_r1c/bildzeit/` (dort auch `alt_1/2` = 02fd2bb3).
+
+| Lauf | Last | „bereit“ (s) | Median / p95 (ms) | Bilder > 33 ms | max (ms) |
+|---|---|---|---|---|---|
+| Stamm 1 | 8,8 | 12,9 | 16,8 / 41,1 | **16** | 334 |
+| Zweig 1 | 6,9 | 12,5 | 16,7 / 26,8 | **4** | 352 |
+| Zweig 2 | 6,6 | 12,6 | 16,7 / 27,3 | **3** | 337 |
+| Stamm 2 | 6,1 | 12,7 | 16,8 / 46,9 | **19** | 367 |
+| Stamm 3 | 6,9 | 13,1 | 16,8 / 37,9 | **18** | 349 |
+| Zweig 3 | 6,2 | 12,5 | 16,6 / 26,3 | **3** | 357 |
+
+- Im Zweig liegen die Slop-Uploads wieder bei +7,8 bis +9,5 s, so wie im alten Stamm.
+- Vier frühere Läufe bei Last 13–16 sind verworfen. Dort sprang auch der alte Stamm auf 86.
+
+### Beleg: Kuppel und HN-Viertel laufen weiter
+
+`belege_r1c/r1b.json`, SLICE1_HASH, mit dem R1b-Läufer:
+- Kuppel, Locus „The Existentialist Café“ und Viertel `1:-6` laden.
+- Kuppel: `engine: läuft`, Echo „Graffiti the Future You Want.“, 60 fps, 294 HN-Bilder. Bilder: `3_kuppel_spielerkamera_fern.jpg` („Create.“) und `3_kuppel_spielerkamera_nah.jpg` („Paint for Humanity.“); Video: `video_kuppel_weg.webm`.
+- HN-Viertel: Fassade 224 Bilder; das Echo steht als Aufkleber an `vault-1` („This Wall Is a Battlefield.“). Bilder: `4_viertel_echo*.jpg`; Video: `video_viertel_echo.webm`.
+
+Jedes Bild habe ich selbst angesehen.
+
+### Offen (nicht R1c)
+
+- **Slop-Atlanten:** Sie sind die eigentliche Hänger-Quelle am Start, in beiden Ständen. Ihr Hochladen kostet 230–320 ms je 3072 × 4032-Bild (`mobs2d`/`cascade/r4/aufkleber.js`). Abhilfe wäre, sie zu verkleinern, zu kacheln oder als KTX2 zu laden. Das gehört zu Slop/Pop-up, nicht zu HyperNorm.
+- **Einhängen der Orte:** Es kostet etwa 0,2–0,35 s in einzelnen Bildern, durch Shader-Übersetzung, `scrollWidth`-Layout und Pixel-Lesen der Kulisse (`insertFussV`). Das passiert jetzt nach dem Startfenster bei etwa +9 bis +11 s. Die drei Hänger im Fenster sind großteils das.
+- **Viertel kurz nach dem Start:** Wer in den ersten etwa 10 s nach „bereit“ zu einem Viertel springt, sieht es erst, wenn das Startfenster aufgeht.
+- **Aufräumen:** Die Vergleichs-Worktrees `hnc-vorher-wt` (698c1bc4) und `hnc-alt-wt` (02fd2bb3) mit je 1,5 GB `dist` und `hnc-private` (34 MB) räume ich ab, wenn WS0 R1c angenommen hat.
+
+---
+
 ## R1b (WS0-Prüfung 02.12., sieben Punkte)
 
 ```text

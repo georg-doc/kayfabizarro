@@ -12,7 +12,7 @@ Erledigt, Einbau durch WS0 offen: FB Kragen R1 + R1b (wsb/fb-kragen-r1, wsb/fb-k
 - Plato's Dungeon Raid: Konzept R0 als Chip bereit (V-2535); Rückweg → Bildkarte an Georg → Scheiben an WSA Rooms / WS0 / WSB.
 - Startzone aus einem Guss R1 läuft (Umgebungs-Sitzung, ws0/startzone-r1, V-2532): Dioramen heller, Materialcodes am Fuß, Umgebung im Start → danach Bildkarte vorher/nachher an Georg, dann SLICE1.
 - Ladebühne R1 läuft (Bühnen-Sitzung, ws0/ladebuehne-r1, V-2530); danach WSV: vorgerenderte HyperNorm-Schleife (≤ 2 MB) als Lade-Hintergrund aus der echten Engine.
-- Merge-Runde 5 (nach Runde 4): hud/kiesel-r8-einbau @3d344ed3 (Kiesel R4 = CD R12c, Ruf-Menü), Pin assets/private ≥ @11ad9b66; ws0/buehne-arches-r1 nach R1b (theater=arches, Nacht-Fix, q991); später ws0/bloedsinn-bot-r1; WS1 ws1/aquarium-erlebnis-r1 @87f4cc932 (K1).
+- Merge-Runde 5 bestellt (V-2536). Früher geplant: hud/kiesel-r8-einbau @3d344ed3 (Kiesel R4 = CD R12c, Ruf-Menü), Pin assets/private ≥ @11ad9b66; ws0/buehne-arches-r1 nach R1b (theater=arches, Nacht-Fix, q991); später ws0/bloedsinn-bot-r1; WS1 ws1/aquarium-erlebnis-r1 @87f4cc932 (K1).
 - Merge-Runde 4, sobald HyperNorm R1b und der Rucksack-Zähler-Fix da sind (V-2511): wsa-rooms/dungeon-r4 @1d54a408 (R10-Handy-HUD; die zwei Item-Grafiken powerup.png/heiltrank aus cd/hud-r10-modi @40cb9566 liegen privat in 70_HUD/kiesel_r1), hud/kiesel-r8-einbau @3bff4287 (Zähler-Fix drin), ws0/fluff-oekonomie-r1 @1697d6a6 (addItem zählt Plätze, rucksackBelegt als gemeinsame Zählung; HUD-readBag darauf umstellen beim Merge), ws0/hypernorm-r1 (nach R1b; startdome=0 und hn=r1 in SLICE1, Neurendern nach Geländestart Standard), ws0/pack-r2 @6283dfc5, ws0/umgebung-r1 @15c1550c (Schalter aus), Ziel „Stage“ aus HUD_GOALS nehmen, FB-Kragen R1b einbauen (mibCast AG1–AG3 → r7d, BLOB-sha).
 - Nach dem Merge: Ticker-API (src/modules/hnTicker + INTEGRATION.md) an WSA Kickoff; Notiz replies/HYPERNORM_R1/NOTIZ_WS1_AQUARIUM.md an WS1; neuer Prüflink.
 - WSR Z-011 (BNWN-Reaktionen Kickoff) zurück → Hub-Karte an Georg (Ton-Urteil), danach Audio-Sitzung für die Aufnahme.
@@ -26,6 +26,8 @@ Erledigt, Einbau durch WS0 offen: FB Kragen R1 + R1b (wsb/fb-kragen-r1, wsb/fb-k
 - q989 beantwortet (A, Librarian privat, plus externe Chats brauchen Zugriff auf 3D-Suche, Props, Slops, Figuren-SSOT, Motion) → Librarian-Brief Gate PASS, Hub b663 (wartet auf Georgs Einfügen bei WSA Asset Librarian).
 
 ## Backlog WS0 (erst bei Bedarf)
+- Slop-Atlanten verkleinern/kacheln/KTX2 (Hänger-Quelle am Start, HN R1c).
+- Aufräumen nach Georgs Ja: hnc-vorher-wt, hnc-alt-wt, hnc-private, buehne-wt-Reste, merge-wt-c nach Runde 5.
 - Himmelsaugen R2 (ehem. b623)
 - Ruf als Fahndungsstufe, Umlackieren, Fluff-Lack (ehem. b647)
 - Filz-Bogen für fehlende HUD-Teile (ehem. b660, q988)
