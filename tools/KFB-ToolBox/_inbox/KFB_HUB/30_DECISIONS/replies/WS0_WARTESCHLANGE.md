@@ -33,3 +33,5 @@ Erledigt, Einbau durch WS0 offen: FB Kragen R1 + R1b (wsb/fb-kragen-r1, wsb/fb-k
 - Ruf als Fahndungsstufe, Umlackieren, Fluff-Lack (ehem. b647)
 - Filz-Bogen für fehlende HUD-Teile (ehem. b660, q988)
 - host.gameMode / host.ability für das Kiesel-HUD
+
+- 02.12. Vorgemerkt (Georg): `blender-simulation` (Starrkörper, Stoff, kopflos gebacken) für den Ladebühnen-Vorhang (Kollision beim Aufziehen) und spätere Zerstörung; erst nach Ladebühne R1b. (V-2545)
