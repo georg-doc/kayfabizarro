@@ -1,0 +1,301 @@
+{
+ "fehler": [],
+ "kam": {
+  "pos": [
+   479.16578875979445,
+   -17.41413042858536,
+   -83.34766462024497
+  ],
+  "meshes": [
+   "ir3-floor",
+   "ir3-long_wall",
+   "ir3-end_wall",
+   "ir3-exit_jamb",
+   "ir3-exit_header",
+   "ir3-roof_left",
+   "ir3-roof_right",
+   "ir3-roof_front",
+   "ir3-shaft_x",
+   "ir3-shaft_z",
+   "ir3-frame_x",
+   "ir3-frame_z",
+   "ir3-contact",
+   "ir3-hatch-cover",
+   "(ohne)",
+   "voxel-chunk-0,0,0",
+   "voxel-chunk-1,0,0",
+   "voxel-chunk-2,0,0",
+   "voxel-chunk-3,0,0",
+   "voxel-chunk-4,0,0",
+   "voxel-chunk-0,0,1",
+   "voxel-chunk-1,0,1",
+   "voxel-chunk-2,0,1",
+   "voxel-chunk-3,0,1",
+   "voxel-chunk-4,0,1",
+   "voxel-chunk-0,0,2",
+   "voxel-chunk-1,0,2",
+   "voxel-chunk-2,0,2",
+   "voxel-chunk-3,0,2",
+   "voxel-chunk-4,0,2",
+   "voxel-chunk-0,1,0",
+   "voxel-chunk-1,1,0",
+   "voxel-chunk-2,1,0",
+   "voxel-chunk-3,1,0",
+   "voxel-chunk-4,1,0",
+   "voxel-chunk-0,1,1",
+   "voxel-chunk-1,1,1",
+   "voxel-chunk-2,1,1",
+   "voxel-chunk-3,1,1",
+   "voxel-chunk-4,1,1",
+   "voxel-chunk-0,1,2",
+   "voxel-chunk-1,1,2",
+   "voxel-chunk-2,1,2",
+   "voxel-chunk-3,1,2",
+   "voxel-chunk-4,1,2",
+   "ir3-paper",
+   "ir-hn-hinterlage",
+   "hn-echo-raum"
+  ],
+  "mats": [
+   {
+    "n": "ir3-shaft_x",
+    "c": "b9a48a",
+    "e": "000000",
+    "vc": false
+   },
+   {
+    "n": "ir3-shaft_x",
+    "c": "b9a48a",
+    "e": "000000",
+    "vc": false
+   },
+   {
+    "n": "ir3-shaft_z",
+    "c": "b9a48a",
+    "e": "000000",
+    "vc": false
+   },
+   {
+    "n": "ir3-shaft_z",
+    "c": "b9a48a",
+    "e": "000000",
+    "vc": false
+   },
+   {
+    "n": "ir3-frame_x",
+    "c": "b9a48a",
+    "e": "000000",
+    "vc": false
+   },
+   {
+    "n": "ir3-frame_x",
+    "c": "b9a48a",
+    "e": "000000",
+    "vc": false
+   }
+  ]
+ },
+ "ids": {
+  "150085": "ir-hn-hinterlage|ir3-paper|60",
+  "171560": "ir3-exit_jamb|ir3-canonical-architecture|5",
+  "454021": "ir3-shaft_z|ir3-canonical-architecture|15",
+  "538453": "ir3-exit_header|ir3-canonical-architecture|7",
+  "935170": "voxel-chunk-0,1,1|infinite-rooms-game-fixture|43",
+  "9e3779": "ir3-floor|ir3-canonical-architecture|1",
+  "3c6ef3": "ir3-long_wall|ir3-canonical-architecture|2",
+  "daa66d": "ir3-long_wall|ir3-canonical-architecture|3",
+  "78dde6": "ir3-end_wall|ir3-canonical-architecture|4",
+  "b54cda": "ir3-exit_jamb|ir3-canonical-architecture|6",
+  "f1bbcd": "ir3-roof_left|ir3-canonical-architecture|8",
+  "8ff347": "ir3-roof_right|ir3-canonical-architecture|9",
+  "2e2ac0": "ir3-roof_front|ir3-canonical-architecture|10",
+  "cc623a": "ir3-roof_front|ir3-canonical-architecture|11",
+  "6a99b4": "ir3-shaft_x|ir3-canonical-architecture|12",
+  "08d12d": "ir3-shaft_x|ir3-canonical-architecture|13",
+  "a708a7": "ir3-shaft_z|ir3-canonical-architecture|14",
+  "e3779b": "ir3-frame_x|ir3-canonical-architecture|16",
+  "81af14": "ir3-frame_x|ir3-canonical-architecture|17",
+  "1fe68e": "ir3-frame_z|ir3-canonical-architecture|18",
+  "be1e08": "ir3-frame_z|ir3-canonical-architecture|19",
+  "5c5581": "ir3-contact|ir3-canonical-architecture|20",
+  "fa8cfb": "ir3-hatch-cover|ir3-canonical-architecture|21",
+  "98c475": "Mesh|infinite-rooms-game-fixture|22",
+  "36fbee": "voxel-chunk-0,0,0|infinite-rooms-game-fixture|23",
+  "d53368": "voxel-chunk-1,0,0|infinite-rooms-game-fixture|24",
+  "736ae2": "voxel-chunk-2,0,0|infinite-rooms-game-fixture|25",
+  "11a25b": "voxel-chunk-3,0,0|infinite-rooms-game-fixture|26",
+  "afd9d5": "voxel-chunk-4,0,0|infinite-rooms-game-fixture|27",
+  "4e114f": "voxel-chunk-0,0,1|infinite-rooms-game-fixture|28",
+  "ec48c9": "voxel-chunk-1,0,1|infinite-rooms-game-fixture|29",
+  "8a8042": "voxel-chunk-2,0,1|infinite-rooms-game-fixture|30",
+  "28b7bc": "voxel-chunk-3,0,1|infinite-rooms-game-fixture|31",
+  "c6ef36": "voxel-chunk-4,0,1|infinite-rooms-game-fixture|32",
+  "6526af": "voxel-chunk-0,0,2|infinite-rooms-game-fixture|33",
+  "035e29": "voxel-chunk-1,0,2|infinite-rooms-game-fixture|34",
+  "a195a3": "voxel-chunk-2,0,2|infinite-rooms-game-fixture|35",
+  "3fcd1c": "voxel-chunk-3,0,2|infinite-rooms-game-fixture|36",
+  "de0496": "voxel-chunk-4,0,2|infinite-rooms-game-fixture|37",
+  "7c3c10": "voxel-chunk-0,1,0|infinite-rooms-game-fixture|38",
+  "1a7389": "voxel-chunk-1,1,0|infinite-rooms-game-fixture|39",
+  "b8ab03": "voxel-chunk-2,1,0|infinite-rooms-game-fixture|40",
+  "56e27d": "voxel-chunk-3,1,0|infinite-rooms-game-fixture|41",
+  "f519f7": "voxel-chunk-4,1,0|infinite-rooms-game-fixture|42",
+  "3188ea": "voxel-chunk-1,1,1|infinite-rooms-game-fixture|44",
+  "cfc064": "voxel-chunk-2,1,1|infinite-rooms-game-fixture|45",
+  "6df7dd": "voxel-chunk-3,1,1|infinite-rooms-game-fixture|46",
+  "0c2f57": "voxel-chunk-4,1,1|infinite-rooms-game-fixture|47",
+  "aa66d1": "voxel-chunk-0,1,2|infinite-rooms-game-fixture|48",
+  "489e4a": "voxel-chunk-1,1,2|infinite-rooms-game-fixture|49",
+  "e6d5c4": "voxel-chunk-2,1,2|infinite-rooms-game-fixture|50",
+  "850d3e": "voxel-chunk-3,1,2|infinite-rooms-game-fixture|51",
+  "2344b7": "voxel-chunk-4,1,2|infinite-rooms-game-fixture|52",
+  "c17c31": "ir3-paper|infiniterooms-card-surfaces|53",
+  "5fb3ab": "ir-hn-hinterlage|ir3-paper|54",
+  "fdeb25": "ir3-paper|infiniterooms-card-surfaces|55",
+  "9c229e": "ir-hn-hinterlage|ir3-paper|56",
+  "3a5a18": "ir3-paper|infiniterooms-card-surfaces|57",
+  "d89192": "ir-hn-hinterlage|ir3-paper|58",
+  "76c90b": "ir3-paper|infiniterooms-card-surfaces|59",
+  "b337ff": "ir3-paper|infiniterooms-card-surfaces|61",
+  "516f78": "ir-hn-hinterlage|ir3-paper|62",
+  "efa6f2": "ir3-paper|infiniterooms-card-surfaces|63",
+  "8dde6c": "ir-hn-hinterlage|ir3-paper|64",
+  "2c15e5": "ir3-paper|infiniterooms-card-surfaces|65",
+  "ca4d5f": "ir-hn-hinterlage|ir3-paper|66",
+  "6884d9": "ir3-paper|infiniterooms-card-surfaces|67",
+  "06bc53": "ir-hn-hinterlage|ir3-paper|68",
+  "a4f3cc": "ir3-paper|infiniterooms-card-surfaces|69",
+  "432b46": "ir-hn-hinterlage|ir3-paper|70",
+  "e162c0": "ir3-paper|infiniterooms-card-surfaces|71",
+  "7f9a39": "ir-hn-hinterlage|ir3-paper|72",
+  "1dd1b3": "ir3-paper|infiniterooms-card-surfaces|73",
+  "bc092d": "ir-hn-hinterlage|ir3-paper|74",
+  "5a40a6": "ir3-paper|infiniterooms-card-surfaces|75",
+  "f87820": "ir-hn-hinterlage|ir3-paper|76",
+  "96af9a": "hn-echo-raum|infiniterooms-card-surfaces|77",
+  "34e713": "hn-echo-raum|infiniterooms-card-surfaces|78"
+ },
+ "probe": {
+  "oben": [
+   [
+    156,
+    "3a5a18",
+    "ir3-paper|infiniterooms-card-surfaces|57"
+   ],
+   [
+    160,
+    "3a5a18",
+    "ir3-paper|infiniterooms-card-surfaces|57"
+   ],
+   [
+    162,
+    "3a5a18",
+    "ir3-paper|infiniterooms-card-surfaces|57"
+   ],
+   [
+    163,
+    "7acd3b",
+    "?"
+   ],
+   [
+    164,
+    "000000",
+    "?"
+   ],
+   [
+    165,
+    "000000",
+    "?"
+   ],
+   [
+    166,
+    "000000",
+    "?"
+   ],
+   [
+    168,
+    "daa66d",
+    "ir3-long_wall|ir3-canonical-architecture|3"
+   ],
+   [
+    172,
+    "a4f3cc",
+    "ir3-paper|infiniterooms-card-surfaces|69"
+   ]
+  ],
+  "links": [
+   [
+    170,
+    "76c90b",
+    "ir3-paper|infiniterooms-card-surfaces|59"
+   ],
+   [
+    174,
+    "76c90b",
+    "ir3-paper|infiniterooms-card-surfaces|59"
+   ],
+   [
+    176,
+    "76c90b",
+    "ir3-paper|infiniterooms-card-surfaces|59"
+   ],
+   [
+    178,
+    "76c90b",
+    "ir3-paper|infiniterooms-card-surfaces|59"
+   ],
+   [
+    180,
+    "76c90b",
+    "ir3-paper|infiniterooms-card-surfaces|59"
+   ],
+   [
+    182,
+    "76c90b",
+    "ir3-paper|infiniterooms-card-surfaces|59"
+   ],
+   [
+    186,
+    "76c90b",
+    "ir3-paper|infiniterooms-card-surfaces|59"
+   ]
+  ],
+  "unten": [
+   [
+    580,
+    "a4f3cc",
+    "ir3-paper|infiniterooms-card-surfaces|69"
+   ],
+   [
+    583,
+    "daa66d",
+    "ir3-long_wall|ir3-canonical-architecture|3"
+   ],
+   [
+    585,
+    "daa66d",
+    "ir3-long_wall|ir3-canonical-architecture|3"
+   ],
+   [
+    587,
+    "6d5337",
+    "?"
+   ],
+   [
+    589,
+    "000000",
+    "?"
+   ],
+   [
+    592,
+    "2c15e5",
+    "ir3-paper|infiniterooms-card-surfaces|65"
+   ],
+   [
+    596,
+    "2c15e5",
+    "ir3-paper|infiniterooms-card-surfaces|65"
+   ]
+  ]
+ }
+}

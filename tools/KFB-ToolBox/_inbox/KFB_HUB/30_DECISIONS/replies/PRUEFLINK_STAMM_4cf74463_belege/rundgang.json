@@ -1,0 +1,83 @@
+{
+ "zusatz": "hn=r1,startdome=0",
+ "fehler": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ],
+ "netz": [
+  "404 /@kfb-audio/soul/vehicle_soul_r1/manifest.json",
+  "404 /card-packs/forget_utopia/manifest.json",
+  "404 /card-packs/ignore_dystopia/manifest.json",
+  "404 /@kfb-audio/soul/genius_loci_cafe_r1/manifest.json"
+ ],
+ "stationen": {
+  "start": {
+   "hn": [
+    {
+     "name": "fassade",
+     "uploads": 0,
+     "ready": false,
+     "modus": "worker",
+     "pool": 64,
+     "fehler": null
+    }
+   ]
+  },
+  "kuppel": {
+   "engine": "läuft",
+   "hn": [
+    {
+     "name": "fassade",
+     "uploads": 0,
+     "ready": false,
+     "modus": "worker",
+     "pool": 64,
+     "fehler": null
+    },
+    {
+     "name": "mindsphere",
+     "uploads": 137,
+     "ready": true,
+     "modus": "worker",
+     "pool": 64,
+     "fehler": null
+    }
+   ],
+   "t": 39838
+  },
+  "viertel": {
+   "viertel": true,
+   "hn": [
+    {
+     "name": "fassade",
+     "uploads": 130,
+     "ready": true,
+     "modus": "worker",
+     "pool": 64,
+     "fehler": null
+    }
+   ],
+   "t": 64737
+  }
+ },
+ "t": {
+  "bereit": 14596
+ },
+ "pack": {
+  "wege": {
+   "fetch": 238,
+   "head": 0,
+   "xhr": 0,
+   "img": 112,
+   "media": 0,
+   "css": 15
+  },
+  "fehlt": [],
+  "dateien": 391
+ }
+}
