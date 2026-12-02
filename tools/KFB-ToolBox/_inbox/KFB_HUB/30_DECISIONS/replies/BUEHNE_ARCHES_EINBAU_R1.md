@@ -93,6 +93,14 @@ Am Start unverändert (im Rauschen). Am Ort 12 m vor der Bühnenkante (Kamera ru
 
 **Nachtbild:** In R1 lagen zwei Lichtinseln vor dem Haus, das Haus blieb nachts dunkel, und an der Bühnenkante stand ein heller Strich. In R1b ist das behoben (Practical-Licht im Material, Bodenfleck der Deckenlampen entfernt); die Deckenlampen sind nach dem ersten Nachtbild einmal von 2,6 auf 1,6 zurückgenommen, damit die Falten lesbar bleiben.
 
+### R1c · Heller Strich vor der Stufe (V-2541, Georg 02.12.)
+- **Befund:** Im Nahbild frontal vor der Bühnenkante lag direkt unter der vorderen Stufe ein heller rosa-weißer Streifen über die ganze Breite. Pixelspalte bei Tag: unter der Stufe drei Zeilen Boden mit RGB 187/45/127, gleich darunter der dunkle Saum mit 100/23/77; ohne Saum war der Boden gleichmäßig.
+- **Ursache:** Ich hatte die Kontaktlinie des Saums vorn an die Vorderkante des Kollisionsquaders `COL_boden` gelegt (z 3,638). Die sichtbare Stufe steht 13 cm weiter hinten (z 3,508). Dazwischen lag ungedunkelter Boden, der neben dem dunklen Saum hell las. Kein Schatten-, Normalen- oder Z-Fighting-Fehler: Mit abgeschaltetem Hausschatten bleibt das Bild gleich, und das Saum-Material kann nur abdunkeln (Multiplikation).
+- **Fix:** Die Kontaktlinie liegt an der sichtbaren Fußkante. 13 Strahlen 4 cm über dem Platz gegen LOD1 messen sie (25-%-Wert, z 3,508). Der Saum selbst ist unverändert. Danach ist kein Bildpunkt mit Saum heller als ohne, unter der Stufe liegt der weiche dunkle Kontakt (108/20/80), bei Tag und bei Nacht.
+- **Zweig:** `ws0/buehne-arches-r1` @`2abeea8d` (nur `ArchesWirt.jsx` und die Prüfung `test/_buehne-arches-saum.mjs`). Derselbe Code ist auch im Ladebühnen-Zweig.
+- **Belege:** `07_saum_vorher_nachher_tag.jpg`, `08_saum_vorher_nachher_nacht.jpg` (Nahbild frontal vor der Bühnenkante, gleiche Kamera vorher und nachher).
+- Mein Fehler in R1b: Den schmalen hellen Streifen hatte ich im Bild „Vorhang hinten“ gesehen und als Nebensache abgelegt, statt ihm nachzugehen.
+
 ### Hinweise für WSB / später
 - `kfb_practicals` am Knoten `practicals` trägt Blender-Achsen (z. B. Deckenlampe `[-1,6, 2,6, −3,45]`), die Knoten `practical_*` tragen den glTF-Raum (`[-1,6, 3,45, 2,6]`). Das Modul nutzt die Knoten.
 - Die Clips `ruhe_zu` und `ruhe_offen` haben je einen Rahmen (Dauer 0,07 s in three.js). Das funktioniert mit LoopOnce und Halten.

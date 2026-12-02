@@ -10,7 +10,7 @@ Erledigt, Einbau durch WS0 offen: FB Kragen R1 + R1b (wsb/fb-kragen-r1, wsb/fb-k
 
 ## WS0 als Nächstes
 - Figuren-Fix Lorekeeper: Pupillen durch geschlossene Lider, k11b-Haut ohne Knete (WSB b654) → kleine Figuren-Sitzung oder Kleinfix Runde 6; danach WSB-Neuaufnahme mit Lidschlag; por_lorekeeper schneiden (HUD-Sitzung).
-- Plato: Antworten q994–q996 abwarten → Scheiben-Briefs (WSA Rooms, Bühnen-/Bot-Sitzung, WSB, WSR).
+- Plato: q995 A (FB auf Bühne + Schattenspiel Stummfilm/Fritz Lang/Art déco, Posed-Humans-Silhouetten, Gilliam), q996 A (farbige Schlüssel + Glow am Schloss), q994 offen → dann Scheiben-Briefs (WSA Rooms, Bühnen-/Bot-Sitzung, WSB: Posed Humans → GLB in Knete, farbige Schlüssel aus KayKit umfärben, WSR).
 - Plato's Dungeon Raid: Konzept R0 als Chip bereit (V-2535); Rückweg → Bildkarte an Georg → Scheiben an WSA Rooms / WS0 / WSB.
 - Startzone aus einem Guss R1 läuft (Umgebungs-Sitzung, ws0/startzone-r1, V-2532): Dioramen heller, Materialcodes am Fuß, Umgebung im Start → danach Bildkarte vorher/nachher an Georg, dann SLICE1.
 - Ladebühne R1 läuft (Bühnen-Sitzung, ws0/ladebuehne-r1, V-2530); danach WSV: vorgerenderte HyperNorm-Schleife (≤ 2 MB) als Lade-Hintergrund aus der echten Engine.

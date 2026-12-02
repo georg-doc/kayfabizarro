@@ -70,6 +70,7 @@ Neues Feld ab R3: **Standard-Builds** = fertige Module, Skripte und Builds, die 
   - `C/sources/ETHERINGTON_REGELN_IN_ZAHLEN_R1.md` (Erdung, Komposition).
   - `R/TRANSITION_INTENT_R1.md` (Speckle-Übergänge).
   - Jedes Objekt hat eine Geschichte.
+  - **Materialcodes (Pflicht, V-2543):** Jeder Übergang Objekt ↔ Gelände (Diorama, Fels, Baum, Prop, Bühne) trägt die KFB-Bodensprache: Knet-Kügelchen, Kiesel und Steinchen, der Fußkontur folgend, mit der Entfernung kleiner, in der Phase der Farbbänder des Bodens und hell als Standard (V-1132, V-1150, V-1160, V-1189, V-1201), plus Kontaktschatten (V-1701, V-2259). Erzeugt wird das über den WFC-Löser (`kfb-place-cascade`, Abstand zum Fuß als Gelände-Kontext, Rand-WFC V-1954); jedes neue Diorama wird dem Rand-WFC gemeldet, kein Sperrkreis ohne Saum. Kein Objekt wird ohne Materialcodes abgenommen; das Nahbild vom Fuß gehört in jeden Beleg.
   - Steine folgen der Fußkontur, nicht radial.
   - Pop-ups sitzen, sinken nicht.
   - KayKit als Zonen, nicht als Streugut.
@@ -80,7 +81,7 @@ Neues Feld ab R3: **Standard-Builds** = fertige Module, Skripte und Builds, die 
 - **Anti:**
   - V-1561-Linie (Dioramen nach Messwerten).
   - Radiale Sternlinien.
-- **Gate:** `T/design/props-gate.mjs`, `kit-gate`, `viertel-gen-gate`, `T/dioramen-naht.mjs`.
+- **Gate:** `T/design/props-gate.mjs`, `kit-gate`, `viertel-gen-gate`, `T/dioramen-naht.mjs`; dazu je Objekt das Fuß-Nahbild (Materialcodes da, Kontaktsaum nie heller als der Boden).
 - **Klärung:** Die 10 Konzeptblätter in `65_SCENELETS/` sind R1 vom 20./21.10. Sie sind vor Clay v1.2 und V-1887 entstanden. Vor neuer Nutzung werden sie geprüft.
 - **Lücke:** Kaum freigegebene Diorama-Bilder.
 
