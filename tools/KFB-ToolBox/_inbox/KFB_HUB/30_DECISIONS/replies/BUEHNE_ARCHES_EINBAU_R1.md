@@ -13,7 +13,7 @@ FÜR GEORG
 
 ## Für WS0
 
-**Zweig:** `ws0/buehne-arches-r1` @`700d741c` (von `game/integration-r2` @02fd2bb3), gepusht, kein Merge. `src/private` nicht im Commit (eigene private Sicht `~/kfb-ws0/buehne-private`: Symlinks auf `kfb-mvp/src/private` plus `50_BLENDER/WSB_BUEHNE_ARCHES_R1` aus `assets/private` @3cc1acf7 per `git archive`, SHA256 der drei GLBs geprüft).
+**Zweig:** `ws0/buehne-arches-r1` @`7cecb567` (Code @`700d741c`, danach nur die Knete-Prüfung; von `game/integration-r2` @02fd2bb3), gepusht, kein Merge. `src/private` nicht im Commit (eigene private Sicht `~/kfb-ws0/buehne-private`: Symlinks auf `kfb-mvp/src/private` plus `50_BLENDER/WSB_BUEHNE_ARCHES_R1` aus `assets/private` @3cc1acf7 per `git archive`, SHA256 der drei GLBs geprüft).
 
 **Schalter:** `buehne=arches` (wie im Brief). Hinweis N-289: Der Schlüssel `buehne` hat in der Namenstabelle schon den englischen Namen `combatstage`; englisch getippt wäre es also `combatstage=arches`. Ein eigener englischer Schlüssel (z. B. `stage=arches`) wäre sauberer – Entscheidung bei WS0, nicht umgesetzt.
 
@@ -62,13 +62,19 @@ SLICE1_HASH + `hosttest` + `buehne=arches` (+ `mute`), `beleg.mjs` (`belegKamera
 | `01_annaeherung_25m.jpg` | Das Haus von vorn aus 25 m Annäherung: Es steht frei auf dem ebenen Platz, FB als Maßstab vor der Bühne, Vorhang zu (Gebäude-Ansicht, Luma 163). |
 | `02_fb_buehnenkante_vorhang_vorn.jpg` | FB auf der Bühnenkante vor dem geschlossenen Vorhang in der vorderen Lage (Figur-Ansicht von vorn, Luma 62). |
 | `03_vorhang_hinten_spielflaeche.jpg` | Der Vorhang in der hinteren Lage, davor die freie Spielfläche mit Bühnenboden (Luma 104). |
-| `04_vorhang_kamera_lade.mp4` + `04_zu/halb/offen.jpg` | Schließen, Ruhe, Aufziehen mit der Kamera aus `kamera_lade` (Anker-Kamera, 34°), 30 fps über die Spieluhr. |
+| `04_vorhang_kamera_lade.mp4` + `04_zu.jpg`, `04_halb.jpg`, `04_offen.jpg` | Schließen, Ruhe, Aufziehen mit der Kamera aus `kamera_lade` (Anker-Kamera, 34°), 30 fps über die Spieluhr, 12,5 s, aufgenommen auf @700d741c. |
 | `05_nacht_lichtinseln.jpg` | Prüfbild Licht-Gate: nachts Lichtinseln der Practicals vor dem Haus (Gegenlicht erlaubt). |
 
 **Vorhang-Takt:** Die Clip-Zeit läuft exakt mit der Spieluhr (`_buehne-arches-takt.mjs`: Uhr 0,53 s ↔ Clip 0,53 s … 4,72 ↔ 4,72). Die sichtbare Fahrt liegt in WSBs Clips in den ersten rund 2 s, der Rest ist Ausschwingen des Stoffs. An den Wechseln zu den Ruhe-Clips gibt es keinen Sprung (Bilddifferenz auf Rauschniveau).
 
 **Bildzeit** (240 Bilder mit readPixels, 1600×900, Metal; die Maschine war durch andere Sitzungen ausgelastet, Grundlast also hoch):
-BILDZEIT_TABELLE
+| Lauf | Start p50 / p95 (ms) | Ort p50 / p95 (ms) | Ort Aufrufe / Dreiecke |
+|---|---|---|---|
+| vorher (ohne Schalter), Lauf auf @700d741c | 26,3 / 64,8 | 28,7 / 47,4 | 243 / 976 k |
+| nachher (`buehne=arches`, LOD1), Lauf auf @700d741c | 25,0 / 57,0 | 37,9 / 50,2 | 220 / 976 k |
+| Vorlauf vorher / nachher (LOD 18 m, ohne Saum) | 27,0 → 24,8 | 29,3 → 34,8 | 242 → 219 |
+
+Am Start unverändert (im Rauschen). Am Ort 12 m vor der Bühnenkante (Kamera rund 25 m vor dem Haus) kostet die Bühne im Median +5 bis +9 ms auf dieser ausgelasteten Maschine. Die Dreiecke bleiben gleich, weil der ebene Platz Bewuchs verdrängt. Ein dritter Lauf lag parallel zu einer eigenen Prüfung und ist verworfen.
 - **Ohne Schalter:** LOCI `cafe, buehne, kicker, starthub` wie vorher, kein `__kfbArches`, kein Abruf von Wirt-Code oder GLBs. `test:static` und `test:starthub` sind grün.
 - **Kosten-Aufteilung** (`_buehne-arches-kosten.mjs`, gleiche Sitzung, am Ort): LOD0 kostete rund doppelt so viel Bildzeit wie LOD1; Schatten und Vorhang waren klein dagegen. Deshalb gilt LOD0 nur unter 18 m (Bühnenkante, Bühneninneres, `kamera_lade` bei 17 m), in der Welt LOD1. Aus 25 m sieht LOD1 gleich aus wie LOD0.
 
@@ -82,6 +88,8 @@ BILDZEIT_TABELLE
   - Offen bleibt die Materialwirkung: Fassade dunkelbraun, Vorhang weinrot statt kräftig rot, Haus wirkt farblich fremd in der grellen Welt.
   - Die Abhilfe wäre Aufhellen bzw. Sättigen von Albedo und Vorhang. Das ist eine Look-Entscheidung (Ast 2) und wird nicht ohne Georg bzw. WSB erfunden. Nach zwei Runden ist Schluss (SOP).
   - **Vorschlag an WS0:** als Bildfrage an Georg (heller/kräftiger ja oder nein) oder als WSB-Auftrag „Arches-Albedo für Spiellicht“.
+
+**Nachtbild (eigene Prüfung, kein Pflichtbeleg):** Zwei Lichtinseln liegen vor dem Haus, das Haus selbst bleibt nachts dunkel. Die Leuchthöfe der Deckenlampen liegen unter der Empore und sind von vorn kaum zu sehen. An der Bühnenkante leuchtet ein schmaler heller Strich: Das ist der Bodenfleck der Deckenlampen, der unter dem Bühnenboden auf dem Gelände liegt. Er ist offen und für R1 nicht nachgedreht. Mögliche Abhilfe: Bodenfleck vor die Kante legen oder dort weglassen.
 
 ### Hinweise für WSB / später
 - `kfb_practicals` am Knoten `practicals` trägt Blender-Achsen (z. B. Deckenlampe `[-1,6, 2,6, −3,45]`), die Knoten `practical_*` tragen den glTF-Raum (`[-1,6, 3,45, 2,6]`). Das Modul nutzt die Knoten.
