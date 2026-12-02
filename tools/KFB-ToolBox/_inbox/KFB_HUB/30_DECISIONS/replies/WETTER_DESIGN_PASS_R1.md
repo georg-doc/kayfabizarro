@@ -13,7 +13,7 @@ FÜR GEORG
 
 ## Teil für WS0
 
-**Zweig:** `ws0/wetter-r1` auf `game/integration-r2` @4cf74463 (neu angesetzt nach V-2547). Commit siehe unten. Kein Merge in den Stamm, `src/private` nicht angefasst.
+**Zweig:** `ws0/wetter-r1` auf `game/integration-r2` @4cf74463 (neu angesetzt nach V-2547). Commits ee68d371 (Bau), de259d8b und 5624d295 (Reparaturen nach Blind-Kritik), gepusht nach origin. Kein Merge in den Stamm, `src/private` nicht angefasst.
 **Schalter:** `rainfx=r2` (englisch, aus, Status prüfen). Dazu `screendrops=0` (Tropfen ganz aus). `weather` bleibt der Wetter-Wert (V-759): `weather=klar` heißt kein Regen. Ohne Schalter bleibt das Spiel bitgleich. Der Nässe-Baustein wird dann nicht installiert, `createDriveWeather` liefert den alten Regen, und kein Zufallswert wird zusätzlich gezogen. Der Unit-Test prüft das.
 
 ### 0 · Bestand (drei Zeilen)
@@ -90,7 +90,14 @@ Am selben Ort und Stand: alter Regen 202, R2 204–205 Draw Calls. R2 bringt run
 - Blind-Kritik §5 Runde 1: siehe Abschnitt 6.
 
 ### 6 · Blind-Kritik
-RUNDE_PLATZHALTER
+Getrennter Agent, nur Absicht, Ziel (Georgs Worte, paarweiser Vergleich, weil es kein Zielbild gibt), Erfassung und Matrix `tools/qa_matrix.r1.json`. Bewegung bewertet er aus je 6 Einzelbildern pro Video, weil er Videos nicht abspielen kann.
+- **Runde 1: FAIL**, Mittel 6,0 (A 7, B 6, C 5, D 6, E 5, H 7; F, G n/a). Paarvergleich: A, B, D besser; C, E, H gleich. Mängel: Nässe bei Tag überdreht (Gras spiegelt wie Hochwasser, Straße milchig), Neon fehlt in der Spiegelung, Blitzbahn klein und hinter dem Schild.
+  → Behoben: Pfützen nur auf fast ebenen Flächen und auf Erde selten und matt, Film gedämpft, Neon-Vorrang, Blitz-Textur vorgeladen und frei im Himmel platziert.
+- **Runde 2: FAIL**, Mittel 6,5 (A 7, B 7, C 6, D 6, E 6, H 7). Paarvergleich: A, B, D besser; C, E, H gleich. Mängel: Striche bei Tag-Fahrt wie ein Sternfeld, Spiegelband bei Tag noch hell, Ringe wirken gestempelt, Blitzbahn endet in der Luft, Regen wird beim Blitz zu Gestöber.
+  → Behoben: Fahrt-Anteil der Striche gedeckelt, fern und hoch im Himmel blasser; Film weiter gedämpft; Ringe zufällig je Zelle und Takt; Bahn neu gebacken mit Einschlag unten in der Mitte (endet am Boden) und größer; Blitz hellt den Regen nur leicht auf.
+- **Runde 3: FAIL**, Mittel 6,8 (A 7, B 7, C 6, D 7, E 7, H 7). Paarvergleich: A, B, C, D besser; E gleich; H gleich bis leicht schlechter. Mängel: Regen nachts überall gleich hell, Scheinwerfer brennt in der Spiegelung am Horizont aus, Nachthimmel grau statt blau-violett, dunkles Querband auf der Tag-Straße (Wolkenschatten der Landschaft, den der nasse Glanz sichtbar macht).
+  → Behoben: Regen nachts nur mit Lampen- und Mondlicht; Scheinwerfer raus aus der Nässe-Spiegelung (ihr Spiegelbild sieht man nur von vorn); bedeckte Regennacht blau-violett (Grau der Wolkendecke und des Nebels nachts zur Nachtfarbe, nur mit Schalter); Regen fern blasser.
+- **Runde 4:** RUNDE4_PLATZHALTER
 
 ### 7 · Beifunde (nicht aus diesem Pass)
 - **Startzone nachts stürzt ab**, auch ohne Schalter: `Cannot read properties of null (reading 'uniforms')` und Physik-WASM `unreachable` beim Vorher-Lauf mit `hour=22,tod=night` am Spawn. Gleicher Fehler, wenn Vite mitten im Lauf neu lädt. Zuständig ist der Stamm.
@@ -140,7 +147,7 @@ Heute kosten die Himmelsaugen R1 168 000 Dreiecke (V-2428): jedes Auge ist ein v
 ## H3 · Wetter-Manipulation (Schnittstelle und VFX gebaut, Spielregeln offen)
 - `strikeAt(target, { follow, height, id })`: ein Blitz an einen Ort oder auf ein Ziel, das er bis zum letzten Schlag verfolgt. Die Bahn kommt aus etwa 140 m Höhe. Ereignis `weather:strike` mit `{ target, pos, at }` auf `window`. Auch erreichbar über `window.__kfbWeather.strikeAt`.
 - `chemtrail({ from, dir, length, speed, alt })`: eine Flugzeug- bzw. Drohnenspur in 150–250 m. Die Wölkchen entstehen dicht, treiben mit dem Wind, gehen in 30–60 s zu einem Wolkenband auf und verblassen. Der Look ist Cartoon (Licht- und Schattenseite mit harter Stufe, Farben aus der Luft), ein Draw Call. Ereignis `weather:chemtrail`.
-- Beides lässt sich aus Karten bzw. Decks über `window.__kfbWeather` auslösen.
+- Beides lässt sich aus Karten bzw. Decks über `window.__kfbWeather` auslösen. Bild: `WETTER_DESIGN_PASS_R1/h3_chemtrail.png` (Band oben am Himmel, Fahrkamera; die Fahrkamera zeigt nur einen schmalen Himmelsstreifen, V-1161).
 
 **Offen für Georg** (höchstens drei Bildfragen, kommt als Hub-Karte über WS0):
 1. Trifft ein gezielter Blitz den Spieler mit Schaden, nur mit Schreck, oder gar nicht?
