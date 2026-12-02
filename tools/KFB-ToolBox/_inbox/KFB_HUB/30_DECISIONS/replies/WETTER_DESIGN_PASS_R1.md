@@ -5,7 +5,7 @@ FÜR GEORG
 1. Was ist jetzt anders: Der Regen fällt jetzt in feinen Strichen statt in dicken Banden, im Fahren ziehen sie auf dich zu. Straßen werden nass: Laternen und Neon spiegeln sich wie bei Apex als lange Lichtbahnen. Der Blitz ist ein harter Dreifach-Schlag mit sichtbarer Bahn. Die Knet-Tropfen auf dem Bildschirm sind weg.
 2. Wo: nur intern, noch nicht veröffentlicht. Bilder und Videos liegen im Ordner WETTER_DESIGN_PASS_R1 neben dieser Datei.
 3. Veröffentlicht: nein. Es liegt hinter dem Schalter rainfx=r2 auf dem Zweig ws0/wetter-r1. WS0 nimmt es in den Stamm, WSA Stage veröffentlicht.
-4. Wer macht als Nächstes was: WS0 prüft und übernimmt den Zweig. WSA Kickoff schaltet den neuen Regen in Kickoff mit einem Schalter ein (Anleitung liegt bei). Himmel (Sonne, Mond, Sternbilder) und Himmelsaugen R2 sind als Konzept fertig, gebaut sind sie noch nicht.
+4. Wer macht als Nächstes was: Die stille Prüfung ist knapp nicht bestanden: Alles ist besser als vorher, aber Startzone und Landstraße bei Nacht wirken noch zu wenig nass. WS0 entscheidet, ob du das per Hub-Karte mit Video selbst ansiehst oder ob eine weitere Runde läuft, und übernimmt danach den Zweig. WSA Kickoff schaltet den neuen Regen in Kickoff mit einem Schalter ein (Anleitung liegt bei). Himmel (Sonne, Mond, Sternbilder) und Himmelsaugen R2 sind als Konzept fertig, gebaut sind sie noch nicht.
 5. Was Georg tun muss: nichts. Zur Wetter-Manipulation kommen höchstens drei Bildfragen als Hub-Karte von WS0.
 ```
 
@@ -13,7 +13,7 @@ FÜR GEORG
 
 ## Teil für WS0
 
-**Zweig:** `ws0/wetter-r1` auf `game/integration-r2` @4cf74463 (neu angesetzt nach V-2547). Commits ee68d371 (Bau), de259d8b und 5624d295 (Reparaturen nach Blind-Kritik), gepusht nach origin. Kein Merge in den Stamm, `src/private` nicht angefasst.
+**Zweig:** `ws0/wetter-r1` auf `game/integration-r2` @4cf74463 (neu angesetzt nach V-2547). Commits ee68d371 (Bau), de259d8b, 5624d295 und e5a3ab61 (Reparaturen nach Blind-Kritik), gepusht nach origin. Kein Merge in den Stamm, `src/private` nicht angefasst.
 **Schalter:** `rainfx=r2` (englisch, aus, Status prüfen). Dazu `screendrops=0` (Tropfen ganz aus). `weather` bleibt der Wetter-Wert (V-759): `weather=klar` heißt kein Regen. Ohne Schalter bleibt das Spiel bitgleich. Der Nässe-Baustein wird dann nicht installiert, `createDriveWeather` liefert den alten Regen, und kein Zufallswert wird zusätzlich gezogen. Der Unit-Test prüft das.
 
 ### 0 · Bestand (drei Zeilen)
@@ -97,7 +97,13 @@ Getrennter Agent, nur Absicht, Ziel (Georgs Worte, paarweiser Vergleich, weil es
   → Behoben: Fahrt-Anteil der Striche gedeckelt, fern und hoch im Himmel blasser; Film weiter gedämpft; Ringe zufällig je Zelle und Takt; Bahn neu gebacken mit Einschlag unten in der Mitte (endet am Boden) und größer; Blitz hellt den Regen nur leicht auf.
 - **Runde 3: FAIL**, Mittel 6,8 (A 7, B 7, C 6, D 7, E 7, H 7). Paarvergleich: A, B, C, D besser; E gleich; H gleich bis leicht schlechter. Mängel: Regen nachts überall gleich hell, Scheinwerfer brennt in der Spiegelung am Horizont aus, Nachthimmel grau statt blau-violett, dunkles Querband auf der Tag-Straße (Wolkenschatten der Landschaft, den der nasse Glanz sichtbar macht).
   → Behoben: Regen nachts nur mit Lampen- und Mondlicht; Scheinwerfer raus aus der Nässe-Spiegelung (ihr Spiegelbild sieht man nur von vorn); bedeckte Regennacht blau-violett (Grau der Wolkendecke und des Nebels nachts zur Nachtfarbe, nur mit Schalter); Regen fern blasser.
-- **Runde 4:** RUNDE4_PLATZHALTER
+- **Runde 4: FAIL**, Mittel 6,8 (A 7, B 7, C 6, D 7, E 7, H 7), Plateau gegenüber Runde 3. Paarvergleich: A, B, C, D, E besser; H leicht schlechter (+1–2 ms Desktop). Mängel: heller Fleck auf der Nachtstraße (vermutlich Mondglanz in einer Pfütze, nicht eigens geprüft), Regen nachts fast unsichtbar, Spiegelstreifen am Tag-Horizont.
+  → Behoben: ferne Pfützen nach Entfernung ausgeblendet, Pfützen-Glanz weicher (Rauheit 0,1), Regen nachts etwas heller, Scheinwerferkegel hellt Regen doppelt auf.
+- **Runde 5: FAIL knapp**, Mittel 7,5 (A 7, B 8, C 7, D 7, E 8, H 8). Keine Achse liegt unter 7, alle Paarvergleiche sind besser (H gleich). Mängel: Startzone nur dunkler, nicht sichtbar nass (Erde hat bewusst keinen Film und nur seltene Pfützen); das Düsenglühen des eigenen Wagens spiegelt sich nicht; nah vor einer Laterne überstrahlt deren Spiegelung die Fahrbahn gold; Regen nachts auf der Landstraße ohne Lampen kaum sichtbar; Strichlängen am Tag gleichförmig.
+
+**Stand nach 5 Runden** (SOP §2 Schritt 5: höchstens 5 Runden): Die Kurve lief 6,0 → 6,5 → 6,8 → 6,8 → 7,5, PASS (Mittel ≥ 8) ist nicht erreicht.
+**Kleinster Blocker als Kartenvorschlag für WS0:** „Wie nass soll Erde (Startzone, Wiesen) aussehen?“ Zwei Bilder: A heute (nur dunkler, Pfützen selten) gegen B mit leichtem Glanz und mehr Pfützen. Runde 1 hat B als „Hochwasser/Schnee“ gerügt, darum ist das eine Geschmacksfrage für Georg und keine Handwerksfrage.
+**Weitere kleine Punkte für eine R1b:** Düsenglühen als Lampe in die Spiegelung melden (`registerWetLights` aus dem Fahrzeug); Laternen-Spiegelung nah deckeln; Regen nachts ohne Lampen leicht vom Himmel aufhellen; Strichlänge stärker nach Entfernung staffeln.
 
 ### 7 · Beifunde (nicht aus diesem Pass)
 - **Startzone nachts stürzt ab**, auch ohne Schalter: `Cannot read properties of null (reading 'uniforms')` und Physik-WASM `unreachable` beim Vorher-Lauf mit `hour=22,tod=night` am Spawn. Gleicher Fehler, wenn Vite mitten im Lauf neu lädt. Zuständig ist der Stamm.
