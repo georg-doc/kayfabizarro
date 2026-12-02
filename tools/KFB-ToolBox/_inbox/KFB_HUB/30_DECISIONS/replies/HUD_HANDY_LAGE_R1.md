@@ -2,7 +2,7 @@
 
 ```text
 FÜR GEORG
-1. Was ist jetzt anders: Am Handy hochkant zeigt das Spiel nur noch FB's Kopf und den Satz „Rotate your device“. Dreht man das Handy quer, erscheint das normale HUD ohne Überlappung. Am Rechner ändert sich nichts.
+1. Was ist jetzt anders: Am Handy hochkant zeigt das Spiel nur noch FB's Kopf und den Satz „Rotate your device“. Dreht man das Handy quer, erscheint das normale HUD ohne Überlappung. Oben links liegt sofort eine Karte im Almanach, erst als Rückseite, dann mit dem Bild. Am Rechner ändert sich nichts.
 2. Wo: nur intern, Zweig hud/handy-lage-r1. Bilder im Ordner HUD_HANDY_LAGE_R1 hier.
 3. Veröffentlicht: nein.
 4. Wer macht als Nächstes was: WS0 nimmt den Zweig in die nächste Merge-Runde.
@@ -49,8 +49,28 @@ Aufgenommen mit `SLICE1_HASH` + `hosttest,clean,drivepanel=0,hour=12,tagmin=1000
 - **Konsolenfehler:** keine, in allen drei Lagen.
 - **Prüfskript:** `HUD_HANDY_LAGE_R1/_lage_beleg.mjs`.
 
-### Nebenbefund, nicht angefasst
-Am Handy quer zeigt der Almanach oben links nur „2 Cards · 1 Deck“ ohne Kartenbild. Am Desktop ist das Bild da. Mit diesem Zweig hat das nichts zu tun, er ändert quer nichts. Gegen `ab0267e5` ohne den Zweig habe ich das aber nicht eigens geprüft.
+### Nachtrag R1b · Almanach am Handy quer (WS0 02.12.)
+**Commit:** `be67ddd2` auf demselben Zweig, gepusht.
+
+**Ursache 1, Kartenbild kommt spät:** Gemessen auf Handy und Desktop gleich. Das HUD steht nach 1 bis 4 s, das Kartenbild kommt erst nach 7 bis 13 s.
+- Grund: Im Dev-Server und im Prüflink fehlen die gebackenen Karten. `/card-packs/forget_utopia/manifest.json` gibt 404, siehe auch `PRUEFLINK_STAMM_ab0267e5_belege/verify_handy.json`. Darum rendert der erste Schnitt aus dem PDF und braucht rund 30 s ab Seitenaufruf.
+- Mein erstes Bild war zu früh aufgenommen. Das Desktop-Bild hatte nur Glück.
+- Einen Vorrang in der Warteschlange von `cardImage.js` habe ich ausprobiert und wieder verworfen: Er bringt wenig, weil die erste Karte allein so lange braucht.
+
+**Ursache 2, Überlappung, die vorher verdeckt war:** Am Handy begann die Statuszeile bei E+56 und lag mit dem Herz auf der 70 px breiten Karte. R10 legt „Leben und Stamina oben links neben dem Almanach“ fest (`HUD_MODI.md`).
+
+**Eingebaut, nur `HudKiesel.jsx`:**
+- **Kartenrücken als Platzhalter:** Der Almanach zeigt sofort den Kartenrücken aus dem Bestand (`src/assets/cards/KayfaBizarro_Card_Backside_01_lowrez.png`, wie Fundobjekte und Monolith). Sobald das Kartenbild da ist, tritt es an seine Stelle. Schlägt ein Bild fehl, versucht der Almanach es nach 10 s neu, statt für die Sitzung leer zu bleiben.
+- **Statuszeile:** Am Handy steht sie rechts neben dem Stapel bei E+cw+18. Ohne Almanach, also im Kickoff, bleibt sie wie bisher. Desktop ist unverändert.
+
+**Beleg** (SLICE1_HASH + hosttest, ohne Debug-Text, null Fehler, beide Bilder selbst angesehen):
+- `HUD_HANDY_LAGE_R1/handy_quer.jpg` (ersetzt das alte Bild): Quer liegt oben links das Kartenbild („The Finished City“), Herz und Leben stehen mit Abstand daneben, nichts überlappt.
+- Zusatz `handy_quer_almanach_frueh.jpg`: 1,5 s nach dem Vorhang steht dort der Kartenrücken statt einer leeren Stelle.
+- Prüfskript: `_alm_beleg.mjs`.
+
+**Für die Merge- und Prüflink-Sitzung:** Mit `.card-packs` und `KFB_CARDPACK=1` im Build kämen die Kartenbilder deutlich früher, das ist der Weg aus V-1182. Laut V-1180 sind die Pakete nur lokal, nicht für die Site. Ob der Prüflink sie bekommen soll, entscheidet WS0.
+
+**Belegt die Handy-Lage:** R10 hat ein Beleg-Bild „Handy hoch · 390 × 844 · nur Menüs“ (`beleg/r10/handy_hoch_kartenfund.png`). Hochkant sind dort nur Menüs vorgesehen, gespielt wird quer.
 
 ### Platte
 Ich habe 860 MB eigene Reste entfernt: alte Belegordner aus R2 bis R12b und dem Knete-Lauf im Scratch sowie `cdvorlage-wt/dist`. Fremdes habe ich nicht angefasst.
