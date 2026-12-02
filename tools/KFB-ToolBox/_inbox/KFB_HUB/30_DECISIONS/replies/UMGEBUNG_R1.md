@@ -1,4 +1,4 @@
-# Umgebung R1 (Stand R1b) · Alien-Biom im Spiel, Hersteller-Nachbarn, Kontaktschatten (WS0-Untersitzung, 02.12.2026)
+# Umgebung R1 (Stand R1c) · Alien-Biom im Spiel, Hersteller-Nachbarn, Kontaktschatten (WS0-Untersitzung, 02.12.2026)
 
 ```text
 FÜR GEORG
@@ -31,9 +31,22 @@ Aufnahme nach SOP Ast 4: nur `SLICE1_HASH` + `umgebung=r1` (Paletten zusätzlich
 - **Seitenansicht:** FB dreht sich um 54°, die Kamera bleibt vorn. Dreht sich dagegen die Kamera, nimmt die Spielkamera FB mit, und man sieht ihn von hinten.
 - **Ladewartezeit:** Vor dem ersten Bild je Ort wartet das Skript, bis die Zahl der Kontaktrunden 6 s gleich bleibt. In einem Lauf fehlte sonst an Ort 1 der Bewuchs, weil der Rechner langsamer lud.
 
+### R1c (Georg q990: alle sechs Paletten bleiben; „bitte möglichst immer mit Claymation-Textur in der Nähe, wie alles!“)
+- **Knete:** Die Alien-Modelle bekommen dieselbe Knete wie der übrige Bewuchs. Aufruf über `look/kfbClay.js` `applyClay`, Profil `midground` wie in `placeVeg`; die Bezugsgröße steht in Metern (Bäume, Büsche, Felsen 3 m, Gras und Pflanzen 0,8 m). Es gibt kein neues Material.
+- **Farben:** Ohne Palette zieht die Knete keine Farben (`uClayPull` = 0). Instanzfarbe und COLOR_0 bleiben. Sichtbar werden die Flächen matter und etwas heller.
+- **Ferne:** Die Knete richtet sich wie beim übrigen Bewuchs nach der Bildschirmgröße und wird in der Ferne flach.
+- **Beleg:** `UMGEBUNG_R1/TAFEL_knete.jpg` zeigt Alien-Baum und Alien-Busch auf Augenhöhe von der Sonnenseite, ohne (R1b) und mit Knete (R1c). Am Busch sind die Daumendrücke deutlich, an Stamm und Krone kleiner. FB steht in allen vier Bildern in Ruhehaltung (49°), alle selbst angesehen.
+- **Prüfparameter:** `umgebungknete=0` zeigt den Stand ohne Knete, nur für den Vergleich.
+- **Bildzeit am Prüfort** (Metal, 1600×900, Rechner von anderen Sitzungen stark belegt, Grundlinie 6–20 fps statt 60): Aufrufe und Dreiecke sind gleich (785 / 902 k).
+  - Je ein Seitenaufruf ohne und mit Knete im Wechsel: 16,7 → 9,6 fps und 6,7 → 5,4 fps.
+  - In derselben Seite Knete an und aus im Wechsel (`setEnabled`), Median je 120 Bilder: an 160 / 90 / 82 / 57 ms, aus 91 / 94 / 49 / 48 ms.
+  - Die Knete kostet also messbar etwas: in drei von vier Paaren, im Median ungefähr +16 ms. Die genaue Zahl lässt sich auf diesem belegten Rechner nicht sauber bestimmen.
+  - Zum Vergleich: Der KayKit-Wald, den die Alien-Modelle ersetzen, trägt dieselbe Knete schon. R1c bringt die Zone also auf die Kosten des übrigen Bewuchses zurück; R1 und R1b waren dort billiger, weil die Alien-Modelle ohne Knete liefen.
+  - Empfehlung: einmal auf dem ruhigen Mac mini messen, wie bei b658.
+
 ## Für WS0
 
-**Zweig:** `ws0/umgebung-r1` @15c1550c auf `game/integration-r2` @02fd2bb3, gepusht. Vier Commits (R1 zwei, R1b zwei), nur Code (kein `src/private`, `diff-tree` geprüft). Worktree `~/kfb-ws0/umgebung-wt` mit eigener privater Sicht `~/kfb-ws0/umgebung-private`: Symlinks auf `kfb-mvp/src/private`, die WSB-Ordner und (R1b) alle neueren Dateien aus `assets/private` @7febd23c, die der Code lädt, per `git archive` in echte Ordner der Sicht. Symlink-Ordner, die betroffen waren, sind in Ordner mit Einzel-Links aufgelöst. `node_modules` zeigt auf `kfb-mvp/node_modules`, weil `mergecheck-wt` während des Laufs verschwand.
+**Zweig:** `ws0/umgebung-r1` @7fd6f2a5 auf `game/integration-r2` @02fd2bb3, gepusht. Fünf Commits (R1 zwei, R1b zwei, R1c einer), nur Code (kein `src/private`, `diff-tree` geprüft). Worktree `~/kfb-ws0/umgebung-wt` mit eigener privater Sicht `~/kfb-ws0/umgebung-private`: Symlinks auf `kfb-mvp/src/private`, die WSB-Ordner und (R1b) alle neueren Dateien aus `assets/private` @7febd23c, die der Code lädt, per `git archive` in echte Ordner der Sicht. Symlink-Ordner, die betroffen waren, sind in Ordner mit Einzel-Links aufgelöst. `node_modules` zeigt auf `kfb-mvp/node_modules`, weil `mergecheck-wt` während des Laufs verschwand.
 
 **Schalter:** `umgebung=r1`, englisch `environment`, in `flags.js` als `pruefen` eingetragen. Standard unverändert. `test:static` grün, darin auch `flags` und `flagsEn`.
 Nur für Belege: `umgebungpal=<name>` legt die Palette fest. Der Parameter ist nicht in `flags.js` eingetragen; flagsEn verlangt für jeden Alias einen Eintrag.

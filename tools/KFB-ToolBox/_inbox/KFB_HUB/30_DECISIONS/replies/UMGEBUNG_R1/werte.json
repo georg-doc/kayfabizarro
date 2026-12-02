@@ -73,7 +73,11 @@
   "palette_lava_hoch": 49,
   "palette_lava_auge": 49,
   "palette_tiefsee_hoch": 49,
-  "palette_tiefsee_auge": 49
+  "palette_tiefsee_auge": 49,
+  "knete_baum_alt": 49,
+  "knete_busch_alt": 49,
+  "knete_baum_neu": 49,
+  "knete_busch_neu": 49
  },
  "perf_nachher": {
   "frames": 220,
@@ -174,5 +178,98 @@
   "nachher1": 2468,
   "vorher0": 785,
   "vorher1": 1576
- }
+ },
+ "nahBusch": [
+  733,
+  -925.4,
+  1.82
+ ],
+ "perf_knete_alt": {
+  "frames": 220,
+  "p50_ms": 49.5,
+  "p95_ms": 62.2,
+  "fps_p50": 20.2,
+  "calls": 792,
+  "tris": 920028
+ },
+ "perf_knete_neu": {
+  "frames": 220,
+  "p50_ms": 94.3,
+  "p95_ms": 127,
+  "fps_p50": 10.6,
+  "calls": 792,
+  "tris": 920028
+ },
+ "perfab": [
+  {
+   "v": "alt",
+   "frames": 220,
+   "p50_ms": 59.8,
+   "p95_ms": 85.3,
+   "fps_p50": 16.7,
+   "calls": 785,
+   "tris": 902064
+  },
+  {
+   "v": "neu",
+   "frames": 220,
+   "p50_ms": 104.4,
+   "p95_ms": 191.8,
+   "fps_p50": 9.6,
+   "calls": 785,
+   "tris": 902064
+  },
+  {
+   "v": "alt",
+   "frames": 220,
+   "p50_ms": 149.3,
+   "p95_ms": 209,
+   "fps_p50": 6.7,
+   "calls": 785,
+   "tris": 902064
+  },
+  {
+   "v": "neu",
+   "frames": 220,
+   "p50_ms": 184.6,
+   "p95_ms": 255,
+   "fps_p50": 5.4,
+   "calls": 785,
+   "tris": 901014
+  }
+ ],
+ "perfKnete": [
+  {
+   "knete": true,
+   "p50_ms": 160.3
+  },
+  {
+   "knete": false,
+   "p50_ms": 91.4
+  },
+  {
+   "knete": true,
+   "p50_ms": 89.8
+  },
+  {
+   "knete": false,
+   "p50_ms": 93.5
+  },
+  {
+   "knete": true,
+   "p50_ms": 81.9
+  },
+  {
+   "knete": false,
+   "p50_ms": 49.2
+  },
+  {
+   "knete": true,
+   "p50_ms": 56.9
+  },
+  {
+   "knete": false,
+   "p50_ms": 47.8
+  }
+ ]
 }
