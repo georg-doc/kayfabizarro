@@ -80,11 +80,22 @@ FÜR GEORG
 - `fassade-ring` bleibt unverändert.
 - **Beleg:** `buehne/buehne_screen_kontaktbogen.jpg` (8 Bilder über 48 s) gegen `vergleich_fassade_ring_kontaktbogen.jpg`.
 
+### Nachtrag nach der Annahme (WS0 02.12.)
+
+- **Merge:** Stamm `ab0267e5` (Kiesel als Standard) ist in den Zweig gemergt, ohne Konflikt; `test:static` ist grün. Kopf jetzt `ab86f582`.
+- **Fuß der Pfosten (V-2543):**
+  - Der Rand-WFC passt dafür nicht. Er rechnet mit Diorama-Füßen (Ellipsen ab etwa 12 m) und nur beim Planen einer Zelle.
+  - Stattdessen hängen die Pfosten am Fuß-Dressing des Verteilers, das es für Einzelobjekte schon gibt: Gras, Blumen und Knet-Kügelchen aus dem Bewuchs.
+  - Neue Schnittstelle in `placeVeg`: `EINZEL.fussDressing(key, [{ x, z, r, seed, klasse }])`. Steht die Zelle schon, kommt der Ring als Nachtrag dazu.
+  - Die Tafel meldet je Pfosten einen Ring an, auch für Tafeln, die die Startzone später setzt.
+  - Beleg: `belege_r1d/echotafel/5_pfostenfuss_fussdressing.jpg`; zwei Pfosten, 50 Teile.
+- **Tafeln im Startbild:** Die setzt die Startzonen-Sitzung über `EINZEL.echotafel.add`.
+- **Abgeräumt:** `hnc-vorher-wt`, `hnc-private` und das `dist` meines Arbeitsordners.
+
 ### Offen
 
-- **Tafeln im Startbild:** Ort und Anzahl wären eine Entscheidung für Georg oder WS0.
+- **Tafeln im Startbild:** erledigt; Startzonen-Sitzung, siehe Nachtrag.
 - **Restbilder im Fenster:** Die übrigen Bilder von 200 ms beim Einhängen der Orte kommen aus Shader-Übersetzung und Kulisse (wie in R1c), nicht von HN und nicht von den Slops.
-- **Aufräumen:** Den Vergleichs-Worktree `hnc-vorher-wt` (1,5 GB `dist`) und `hnc-private` räume ich ab, wenn WS0 R1d angenommen hat.
 
 ---
 
