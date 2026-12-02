@@ -5,7 +5,7 @@ FÜR GEORG
 1. Was ist jetzt anders: Der Regen fällt jetzt in feinen Strichen statt in dicken Banden, im Fahren ziehen sie auf dich zu. Straßen werden nass: Laternen und Neon spiegeln sich wie bei Apex als lange Lichtbahnen. Der Blitz ist ein harter Dreifach-Schlag mit sichtbarer Bahn. Die Knet-Tropfen auf dem Bildschirm sind weg.
 2. Wo: nur intern, noch nicht veröffentlicht. Bilder und Videos liegen im Ordner WETTER_DESIGN_PASS_R1 neben dieser Datei.
 3. Veröffentlicht: nein. Es liegt hinter dem Schalter rainfx=r2 auf dem Zweig ws0/wetter-r1. WS0 nimmt es in den Stamm, WSA Stage veröffentlicht.
-4. Wer macht als Nächstes was: Die stille Prüfung ist knapp nicht bestanden: Alles ist besser als vorher, aber Startzone und Landstraße bei Nacht wirken noch zu wenig nass. WS0 entscheidet, ob du das per Hub-Karte mit Video selbst ansiehst oder ob eine weitere Runde läuft, und übernimmt danach den Zweig. WSA Kickoff schaltet den neuen Regen in Kickoff mit einem Schalter ein (Anleitung liegt bei). Der Himmel ist gebaut und von WS0 angenommen (Mond mit Phase, Sternbilder im Kreidestrich, Zeitregler; Schalter sky=r2). Die Himmelsaugen sind gemessen: Fast ihre ganze Last steckt in den Lidern. Das neue Konzept malt die Lider, statt sie zu bauen. Die Augen sehen gleich aus und kosten nur noch einen Bruchteil. WS0 gibt es frei.
+4. Wer macht als Nächstes was: Die stille Prüfung ist knapp nicht bestanden: Alles ist besser als vorher, aber Startzone und Landstraße bei Nacht wirken noch zu wenig nass. WS0 entscheidet, ob du das per Hub-Karte mit Video selbst ansiehst oder ob eine weitere Runde läuft, und übernimmt danach den Zweig. WSA Kickoff schaltet den neuen Regen in Kickoff mit einem Schalter ein (Anleitung liegt bei). Der Himmel ist gebaut und von WS0 angenommen (Mond mit Phase, Sternbilder im Kreidestrich, Zeitregler; Schalter sky=r2). Die Himmelsaugen sind neu gebaut (Schalter skyeyes=r2): Sie sehen aus wie vorher, kosten aber fast nichts mehr, und jedes Auge hat jetzt einen Suchscheinwerfer mit Lichtfleck. Die stille Prüfung ist knapp nicht bestanden. Danach hat WS0 zwei Punkte nachschärfen lassen: Die Lichtflecken bleichen den Boden nicht mehr aus, und die Augen sind in der Nähe rund. WS0 legt dir die Karte mit dem Video vor.
 5. Was Georg tun muss: nichts. Zur Wetter-Manipulation kommen höchstens drei Bildfragen als Hub-Karte von WS0.
 ```
 
@@ -152,7 +152,7 @@ Tag und Dämmerung unterscheiden sich vorher und nachher wenig, weil die Sonne B
   4. **Nicht belegt:** Es fehlen eine dichte Reihe 16:00 bis 18:24 (Sonnenuntergang, der Mond erscheint), ein Handy-Bild und ein Konsolen- und Test-Log im Ordner. Konsole und die vier Unit-Tests (wetterR2, skyEyes, skyFlock, skyPlan) liefen bei mir fehlerfrei bzw. grün.
 **Offen:** Sternbilder gibt es nur für diese vier Figuren. Mehr Figuren gehen über dieselbe Datei, mit geprüften Katalognummern.
 
-## H2 · Himmelsaugen R2 (Leistungskonzept mit Dreiecksbudget, nicht gebaut; WS0 02.12.: erst Konzept)
+## H2 · Himmelsaugen R2 (gebaut, Schalter `skyeyes=r2` zusätzlich zu `himmelsaugen=r1`; Konzept freigegeben V-2572; Commits fe63fa72 → 5360eff1 → 095e3d99 → f35ea8ea → 20c7f02d → H2b, siehe unten)
 **Bestand gemessen** (`test/_himmelsaugen-mass.mjs`: Starthub zu Fuß, ohne und mit `himmelsaugen=r1`, gepaart in zwei Runden, je 300 Bilder mit GPU-Rücklese, 1280×720):
 
 | | ohne Augen | mit 5 Hub-Augen (R1) | Unterschied |
@@ -196,7 +196,62 @@ Vermutung, nicht gemessen: Der Sprung bei p95 kommt vom Lidschlag, bei dem die C
 - Ein Handy-Lauf.
 - Blind-Kritik nach §5.
 
-Bau erst nach WS0-Freigabe dieses Konzepts.
+**Gebaut** (`table-diorama/stage/studio/skyEyesR2.js`, Unit-Test `test/unit/skyEyesR2.mjs`):
+- `createSkyEyes` schaltet bei `skyeyes=r2` auf die Instanz-Fassung um. Ohne Schalter bleibt R1 unverändert. Hub und Studio brauchen keine Änderung.
+- **Augen:** ein InstancedMesh (Ikosaeder, 320 Dreiecke je Auge) mit MeshStandardMaterial. Licht und Nebel kommen also aus dem einen Rig der Szene.
+  - Der Shader malt Augapfel, Pupille (#070707), Lider in der gemessenen R1-Farbe #9d821f mit dunklerer Lidkante, die Falte auf dem Augapfel und einen Umriss in Lidfarbe (wie die überstehenden Lidschalen von R1).
+  - Die Lidstellung kommt aus den AUSDRUECKE, die Grundöffnung habe ich an den R1-Nahaufnahmen eingestellt. Lidschlag je Auge im eigenen Takt.
+  - Goo-Variante (schwarzer Augapfel, rot glühende Pupille) über eine Uniform.
+  - Die Plätze sind exakt wie bei R1 (Formel und feste Hub-Plätze gleich, im Beleg auf 0,1 m geprüft).
+- **Suchkegel (Georg V-2468):** ein zweites InstancedMesh, ein Draw Call. Drei Instanzgruppen nutzen denselben Kegel:
+  - Schaft: Shader aus `vfx/scheinwerferKegel.js`, additiv. Blickt man längs der Strahlachse, blendet er aus, sonst überzieht er das Bild.
+  - Bodenfleck mit Rand: derselbe Kegel, flach gedrückt.
+  - Lichthof hinter dem Auge: Der Strahl zielt auf FB und damit in die Spielkamera, darum liest sich der Scheinwerfer dort als Blendung an der Quelle. Der Hof leuchtet nur, wenn der Strahl zur Spielkamera zeigt.
+  - Der Fleck kreist um FB, je höher die Stufe, desto enger (S5: auf FB). Beim Lidschlag ist das Licht aus.
+  - Die Mimik ist 1,8-fach verstärkt, die Schattenseite des Augapfels aufgehellt.
+
+**Gemessen** (dasselbe Skript, gepaart in zwei Runden, mit GPU-Lock):
+
+| | ohne Augen | R1 (5 Augen) | R2 (5 Augen + Kegel + Flecken) |
+|---|---|---|---|
+| Dreiecke der Augen | – | 167 730 | **1 840** |
+| Draw Calls | 224 | 239 | 225–226 |
+| Bildzeit p50 Desktop (Endstand) | 20,7 / 19,0 ms | 21,7 / 22,5 ms | 19,1 / 20,2 ms |
+| Bildzeit p95 Desktop (Endstand) | 31,0 / 29,4 ms | 36,5 / 34,3 ms | 28,5 / 30,7 ms |
+| Bildzeit p50 / p95 Handy-Emulation | 20,9–21,4 / 29,1–29,5 ms | 18,2–22,0 / 29,9–36,6 ms | 16,6–21,2 / 24,8–28,8 ms |
+
+R2 kostet also nichts Messbares, im Rauschen fremder GPU-Last, und p95 springt nicht mehr. Bei S5 mit 12 Augen sind es höchstens 4 416 Dreiecke (12 × 320 Augen, 12 × 48 Kegel, Fleck und Hof) und 2 Draw Calls (Unit-Test). Der Kegel hat dafür 16 Segmente. Der Handy-Wert kommt aus der Emulation (844×390, dpr 2) auf dem Desktop, nicht von einem echten Gerät.
+
+Belege in `WETTER_DESIGN_PASS_R1/h2_himmelsaugen/`:
+- `r1_hub.png` / `r2_hub.png`: Spielkamera.
+- `r1_nah_*.png` / `r2_nah_*.png`: Nahaufnahmen misstrauisch und müde.
+- `r1_seite.png` / `r2_seite.png`: Strahlen von der Seite.
+- `r1_handy_hub.png` / `r2_handy_hub.png`: Handy-Ansicht.
+- `r2_augen_folgen.webm`: Telekamera, FB läuft 45 m hin und her, die Pupillen folgen.
+- `mass*.json`: Messdaten.
+
+**Blind-Kritik H2:** R1 5,7 → R2 6,0 → R3 6,2 → R4 6,5 → R5 6,2. FAIL, die fünf Runden sind ausgeschöpft. Technik lag in jeder Runde bei 8.
+- R1: Fleck und Strahl waren aus der Spielkamera nicht zu sehen, die Mimik war zu schwach. Behoben.
+- R2: Der Strahl leuchtete beim Lidschlag, die Spitze lag als Keil auf der Pupille. Behoben.
+- R3: Der Kegel überzog von innen das ganze Bild, dadurch graue Pupillen und blasser Boden. Behoben mit der Achsblende.
+- R4: Der Strahl endete in der Luft, der Lichthof hing nicht vom Winkel ab, der Augapfel war unten zu dunkel. Behoben.
+- R5, offen:
+  1. **Ausgebleichter Vordergrund im Hub (echter Mangel):** Fünf Bodenflecken überlagern sich in wenigen Metern um FB, direkt vor der Kamera. Die Sättigung im unteren Bildfünftel fällt messbar (195 → 149, Handy 192 → 108), der Schatten von FB wird schwach. Der nächste Schritt wäre klein: Flecken im Hub deutlich schwächer, oder nur 1 bis 2 Augen mit Fleck.
+  2. **Lichthof in der Seitenansicht:** Das kommt aus dem Beleg, nicht aus dem Spiel. Der Hof richtet sich nach der Spielkamera, das Seitenbild rendert eine freie Kamera. Im Spiel ist die Spielkamera immer die Bildkamera.
+  3. **Haarlinien an Kegelkanten:** Sie entstehen, wenn ein Strahl knapp an der Telekamera vorbeiläuft (Video bei 0 s und 9,3 s), und sind schwächer als in R3. Offen.
+  4. **Pupillenfolgen schwach belegt:** 45 m Weg auf 250 m Entfernung sind nur etwa 10° Blickwechsel. Im Video ist es zu sehen, auf sechs Einzelbildern kaum.
+- **Zur Entscheidung für WS0:**
+  - Die Silhouette ist in der Nahsicht eckig (320 Dreiecke je Auge, Budget). Mit Ikosaeder Stufe 4 wären es 500 je Auge, bei S5 rund 6 900 Dreiecke statt 4 416.
+  - Ob der Schwarm aus der Spielkamera als Späher mit Suchscheinwerfer liest, zeigt am besten das Video an Georgs Karte.
+
+**H2b (WS0 nach der Kritik):**
+- Bodenfleck nur noch an 2 Augen und deutlich schwächer. Die Sättigung im unteren Bildfünftel des Hub-Bilds liegt jetzt bei 184, R1 ohne Flecken bei 189 (vor H2b 149). Schaft und Lichthof bleiben.
+- Ikosaeder Stufe 4 mit 500 Dreiecken je Auge: Die Nahsicht ist rund. Bei S5 sind es 6 576 Dreiecke und 2 Draw Calls (Unit-Test), im Hub mit 5 Augen rund 2 740.
+- Die Bildzeit habe ich nach H2b nicht neu gemessen: rund 900 Dreiecke mehr im Hub, bei Werten im Rauschen.
+- Neu aufgenommen sind `r2_hub.png`, `r2_nah_0.png`, `r2_nah_3.png` und `r2_seite.png`. `r2_augen_folgen.webm` und die Handy-Bilder stammen noch von vor H2b; sichtbarer Unterschied dort nur die etwas eckigere Silhouette.
+- Lichthof im Seitenbild und Haarlinien an den Kegelkanten bleiben laut WS0 offen, ohne Änderung.
+
+**Offen:** Eine eigene Fern-Stufe (V-1960) ist nicht gebaut: Bei höchstens 12 Augen und 320 Dreiecken je Auge lohnt sie nicht. Die Größe folgt den Hub-Plätzen von R1 (im Hub rund 20 px Radius). Ob „nah höchstens FrizzleBob-Kopfgröße“ so passt, entscheidet Georg an der Karte.
 
 ## H3 · Wetter-Manipulation (Schnittstelle und VFX gebaut, Spielregeln offen)
 - `strikeAt(target, { follow, height, id })`: ein Blitz an einen Ort oder auf ein Ziel, das er bis zum letzten Schlag verfolgt. Die Bahn kommt aus etwa 140 m Höhe. Ereignis `weather:strike` mit `{ target, pos, at }` auf `window`. Auch erreichbar über `window.__kfbWeather.strikeAt`.

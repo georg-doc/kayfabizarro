@@ -1,0 +1,55 @@
+{
+ "laeufe": [
+  {
+   "v": "ohne",
+   "runde": 1,
+   "gruppe": null,
+   "p50": 22.7,
+   "p95": 31.6,
+   "calls": 224,
+   "tris": 812332
+  },
+  {
+   "v": "r1",
+   "runde": 1,
+   "gruppe": {
+    "meshes": 55,
+    "sichtbar": 20,
+    "tris": 167730,
+    "mats": 20,
+    "knochen": 0,
+    "augen": 5
+   },
+   "p50": 24.9,
+   "p95": 41.4,
+   "calls": 239,
+   "tris": 980002
+  },
+  {
+   "v": "r1",
+   "runde": 2,
+   "gruppe": {
+    "meshes": 55,
+    "sichtbar": 20,
+    "tris": 167730,
+    "mats": 20,
+    "knochen": 0,
+    "augen": 5
+   },
+   "p50": 23.5,
+   "p95": 37.7,
+   "calls": 239,
+   "tris": 980010
+  },
+  {
+   "v": "ohne",
+   "runde": 2,
+   "gruppe": null,
+   "p50": 23.1,
+   "p95": 32.8,
+   "calls": 224,
+   "tris": 812322
+  }
+ ],
+ "fehler": []
+}
