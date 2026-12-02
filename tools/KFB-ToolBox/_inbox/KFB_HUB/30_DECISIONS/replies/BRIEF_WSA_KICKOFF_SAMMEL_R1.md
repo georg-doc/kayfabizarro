@@ -42,6 +42,7 @@ DETAIL: Rückweg im Kickoff-Return, beginnend mit dem Block FÜR GEORG nach repl
 ---
 
 ## B · Aufkleber-System R1 (Start, sobald WSB die Aufkleber- und Anbauplätze geliefert hat: WSB-Kanal 2026-12-01e, Schema kfb.vehicle-decal-slots/1)
+Stand 02.12. (WS0): Startbedingung erfüllt. WSB hat geliefert: Zweig `wsb/b645b` @6d73b140 (auf b645 @4df5a6e4), Plätze aller 48 Wagen als `slots/<id>_decal_slots.v2.json` (mit `right`, `mirror:false`, `read_from`: Türen von außen, Haube von vorn, Dach für die Verfolgerkamera, Heck von hinten) und `_mount_slots.v1.json`, 14 Markenwagen neutral (`*_browser.v4n.glb`, sky_beetle `v4nb`, `*_lack.v2/v3.json`). Bericht: 50_BLENDER/WSB_B645_PLAETZE_R1/RETURN_b645b_ausrichtung_skybeetle.md. Die Teamfarbe (Hub q999) entscheidet Georg noch; bis dahin Lackmaske wie heute.
 PFAD: Stamm › 11b Fahren und Cockpit + 1 HUD (Auswahl) + 2 Material + 4 Belege
 ABSICHT: Jeder Dieselpunk-Wagen trägt eigene Aufkleber: Startnummer im Kreis an Türen, Haube und Dach, wählbare Glyphen, später Parodie-Logos und Slogans. Die 14 Marken-Wagen kommen neutral von WSB zurück in die Auswahl.
 GENRE: Arcade-Car-Ball, Dieselpunk, satirisches Ad-Busting.
