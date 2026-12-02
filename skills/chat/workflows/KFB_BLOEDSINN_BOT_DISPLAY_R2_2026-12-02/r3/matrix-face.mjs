@@ -30,7 +30,7 @@ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const num=(v,d,a,b)=>Number.isFinite(v)?clamp(v,a,b):d;
 const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
 export function normalized(input={}){
- const q={...DEFAULT,...input};q.cols=Math.round(num(q.cols,72,48,128));q.rows=Math.round(num(q.rows,38,26,80));
+ const q={...DEFAULT,...input};q.cols=Math.round(num(q.cols,72,48,128));q.rows=Math.round(num(q.rows,38,24,80));
  q.expression=own(EXPRESSIONS,q.expression)?q.expression:'idle';
  q.level=LEVELS.includes(q.level)?q.level:'cartoon';
  for(const k of ['strength','opening','blush','blink','brightness'])q[k]=num(q[k],DEFAULT[k],0,1);
@@ -59,7 +59,7 @@ export function mouthSpan(key,x,thickness=3,opening=0){
  switch(key){
  case 'neutral':return u<=9?flat(0):null;
  case 'm':return u<=8?flat(-.4*q(8)):null;
- case 'smile':return u<=11?flat(3*q(11)):null;
+ case 'smile':return opening>0.08?bowl(11,2+opening*4,-1):u<=11?flat(3*q(11)):null;
  case 'frown':return u<=10?flat(-3*q(10)):null;
  case 'smirk':return u<=10?flat(1.7*q(10)-.16*x):null;
  case 'wave':return u<=9?flat(1.5*Math.sin(x*.65)):null;
@@ -156,7 +156,7 @@ export function evaluateAt(track,tMs,base={},content=null){
  const s={...base};let voice=null;
  for(const c of active){
  if(c.kind==='expression'&&own(EXPRESSIONS,c.name))s.expression=c.name;
- if(c.kind==='mimik'&&c.pose)s.kfbPose=c.pose;
+ if(c.kind==='mimik'&&c.pose)Object.assign(s,fromKfbPose(c.pose,s));
  if(c.kind==='viseme'&&VISemes.includes(c.key))voice=c.key;
  if(c.kind==='effect'&&EFFECTS.includes(c.name))s.effect=c.name;
  if(c.kind==='gaze'){s.gazeX=c.x;s.gazeY=c.y;}
