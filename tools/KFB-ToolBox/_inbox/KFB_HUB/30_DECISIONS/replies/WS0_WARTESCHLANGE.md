@@ -43,3 +43,4 @@ Erledigt, Einbau durch WS0 offen: FB Kragen R1 + R1b (wsb/fb-kragen-r1, wsb/fb-k
 - 02.12. Leistung (nicht Bühne): armraum.js CPU-Skinning beim Tanzen (~15 %), HUD-Layout scrollWidth, readPixels im Kugel-Kern → eigener kleiner Leistungs-Auftrag; Ladebühnen-Messung bei ruhiger Maschine/Mac mini nachholen. (V-2562)
 - 02.12. Kleinfix Runde 6: test/unit/blickZiel.mjs erwartet gesicht=r1, Stamm hat r2. (V-2564)
 - 02.12. Nach Merge-Runde 6 abräumen: ~/kfb-ws0/buehne-wt (ws0/ladebuehne-r1, sauber, gepusht), ~/kfb-ws0/buehne-private, ~/kfb-ws0/hnc-wt. (V-2564)
+- 02.12. Für Georg sammeln (Download-Ja): Mixamo-Verbeugung für den Blödsinn Bot. (V-2567)
