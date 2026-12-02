@@ -5,7 +5,7 @@ FÜR GEORG
 1. Was ist jetzt anders: Der Regen fällt jetzt in feinen Strichen statt in dicken Banden, im Fahren ziehen sie auf dich zu. Straßen werden nass: Laternen und Neon spiegeln sich wie bei Apex als lange Lichtbahnen. Der Blitz ist ein harter Dreifach-Schlag mit sichtbarer Bahn. Die Knet-Tropfen auf dem Bildschirm sind weg.
 2. Wo: nur intern, noch nicht veröffentlicht. Bilder und Videos liegen im Ordner WETTER_DESIGN_PASS_R1 neben dieser Datei.
 3. Veröffentlicht: nein. Es liegt hinter dem Schalter rainfx=r2 auf dem Zweig ws0/wetter-r1. WS0 nimmt es in den Stamm, WSA Stage veröffentlicht.
-4. Wer macht als Nächstes was: Die stille Prüfung ist knapp nicht bestanden: Alles ist besser als vorher, aber Startzone und Landstraße bei Nacht wirken noch zu wenig nass. WS0 entscheidet, ob du das per Hub-Karte mit Video selbst ansiehst oder ob eine weitere Runde läuft, und übernimmt danach den Zweig. WSA Kickoff schaltet den neuen Regen in Kickoff mit einem Schalter ein (Anleitung liegt bei). Der Himmel ist gebaut (Mond mit Phase, Sternbilder im Kreidestrich, Zeitregler; Schalter sky=r2). Die stille Prüfung des Himmels ist knapp nicht bestanden: besser als vorher, aber eine ferne Wolke vor Orion liest sich wie ein Fehler. Die Himmelsaugen R2 sind als Konzept fertig und warten.
+4. Wer macht als Nächstes was: Die stille Prüfung ist knapp nicht bestanden: Alles ist besser als vorher, aber Startzone und Landstraße bei Nacht wirken noch zu wenig nass. WS0 entscheidet, ob du das per Hub-Karte mit Video selbst ansiehst oder ob eine weitere Runde läuft, und übernimmt danach den Zweig. WSA Kickoff schaltet den neuen Regen in Kickoff mit einem Schalter ein (Anleitung liegt bei). Der Himmel ist gebaut und von WS0 angenommen (Mond mit Phase, Sternbilder im Kreidestrich, Zeitregler; Schalter sky=r2). Die Himmelsaugen sind gemessen: Fast ihre ganze Last steckt in den Lidern. Das neue Konzept malt die Lider, statt sie zu bauen. Die Augen sehen gleich aus und kosten nur noch einen Bruchteil. WS0 gibt es frei.
 5. Was Georg tun muss: nichts. Zur Wetter-Manipulation kommen höchstens drei Bildfragen als Hub-Karte von WS0.
 ```
 
@@ -123,7 +123,7 @@ Getrennter Agent, nur Absicht, Ziel (Georgs Worte, paarweiser Vergleich, weil es
 
 ---
 
-## H1 · Himmel (gebaut, Schalter `sky=r2` zusätzlich zu `sky=r1`, `stars=1`; Commits 1af9f0e3 → 2fadaf4b → 9eb1fcb4 → bc9c46bc → 7dc1a233)
+## H1 · Himmel (gebaut, Schalter `sky=r2` zusätzlich zu `sky=r1`, `stars=1`; Commits 1af9f0e3 → 2fadaf4b → 9eb1fcb4 → bc9c46bc → 7dc1a233 → 1117dbc0; von WS0 angenommen @7dc1a233)
 Bestand, schon da und übernommen: Sonnenscheibe mit Lichthof in Key-Richtung (Ü39, sky-r1), eine Lichtquelle des Rigs (driveAtmos: Sonne bzw. Mond), echte Sterne aus dem Yale-Katalog mit Drehung nach der Stunde und ruhiger Uhr (V-1211, V-2463), Wolken verdecken Sterne und dämpfen die Sonne. Das ist auch das Apex-Prinzip (eine Kuppel in einem Shader, Sonne mit Scheibe und Lichthof, nachts der Mond in Lichtrichtung).
 **Neu:**
 - **Mond mit Phase, Ort und Phase aus demselben Licht:** Bisher war der Mond nachts immer voll, weil er aus seiner eigenen Richtung beleuchtet wurde. Jetzt kommt sein Licht aus der echten Sonnenrichtung (dieselbe Lichtquelle). Der Mond läuft auf der Sonnenbahn, um sein Alter verzögert (Neumond bei der Sonne, Vollmond gegenüber); das Alter folgt Spieltag und Stunde (29,53 Spieltage, Start zunehmend). So passen die helle Seite und der Ort immer zusammen. Die Nachtseite ist fast himmelsfarben, mit schwachem Erdschein. Das gilt auch für den gemalten Baseball-Mond aus dem Planeten-Atlas.
@@ -146,23 +146,57 @@ Tag und Dämmerung unterscheiden sich vorher und nachher wenig, weil die Sonne B
 - R3: Phase und Mondort widersprachen sich, Nachtwolken wirkten wie Felsbrocken, die Mond-Schattenseite war zu sichtbar. Alles behoben (bc9c46bc).
 - R4: Die Nachtwolken waren weinrot (Fehler meiner Reparatur aus R3), die Lichtgrenze des Mondes war hart. Beides behoben (7dc1a233).
 - R5, offen: Absicht 8, Ziel-Treue 7, Handwerk 7, Timing 7 (dichte Reihe ohne Sprung, Vor- und Rücklauf deckungsgleich), Lesbarkeit 6, Technik 7. Die Mängel aus R5:
-  1. **Wolkenebene:** Die mittelgroße obere Wolke liegt hinter dem Mond, verdeckt aber Orion. Sie gehört zur fernen Ebene, die laut Georgs Festlegung vom 17.11. hinter Mond und Planeten liegt. Sie ist aber nicht klein und sieht aus wie die nahen Wolken, darum liest sich das als Fehler. Das ist Bestand, die Festlegung habe ich nicht angefasst. Entscheidung für WS0: die ferne Ebene kleiner oder blasser machen, oder die Festlegung ändern.
+  1. **Wolkenebene (WS0: Festlegung bleibt, keine Änderung):** Die mittelgroße obere Wolke liegt hinter dem Mond, verdeckt aber Orion. Sie gehört zur fernen Ebene, die laut Georgs Festlegung vom 17.11. hinter Mond und Planeten liegt. Sie ist aber nicht klein und sieht aus wie die nahen Wolken, darum liest sich das als Fehler. Das ist Bestand, die Festlegung habe ich nicht angefasst. Entscheidung für WS0: die ferne Ebene kleiner oder blasser machen, oder die Festlegung ändern.
   2. **Nachtbild 23 Uhr:** Der Mond steht dort hinter der großen rechten Wolke, und die obere Wolke schneidet Orions Schultern ab. Das ist eine ungünstige Bildwahl, kein Fehler im Bau. Das Bild 20 Uhr (`reihe_3_20.png`, `dicht_8_20.png`) zeigt Mond mit Phase und Orion frei. Für eine Hub-Karte eignet sich 20 Uhr besser.
-  3. **Naht des Baseball-Monds:** Rote Nahtstücke reichen auf der Nachtseite noch leicht über die Lichtgrenze, weil die Naht aus einer eigenen Schicht des gemalten Monds kommt. Klein und offen.
+  3. **Naht des Baseball-Monds:** Rote Nahtstücke reichten im Halbschatten auf die Nachtseite. Behoben in 1117dbc0: Im Halbschatten verliert der Mond erst die Farbe, dann die Helligkeit.
   4. **Nicht belegt:** Es fehlen eine dichte Reihe 16:00 bis 18:24 (Sonnenuntergang, der Mond erscheint), ein Handy-Bild und ein Konsolen- und Test-Log im Ordner. Konsole und die vier Unit-Tests (wetterR2, skyEyes, skyFlock, skyPlan) liefen bei mir fehlerfrei bzw. grün.
 **Offen:** Sternbilder gibt es nur für diese vier Figuren. Mehr Figuren gehen über dieselbe Datei, mit geprüften Katalognummern.
 
-## H2 · Himmelsaugen R2 (Leistungskonzept, nicht gebaut)
-Heute kosten die Himmelsaugen R1 168 000 Dreiecke (V-2428): jedes Auge ist ein volles EyeRig mit Knetlid.
-**Konzept R2:**
-- Ein Draw Call je Typ (normal, Goo).
-- Je Auge eine niedrige Kugel (rund 80 Dreiecke) als Instanz. Iris und Pupille zeichnet der Fragment-Shader aus der Blickrichtung, ohne Lider.
-- Der Blick folgt dem Spieler im Vertex-Shader (Spielerposition als Uniform, keine CPU je Auge).
-- Ab etwa 90 m nur noch eine Pupillen-Scheibe mit 2 Dreiecken (V-1960).
-- Ein Suchkegel je Auge als Instanz aus `vfx/scheinwerferKegel.js` (additiv, ein Draw Call).
-- Verteilung über WFC (V-1986), Anzahl und Blick nach Auffälligkeit S0–S5 (V-1960). Größe klein am Horizont bis etwa FrizzleBob-Kopfgröße, leicht verschieden in Größe und Ausdruck.
+## H2 · Himmelsaugen R2 (Leistungskonzept mit Dreiecksbudget, nicht gebaut; WS0 02.12.: erst Konzept)
+**Bestand gemessen** (`test/_himmelsaugen-mass.mjs`: Starthub zu Fuß, ohne und mit `himmelsaugen=r1`, gepaart in zwei Runden, je 300 Bilder mit GPU-Rücklese, 1280×720):
 
-**Budget:** höchstens 40 Augen × 80 Dreiecke + 40 Kegel ≈ 5 000 Dreiecke statt 168 000, 3 Draw Calls, Ziel ≤ 0,3 ms GPU. Der Augen-Pfad (`augen=r2`, EyeRig-Profil) liefert Farben, Iris-Textur und Ausdruck. Die Instanz übernimmt nur Lage, Blick und Größe. Schalter `skyeyes=r2`. Erst nach Freigabe dieses Konzepts bauen.
+| | ohne Augen | mit 5 Hub-Augen (R1) | Unterschied |
+|---|---|---|---|
+| Dreiecke im Bild | 812 000 | 980 000 | **+167 700** |
+| Draw Calls | 224 | 239 | +15 |
+| Bildzeit p50 | 22,7 / 23,1 ms | 24,9 / 23,5 ms | +0,4 bis +2,2 ms |
+| Bildzeit p95 | 31,6 / 32,8 ms | 41,4 / 37,7 ms | **+5 bis +10 ms** |
+
+Die 168 000 Dreiecke aus V-2428 gelten also schon für die 5 Augen im Hub, nicht für 12. Bei Stufe S5 mit 12 Augen wären es rund 400 000.
+Aufteilung je Auge (gemessen):
+- **Lid-Haut (`lid_skin`, Knetlid): 31 360 Dreiecke, 94 % der Kosten.**
+- Augapfel und Iris: 2 174 Dreiecke.
+- Rest: 12 Dreiecke.
+- `mountEyes` baut außerdem je Auge ein zweites, unsichtbares Auge (Paar-Rig). Das sind 55 Meshes, von denen nur 20 sichtbar sind.
+
+Vermutung, nicht gemessen: Der Sprung bei p95 kommt vom Lidschlag, bei dem die CPU die Lid-Haut (15 700 Ecken je Auge) verformt.
+
+**Konzept R2** (Schalter `skyeyes=r2`, R1 bleibt unverändert daneben):
+- **Ein InstancedMesh für alle Augen, ein Draw Call.** Jedes Auge ist eine niedrige Kugel (Ikosaeder Stufe 2, 320 Dreiecke).
+- **Iris, Pupille und Lider malt der Fragment-Shader.** Die Lider sind Kugelkappen in Hautfarbe, ohne Geometrie. Oberlid, Unterlid und Schräge kommen je Instanz aus den bestehenden AUSDRUECKE (ruhig, misstrauisch, wach, müde). Der Ausdruck bleibt also erhalten, anders als im ersten Entwurf („ohne Lider“).
+- **Lidschlag als Zeit je Instanz** im Shader, ohne CPU-Verformung.
+- **Blick zum Spieler im Vertex-Shader:** Die Spielerposition kommt als Uniform. Je Bild aktualisiert die CPU höchstens 12 Instanz-Matrizen (Lage, Größe, Aufpoppen).
+- **Farben, Iris-Bild und Goo-Variante** kommen aus dem EyeRig-Profil und `eye-goo` als Uniforms. Ein Auge sieht also aus wie heute, nur ohne eigene Geometrie für die Lider.
+- **Fern:** Ab etwa 90 m reicht dieselbe Instanz mit kleinerer Kugel (V-1960). Eine eigene Stufe braucht es bei 12 Augen nicht.
+- **Verteilung und Stufen bleiben, wie sie sind:** `skyPlaetzeWfc`, die festen Hub-Plätze und die Stufen S0–S5 (V-1986, V-1960). Die Schnittstelle `createSkyEyes(THREE, {…})` mit `setStufe`, `setVariante`, `update` und `status` bleibt gleich. Hub und Studio wechseln nur über den Schalter.
+- **Suchkegel** (`vfx/scheinwerferKegel.js`) sind optional, als zweites InstancedMesh, additiv, ein Draw Call. Nur bauen, wenn Georg Kegel will.
+
+**Dreiecksbudget R2:**
+
+| | R1 heute (5 Augen) | R1 bei S5 (12) | R2 bei S5 (12) |
+|---|---|---|---|
+| Dreiecke | 167 700 | ≈ 400 000 | **≤ 3 840** (12 × 320), mit Kegeln ≤ 4 500 |
+| Draw Calls | 15 | ≈ 36 | **1** (mit Kegeln 2) |
+| CPU je Bild | Rig-Update je Auge plus Lid-Verformung | ×2,4 | 12 Matrizen |
+| Bildzeit | p50 +0,4 bis +2,2 ms, p95 +5 bis +10 ms | — | **Ziel p50 ≤ +0,3 ms, p95 ohne Sprung** |
+
+**Abnahme R2:**
+- Dieselbe Hub-Kamera, R1 und R2 als A/B-Bild: Die Augen müssen gleich lesbar sein (Ausdruck, Blick auf FB, Goo).
+- Gepaarte Bildzeit mit demselben Messskript.
+- Ein Handy-Lauf.
+- Blind-Kritik nach §5.
+
+Bau erst nach WS0-Freigabe dieses Konzepts.
 
 ## H3 · Wetter-Manipulation (Schnittstelle und VFX gebaut, Spielregeln offen)
 - `strikeAt(target, { follow, height, id })`: ein Blitz an einen Ort oder auf ein Ziel, das er bis zum letzten Schlag verfolgt. Die Bahn kommt aus etwa 140 m Höhe. Ereignis `weather:strike` mit `{ target, pos, at }` auf `window`. Auch erreichbar über `window.__kfbWeather.strikeAt`.
