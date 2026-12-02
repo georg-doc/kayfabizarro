@@ -19,6 +19,13 @@ FÜR GEORG
 
 ---
 
+**Abschluss 02.12.:** WS0 hat geprüft. Mit Georgs Zustimmung ist `game/integration-r2` per Fast-Forward auf `698c1bc4` vorgerückt; `git ls-remote` bestätigt das.
+- **Startruckeln:** Die HN-Sitzung baut R1c, der Kern lädt dann erst bei Bedarf.
+- **„Bühne (J)“:** kommt in Runde 5 als Kleinfix weg.
+- **HN-Viertel, 38 fps:** Die Messung auf dem Mac mini steht in der Warteschlange von WSB.
+- **Dungeon-Szenario mit `#debug`:** von WS0 so angenommen.
+- **Worktree:** `merge-wt-c` bleibt für Runde 5 stehen.
+
 ## Zweig und Kopf
 
 - Zweig `merge/stamm-kandidat-2026-12-02` im Repo georg-doc/KFB-Stunt-Car-Race.

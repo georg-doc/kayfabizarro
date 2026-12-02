@@ -1,0 +1,41 @@
+{
+ "ziel": 380,
+ "gross_kb": 100000,
+ "dateien": 38,
+ "mb": 215.5,
+ "buendel": 8,
+ "buendel_arten": {
+  "m": 1,
+  "a": 3,
+  "d": 1,
+  "i": 3
+ },
+ "gebuendelt": 663,
+ "einzeln": 28,
+ "einzeln_nach_endung": {
+  ".dat": 10,
+  ".woff2": 9,
+  ".js": 5,
+  ".json": 3,
+  ".png": 1
+ },
+ "einzeln_grund": {
+  "gross": [],
+  "css": [],
+  "worker": [],
+  "ui": [
+   "assets/KayfaBizarro_Card_Backside_01_lowrez-tlju7tVW.png"
+  ],
+  "lose": [
+   "priv/kokoro/parts.json",
+   "priv/kokoro/vocab.json",
+   "priv/kokoro/voices.json"
+  ]
+ },
+ "worker_chunks": [],
+ "html_chunks": [
+  "index-YOkv2WEp.js"
+ ],
+ "fehlt_in_dist": [],
+ "zu_gross": []
+}
