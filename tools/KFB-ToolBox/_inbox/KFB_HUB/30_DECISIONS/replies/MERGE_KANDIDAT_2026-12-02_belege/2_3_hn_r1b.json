@@ -1,0 +1,76 @@
+{
+ "hash": [
+  "startdome=0",
+  "hn=r1"
+ ],
+ "fehler": [],
+ "t": {
+  "bereit": 22534
+ },
+ "st": {
+  "viertel": {
+   "echo": {
+    "id": "S078",
+    "text": "Spray First, Ask Questions Later."
+   },
+   "status": {
+    "haus": "vault-1",
+    "seite": [
+     0,
+     1
+    ],
+    "breite": 4.79,
+    "hoehe": 2.23,
+    "gezeigt": 5,
+    "aktiv": true,
+    "letzte": "S063"
+   },
+   "mess": {
+    "p50": 26.9,
+    "p95": 39.7,
+    "fps": 37.9,
+    "heapMB": 791
+   }
+  },
+  "kuppel": {
+   "echo": {
+    "id": "S067",
+    "text": "Graffiti the Future You Want."
+   },
+   "state": {
+    "inside": false,
+    "enters": 0,
+    "pops": 0,
+    "bounces": 0,
+    "engine": "läuft",
+    "name": "Mindscape",
+    "every": 2,
+    "frame": 1225,
+    "sichtbar": true
+   },
+   "feet": [
+    -92.61700439453125,
+    -15.048369481464142,
+    -4.0174384117126465
+   ],
+   "mess": {
+    "p50": 16.7,
+    "p95": 19.8,
+    "fps": 60,
+    "heapMB": 825
+   },
+   "hn": [
+    [
+     "fassade",
+     235,
+     null
+    ],
+    [
+     "mindsphere",
+     273,
+     7
+    ]
+   ]
+  }
+ }
+}

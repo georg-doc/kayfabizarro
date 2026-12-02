@@ -1,0 +1,188 @@
+[
+ {
+  "name": "stamm",
+  "runde": 1,
+  "bereitS": 13.8,
+  "mess1": {
+   "median": 16.9,
+   "p95": 25.7,
+   "mittel": 18.4,
+   "ueber33": 2
+  },
+  "mess2": {
+   "median": 16.7,
+   "p95": 19.3,
+   "mittel": 16.66,
+   "ueber33": 0
+  },
+  "kuppel": {
+   "da": false
+  },
+  "programme": 304,
+  "seitenfehler": [],
+  "konsolenfehler": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "konsolenfehlerN": 3,
+  "http4xx": [
+   "404 /card-packs/forget_utopia/manifest.json",
+   "404 /card-packs/ignore_dystopia/manifest.json"
+  ]
+ },
+ {
+  "name": "kandidat",
+  "runde": 1,
+  "bereitS": 14.1,
+  "mess1": {
+   "median": 16.9,
+   "p95": 38.7,
+   "mittel": 21.69,
+   "ueber33": 17
+  },
+  "mess2": {
+   "median": 16.7,
+   "p95": 19.3,
+   "mittel": 16.65,
+   "ueber33": 0
+  },
+  "kuppel": {
+   "da": true,
+   "abstandM": 599,
+   "engine": "aus"
+  },
+  "programme": 314,
+  "seitenfehler": [],
+  "konsolenfehler": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "konsolenfehlerN": 3,
+  "http4xx": [
+   "404 /card-packs/forget_utopia/manifest.json",
+   "404 /card-packs/ignore_dystopia/manifest.json"
+  ]
+ },
+ {
+  "name": "stamm",
+  "runde": 2,
+  "bereitS": 13,
+  "mess1": {
+   "median": 16.5,
+   "p95": 27.2,
+   "mittel": 18.32,
+   "ueber33": 2
+  },
+  "mess2": {
+   "median": 16.7,
+   "p95": 19.5,
+   "mittel": 16.67,
+   "ueber33": 0
+  },
+  "kuppel": {
+   "da": false
+  },
+  "programme": 320,
+  "seitenfehler": [],
+  "konsolenfehler": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "konsolenfehlerN": 3,
+  "http4xx": [
+   "404 /card-packs/forget_utopia/manifest.json",
+   "404 /card-packs/ignore_dystopia/manifest.json"
+  ]
+ },
+ {
+  "name": "kandidat",
+  "runde": 2,
+  "bereitS": 15.6,
+  "mess1": {
+   "median": 16.9,
+   "p95": 32.7,
+   "mittel": 20.55,
+   "ueber33": 13
+  },
+  "mess2": {
+   "median": 16.7,
+   "p95": 19.3,
+   "mittel": 16.67,
+   "ueber33": 0
+  },
+  "kuppel": {
+   "da": true,
+   "abstandM": 599,
+   "engine": "aus"
+  },
+  "programme": 312,
+  "seitenfehler": [],
+  "konsolenfehler": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "konsolenfehlerN": 3,
+  "http4xx": [
+   "404 /card-packs/forget_utopia/manifest.json",
+   "404 /card-packs/ignore_dystopia/manifest.json"
+  ]
+ },
+ {
+  "name": "stamm",
+  "runde": 3,
+  "bereitS": 13,
+  "mess1": {
+   "median": 16.7,
+   "p95": 22.6,
+   "mittel": 18.38,
+   "ueber33": 3
+  },
+  "mess2": {
+   "median": 16.6,
+   "p95": 18.9,
+   "mittel": 16.65,
+   "ueber33": 0
+  },
+  "kuppel": {
+   "da": false
+  },
+  "programme": 314,
+  "seitenfehler": [],
+  "konsolenfehler": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "konsolenfehlerN": 3,
+  "http4xx": [
+   "404 /card-packs/forget_utopia/manifest.json",
+   "404 /card-packs/ignore_dystopia/manifest.json"
+  ]
+ },
+ {
+  "name": "kandidat",
+  "runde": 3,
+  "bereitS": 14.5,
+  "mess1": {
+   "median": 16.6,
+   "p95": 28.7,
+   "mittel": 21.09,
+   "ueber33": 13
+  },
+  "mess2": {
+   "median": 16.6,
+   "p95": 19.7,
+   "mittel": 16.66,
+   "ueber33": 0
+  },
+  "kuppel": {
+   "da": true,
+   "abstandM": 599,
+   "engine": "aus"
+  },
+  "programme": 311,
+  "seitenfehler": [],
+  "konsolenfehler": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "konsolenfehlerN": 3,
+  "http4xx": [
+   "404 /card-packs/forget_utopia/manifest.json",
+   "404 /card-packs/ignore_dystopia/manifest.json"
+  ]
+ }
+]
