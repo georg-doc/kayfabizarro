@@ -1,0 +1,696 @@
+{
+ "url": "pack:bot-pack#SLICE1_HASH,hosttest",
+ "fehler": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ],
+ "stills": [],
+ "sprung": null,
+ "video": null,
+ "zeit": {
+  "bereitMs": 5523,
+  "stimmeMs": 42587,
+  "gesamtS": 58.2
+ },
+ "stimme": {
+  "ok": "1",
+  "timing": {
+   "bootMs": 5309,
+   "voice": {
+    "loadMs": 1062,
+    "fetchMs": 245,
+    "firstSoundMs": 12948
+   },
+   "tts": [
+    {
+     "key": "bot|1|Hold up a future so polished the visitor sees their own face in it. Sell the reflection.",
+     "durS": 5.92,
+     "ms": 12949,
+     "backend": "wasm"
+    },
+    {
+     "key": "bot|1|Set a public timer near midnight and move the hands by announcement, never by event.",
+     "durS": 5.65,
+     "ms": 12001,
+     "backend": "wasm"
+    },
+    {
+     "key": "bot|1|Picture the future as a page with room left on it, not a poster on a wall.",
+     "durS": 5.17,
+     "ms": 10979,
+     "backend": "wasm"
+    }
+   ]
+  }
+ },
+ "kamera": "nah",
+ "clips": [
+  {
+   "clip": "MX_IdleBreath",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_IdleBreath",
+     "fuss": {
+      "fuss": 0.2809,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_IdleBreath",
+     "fuss": {
+      "fuss": 0.281,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_IdleBreath",
+     "fuss": {
+      "fuss": 0.2811,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_IdleShift",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_IdleShift",
+     "fuss": {
+      "fuss": 0.2801,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_IdleShift",
+     "fuss": {
+      "fuss": 0.2801,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_IdleShift",
+     "fuss": {
+      "fuss": 0.2801,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_IdleHappy",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_IdleHappy",
+     "fuss": {
+      "fuss": 0.2814,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_IdleHappy",
+     "fuss": {
+      "fuss": 0.2816,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_IdleHappy",
+     "fuss": {
+      "fuss": 0.2813,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_NodYes",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_NodYes",
+     "fuss": {
+      "fuss": 0.2804,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_NodYes",
+     "fuss": {
+      "fuss": 0.2803,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_NodYes",
+     "fuss": {
+      "fuss": 0.2803,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_Sigh",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_Sigh",
+     "fuss": {
+      "fuss": 0.2802,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_Sigh",
+     "fuss": {
+      "fuss": 0.281,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_Sigh",
+     "fuss": {
+      "fuss": 0.2811,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_CockyLean",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_CockyLean",
+     "fuss": {
+      "fuss": 0.282,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_CockyLean",
+     "fuss": {
+      "fuss": 0.282,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_CockyLean",
+     "fuss": {
+      "fuss": 0.2822,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_Laugh",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_Laugh",
+     "fuss": {
+      "fuss": 0.2803,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_Laugh",
+     "fuss": {
+      "fuss": 0.2801,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_Laugh",
+     "fuss": {
+      "fuss": 0.28,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_HeadNo",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_HeadNo",
+     "fuss": {
+      "fuss": 0.2803,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_HeadNo",
+     "fuss": {
+      "fuss": 0.2802,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_HeadNo",
+     "fuss": {
+      "fuss": 0.2803,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_Defeat",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_Defeat",
+     "fuss": {
+      "fuss": 0.2854,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_Defeat",
+     "fuss": {
+      "fuss": 0.2858,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_Defeat",
+     "fuss": {
+      "fuss": 0.2859,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_ReactSmall",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_ReactSmall",
+     "fuss": {
+      "fuss": 0.2812,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_ReactSmall",
+     "fuss": {
+      "fuss": 0.2815,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_ReactSmall",
+     "fuss": {
+      "fuss": 0.2815,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_Victory",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_Victory",
+     "fuss": {
+      "fuss": 0.2811,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_Victory",
+     "fuss": {
+      "fuss": 0.2807,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_Victory",
+     "fuss": {
+      "fuss": 0.2817,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_YMCA",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_YMCA",
+     "fuss": {
+      "fuss": 0.2852,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_YMCA",
+     "fuss": {
+      "fuss": 0.2861,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_YMCA",
+     "fuss": {
+      "fuss": 0.2867,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_Silly",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_Silly",
+     "fuss": {
+      "fuss": 0.2817,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_Silly",
+     "fuss": {
+      "fuss": 0.2981,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_Silly",
+     "fuss": {
+      "fuss": 0.3005,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_RobotDance",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_RobotDance",
+     "fuss": {
+      "fuss": 0.2964,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_RobotDance",
+     "fuss": {
+      "fuss": 0.2814,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_RobotDance",
+     "fuss": {
+      "fuss": 0.2911,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_Twist",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_Twist",
+     "fuss": {
+      "fuss": 0.2904,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_Twist",
+     "fuss": {
+      "fuss": 0.3084,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_Twist",
+     "fuss": {
+      "fuss": 0.3162,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_Tut",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_Tut",
+     "fuss": {
+      "fuss": 0.3031,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_Tut",
+     "fuss": {
+      "fuss": 0.2955,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_Tut",
+     "fuss": {
+      "fuss": 0.3013,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_SoulSpin",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_SoulSpin",
+     "fuss": {
+      "fuss": 0.2998,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_SoulSpin",
+     "fuss": {
+      "fuss": 0.3046,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_SoulSpin",
+     "fuss": {
+      "fuss": 0.4991,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_Point",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_Point",
+     "fuss": {
+      "fuss": 0.2965,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_Point",
+     "fuss": {
+      "fuss": 0.2958,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_Point",
+     "fuss": {
+      "fuss": 0.2913,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_Command",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_Command",
+     "fuss": {
+      "fuss": 0.2978,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_Command",
+     "fuss": {
+      "fuss": 0.3019,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_Command",
+     "fuss": {
+      "fuss": 0.2955,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_ChestThump",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_ChestThump",
+     "fuss": {
+      "fuss": 0.2821,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_ChestThump",
+     "fuss": {
+      "fuss": 0.2844,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_ChestThump",
+     "fuss": {
+      "fuss": 0.2831,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_Taunt",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_Taunt",
+     "fuss": {
+      "fuss": 0.2807,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_Taunt",
+     "fuss": {
+      "fuss": 0.2803,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_Taunt",
+     "fuss": {
+      "fuss": 0.2803,
+      "buehne": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "clip": "MX_Sarcastic",
+   "bilder": [
+    {
+     "t": 1,
+     "clip": "MX_Sarcastic",
+     "fuss": {
+      "fuss": 0.2803,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 2,
+     "clip": "MX_Sarcastic",
+     "fuss": {
+      "fuss": 0.2804,
+      "buehne": 0.28
+     }
+    },
+    {
+     "t": 3,
+     "clip": "MX_Sarcastic",
+     "fuss": {
+      "fuss": 0.2802,
+      "buehne": 0.28
+     }
+    }
+   ]
+  }
+ ],
+ "protokoll": [
+  "Szene: Bühne arches, Bot 1.75 m, 45 Clips",
+  "HyperNorm: Bühnen-Schirm, 34 schriftfreie Bilder, Herkunft lokal",
+  "Mensch-Modus: Wireface bereit (marcus, sarah, hologram) in 3.5 s",
+  "Bereit in 5.3 s",
+  "Kokoro geladen: wasm, 92 MB Modell, Abruf 0.2 s, gesamt 1.1 s",
+  "Kokoro: 5.9 s Ton in 12.9 s (wasm, Echtzeitfaktor 2.19)",
+  "Kokoro: 5.7 s Ton in 12.0 s (wasm, Echtzeitfaktor 2.12)",
+  "Kokoro: 5.2 s Ton in 11.0 s (wasm, Echtzeitfaktor 2.12)"
+ ]
+}

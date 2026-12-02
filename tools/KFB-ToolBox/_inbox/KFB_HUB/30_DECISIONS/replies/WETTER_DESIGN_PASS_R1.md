@@ -5,7 +5,7 @@ FÜR GEORG
 1. Was ist jetzt anders: Der Regen fällt jetzt in feinen Strichen statt in dicken Banden, im Fahren ziehen sie auf dich zu. Straßen werden nass: Laternen und Neon spiegeln sich wie bei Apex als lange Lichtbahnen. Der Blitz ist ein harter Dreifach-Schlag mit sichtbarer Bahn. Die Knet-Tropfen auf dem Bildschirm sind weg.
 2. Wo: nur intern, noch nicht veröffentlicht. Bilder und Videos liegen im Ordner WETTER_DESIGN_PASS_R1 neben dieser Datei.
 3. Veröffentlicht: nein. Es liegt hinter dem Schalter rainfx=r2 auf dem Zweig ws0/wetter-r1. WS0 nimmt es in den Stamm, WSA Stage veröffentlicht.
-4. Wer macht als Nächstes was: Die stille Prüfung ist knapp nicht bestanden: Alles ist besser als vorher, aber Startzone und Landstraße bei Nacht wirken noch zu wenig nass. WS0 entscheidet, ob du das per Hub-Karte mit Video selbst ansiehst oder ob eine weitere Runde läuft, und übernimmt danach den Zweig. WSA Kickoff schaltet den neuen Regen in Kickoff mit einem Schalter ein (Anleitung liegt bei). Himmel (Sonne, Mond, Sternbilder) und Himmelsaugen R2 sind als Konzept fertig, gebaut sind sie noch nicht.
+4. Wer macht als Nächstes was: Die stille Prüfung ist knapp nicht bestanden: Alles ist besser als vorher, aber Startzone und Landstraße bei Nacht wirken noch zu wenig nass. WS0 entscheidet, ob du das per Hub-Karte mit Video selbst ansiehst oder ob eine weitere Runde läuft, und übernimmt danach den Zweig. WSA Kickoff schaltet den neuen Regen in Kickoff mit einem Schalter ein (Anleitung liegt bei). Der Himmel ist gebaut (Mond mit Phase, Sternbilder, Zeitregler; Schalter sky=r2). Die Himmelsaugen R2 sind als Konzept fertig und warten.
 5. Was Georg tun muss: nichts. Zur Wetter-Manipulation kommen höchstens drei Bildfragen als Hub-Karte von WS0.
 ```
 
@@ -123,20 +123,15 @@ Getrennter Agent, nur Absicht, Ziel (Georgs Worte, paarweiser Vergleich, weil es
 
 ---
 
-## H1 · Himmel (Konzept, nicht gebaut)
-Apex Drift (`src/sky.js`) zeichnet die Kuppel in einem Shader:
-- Verlauf Horizont–Mitte–Zenit, Sonnenscheibe (schmaler smoothstep um `dot(d, sun)`, ×14 für Bloom) und Lichthof (pow 6 und pow 64).
-- Nachts steht der Mond als Scheibe in Richtung des Hauptlichts, mit eigenem Schein. Sterne als Hash-Raster mit Funkeln.
-- Wolken sind von der Sonnenseite beleuchtet.
+## H1 · Himmel (gebaut, Schalter `sky=r2` zusätzlich zu `sky=r1`, `stars=1`; Commit 1af9f0e3)
+Bestand, schon da und übernommen: Sonnenscheibe mit Lichthof in Key-Richtung (Ü39, sky-r1), eine Lichtquelle des Rigs (driveAtmos: Sonne bzw. Mond), echte Sterne aus dem Yale-Katalog mit Drehung nach der Stunde und ruhiger Uhr (V-1211, V-2463), Wolken verdecken Sterne und dämpfen die Sonne. Das ist auch das Apex-Prinzip (eine Kuppel in einem Shader, Sonne mit Scheibe und Lichthof, nachts der Mond in Lichtrichtung).
+**Neu:**
+- **Mond mit Phase:** Bisher war der Mond nachts immer voll, weil er aus seiner eigenen Richtung beleuchtet wurde. Jetzt kommt das Licht von der Sonnenseite. Die Phase folgt Spieltag und Stunde (synodischer Monat 29,53 Spieltage, Start bei zunehmendem Halbmond), mit schwachem Erdschein auf der Schattenseite. Sie wirkt auch auf den gemalten Baseball-Mond aus dem Planeten-Atlas.
+- **Firmament mit Sternbildern:** Orion, Großer Wagen, Kassiopeia und Schwan als feine Linien auf denselben Katalogsternen (`src/data/looks/kfb-sternbilder.r1.json`). Alle 25 Katalognummern sind gegen Name und Lage geprüft, kein Stern ist erfunden. Die Linien erscheinen nur in klarer Nacht und werden wie die Sterne von Wolken und Körpern verdeckt. Ein Draw Call mehr.
+- **`setSkyTime(h)`** in `driveAtmos` (auch `window.__kfbDrive.atmos.setSkyTime`): stufenlos vor und zurück. Sonne, Mond, Sterne und Licht folgen im nächsten Bild, die Sterne springen sofort. Vorbereitet für Sonnenuhr-Diorama und Zeitreise.
 
-Unser `sky-r1` hat schon Sonnen- und Mondrichtung (`uSunDir`, `uMoonDir`, `uMoon`), echte Sterne und Sternbilder als Probe (V-1211, `stars=1`) mit eigener ruhiger Uhr (V-2463) und die Luftfunktion `kfbAir`.
-**Plan:**
-- Sonnenscheibe und Lichthof in `kfbAir` bzw. die Kuppel, gekoppelt an die Farbtemperatur des Rigs und die Bahn bis 40° (V-1340/1349/1367).
-- Mondscheibe mit Phase aus dem Spieltag, als Maske „beleuchtete Halbkugel“ im Shader. Mondlicht = dasselbe Rig (driveAtmos schaltet heute schon auf den Mond).
-- Firmament: die Sternbilder der Probe V-1211 als Linien nur nachts, gedämpft durch `uOvercast`. Wolken dämpfen Sonne, Mond und Sterne.
-- `setSkyTime(t)`: eine Funktion in `driveAtmos`, die `st.hour` stufenlos setzt (vor und zurück), ohne Gleiten. Sterne, Sonne, Mond und Rig folgen der Stunde. Die Sternuhr bekommt dann die Himmelszeit statt der eigenen Uhr.
-
-Schalter `sky=r2`. Belege: Tag, Dämmerung, Nacht aus derselben Kamera. Aufwand etwa eine Sitzung.
+Belege in `WETTER_DESIGN_PASS_R1/h1_himmel/`: dieselbe Himmelskamera (nach Süden, 27° nach oben), Tag, Dämmerung und Nacht je vorher und nachher (`vorher_*.png`, `nachher_*.png`), dazu `zeitreise_setSkyTime.webm` (12 → 24 → 12 Uhr in 9 s). Tag und Dämmerung sind vorher und nachher gleich (die Sonne ist Bestand), der Unterschied liegt in der Nacht.
+**Offen:** Sternbilder nur für diese vier Figuren. Mehr Figuren gehen über dieselbe Datei, mit geprüften Katalognummern. Keine Blind-Kritik für H1 gelaufen.
 
 ## H2 · Himmelsaugen R2 (Leistungskonzept, nicht gebaut)
 Heute kosten die Himmelsaugen R1 168 000 Dreiecke (V-2428): jedes Auge ist ein volles EyeRig mit Knetlid.
