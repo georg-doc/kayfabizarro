@@ -5,7 +5,7 @@ FÜR GEORG
 1. Was ist jetzt anders: Der Blödsinn Bot hat ein eigenes Pixel-Gesicht nach deinen Vorlagen und ein Regiepult. Darin begrüßt er, kommentiert drei Karten mit ihren gedruckten Sätzen (live gesprochen), spielt kurz „Mensch“ und ruft KayfaBINGO!
 2. Wo: https://claude.ai/artifact/THwfkfi2X9oK4sCsJvgTSy (privat). Bilder und Video liegen im Ordner BLOEDSINN_BOT_R1 neben dieser Datei.
 3. Veröffentlicht: ja, privat, von dieser Sitzung selbst.
-4. Wer macht als Nächstes was: Die Einbau-Sitzung „Bühne Whispering Arches“ liefert Bühne und Vorhang; danach setzt diese Sitzung sie ins Pult, statt des Bodens. WS0 entscheidet, ob die Stimme größer und schneller werden soll (siehe „Offen“).
+4. Wer macht als Nächstes was: Die Prüfung ohne Vorwissen sagt: noch nicht gut genug. Der Bot liest die Kartensätze vor, statt sie zu kommentieren, und der „Mensch“-Moment ist zu brav. WS0 holt eigene Kommentarzeilen (Writers Room). Die Einbau-Sitzung „Bühne Whispering Arches“ liefert Bühne und Vorhang; danach setzt diese Sitzung sie ins Pult und bessert das Bild nach.
 5. Was Georg tun muss: nichts. Wer mag: im Pult „Abspielen“ drücken und sagen, ob Gesicht und Bild passen.
 ```
 
@@ -89,7 +89,21 @@ Die Blind-Text-Kritik lief gegen GOLDEN_SAMPLES_AQUA_R1 und ANTI_SAMPLES_R1 (ein
 | bot_01/06 Rahmen, FX | Glitch beim Moduswechsel, system off/sleep/buffering/error/signal, Lauftext | Riss/kaputt, ZZZ, Signal- und Warnsymbole, Hologramm-Rahmen. Rahmen und Glas kommen vom Modell (WSB). |
 
 ### 7 · Belege (`BLOEDSINN_BOT_R1/`, jedes Bild selbst angesehen)
-BELEGE_PLATZHALTER
+Alle Bilder und das Video wurden aus dem fertigen Pack aufgenommen, so wie das Artefakt ihn lädt (Shim und Bündel, keine fremde Herkunft). Feste Kamera; Adresse mit `SLICE1_HASH,hosttest`, die das Pult nicht liest. Skripte: `scripts/bot/pult-belege.mjs`, `display-raster.mjs`, `led-nah.mjs`.
+- **Video der PoC-Szene:** `poc_szene_kamera_lade.mp4`, 31 s, 930 Bilder, 30 fps. Jedes Bild wurde über die Zeitleiste gesetzt (`__pultSeek`), nicht in Echtzeit aufgenommen. Ton: BNWN-Clip und die drei Kokoro-Sätze an ihren Beat-Zeiten gemischt. 4,3 MB, sha256 2cb91b25…479d. Kontaktbogen: `poc_kontakt.jpg`.
+- **Standbilder** je Beat: `still_01` … `still_09`, mit Bildzeit und Display-Zustand in `belege_pult.json`.
+- **Display-Nahbild** aller 13 Mundformen und 15 Posen: `display_raster_72_cartoon.png`, dazu `_48_`/`_96_` (Rastergrößen) und `_72_fein`/`_72_extrem` (Stufen). Modus human aus der Nähe: `display_nah_human_modus.png`.
+- **Ganzer gleicher Frame bei Sprüngen:** 10 Zeiten, vorwärts, rückwärts und gemischt angesprungen. Verglichen wurden Display-Hash und das ganze Bühnenbild (Bot, Coverflow, Vorhang-Ersatz, HN-Rückwand). Ergebnis: **10/10 bitgleich** (`belege_pult.json` → `sprung`). Zwei Fehler hatte der Test unterwegs aufgedeckt, beide behoben: Shader werden jetzt vorab kompiliert, und die Skin-Hüllboxen werden in fester Pose angelegt. Mit einer früheren Zeitauswahl wichen davor 2–4 Kantenpixel an den Beinen ab.
+- **Konsole:** ein 404 ohne Adresse, kein Seitenfehler. Die Shim-Rückfallproben sind durch die `.dat`-Teile weg.
+- **Konzeptblatt:** `KONZEPTBLATT_BLOEDSINN_BOT_R1.md`.
+- **Blind-Kritik Bild:** **FAIL**, Mittel 6,0 (nach `tools/CRITIC_BLIND_PROMPT.md` und `qa_matrix.r1.json`, unabhängiger Durchgang). Der Kritiker hatte nur Standbilder und Kontaktbogen, das Video selbst konnte er nicht abspielen; Bewegung ist darum nur aus dem Kontaktbogen bewertet, Ton nicht bewertet. Die Befunde:
+  - A 6: Der Bot liest die gedruckte Zeile vor, statt die Karte zu kommentieren; die Satire zündet so nicht. Das widerspricht der Text-Kritik, die genau diese Zeilen bestehen ließ, weil keine Bestandszeile kartengenau kommentiert. Die Lösung sind Kommentarzeilen von Georg oder dem Writers Room.
+  - A 6: Der Mensch-Moment wirkt brav. Das Gesicht ist mittig und ruhig und auf der Bühne klein.
+  - E 6: Die große Schrift der HN-Rückwand konkurriert mit Karte und Kopf; der Fließtext der vorderen Karte ist im Standbild nicht lesbar, nur der Titel.
+  - B 6: Der Kopf verdeckt die linken Seitenkarten. Bot und Boden lesen sich nicht als Knete (Platzhalter-Boden, WSB-Lack), und es fehlt ein Licht-Zielbild.
+  - C/D: Der Lauftext ist im Standbild angeschnitten (läuft durch). Beim Schließen schrumpfen die Karten sichtbar. Über alle drei Kommentare bleibt die Körperpose gleich (Talk/React).
+  - H 6: ein 404 ohne Adresse; Kokoro langsamer als Echtzeit. Der Sprungtest ist ausdrücklich gut.
+  Nicht in dieser Runde nachgebessert (keine Überkorrektur): Kommentarzeilen, Bildaufbau mit Bühne und Licht-Ziel folgen, sobald Bühne und Zeilen da sind. Die übrigen Punkte stehen in §9.
 
 ### 8 · QA R2.1 §7 (diese Runde)
 | # | Prüfung | Stand |
@@ -102,7 +116,7 @@ BELEGE_PLATZHALTER
 | 8 | exakte Posen/Stufen | PASS (Test gegen ausdruckZielR2) |
 | 9 | Blinzeln/Zwinkern/Blick L/R | PASS (Test Blinzeln; Zwinkern/Blick in der Spur) |
 | 10 | Seed-Leerlauf wiederholbar | PASS (Test) |
-| 11 | Sprung/Reihenfolge bitgleich | Kern PASS (Test); ganzes Bühnenbild siehe §7 |
+| 11 | Sprung/Reihenfolge bitgleich | PASS: Kern (Test) und ganzes Bühnenbild im Pult 10/10 (§7); Modus human nahezu gleich (Wireface glättet) |
 | 12 | Vorrang/Ablauf/Abbruch | PASS (Test: Vorrang, Ablauf, Löschen) · Abbruch/Dedupe NOT_RUN |
 | 13 | Sprech-Ruhe/Timing | PASS (Test) |
 | 14 | Modus-Rückkehr während der Rede | PASS (Test) |
@@ -118,7 +132,8 @@ BELEGE_PLATZHALTER
 ### 9 · Offen / Nächste Schritte
 - **Bühne:** sobald `ws0/buehne-arches-r1` gepusht ist, `createArchesBuehne` ins Pult stecken (Steckplatz fertig), Vorhang-Clips über die Zeitleiste, Kamera `kamera_lade`, HN auf `kfb_screen_slot`. Practicals der Bühne über `createPracticals`.
 - **Stimme:** Für schnellere Live-Sätze eine größere WebGPU-Fassung (fp16 ca. 163 MB oder fp32) bündeln. Das braucht dann eine schlankere BNWN-Auswahl wegen der Artefakt-Grenze. Entscheidung WS0/Georg.
-- **Begrüßungszeile:** von Georg oder dem Writers Room.
+- **Zeilen:** eine Begrüßung und je Karte ein Kommentar (nicht die gedruckte Zeile), von Georg oder dem Writers Room. Die Bild-Kritik verlangt das (A 6), und die Text-Kritik findet im Bestand nichts Passendes.
+- **Bild (Blind-Kritik):** HN-Rückwand hinter der vorderen Karte dämpfen; Coverflow weiter nach rechts; Mensch-Modus größer und stärker verzerrt; eine Geste je Kommentar; Knete- und Licht-Prüfung mit der echten Bühne.
 - **WSB:** UV/Achse von `KFB_Display` gegenprüfen; Halswahl B/C beeinflusst die Display-Lage nicht.
 - **WSV:** Dieselbe Spur (`kfb.performance/1` + `sidecars.display`) nach Remotion übernehmen. Kokoro-Sätze dort als vorab erzeugte Dateien (V-285).
 - **Kern R2:** Emanata und fehlende Augen/Münder aus §6; Abbruch/Dedupe-Test; 1/5/20-Messung.
