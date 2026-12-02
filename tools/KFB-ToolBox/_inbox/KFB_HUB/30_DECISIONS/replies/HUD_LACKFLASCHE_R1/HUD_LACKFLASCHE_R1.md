@@ -33,3 +33,18 @@ Fehlt eine Datei (öffentliche Vorschau), bleibt überall der bisherige gestrich
 - Keine Seitenfehler in der Konsole.
 
 **Aufgefallen, nicht von dieser Änderung:** Mit denselben Items zeigt der Rucksack-Kopf am Desktop „10 / 20 slots“, am Handy „14 / 20 slots“.
+
+## Nachtrag · Rucksack-Zählung Desktop = Handy (02.12.2026)
+
+**Commit:** `3bff4287` auf `hud/kiesel-r8-einbau`, gepusht.
+
+**Ursache:** Das war kein Unterschied im Gerät.
+- `readBag` zählte `used = pagesE != null ? nW + stacks.size : list.length`.
+- `host.backpackPages` liefert noch niemand, also lief es immer auf `list.length`: jedes Item ein Platz.
+- Desktop „10 / 20“ und Handy „14 / 20“ kamen daher, dass am Handy die vier Startwaffen schon geladen waren, am Desktop noch nicht.
+
+**Fix:** `used = nW + stacks.size`, immer. Das ist die R3-Regel: belegt = Waffen + Stapel, gleicher key = ein Platz.
+
+**Beleg:** `beleg_zaehlung_desktop.jpg` und `beleg_zaehlung_handy.jpg`. Beide wurden erst nach dem Laden der vier Waffen aufgenommen, mit 10 Lack-Gläsern in 6 Stapeln. Beide zeigen „10 / 20 slots“, `snapshot().bag` = `{ used: 10, cap: 20 }`.
+
+**Offen, nicht geändert:** Der innere Rucksack (`HudR5f.addItem`) sperrt weiter bei 20 einzelnen Items, nicht bei 20 Plätzen. Mit vielen Stapeln meldet er „voll“, obwohl das HUD noch freie Plätze zeigt. Gehört zum Besitzer der Rucksack-Ökonomie.
