@@ -106,7 +106,7 @@ Getrennter Agent, nur Absicht, Ziel (Georgs Worte, paarweiser Vergleich, weil es
 **Weitere kleine Punkte für eine R1b:** Düsenglühen als Lampe in die Spiegelung melden (`registerWetLights` aus dem Fahrzeug); Laternen-Spiegelung nah deckeln; Regen nachts ohne Lampen leicht vom Himmel aufhellen; Strichlänge stärker nach Entfernung staffeln.
 
 ### 7 · Beifunde (nicht aus diesem Pass)
-- **Startzone nachts stürzt ab**, auch ohne Schalter: `Cannot read properties of null (reading 'uniforms')` und Physik-WASM `unreachable` beim Vorher-Lauf mit `hour=22,tod=night` am Spawn. Gleicher Fehler, wenn Vite mitten im Lauf neu lädt. Zuständig ist der Stamm.
+- ~~Startzone nachts stürzt ab~~ **zurückgezogen (Nachprüfung 02.12. auf Stamm ab0267e5):** Der Fehler ließ sich nicht reproduzieren, weder im exakten Belegablauf (2×) noch in längeren Läufen (2×) noch mit absichtlichem Vite-Neuladen über driveWeather.js, driveAtmos.js und terrain3.js (3×). Beide Abstürze fielen genau in Momente, in denen ich während des Laufs Quelldateien des laufenden Dev-Servers geändert habe. Sie waren also sehr wahrscheinlich selbst verursacht. Am Stamm ist nichts zu tun.
 - **Halbdurchsichtige Ringe über dem Wagen bei Fahrt:** Das ist der Düsen-Effekt (jetantrieb), mit und ohne Regen und Nässe gleich (geprüft).
 - **Dunkle Wolke rechts im Hafen:** Staub bzw. Rauch des Wagens, vorher auch da.
 
