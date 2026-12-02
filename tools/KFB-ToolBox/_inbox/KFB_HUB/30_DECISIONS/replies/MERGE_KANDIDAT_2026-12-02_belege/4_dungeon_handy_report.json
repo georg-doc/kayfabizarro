@@ -1,0 +1,650 @@
+{
+ "szenario": "r4-dungeon-r10-mobile-slice1-debug",
+ "datei": "/private/tmp/claude-501/-Users-georgv-westphalen-Dropbox-CLAUDE/00151fba-5246-47c7-8125-31e8e384e0be/scratchpad/r4-dungeon-mobile2.json",
+ "start": "2026-12-02T02:46:36.054Z",
+ "hash": "#m1,harvest,look=terrain3,world=endless,veg=cartoon,hud=v6,sky=r1,stars=1,fx=r2,roboarm=1,roboarmweapons=r2,lasercut=r2,diorama=r2,rec=1,kamera=r1,landefeder=1,place=r3,cardart=pack,gummi=1,travel=1,deckground=1,huelle=gen,hoehendunst=1,fahrt=r2,drift=r2,reliefschein=1,popups=clay,hudkit=clay,viertel=1,ladeplan=1,fluglage=1,knetespur=1,inkblobs=1,topfpflanzen=1,nahkampffx=r1,viertelboden=r2,viertelhaeuser=r1,komp=r1,augen=r2,start=wfc,tuerglow=1,tueren=1,kartenbau=1,bodenton=r3,fbleben=r1,fassade=r2,risse=r2,zensur=1,inkline2d=1,takt=1,slopbewegung=1,slopton=1,jetklapp=1,fbshirt=1,pistolref=r1,blasterref=r1,gatlingref=r1,rocketref=r1,grenaderef=r1,clownbombref=r1,spreadshotref=r1,handgrenaderef=r1,axeref=r1,katanaref=r1,boxingref=r1,hudr1=1,hudpergament=r1,slopanim=1,radioplan=1,bnwn=1,luftschiffe=1,ruinenfund=1,truhenbeute=1,hnkern=1,combatopt=r1,cascade=r1,materialcontact=r1,lichtinseln=1,szenen=r1,zielen=r1,animtakt=1,loadout=r1,schattenrand=1,ortstimmen=1,combo=r1,gesicht=r2,fbbewegung=r1,kaskaderezept=r1,trefferrezept=r1,treffersicht=r1,reisedach=r1,tag=1,spiegel=r1,fluffpng=1,figamb=2,schatten=r1,pupse=r1,hudrunde=r1,slopkampf=r1,fbtreffer=r1,spielmodi=r1,fluidlook=r1,oasenform=r1,fernwald=r1,dioboden=r1,mausblick=r1,kampfmimik=r1,tanz2=r1,muender4=r1,hudfarbe=r1,kreaturlook=r1,kreaturton=r1,armraum=r2,fahrphysik=patch1,endekaskade=r1,schmelz=r1,sneaker=r1,lidschale=r1,lidleicht=r1,fbspy=r1,ohrenbogen=r1,fahrton=mix,blasen2=r1,hudmin=r1,ausdruck=r1,mizzyradio=r1,fbmund=r1,mibfix=r1,tanz=r1,starthub=r1,atmoszustand=r1,windfern=r1,feuerwind=r1,fusselwind=r1,staubwind=r1,belegung=r1,boden=patchworld,tinte=r1,tinteglanz=r1,laufstufen=r1,kreaturaugen=r1,gegnerblick=r1,szenenphase=r1,blut=r1,quarks=r1,fahrprofil=r1,uebergang=r1,randwfc=r1,waffenlook=diesel,augenmatt=r1,lidknete=r1,schlank=r1,waffenkammer=r1,waffenknete=r1,nachladen=r1,munition=r1,waffenfeder=r1,kenneyblaster=r1,roboarmteile=r2b,hudwashi=r1,charlight=r3,forest=r1b,kicker=r1,jetantrieb=r1,terrainfast=r1,fluffleicht=r1,startdome=0,hn=r1,hosttest,debug,strassennetz=r1,dungeon=r4,dungeonschatz=r02,dungeondeck=forget_utopia,dungeonseed=1337,dungeonqualitaet=standard,mausblick=r1,drivepanel=0,buehnepanel=0",
+ "last": [
+  10.7,
+  9.5,
+  13.6
+ ],
+ "schritte": [
+  {
+   "i": 0,
+   "step": "wait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "geladen": true
+   },
+   "ms": 53839
+  },
+  {
+   "i": 1,
+   "step": "wait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ist": true
+   },
+   "ms": 15141
+  },
+  {
+   "i": 2,
+   "step": "wait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ist": true
+   },
+   "ms": 143
+  },
+  {
+   "i": 3,
+   "step": "call",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ergebnis": {
+     "x": 509,
+     "z": -86,
+     "stunde": null,
+     "neuLaden": null
+    }
+   },
+   "ms": 120
+  },
+  {
+   "i": 4,
+   "step": "pause",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ms": 1900
+   },
+   "ms": 1917
+  },
+  {
+   "i": 5,
+   "step": "dungeonR10",
+   "label": "Enter the card dungeon",
+   "ok": true,
+   "ergebnis": {
+    "label": "Enter the card dungeon"
+   },
+   "ms": 1668
+  },
+  {
+   "i": 6,
+   "step": "wait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ist": 1
+   },
+   "ms": 820
+  },
+  {
+   "i": 7,
+   "step": "wait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ist": false
+   },
+   "ms": 1015
+  },
+  {
+   "i": 8,
+   "step": "dungeonTouchMove",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "x": 91,
+    "y": 315,
+    "meters": 1.169071973027075
+   },
+   "ms": 1107
+  },
+  {
+   "i": 9,
+   "step": "dungeonR10",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "box": {
+     "x": 639,
+     "y": 215,
+     "width": 56,
+     "height": 56
+    },
+    "boost": true,
+    "released": true
+   },
+   "ms": 659
+  },
+  {
+   "i": 10,
+   "step": "dungeonR10",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "label": "Settings",
+    "box": {
+     "x": 55,
+     "y": 10,
+     "width": 734,
+     "height": 355
+    }
+   },
+   "ms": 1989
+  },
+  {
+   "i": 11,
+   "step": "dungeonR10",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "label": "Backpack",
+    "box": {
+     "x": 55,
+     "y": 10,
+     "width": 734,
+     "height": 355
+    }
+   },
+   "ms": 928
+  },
+  {
+   "i": 12,
+   "step": "dungeonFussweg",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ziel": 2,
+    "wegpunkte": 32,
+    "besuchtVorher": [
+     1
+    ],
+    "bodenkontakt": true
+   },
+   "ms": 30597
+  },
+  {
+   "i": 13,
+   "step": "call",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ergebnis": true
+   },
+   "ms": 17
+  },
+  {
+   "i": 14,
+   "step": "pause",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ms": 450
+   },
+   "ms": 452
+  },
+  {
+   "i": 15,
+   "step": "dungeonR10",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "boxes": {
+     "joy": {
+      "x": 59,
+      "y": 263,
+      "width": 84,
+      "height": 84
+     },
+     "fistL": {
+      "x": 685,
+      "y": 261,
+      "width": 88,
+      "height": 88
+     },
+     "wsel": {
+      "x": 751,
+      "y": 228,
+      "width": 44,
+      "height": 44
+     },
+     "fistR": {
+      "x": 612,
+      "y": 276,
+      "width": 58,
+      "height": 58
+     },
+     "boost": {
+      "x": 639,
+      "y": 215,
+      "width": 56,
+      "height": 56
+     },
+     "act": {
+      "x": 701,
+      "y": 189,
+      "width": 56,
+      "height": 56
+     },
+     "power": {
+      "x": 371,
+      "y": 320,
+      "width": 44,
+      "height": 44
+     },
+     "heal": {
+      "x": 429,
+      "y": 320,
+      "width": 44,
+      "height": 44
+     },
+     "travel": {
+      "x": 487,
+      "y": 320,
+      "width": 44,
+      "height": 44
+     }
+    },
+    "stamina": {
+     "x": 138,
+     "y": 30.5,
+     "width": 52,
+     "height": 5
+    },
+    "notch": "l"
+   },
+   "ms": 813
+  },
+  {
+   "i": 16,
+   "step": "still",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "datei": "notch-left-hit-areas.jpg"
+   },
+   "ms": 130
+  },
+  {
+   "i": 17,
+   "step": "dungeonR10",
+   "label": "Open chest",
+   "ok": true,
+   "ergebnis": {
+    "label": "Open chest"
+   },
+   "ms": 138
+  },
+  {
+   "i": 18,
+   "step": "wait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ist": true
+   },
+   "ms": 2
+  },
+  {
+   "i": 19,
+   "step": "dungeonFussweg",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ziel": 3,
+    "wegpunkte": 28,
+    "besuchtVorher": [
+     1,
+     2
+    ],
+    "bodenkontakt": true
+   },
+   "ms": 22938
+  },
+  {
+   "i": 20,
+   "step": "call",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ergebnis": true
+   },
+   "ms": 3
+  },
+  {
+   "i": 21,
+   "step": "pause",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ms": 450
+   },
+   "ms": 452
+  },
+  {
+   "i": 22,
+   "step": "dungeonR10",
+   "label": "Start optional encounter",
+   "ok": true,
+   "ergebnis": {
+    "label": "Start optional encounter"
+   },
+   "ms": 811
+  },
+  {
+   "i": 23,
+   "step": "wait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ist": true
+   },
+   "ms": 4
+  },
+  {
+   "i": 24,
+   "step": "dungeonR10",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "label": "HeroMan blaster",
+    "box": {
+     "x": 439,
+     "y": 155,
+     "width": 350,
+     "height": 94
+    }
+   },
+   "ms": 1037
+  },
+  {
+   "i": 25,
+   "step": "wait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ist": "blaster"
+   },
+   "ms": 76
+  },
+  {
+   "i": 26,
+   "step": "dungeonTouchAttack",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "bounds": {
+     "x": 685,
+     "y": 261,
+     "width": 88,
+     "height": 88
+    },
+    "fired": true
+   },
+   "ms": 1058
+  },
+  {
+   "i": 27,
+   "step": "dungeonR10",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "boxes": {
+     "joy": {
+      "x": 59,
+      "y": 263,
+      "width": 84,
+      "height": 84
+     },
+     "fistL": {
+      "x": 685,
+      "y": 261,
+      "width": 88,
+      "height": 88
+     },
+     "wsel": {
+      "x": 751,
+      "y": 228,
+      "width": 44,
+      "height": 44
+     },
+     "fistR": {
+      "x": 612,
+      "y": 276,
+      "width": 58,
+      "height": 58
+     },
+     "boost": {
+      "x": 639,
+      "y": 215,
+      "width": 56,
+      "height": 56
+     },
+     "act": {
+      "x": 701,
+      "y": 189,
+      "width": 56,
+      "height": 56
+     },
+     "power": {
+      "x": 371,
+      "y": 320,
+      "width": 44,
+      "height": 44
+     },
+     "heal": {
+      "x": 429,
+      "y": 320,
+      "width": 44,
+      "height": 44
+     },
+     "travel": {
+      "x": 487,
+      "y": 320,
+      "width": 44,
+      "height": 44
+     }
+    },
+    "stamina": {
+     "x": 138,
+     "y": 30.5,
+     "width": 52,
+     "height": 5
+    },
+    "notch": "r"
+   },
+   "ms": 2333
+  },
+  {
+   "i": 28,
+   "step": "still",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "datei": "notch-right-hit-areas.jpg"
+   },
+   "ms": 56
+  },
+  {
+   "i": 29,
+   "step": "call",
+   "label": "Handy quer mit R10 HUD",
+   "ok": true,
+   "ergebnis": {
+    "ergebnis": {
+     "n": 90,
+     "p50": 16.7,
+     "p95": 16.8,
+     "max": 33.3,
+     "drawCalls": 342,
+     "triangles": 610263,
+     "uploads": 0,
+     "mode": 2,
+     "hp": 56,
+     "embers": 12,
+     "foes": 1
+    }
+   },
+   "ms": 1553
+  },
+  {
+   "i": 30,
+   "step": "call",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ergebnis": true
+   },
+   "ms": 21
+  },
+  {
+   "i": 31,
+   "step": "pause",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ms": 450
+   },
+   "ms": 450
+  },
+  {
+   "i": 32,
+   "step": "dungeonR10",
+   "label": "Light the reading torch",
+   "ok": true,
+   "ergebnis": {
+    "label": "Light the reading torch"
+   },
+   "ms": 392
+  },
+  {
+   "i": 33,
+   "step": "wait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ist": true
+   },
+   "ms": 176
+  },
+  {
+   "i": 34,
+   "step": "call",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ergebnis": true
+   },
+   "ms": 27
+  },
+  {
+   "i": 35,
+   "step": "pause",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ms": 450
+   },
+   "ms": 451
+  },
+  {
+   "i": 36,
+   "step": "dungeonR10Portrait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "width": 390,
+    "height": 844
+   },
+   "ms": 500
+  },
+  {
+   "i": 37,
+   "step": "press",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "key": "i"
+   },
+   "ms": 92
+  },
+  {
+   "i": 38,
+   "step": "wait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ist": "shown"
+   },
+   "ms": 1557
+  },
+  {
+   "i": 39,
+   "step": "still",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "datei": "portrait-card-reward.jpg"
+   },
+   "ms": 118
+  },
+  {
+   "i": 40,
+   "step": "tapKartenfund",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "bounds": {
+     "x": 0,
+     "y": 526.171875,
+     "width": 390,
+     "height": 96
+    },
+    "pill": {
+     "x": 30,
+     "y": 542.171875,
+     "width": 330,
+     "height": 64
+    },
+    "edge": {
+     "x": 389,
+     "y": 574.171875
+    }
+   },
+   "ms": 54
+  },
+  {
+   "i": 41,
+   "step": "wait",
+   "label": null,
+   "ok": true,
+   "ergebnis": {
+    "ist": "idle"
+   },
+   "ms": 611
+  }
+ ],
+ "konsolenFehler": [],
+ "seitenFehler": [],
+ "programme": {
+  "programme": 354,
+  "fehlgeschlagen": 0,
+  "liste": []
+ },
+ "stills": [
+  "notch-left-hit-areas.jpg",
+  "notch-right-hit-areas.jpg",
+  "portrait-card-reward.jpg"
+ ],
+ "owners": null,
+ "ok": true,
+ "ende": "2026-12-02T02:49:04.549Z",
+ "vars": {}
+}
