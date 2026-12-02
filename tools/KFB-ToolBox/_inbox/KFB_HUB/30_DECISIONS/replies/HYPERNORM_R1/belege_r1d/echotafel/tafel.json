@@ -1,0 +1,57 @@
+{
+ "fehler": [
+  "lauf: nur Tafel (gewollt)"
+ ],
+ "zeiten": {
+  "tafelNachBereit_s": 8.666
+ },
+ "tafel": {
+  "name": "echo-tafel-slop:7:-7-0",
+  "pos": [
+   510.1,
+   -7.6,
+   -403.8
+  ],
+  "fb": [
+   503.7,
+   -7.6,
+   -404.6
+  ]
+ },
+ "tafelBild": [
+  698,
+  203,
+  909,
+  321
+ ],
+ "tafelStatus": {
+  "plaetze": 1,
+  "gesetzt": 1,
+  "startplatz": {
+   "x": 414.66,
+   "z": -378.76,
+   "quelle": "starthub"
+  },
+  "tafeln": [
+   {
+    "key": "slop:7:-7",
+    "x": 510,
+    "z": -404,
+    "name": "echo-tafel-slop:7:-7-0",
+    "hn": {
+     "uploads": 362,
+     "bereit": true
+    },
+    "bild": true,
+    "echo": {
+     "kanal": "tafel",
+     "gezeigt": 2,
+     "letzte": "pirat_S035",
+     "reaktionen": 0,
+     "zeilen": 204
+    },
+    "aktiv": false
+   }
+  ]
+ }
+}
