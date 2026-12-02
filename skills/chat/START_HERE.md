@@ -1,4 +1,9 @@
 
+## 2026-12-02 · WS0 DIRECT INTAKE · WATCHFUL WALLY R1 HYBRID
+**CURRENT — supersedes R0 full-body repair preference.** [Additive R1 Return / WSB briefing](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/178#issuecomment-7331134256) · [WS0 queue update](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7331134915). Georg reports Mixamo hip dents and prefers Quaternius after his own tests. Real CCTV head rigidly attached to unchanged Quaternius body/rig (401024 B, 14 native clips, blob 8784b36b4a174bfc89a31150b39f1d4fd1853dfa), cohesive battered CCTV droid / claymation / DIY material atlas derived from Meshy, dynamic display. 4GTN/Clanker fallback only. R0 TTS/captions/video contracts retained. Existing WSB #163/#138, stem @02fd2bb32eb9542d4c53532581471c32db4ee25d. Next one hybrid motion/material proof, no new owner or gate. Docs only, 0 new runtime tests, no render/PR/Stage/Live/merge or actual dispatch.
+
+---
+
 ## 2026-12-02 · WS0 DIRECT INTAKE · WATCHFUL WALLY R0
 **DOCS ONLY / SOURCE INVENTORY VERIFIED.** [Brief / Return / additive changelog](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/178) · [WS0 queue](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7329886901). Existing robot for game, news, narrator, video and DocCheck; six Dropbox files, heavy FBX/PNG; optimize GLB, one actor mixer, dynamic pixel face synchronized to existing speech/captions, deterministic video cue track. Existing WSB #163/#138, cinematic #170. Stem @02fd2bb32eb9542d4c53532581471c32db4ee25d. No binary/visual/code audit, 0 runtime tests, 16 NOT_RUN, no Stage/Live/merge or actual dispatch. Next: WS0 routes donor isolation and first optimized actor/speech proof. No new audio-first priority.
 
