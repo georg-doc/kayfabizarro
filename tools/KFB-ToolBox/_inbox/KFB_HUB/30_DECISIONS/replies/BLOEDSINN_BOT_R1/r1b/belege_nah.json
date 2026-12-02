@@ -1,0 +1,63 @@
+{
+ "url": "pack:bot-pack#SLICE1_HASH,hosttest",
+ "fehler": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ],
+ "stills": [],
+ "sprung": null,
+ "video": {
+  "frames": 930,
+  "fps": 30,
+  "renderS": 288.7,
+  "datei": "poc_szene_kamera_nah.mp4",
+  "bytes": 3046358,
+  "sha256": "46574ce18a781431f2bc3925d831e2671f86d899e64db413e960e0c88aaa4487"
+ },
+ "zeit": {
+  "bereitMs": 5974,
+  "stimmeMs": 49213,
+  "gesamtS": 345.2
+ },
+ "stimme": {
+  "ok": "1",
+  "timing": {
+   "bootMs": 5804,
+   "voice": {
+    "loadMs": 1602,
+    "fetchMs": 416,
+    "firstSoundMs": 17339
+   },
+   "tts": [
+    {
+     "key": "bot|1|Hold up a future so polished the visitor sees their own face in it. Sell the reflection.",
+     "durS": 5.92,
+     "ms": 17340,
+     "backend": "wasm"
+    },
+    {
+     "key": "bot|1|Set a public timer near midnight and move the hands by announcement, never by event.",
+     "durS": 5.65,
+     "ms": 12875,
+     "backend": "wasm"
+    },
+    {
+     "key": "bot|1|Picture the future as a page with room left on it, not a poster on a wall.",
+     "durS": 5.17,
+     "ms": 11291,
+     "backend": "wasm"
+    }
+   ]
+  }
+ },
+ "kamera": "nah",
+ "protokoll": [
+  "Szene: Bühne arches, Bot 1.75 m, 16 Clips",
+  "HyperNorm: 57 Bilder, 1 Absicht(en), Herkunft lokal",
+  "Mensch-Modus: Wireface bereit (marcus, sarah, hologram) in 3.5 s",
+  "Bereit in 5.8 s",
+  "Kokoro geladen: wasm, 92 MB Modell, Abruf 0.4 s, gesamt 1.6 s",
+  "Kokoro: 5.9 s Ton in 17.3 s (wasm, Echtzeitfaktor 2.93)",
+  "Kokoro: 5.7 s Ton in 12.9 s (wasm, Echtzeitfaktor 2.28)",
+  "Kokoro: 5.2 s Ton in 11.3 s (wasm, Echtzeitfaktor 2.18)"
+ ]
+}
