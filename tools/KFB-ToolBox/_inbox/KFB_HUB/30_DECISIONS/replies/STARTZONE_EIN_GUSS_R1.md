@@ -4,16 +4,16 @@ Brief: `replies/BRIEF_WS0_STARTZONE_EIN_GUSS_R1.md` (V-2532), Ergänzungen von W
 
 ```text
 FÜR GEORG
-1. Was ist jetzt anders: Die Bauten am Start (Bühne, Turm, Weltdioramen) sind heller und tragen die Spiel-Knete. Am Fuß jedes Baus liegen Steinchen und Knet-Kügelchen in den Bodenfarben, um den Start steht ein Waldrand, und die Bühne steht in einer Lichtung mit freiem Vorplatz.
+1. Was ist jetzt anders: Die Bauten am Start (Bühne, Turm, Weltdioramen) sind heller und tragen die Spiel-Knete; das Kolosseum-Bild steckt jetzt in einem Erdwulst aus Knete statt mit harter Kante im Boden. Am Fuß jedes Baus liegen Steinchen und Knet-Kügelchen in den Bodenfarben, um den Start steht ein Waldrand, und die Bühne steht in einer Lichtung mit freiem Vorplatz.
 2. Wo: nur intern, hinter zwei Schaltern, noch nicht veröffentlicht.
 3. Veröffentlicht: nein. Erst nach deinem Ja auf der Bildkarte kommt es in den Spielstand, dann veröffentlicht WSA Stage.
 4. Wer macht als Nächstes was: WS0 legt dir eine Bildkarte vorher/nachher vor. Offen sind der Fuß des Kolosseum-Bilds, ein gebauter Weg zur Bühne und hellere Texturen der Bühne, die WSB neu backen soll.
-5. Was Georg tun muss: nichts. Die Bildkarte kommt von WS0.
+5. Was Georg tun muss: auf der Bildkarte von WS0 wählen, ob der Blob-Corp-Turm schwarz wie entworfen bleibt oder heller grau wird.
 ```
 
 ## Für WS0
 
-**Zweig:** `ws0/startzone-r1` @`9822848c` (R1b), gepusht, kein Merge in den Stamm.
+**Zweig:** `ws0/startzone-r1` @`7ed9be57` (R1c), gepusht, kein Merge in den Stamm.
 - Basis: `game/integration-r2` @698c1bc4 + Bühne `ws0/buehne-arches-r1` @fccd2ce2 (nur in diesen Zweig).
 - Danach Stamm Runde 5 @4cf74463 nachgemergt (Konflikt nur in `flagsEn.js`).
 - `src/private` nie im Commit. Eigene private Sicht `~/kfb-ws0/startzone-private` (APFS-Klon der Umgebungssicht + Kiesel-HUD + `WSB_BUEHNE_ARCHES_R1`); `kfb-mvp/src/private` nicht berührt.
@@ -155,6 +155,25 @@ Offen nach Runde 2 (kein schneller Fix, deshalb hier gestoppt):
 - Kolosseum-Kante (siehe 3).
 - Turm noch dunkelgrau: Ziel 115. Weiter aufhellen macht aus dem MiB-Schwarz ein Grau, das ist eine Gestaltungsfrage, Vorschlag Bildoption für Georg.
 - Bühnen-Seitenwand unscharf, dazu Bäume am Bildrand von `05_buehne.jpg`. Der Vorplatz-Fächer selbst ist frei; die Bäume stehen seitlich vor der Kamera bei 20°.
+
+### R1c (WS0: Kolosseum-Kante selbst, Turm-Fuß, Turm-Bildwahl)
+1. **Fuß-Wulst am Kolosseum-Bild:** `src/world/startenv/fussWulst.js`, eingehängt in `popupClayCore.js` `make()`/`tick()`/`kill()`.
+   - Nur mit `startenv=r1` und nur für `TUER_ROEMISCH_01`; die anderen Pop-ups bleiben unberührt, ohne Schalter bitgleich.
+   - Bau: zwei Reihen Knet-Klumpen (InstancedMesh, Spiel-Knete) über der Schnittlinie, vor und hinter dem Bild.
+   - Jeder Klumpen sitzt auf der Geländehöhe an seiner Stelle und dreht mit dem Bild.
+   - Farbe im Shader wie die Kügelchen (`groundBandHook`/`kfbGroundBand`, Biom aus der Fleckenwahl). Der erste Versuch rechnete die Farbe mit `bandColorAt` vor und traf den sichtbaren Boden nicht (orange auf Blau, eigene Bildprüfung).
+   - Das Gelände reicht `PopupClay` jetzt als Prop `terrain` durch (`M1World.jsx`), ungenutzt ohne Schalter.
+2. **Turm-Fuß:** Jede Sockelecke bekommt immer eine Gruppe; das gilt auch für die Garagen-Stücke. Die Saum-Kugeln sind etwas größer und dunkler (`hg` 0,84–0,90 statt 0,97–1,03), damit sie deckend lesen, Bandfarbe bleibt. Bild `nachher/07_fuss_turm.jpg`.
+3. **Turm-Bildwahl:** `turmwahl/A_turm_schwarz_wie_entworfen.jpg` und `turmwahl/B_turm_heller_grau.jpg`, aus derselben Kamera wie `03_turm`.
+   - A nutzt den Prüfparameter `dioramalightskip=blobcorp_turm`: Turm wie entworfen, ohne Kurve und Knete.
+   - B ist der Standard mit Ziel 115.
+
+**Blinder Kritiker Runde 4:** FAIL knapp, Mittel 6,8 (A 7, B 7, C 6, E 7, H 7). Verlauf 4,75 → 5,8 → 6,25 → 6,8.
+- **Restmängel:**
+  - Kolosseum: Kontaktschatten liest aus der Nähe kaum, Kügelchen „blau auf Blau kaum sichtbar“.
+  - Bühne: Seitenwand matschig, helle Naht am Fuß (Meshy-Textur, Warteliste WSB).
+  - Waldrand auf der Kolosseum-Seite dünn (steiler Hang, Hanggrenze Wald R1b).
+- **Regelkonflikt, kein Mangel:** Der Kritiker fordert Kügelchen „mit Kontrast zum Band“. Georg V-1189/V-1201 verlangt die Bandfarbe; die Kügelchen bleiben deshalb in Bandfarbe.
 
 ### Texturen für WSB (neu entlichtet backen, gleiche Farben)
 Albedo unter 100, die Zahl ist die gemessene Albedo-Luma:

@@ -1,0 +1,150 @@
+# Wetter-Design-Pass R1 · Regen, Nässe mit Spiegelung, Blitz, Bildschirm-Tropfen (V-2545, Nachtrag V-2546) · Rückweg 02.12.2026
+
+```text
+FÜR GEORG
+1. Was ist jetzt anders: Der Regen fällt jetzt in feinen Strichen statt in dicken Banden, im Fahren ziehen sie auf dich zu. Straßen werden nass: Laternen und Neon spiegeln sich wie bei Apex als lange Lichtbahnen. Der Blitz ist ein harter Dreifach-Schlag mit sichtbarer Bahn. Die Knet-Tropfen auf dem Bildschirm sind weg.
+2. Wo: nur intern, noch nicht veröffentlicht. Bilder und Videos liegen im Ordner WETTER_DESIGN_PASS_R1 neben dieser Datei.
+3. Veröffentlicht: nein. Es liegt hinter dem Schalter rainfx=r2 auf dem Zweig ws0/wetter-r1. WS0 nimmt es in den Stamm, WSA Stage veröffentlicht.
+4. Wer macht als Nächstes was: WS0 prüft und übernimmt den Zweig. WSA Kickoff schaltet den neuen Regen in Kickoff mit einem Schalter ein (Anleitung liegt bei). Himmel (Sonne, Mond, Sternbilder) und Himmelsaugen R2 sind als Konzept fertig, gebaut sind sie noch nicht.
+5. Was Georg tun muss: nichts. Zur Wetter-Manipulation kommen höchstens drei Bildfragen als Hub-Karte von WS0.
+```
+
+---
+
+## Teil für WS0
+
+**Zweig:** `ws0/wetter-r1` auf `game/integration-r2` @4cf74463 (neu angesetzt nach V-2547). Commit siehe unten. Kein Merge in den Stamm, `src/private` nicht angefasst.
+**Schalter:** `rainfx=r2` (englisch, aus, Status prüfen). Dazu `screendrops=0` (Tropfen ganz aus). `weather` bleibt der Wetter-Wert (V-759): `weather=klar` heißt kein Regen. Ohne Schalter bleibt das Spiel bitgleich. Der Nässe-Baustein wird dann nicht installiert, `createDriveWeather` liefert den alten Regen, und kein Zufallswert wird zusätzlich gezogen. Der Unit-Test prüft das.
+
+### 0 · Bestand (drei Zeilen)
+- **Übernommen:** Schnittstelle `createDriveWeather` (V-619; auch Kickoff `tools/kickoff/site/arena-environment.js` ruft sie), Wind `kfbWind`, Luftfarben `kfbAir` (sky-r1), Bodenlicht-Mischer `kfb-groundfx` (Laternen, Scheinwerfer) als Lampenliste, Blitz/Donner-Takt und `thunder()` aus `driveAtmos`, Nachtpass V-2461 (Lampen und Neon im Hafen).
+- **Neu:** `src/world/weather/` mit `rainR2.js` (Niederschlag), `kfbWet.js` (Nässe als Zustand des einen Rigs, gemeinsamer Wetterzustand, Blitz-Hüllkurve, H3-Schnittstelle), `chemtrail.js` (H3-VFX), `INTEGRATION.md`. Dazu die gebackene Blitz-Bahn `src/data/weather/bolt_atlas.png` (Blender, `tools/wetter/bake_bolt.py`).
+- **Spender:** TinySkies (lokal, nur gelesen), Apex Drift (Mirror, nur gelesen), Skill `blender-weather-fx` (Werte, Regeln, `lightning.py` zum Backen).
+
+### 1 · Mentalmodell (vorher gemessen)
+**Warum der alte Regen falsch wirkte** (`driveWeather.js` R1):
+- **Breite in Metern** (2,2 cm). Nah an der Kamera wird ein Strich dadurch 10–20 px breit (dicke Banden), in der Ferne flimmert er unter einem Pixel.
+- **Feste Länge** (75 cm) entlang der Fallrichtung, ohne Bezug zur Fahrt. Bei Tempo bleiben die Striche senkrecht.
+- **Kasten um die Kamera** mit Ausblendung nur waagrecht. Oben und unten entstehen Lagen, die als Banden durchs Bild laufen.
+- **Farbe** aus dem Nebel aufgehellt, normal gemischt. Nachts leuchtet Regen weiß vor dem dunklen Himmel, obwohl ihn dort nichts beleuchtet.
+- **Bildschirm-Tropfen** als gemalte Knet-Linsen: Glanzpunkt, dunkler Rand, gleich bei Stand und Fahrt.
+
+**Wie es richtig ist** (Skill `blender-weather-fx`): Ein Tropfen ist auf dem Bild ein Strich, nämlich die Bahn relativ zur Kamera während der Belichtung (Länge = Geschwindigkeit × halbes Bild, Regen 7–9 m/s). Nichts liegt näher als 1,5 m an der Kamera. Regen sieht man nur gegen Gegen- oder Seitenlicht. Erst die Schichten zusammen wirken: Nebel, Striche, Ringe, nasse Spiegelung. Nässe nach Lagarde: dunkler, glatter, Wasserfilm, Pfützen als Spiegel.
+
+**Was TinySkies wirklich macht** (Quelltext gelesen): Dort gibt es weder Boden-Spiegelung noch nasse Flächen. Die „Spiegelungs-VFX“ ist der Glas-Effekt: Tropfen auf dem Bildschirm brechen die Szene dahinter, über eine Bildkopie je Bild. Dazu kommen Funkeln auf dem Meer (Sinus-Produkt) und ein Fresnel-Rand. Die Regenstriche dort sind flache Bildschirm-Striche ohne Perspektive, 200 Meshes. Übernommen wurde nur die Idee der brechenden Tropfen, sparsam umgesetzt.
+**Was Apex Drift macht** (Mirror gelesen): Die Himmelskuppel wird einmal in eine kleine Umgebungskarte gebacken. Die nasse Straße hat Rauheit 0,5, Pfützen 0,05 und ist dunkler. Laternen und Neon haben Lichtpfützen auf dem Boden. Das ist das Prinzip, das hier übernommen ist. Statt einer gebackenen Karte rechnet R2 den Himmel live aus der Luft (Konzept V-1161: „gespiegelt wird kfbAir(Reflexion)“), so folgt er der Tageszeit.
+
+**Messung vorher** (Bildzeit des alten Regens, gepaart, gleiche Fahrt, GPU-Rücklese unter dem Lock): Landstraße p50 klar 28,4/28,0 ms, alter Regen 27,9/27,6 ms. Der alte Regen kostet im Rauschen nichts. Andere Sitzungen lasten die GPU aus, darum gelten nur Paare.
+
+### 2 · Bau
+**Regen** (`rainR2.js`, ein Draw Call):
+- Striche aus zwei projizierten Punkten (Kopf, Kopf − v_rel · 1/48 s), Breite in Bildpunkten, nah 1,8× und fern 0,8×. Kantenglättung über den Abstand in Pixeln.
+- v_rel = Fall + Wind − Kamerageschwindigkeit. Bei Fahrt kippen die Striche zur Kamera.
+- Zwei Schalen um die Kamera (9 m, 30 m) mit 18 000 Instanzen, Handy 9 000. Kugelförmig ausgeblendet, keine Kasten-Kanten.
+- Dichte nach Stärke. Der Wind kommt aus `kfbWind`.
+- Additiv gemischt (Regen hellt nur auf). Grundton aus dem Nebel. Heller beim Blick gegen Sonne bzw. Mond und im Kegel jeder Laterne und jedes Scheinwerfers.
+- Die Kamera holt sich das Modul selbst aus dem Hauptbild (ein leerer Fühler), weil die Host-Kamera nicht die Bildkamera ist.
+- Schnee als Variante: Flocken 1,1 m/s, Pendeln, etwa 9 mm groß.
+
+**Nässe als Zustand des einen Rigs** (`kfbWet.js`, kein zweites Material, kein Licht):
+- Eine ShaderChunk-Erweiterung für alle Standard-Materialien, nach dem Muster von `kfbAir`. Sie wirkt in kfb-clay, im Gelände, auf Straßen, Fahrzeugen und in der Kickoff-Arena.
+- Physik: poröse Flächen dunkeln, die Rauheit fällt, Wasserfilm, Fresnel nach Schlick.
+- **Profile:** Gelände (`KFB_WET_GROUND` in terrain3): dunkler, Pfützen nur auf fast ebenen Flächen, kein Film. Böden mit Pfützen (`markWetFloor`: Apex-Asphalt, Hafen-Kai, für Kickoff das Spielfeld): Pfützen mit flacher Normale, Spiegel und Einschlag-Ringen, solange es regnet. Figuren (Skinning) bekommen nur 30 % und keine Pfützen. Wagen bekommen Film, aber keine Pfützen.
+- **Spiegelung ohne zweite Renderung:** Der Himmel wird je Pixel aus der Reflexionsrichtung gerechnet (Horizont → Zenit aus der Luft, beim Blitz heller). Dazu kommen die 8 hellsten nahen Lampen: Spiegelbild entlang der Reflexion, quer schmal, längs nach Rauheit gestreckt. So entsteht der Lichtstreifen zur Kamera von selbst, auf jeder Fläche und Höhe (Nachtpass V-2461 im Shader statt flacher Streifen-Flächen). Neon geht in der Auswahl vor.
+- Trocknet nach: voll in rund 30 s, trocken in rund 90 s. Wer im Regen startet, startet nass. Der Hafen bleibt nachts nass wie im Nachtpass.
+
+**Blitz** (`driveAtmos` mit Schalter und `kfbWet.flashEnvelope`):
+- 3 Rückschläge etwa 50–80 ms auseinander, je Schlag harter Gipfel und in rund zwei Bildern weg (Skill `lightning.py`). Ersetzt das alte Sinus-Flackern.
+- Hellt das eine Rig auf (Hemisphäre und `uFlash` wie bisher), dazu den gespiegelten Himmel in den Pfützen.
+- Bahn: gebackenes Sprite (Blender 5.2 kopflos, `lightning.py`: Mittelpunkt-Verschiebung, 4 Äste), 3 Varianten in einem Atlas, additiv in der Ferne am Einschlagsort.
+- Donner unverändert über `driveAtmos.thunder()` und `kfbAudio`, mit echter Entfernung.
+- Gewitter selten (V-1161): im Auto-Wetter wird jede Regenphase mit 30 % Wahrscheinlichkeit zum Gewitter.
+
+**Bildschirm-Tropfen:** kleine Linsen, die die Szene verkleinert und umgedreht brechen. Dafür gibt es eine Bildkopie je Bild, nur solange Tropfen da sind. Sie erscheinen nur bei Fahrt über 4 m/s und Blick gegen den Regen, höchstens 12, und trocknen in 1,4–3 s. `screendrops=0` schaltet sie ganz aus, am Handy sind sie immer aus.
+
+**Eine Steuerung:** `window.__kfbWeather` bzw. die Exporte aus `kfbWet.js`: `setWeatherOverride({ rain, wet, snow })` (Aquarium-Wetterstation, Karten), `WEATHER` (Zustand), `noteStrike`/`strikeAt`, `chemtrail`, `markWetFloor`, `registerWetLights`. Der Tageszyklus steuert wie bisher über `setAmount`. Anleitung für WSA Kickoff: `src/world/weather/INTEGRATION.md`.
+
+### 3 · Belege (aus dem Spiel, `SLICE1_HASH` + `hosttest` + nur `rainfx=r2`, Fahrkamera des Spiels, ohne HUD und Debug-Text)
+Ordner `replies/WETTER_DESIGN_PASS_R1/`, je Ort vorher und nachher aus derselben Kamera und demselben Ablauf:
+- `strasse_tag_vorher.png` / `strasse_tag_nachher.png`, Video `strasse_tag_fahrt_regen.webm`
+- `strasse_nacht_vorher.png` / `strasse_nacht_nachher.png`, Video `strasse_nacht_fahrt_regen.webm`
+- `hafen_vorher.png` / `hafen_nachher.png`, Video `hafen_fahrt_regen_blitz.webm` (mit drei Blitzen)
+- `startzone_vorher.png` / `startzone_nachher.png`, Video `startzone_regen.webm`
+- `hafen_blitz.png` (Standbild am Gipfel eines Schlags)
+
+Skripte: `test/_wetter-beleg.mjs` (Belege), `test/_wetter-perf.mjs` (Bildzeit), `test/_wetter-trim.mjs` (Videos kürzen ohne ffmpeg), `test/_wetter-repl.mjs` (Werkbank), Unit `test/unit/wetterR2.mjs`.
+**Abweichung von V-1609:** Für Fahrbelege gilt die Fahrkamera des Spiels (wie `_patchfahrt-video.mjs`). `belegVideo` rahmt FB und Gegner und passt nicht auf eine Fahrt. Die Kicker-Bühne als Stamm-Arena ist nicht belegt: Ich hätte den Wagen dorthin versetzen müssen, und das erledigt WSA mit Kickoff selbst.
+
+### 4 · Bildzeit (gepaart A/B, zwei Runden, 300 Bilder je Lauf, GPU-Rücklese unter `/tmp/kfb_gpu.lock`)
+| Ort | alter Regen p50 | R2 p50 | Unterschied |
+|---|---|---|---|
+| Landstraße Tag (Desktop) | 27,9 / 27,6 ms | 30,1 / 28,9 ms | +1,7 ms im Mittel |
+| Hafen Nacht (Desktop) | 39,4 / 40,6 ms | 41,1 / 40,6 ms | +0,9 ms im Mittel |
+| Landstraße Handy (halbe Dichte, dpr 2) | 27,5 / 25,3 ms | 25,9 / 25,4 ms | kein messbarer Unterschied |
+
+Am selben Ort und Stand: alter Regen 202, R2 204–205 Draw Calls. R2 bringt rund 36 000 Dreiecke dazu (Regen-Quads). Die Absolutwerte (25–40 ms) liegen weit über 16,7 ms, weil parallel andere Sitzungen auf der GPU rechnen und der Vite-Dev-Server läuft. „≥ 60 fps“ ist hier nicht nachweisbar, nur „kein großer Rückschritt“. Das Budget „≤ 2 ms zusätzlich“ (Kickoff-Briefing) hält im Mittel. Eine saubere Messung auf ruhiger GPU bzw. am Build steht noch aus.
+
+### 5 · Prüfungen
+- Unit `test/unit/wetterR2.mjs` PASS: Schalter aus = alter Stand, Blitz 3 Schläge, Baustein einmal installiert, Uniforms geteilt, Bodenprofil, `strikeAt`. `flags`, `flagsEn` PASS.
+- Konsole in allen Nachher-Läufen ohne Fehler (nur 404 auf fehlende Medien wie vorher).
+- Blind-Kritik §5 Runde 1: siehe Abschnitt 6.
+
+### 6 · Blind-Kritik
+RUNDE_PLATZHALTER
+
+### 7 · Beifunde (nicht aus diesem Pass)
+- **Startzone nachts stürzt ab**, auch ohne Schalter: `Cannot read properties of null (reading 'uniforms')` und Physik-WASM `unreachable` beim Vorher-Lauf mit `hour=22,tod=night` am Spawn. Gleicher Fehler, wenn Vite mitten im Lauf neu lädt. Zuständig ist der Stamm.
+- **Halbdurchsichtige Ringe über dem Wagen bei Fahrt:** Das ist der Düsen-Effekt (jetantrieb), mit und ohne Regen und Nässe gleich (geprüft).
+- **Dunkle Wolke rechts im Hafen:** Staub bzw. Rauch des Wagens, vorher auch da.
+
+### 8 · Offene Punkte R1
+- Saubere Bildzeit am Build auf ruhiger GPU (Ziel ≥ 60 fps Desktop).
+- Spritzer am Boden (Kronen beim Aufschlag) sind nicht gebaut. Ringe gibt es nur in Pfützen.
+- Meer im Hafen: Beim Blitz spiegelt es wie nasser Asphalt. Ein eigenes Wasser-Profil fehlt (kfbWater).
+- Neon spiegelt nur, wenn die Szene es meldet (Hafen). Apex-Neon an anderen Orten muss je Szene `registerWetLights` aufrufen.
+
+### 9 · Modul-Katalog (Zeilen für `KFB_MODULE_KATALOG_R1.md`)
+- **TinySkies** (lokal, V-092): übernommen ist die Idee der brechenden Tropfen. Noch zu haben: Funkeln auf dem Meer (Sinus-Produkt mit Maske), Fresnel-Rand als geteilte Uniform, deterministisches Wetter aus Weltsaat für Mehrspieler.
+- **Apex Drift** (V-2456): übernommen sind das Prinzip nasse Straße und Pfützen sowie Himmel als Spiegelquelle. Noch zu haben: Himmel-Shader mit Sonnenscheibe, Lichthof, Mond und Sternen (für H1), Umgebungskarte aus der Kuppel für Lack und Glas, Bloom-Werte je Stimmung.
+- **Skill blender-weather-fx**: Werte (Fall 7–9 m/s, Belichtung, Nahausblendung), Blitz-Taktung, `lightning.py` zum Backen. Noch zu haben: `surface_weather.py --vertex-mask` (Pfützen-/Schnee-Maske als Vertexfarbe), Schnee-Decke als Mesh, Ring-Flipbook.
+
+---
+
+## H1 · Himmel (Konzept, nicht gebaut)
+Apex Drift (`src/sky.js`) zeichnet die Kuppel in einem Shader:
+- Verlauf Horizont–Mitte–Zenit, Sonnenscheibe (schmaler smoothstep um `dot(d, sun)`, ×14 für Bloom) und Lichthof (pow 6 und pow 64).
+- Nachts steht der Mond als Scheibe in Richtung des Hauptlichts, mit eigenem Schein. Sterne als Hash-Raster mit Funkeln.
+- Wolken sind von der Sonnenseite beleuchtet.
+
+Unser `sky-r1` hat schon Sonnen- und Mondrichtung (`uSunDir`, `uMoonDir`, `uMoon`), echte Sterne und Sternbilder als Probe (V-1211, `stars=1`) mit eigener ruhiger Uhr (V-2463) und die Luftfunktion `kfbAir`.
+**Plan:**
+- Sonnenscheibe und Lichthof in `kfbAir` bzw. die Kuppel, gekoppelt an die Farbtemperatur des Rigs und die Bahn bis 40° (V-1340/1349/1367).
+- Mondscheibe mit Phase aus dem Spieltag, als Maske „beleuchtete Halbkugel“ im Shader. Mondlicht = dasselbe Rig (driveAtmos schaltet heute schon auf den Mond).
+- Firmament: die Sternbilder der Probe V-1211 als Linien nur nachts, gedämpft durch `uOvercast`. Wolken dämpfen Sonne, Mond und Sterne.
+- `setSkyTime(t)`: eine Funktion in `driveAtmos`, die `st.hour` stufenlos setzt (vor und zurück), ohne Gleiten. Sterne, Sonne, Mond und Rig folgen der Stunde. Die Sternuhr bekommt dann die Himmelszeit statt der eigenen Uhr.
+
+Schalter `sky=r2`. Belege: Tag, Dämmerung, Nacht aus derselben Kamera. Aufwand etwa eine Sitzung.
+
+## H2 · Himmelsaugen R2 (Leistungskonzept, nicht gebaut)
+Heute kosten die Himmelsaugen R1 168 000 Dreiecke (V-2428): jedes Auge ist ein volles EyeRig mit Knetlid.
+**Konzept R2:**
+- Ein Draw Call je Typ (normal, Goo).
+- Je Auge eine niedrige Kugel (rund 80 Dreiecke) als Instanz. Iris und Pupille zeichnet der Fragment-Shader aus der Blickrichtung, ohne Lider.
+- Der Blick folgt dem Spieler im Vertex-Shader (Spielerposition als Uniform, keine CPU je Auge).
+- Ab etwa 90 m nur noch eine Pupillen-Scheibe mit 2 Dreiecken (V-1960).
+- Ein Suchkegel je Auge als Instanz aus `vfx/scheinwerferKegel.js` (additiv, ein Draw Call).
+- Verteilung über WFC (V-1986), Anzahl und Blick nach Auffälligkeit S0–S5 (V-1960). Größe klein am Horizont bis etwa FrizzleBob-Kopfgröße, leicht verschieden in Größe und Ausdruck.
+
+**Budget:** höchstens 40 Augen × 80 Dreiecke + 40 Kegel ≈ 5 000 Dreiecke statt 168 000, 3 Draw Calls, Ziel ≤ 0,3 ms GPU. Der Augen-Pfad (`augen=r2`, EyeRig-Profil) liefert Farben, Iris-Textur und Ausdruck. Die Instanz übernimmt nur Lage, Blick und Größe. Schalter `skyeyes=r2`. Erst nach Freigabe dieses Konzepts bauen.
+
+## H3 · Wetter-Manipulation (Schnittstelle und VFX gebaut, Spielregeln offen)
+- `strikeAt(target, { follow, height, id })`: ein Blitz an einen Ort oder auf ein Ziel, das er bis zum letzten Schlag verfolgt. Die Bahn kommt aus etwa 140 m Höhe. Ereignis `weather:strike` mit `{ target, pos, at }` auf `window`. Auch erreichbar über `window.__kfbWeather.strikeAt`.
+- `chemtrail({ from, dir, length, speed, alt })`: eine Flugzeug- bzw. Drohnenspur in 150–250 m. Die Wölkchen entstehen dicht, treiben mit dem Wind, gehen in 30–60 s zu einem Wolkenband auf und verblassen. Der Look ist Cartoon (Licht- und Schattenseite mit harter Stufe, Farben aus der Luft), ein Draw Call. Ereignis `weather:chemtrail`.
+- Beides lässt sich aus Karten bzw. Decks über `window.__kfbWeather` auslösen.
+
+**Offen für Georg** (höchstens drei Bildfragen, kommt als Hub-Karte über WS0):
+1. Trifft ein gezielter Blitz den Spieler mit Schaden, nur mit Schreck, oder gar nicht?
+2. Tin Foil Hat als Requisit, das man aufsetzt (sichtbar am Kopf), oder als unsichtbarer Perk?
+3. Chemtrails nur aus Karten und Decks, oder auch von selbst am Himmel bei hoher Auffälligkeit?
+
+Spieltext ist noch keiner geschrieben (Englisch als Daten, sobald Georg entscheidet; keine interne Lore im Spieltext).
