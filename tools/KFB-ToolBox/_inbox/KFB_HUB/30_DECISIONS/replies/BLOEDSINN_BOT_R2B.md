@@ -2,7 +2,7 @@
 
 ```text
 FÜR GEORG
-1. Was ist jetzt anders: Der Blödsinn Bot spielt Platon jetzt mit dem ganzen Körper. Er predigt und zeigt ins Publikum, erschrickt, sinkt zusammen, wird im letzten Teil zynisch und provoziert, tanzt in den Pausen und am Schluss und endet mit einer Siegerpose, während der Vorhang zugeht. Er steht jetzt näher an der Mitte unter dem Bildschirm. Die Sprechblasen zeigen nur noch kurze Satzteile und wechseln im Takt der Stimme.
+1. Was ist jetzt anders: Der Blödsinn Bot spielt Platon jetzt mit dem ganzen Körper. Er predigt und zeigt ins Publikum, erschrickt, sinkt zusammen, wird im letzten Teil zynisch und provoziert, tanzt in den Pausen und am Schluss und endet mit einer Siegerpose, während der Vorhang zugeht. Er steht jetzt näher an der Mitte unter dem Bildschirm. Die Sprechblasen zeigen nur noch kurze Satzteile und wechseln im Takt der Stimme. Ehrlich: Es ist besser, aber noch nicht genug. Nach jeder Geste steht er oft wieder ruhig da, bis der Satz zu Ende ist.
 2. Wo: https://claude.ai/artifact/THwfkfi2X9oK4sCsJvgTSy (privat). Im Pult oben „Stand“ wählen. Video und Bilder liegen im Ordner BLOEDSINN_BOT_R2B neben dieser Datei.
 3. Veröffentlicht: ja, privat, von dieser Sitzung selbst.
 4. Wer macht als Nächstes was: Der Writers Room schreibt die sarkastischen Einlagen; bis dahin tanzt der Bot an diesen Stellen. Eine Verbeugung gibt es noch nicht, WS0 klärt das mit dir. Danach kommt Stufe 2 (das Pult mit KI), sobald du den Ausdruck gesehen hast.
@@ -14,7 +14,7 @@ FÜR GEORG
 ## Für WS0
 
 **Zweig:** `ws0/bloedsinn-bot-r1`, Kopf 39111986c (R2b). Kein Merge. Grundlage und unveränderte Teile: `BLOEDSINN_BOT_R2.md`.
-**Artefakt:** https://claude.ai/artifact/THwfkfi2X9oK4sCsJvgTSy, VERSION_PLATZHALTER, privat.
+**Artefakt:** https://claude.ai/artifact/THwfkfi2X9oK4sCsJvgTSy, Version 21 (in zwei Aufrufen veröffentlicht, der Pack ist 103 MB groß), privat.
 **Tests:** `npm run test:displayface` → 24/24 grün (14 Kern, 2 Zeitleiste, 8 Rezital).
 
 ### 1 · Wally R4d
@@ -39,7 +39,23 @@ FÜR GEORG
 - **Lage:** Bot 0,6 m näher zur Mitte (`BOT_X` −0,75 m statt −1,35 m). Bot und HN-Schirm tragen die Mitte, die Blase steht rechts daneben, der Schirm bleibt frei. Untertitel-Band beginnt in der Bildmitte rechts vom Bot.
 
 ### 4 · Belege (Pack, `#SLICE1_HASH,hosttest`, jedes Bild angesehen)
-BELEGE_PLATZHALTER
+Pack Version 21, eigener statischer Server, Kamera „nah“; Seitenbeleg ohne Blasen. Ordner `BLOEDSINN_BOT_R2B/`.
+- **EN-Video** `en/poc_szene_kamera_nah.mp4`: 4560 Bilder, 30 fps, 2:32, sha256 ae5520990b961f4d67889a421b7b221e78490cae104a0eb636e6a9540414cfc3. Kontaktbogen `en/poc_kontakt_nah.jpg`.
+- **Standbilder** je Beat-Mitte: `en/`, `de/`, `grc/` je 9, `seite/` 9.
+- **Fußkontakt** über alle 4560 Bilder: tiefster Fuß 0 mm unter der Bühne. Höchster 271 mm darüber: der echte Sprung in MX_SoulSpin (Quelle 24 cm), dazu kleine Hüpfer in Twist, Tut und Command. Seitenbilder: kein Einsinken.
+- **Sprungtest:** Display, Clip, Vorhang und Karte an allen 10 Zeiten gleich; ganzes Bild an 7 von 10 bitgleich, sonst höchstens 7 Bildpunkte, höchstens 5 von 255 Stufen (als bekannt notiert).
+- **Clip-Atlas R4d** `clip_atlas_r4d/` (22 Clips, Protokoll `clip_atlas.json`).
+- **Konsole:** keine Fehler außer `/favicon.ico` 404 vom Prüfserver.
+- **Blinde Bildkritik (neuer Kritiker):** FAIL, Mittel 6,0. Figur 6, **Ausdruck 4** (vorher 3), Komposition 6, Bühne 7 (vorher 6), Körper 5, Text 8.
+  - Ausdruck: Lunge, Duck- und Ausbreit-Posen sind sichtbar, aber auf den meisten Bildern steht er wieder ruhig da. Ursache, an den Daten geprüft: Die Gesten-Clips enden in der Ruhehaltung (R4d: Ende = Start), und viele Beats sind länger als ihr Clip. Die Beat-Mitte trifft dann den gehaltenen Endzustand. Kein Over-Acting erkennbar; das Gesicht ist bei der Bühnenkamera klein.
+  - Körper 5: Schritte sehen aus wie Schlurfen (hinterer Fuß in der Luft), Unterarme vor Rumpf und Kopf bei Duck-Posen.
+  - Figur 6: Der Kopf dreht sich bei großen Gesten weg, das Display ist dann nur ein Streifen.
+  - Bühne 7 und Text 8 gut; Bühne noch dunkel (dioramalight).
+- **Vorschlag, nicht gebaut (um nicht zu überkorrigieren):**
+  1. Je Satz eine Clip-Folge statt eines Clips: bei langen Beats zweite Geste anhängen, damit der Beat nie in der Ruhehaltung endet. Klein, nur Daten und `waehleClip`.
+  2. Eine engere Kamera (halbnah auf Bot und Schirm), damit Gesicht und Gesten größer sind.
+  3. Kopf zur Kamera bei Gesichtsposen: das wäre WSB oder eine Kopfkorrektur im Pult.
+  WS0 entscheidet.
 
 ### 5 · Grenzen
 - Kein Verbeugungs-Clip (WS0 sammelt den Mixamo-Download für Georg).

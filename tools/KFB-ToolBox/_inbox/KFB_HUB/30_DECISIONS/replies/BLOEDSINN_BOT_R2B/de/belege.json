@@ -1,0 +1,224 @@
+{
+ "url": "pack:bot-pack#SLICE1_HASH,hosttest",
+ "fehler": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ],
+ "stills": [
+  {
+   "t": 0.8,
+   "file": "still_nah_01_0.8s.png",
+   "frame": 24,
+   "clip": "Idle",
+   "curtain": "ruhe_zu",
+   "cover": -1,
+   "display": {
+    "mode": "face",
+    "pose": "warten",
+    "mouth": "neutral",
+    "hash": "2680bc01"
+   },
+   "fussKontakt": {
+    "fuss": 0.28,
+    "buehne": 0.28
+   }
+  },
+  {
+   "t": 14.79,
+   "file": "still_nah_02_14.8s.png",
+   "frame": 444,
+   "clip": "MX_Point",
+   "curtain": "ruhe_offen",
+   "cover": -1,
+   "display": {
+    "mode": "face",
+    "pose": "kameraL",
+    "mouth": "l",
+    "hash": "a207a066"
+   },
+   "fussKontakt": {
+    "fuss": 0.2847,
+    "buehne": 0.28
+   }
+  },
+  {
+   "t": 60.47,
+   "file": "still_nah_03_60.5s.png",
+   "frame": 1814,
+   "clip": "MX_ChestThump",
+   "curtain": "ruhe_offen",
+   "cover": -1,
+   "display": {
+    "mode": "face",
+    "pose": "kameraR",
+    "mouth": "ee",
+    "hash": "19f2e145"
+   },
+   "fussKontakt": {
+    "fuss": 0.2831,
+    "buehne": 0.28
+   }
+  },
+  {
+   "t": 82.55,
+   "file": "still_nah_04_82.5s.png",
+   "frame": 2477,
+   "clip": "MX_ReactSmall",
+   "curtain": "ruhe_offen",
+   "cover": -1,
+   "display": {
+    "mode": "face",
+    "pose": "anstrengung",
+    "mouth": "neutral",
+    "hash": "b9f4d681"
+   },
+   "fussKontakt": {
+    "fuss": 0.2815,
+    "buehne": 0.28
+   }
+  },
+  {
+   "t": 122.98,
+   "file": "still_nah_05_123.0s.png",
+   "frame": 3689,
+   "clip": "MX_Defeat",
+   "curtain": "ruhe_offen",
+   "cover": -1,
+   "display": {
+    "mode": "face",
+    "pose": "schreck",
+    "mouth": "d",
+    "hash": "9e90b073"
+   },
+   "fussKontakt": {
+    "fuss": 0.2858,
+    "buehne": 0.28
+   }
+  },
+  {
+   "t": 160.57,
+   "file": "still_nah_06_160.6s.png",
+   "frame": 4817,
+   "clip": "No",
+   "curtain": "ruhe_offen",
+   "cover": -1,
+   "display": {
+    "mode": "face",
+    "pose": "grimmig",
+    "mouth": "neutral",
+    "hash": "f7d92949"
+   },
+   "fussKontakt": {
+    "fuss": 0.28,
+    "buehne": 0.28
+   }
+  },
+  {
+   "t": 185.55,
+   "file": "still_nah_07_185.6s.png",
+   "frame": 5567,
+   "clip": "MX_Twist",
+   "curtain": "ruhe_offen",
+   "cover": -1,
+   "display": {
+    "mode": "system",
+    "pose": "mund_smile",
+    "mouth": "smile",
+    "hash": "826d1be1"
+   },
+   "fussKontakt": {
+    "fuss": 0.3139,
+    "buehne": 0.28
+   }
+  },
+  {
+   "t": 216.17,
+   "file": "still_nah_08_216.2s.png",
+   "frame": 6485,
+   "clip": "MX_NodYes",
+   "curtain": "ruhe_offen",
+   "cover": -1,
+   "display": {
+    "mode": "face",
+    "pose": "warten",
+    "mouth": "d",
+    "hash": "b079f6c3"
+   },
+   "fussKontakt": {
+    "fuss": 0.2803,
+    "buehne": 0.28
+   }
+  },
+  {
+   "t": 227.61,
+   "file": "still_nah_09_227.6s.png",
+   "frame": 6828,
+   "clip": "Idle",
+   "curtain": "ruhe_zu",
+   "cover": -1,
+   "display": {
+    "mode": "system",
+    "pose": null,
+    "mouth": "neutral",
+    "hash": "fab9f567"
+   },
+   "fussKontakt": {
+    "fuss": 0.28,
+    "buehne": 0.28
+   }
+  }
+ ],
+ "sprung": null,
+ "video": null,
+ "zeit": {
+  "bereitMs": 5643,
+  "stimmeMs": 43711,
+  "gesamtS": 47.4
+ },
+ "stimme": {
+  "ok": "1",
+  "timing": {
+   "bootMs": 5388,
+   "voice": {
+    "loadMs": 1085,
+    "fetchMs": 271,
+    "firstSoundMs": 12792
+   },
+   "tts": [
+    {
+     "key": "bot|1|Hold up a future so polished the visitor sees their own face in it. Sell the reflection.",
+     "durS": 5.92,
+     "ms": 12793,
+     "backend": "wasm"
+    },
+    {
+     "key": "bot|1|Set a public timer near midnight and move the hands by announcement, never by event.",
+     "durS": 5.65,
+     "ms": 13111,
+     "backend": "wasm"
+    },
+    {
+     "key": "bot|1|Picture the future as a page with room left on it, not a poster on a wall.",
+     "durS": 5.17,
+     "ms": 11006,
+     "backend": "wasm"
+    }
+   ]
+  }
+ },
+ "stand": {
+  "beats": 26,
+  "dauer": 228.61
+ },
+ "kamera": "nah",
+ "protokoll": [
+  "Szene: Bühne arches, Bot 1.75 m, 45 Clips",
+  "HyperNorm: Bühnen-Schirm, 34 schriftfreie Bilder, Herkunft lokal",
+  "Mensch-Modus: Wireface bereit (marcus, sarah, hologram) in 3.5 s",
+  "Bereit in 5.4 s",
+  "Kokoro geladen: wasm, 92 MB Modell, Abruf 0.3 s, gesamt 1.1 s",
+  "Kokoro: 5.9 s Ton in 12.8 s (wasm, Echtzeitfaktor 2.16)",
+  "Kokoro: 5.7 s Ton in 13.1 s (wasm, Echtzeitfaktor 2.32)",
+  "Kokoro: 5.2 s Ton in 11.0 s (wasm, Echtzeitfaktor 2.13)",
+  "Stand geladen"
+ ]
+}
