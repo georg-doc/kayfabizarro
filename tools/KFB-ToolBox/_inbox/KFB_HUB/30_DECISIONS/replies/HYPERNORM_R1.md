@@ -11,7 +11,12 @@ FÜR GEORG
 
 ## Für WS0
 
-**Zweig** `ws0/hypernorm-r1` von `game/integration-r2 @02fd2bb3`, eigener Worktree `~/kfb-ws0/hn-wt`, private Sicht `~/kfb-ws0/hn-private` (nur Links in `kfb-mvp/src/private`, nichts committet, nichts in `src/private` geändert). Commits siehe unten.
+**Zweig** `ws0/hypernorm-r1` von `game/integration-r2 @02fd2bb3`, eigener Worktree `~/kfb-ws0/hn-wt`, private Sicht `~/kfb-ws0/hn-private` (nur Links in `kfb-mvp/src/private`, nichts committet, nichts in `src/private` geändert). Gepusht: `ws0/hypernorm-r1` @`2a6905ec`.
+
+- `2a6905ec1` HyperNorm R1: Beleg Infinite Rooms (infiniterooms=r3,hn=r1)
+- `36412bc11` HyperNorm R1: Echo als Band über dem laufenden Bild (echoband, lage, kacheln), Kuppel im Gelände animiert bis 200 m mit Frustum-Pause, Neu-Rendern nach Geländestart (hn=r1), Prüfhake
+- `c43c599f1` HyperNorm R1: Kern-Material als gebündeltes Bildpaket (Dev/Split/Site/Pack), startdome=0, hn=r1 (Flächenmodul, Echo, Kuppel im Gelände, Infinite-Rooms-Adapter, Ticker-API)
+
 
 ### 1 · Ursache der Ersatzhaut und Fix (ohne Schalter)
 
@@ -51,7 +56,23 @@ FÜR GEORG
 
 ### Leistung
 
-LEISTUNG_PLATZHALTER
+Headless Chromium mit GPU (Metal) auf dem MacBook, Dev-Server, je Lauf 240 Bilder nach „bereit“. **Die Maschine war durch andere Sitzungen stark belastet** (gleiche Konfiguration schwankte zwischen 6 und 25 Bildern/s, „bereit“ zwischen 19 und 47 s); die Zahlen zeigen keine Verschlechterung durch R1, eine saubere Messung gehört auf den Mac mini (WSB). Rohdaten: `belege/leistung/*/rundgang.json`.
+
+| Gerät | Stand | Ort | Bild/s | P50 / P95 ms | JS-Heap MB |
+|---|---|---|---|---|---|
+| Desktop 1280×720 | vorher (Ersatzhaut) | Start | 18,8 | 26,7 / 170,6 | 750 |
+| Desktop | Fix (Kern läuft, Kuppel im Hub) | Start | 18,5 | 21,7 / 203,8 | 741 |
+| Desktop | `hn=r1,startdome=0` | Start | 25,1 | 19,2 / 124,3 | 741 |
+| Desktop | `hn=r1` | Kuppel im Gelände | 16–60 (3 Läufe) | 16,7–51,6 / 18,4–137 | 772–856 |
+| Desktop | `hn=r1` | HN-Viertel | 16,5–33 (4 Läufe) | 30–61 / 44–81 | 723–837 |
+| Handy-Emulation 390×844 ×2 | vorher | Start | 24,5 | 18,6 / 132,1 | 838 |
+| Handy | Fix | Start | 11,6 (Lauf unter Last, „bereit“ 47 s) | 52 / 237 | 759 |
+| Handy | `hn=r1,startdome=0` | Start | 34,6 | 17,5 / 79,1 | 798 |
+| Handy | `hn=r1` | Kuppel / Viertel | 29 / 23,3 | 20,1 / 112,9 · 45,5 / 63,2 | 737 / 796 |
+
+- Speicher: das Bildpaket hält im Worker 64 (Handy 32) Bilder ≤ 512 px statt 506 Originale; der JS-Heap des Hauptfadens bleibt im Rauschen (741 vs 750 MB am Start).
+- Kosten am Start ohne Kuppel (`startdome=0`): keine Kern-Fläche aktiv (Status zeigt nur die vorbereitete Fassade mit 0 Bildern), also kein Worker-Rechnen bis zum ersten HN-Ort.
+- Handy-Budget greift: `HN_BUDGET` = 32 Bilder, 12 Bilder/s, höchstens 4 Flächen (Status im JSON).
 
 ### Prüfungen
 
