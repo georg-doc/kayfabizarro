@@ -1,5 +1,93 @@
 # HyperNorm R1 · Rückweg an WS0 · 02.12.2026
 
+## R1d (Georg 02.12.: Echo-Tafeln statt Slop-Tafeln, Slops und Billboards nach Ladezeit; dazu Raumkanten und Bühnen-Schirm)
+
+```text
+FÜR GEORG
+1. Was ist jetzt anders: Die Slops laden erst, wenn das Spiel nach dem Start Luft hat, und ohne Ruckler. Die Sekunden nach dem Start laufen ruhiger. Neu (Schalter echoboards=r1): Wo am Start Slops stehen würden, steht jetzt eine schlichte Tafel mit HyperNorm-Bild und einem ganzen Satz aus den Bad-News-Ansagen. Die Bühne bekommt ein ruhiges Laufbild ohne Schrift. Die Linien an den Kanten in den Infinite Rooms sind Lücken im Bauplan der Räume; das behebt WSA Rooms.
+2. Wo: nur intern (Zweig ws0/hypernorm-r1d). Bilder: replies/HYPERNORM_R1/belege_r1d.
+3. Veröffentlicht: nein.
+4. Wer macht als Nächstes was: WS0 prüft R1d. Die Raumkanten-Notiz geht über WS0 an WSA Rooms. Die Bühnen-Absicht gibt WS0 an die Bot- und die Ladebühnen-Sitzung weiter.
+5. Was Georg tun muss: nichts. Wenn du magst: belege_r1d/echotafel/2_satz_ausschnitt.jpg ansehen.
+```
+
+**Gepusht:** `ws0/hypernorm-r1d` @`0af3d476`, ein Commit auf dem Stamm `game/integration-r2` @`4cf74463` (Runde 5, enthält R1c). Vergleichsstand: `hnc-vorher-wt` @`4cf74463`. Privat-Overlay wie in Runde 5 (`eee3c276`).
+
+### 1. Nachladen nach dem Startfenster, in kleinen Schritten
+
+- **Neues Modul `src/look/stueckTextur.js`:** Es holt eine Datei, dekodiert sie im Hintergrund (`createImageBitmap`, Spiegeln dort) und schneidet sie in Streifen zu je 256 Zeilen.
+  - Pro Bild wird höchstens 4 ms lang hochgeladen (`texSubImage2D` in vorher angelegten Speicher, `texStorage2D`), danach kommen die Mipmaps.
+  - three bekommt die Textur erst, wenn sie ganz da ist. Man sieht also nie halbe Streifen.
+  - Den Renderer meldet `onBeforeRender` der Slop-Meshes; der Modulvertrag bleibt gleich.
+- **Was daran hängt:** Slop-Atlanten (4 Seiten, je 3072 × 4032), ihre Distanzfelder, die Anim-Atlanten (`slopanim`) und der Goo (Atlas und Einsickerkarte).
+  - Alles startet erst nach dem Startfenster aus R1c.
+  - Die Slop-Gruppen erscheinen, wenn alle Seiten da sind.
+  - Das gilt ohne Schalter, wie in R1c; Beleg in der Tabelle unten.
+  - Gemessen dauert ein Hochlade-Schritt 1–29 ms, ein Atlas zusammen 10–64 ms. Vorher waren es 230–320 ms in einem einzigen Bild.
+- **Billboards (`billboards=r1`):** Das Modul hängt erst nach dem Startfenster ein. Die Straßentafeln kamen schon seit R1c mit den Orten.
+
+| Lauf (gebaut, SLICE1, 1280 × 720, Last) | „bereit“ (s) | Median / p95 (ms) | Bilder > 33 ms | max (ms) | Slops da / Orte da (s nach bereit) |
+|---|---|---|---|---|---|
+| Stamm 1 (5,6) | 12,9 | 16,7 / 27,3 | **8** | 345 | 6,8 / 10,2 |
+| Zweig 1 (4,9) | 12,5 | 16,8 / 27,0 | **3** | 62 | 8,2 / 6,1 |
+| Zweig 2 (7,7) | 12,8 | 16,9 / 25,0 | **3** | 226 | 9,5 / 7,9 |
+| Stamm 2 (5,0) | 12,3 | 16,6 / 27,3 | **2** | 380 | 7,4 / 9,8 |
+| Stamm 3 (5,1) | 12,8 | 16,8 / 26,9 | **4** | 360 | 6,5 / 10,2 |
+| Zweig 3 (5,1) | 12,6 | 16,8 / 27,2 | **3** | 216 | 8,4 / 6,0 |
+
+- **Fenster:** 300 Frames ab „bereit“ + 10 s, wie in R1c. Im Stamm hat jeder Lauf genau ein Bild von 333–366 ms bei etwa +10,6 s. Im Zweig liegt das längste Bild bei 62–216 ms.
+- **Wann was kommt:** Im Zweig kommen die Slops 1,5–2,7 s später. Die Orte (Kuppel, Café, Straßentafeln) kommen sogar 2–4 s früher, weil der Ladeplan ohne die Slop-Atlanten schneller leer ist und das Startfenster eher aufgeht.
+- **`billboards=r1`** (je ein Lauf, `billboards_*.json`): Im Stamm hängt das Modul 16 s vor „bereit“ ein, im Zweig 11 s danach.
+  - Mit diesem Schalter ist die Bildzeit in beiden Ständen schlecht (Median 37–48 ms). Er ist nicht im SLICE1; das sollte man vor einer Freigabe einzeln ansehen.
+- Rohdaten liegen in `belege_r1d/bildzeit/`.
+
+### 2. Echo-Tafeln (`echoboards=r1`)
+
+- **Baustein `src/world/hn/echoTafeln.js`:**
+  - Ein schlichtes Rechteck, 3,2 × 1,8 m, rahmenlos, mit dunkler Rückseite und zwei Pfosten aus Grundkörpern. Kein neues Modell.
+  - **Bild:** HN aus dem Flächenmodul, gemeinsamer Wirt, Pause außerhalb des Blicks, Handy-Budget. Als Absicht läuft das ruhige `BUEHNE_SCREEN` ohne Schriftlayer; Text kommt nur vom Echo.
+  - **Text:** genau ein Satz als Band. Gezeichnet über die Sender-Ebene im Stil `echoband`, ganzer Satz, eingepasst, bei Bedarf zweizeilig, nichts abgeschnitten. Neuer Kanal `tafel` (Slogan, Pirat, Sponsor) aus dem BNWN-Bestand.
+- **Am Start:**
+  - Slop-Plätze innerhalb von 150 m um den Startplatz werden Tafeln. Den Startplatz setzt der Starthub, sonst gilt die Spielerstelle bei „bereit“.
+  - Im Startbild selbst stehen weder Slops noch Tafeln (`echotafel/0_startbild_ohne_slops_und_tafeln.jpg`). Im Startbereich gibt es genau einen Slop-Platz, 99 m östlich (Zelle 7:-7); dort steht jetzt die Tafel.
+  - Sollen Tafeln schon im Startbild stehen, braucht es eine Entscheidung zu Ort und Anzahl. Die habe ich nicht erfunden.
+- **Gelände:** Jeder Wirt kann über `EINZEL.echotafel.add(key, [{ x, y, z, yaw, seed }])` Tafeln setzen und über `drop(key)` wieder entfernen.
+- **Belege:** Aus dem Spiel mit Spielerkamera, ohne Debug-Text.
+  - `echotafel/1_satz_zweizeilig_ausschnitt.jpg` („Wake Up and Smell the Revolution“)
+  - `2_satz_ausschnitt.jpg` („Save Your Mind.“)
+  - `3_spielerkamera.jpg`
+  - `4_folge_10s.jpg`, zehn Bilder im Sekundentakt mit drei Sätzen. Dazwischen zeigt die Tafel nur das Bild.
+- **Ohne Schalter** ist die Tafel nicht da.
+
+### 3. Raumkanten in den Infinite Rooms
+
+- **Ursache im Paket:** In `canon-geometry.json` haben alle Körper abgerundete Kanten (Radius 6 / 7,5 cm), und `level.mjs` übernimmt mit `make()` nur die flachen Innenflächen als Papier.
+  - Wo Wand und Decke bzw. Wand und Boden Kante an Kante stoßen, bleibt entlang jeder Raumkante eine Rille offen. Durch sie sieht man den Himmel.
+  - Belegt mit der Kamera aus dem R1b-Bild B, über eine Farb-ID-Aufnahme (an der Linie wird kein Mesh getroffen), eine Vermessung und den Gegenversuch „Stein beidseitig“ (ändert nichts).
+- Im Kartenmodus gilt dasselbe.
+- Details und drei Lösungswege stehen in `NOTIZ_WSA_ROOMS_RAUMKANTEN.md`, die Bilder in `belege_r1d/raumkanten/`.
+- **Kein Eingriff:** Ein Flicken im Adapter hätte nur den HN-Modus behoben; eine erste Hinterlage im Adapter schloss die Rille nicht und ist wieder raus. Ein Nachher-Bild gibt es darum erst, wenn WSA Rooms die Geometrie anpasst.
+
+### 4. Bühnen-Schirm ohne Schrift (für Bot- und Ladebühnen-Sitzung)
+
+- **Name:** Absicht `BUEHNE_SCREEN` (Intent-Id `buehne.screen`) und Flächenart `art: 'buehne'` (16:9).
+  - Kein Schriftlayer (`text: null`), also auch kein Teletext wie „NO SIGNAL“.
+  - Ruhige Bildbasen (PLATE, SLITSCAN, DROSTE), weiche Übergänge, ruhige Kamera, entsättigt (Farbschlüssel 0,45).
+  - Bilder nur aus einer von Hand ausgesuchten, schriftfreien Auswahl von 34 der 64 Pool-Bilder (`HN_SCHRIFTFREI`; eigener Kern-Wirt, nur wenn eine Bühnen-Fläche entsteht).
+- **Aufruf:**
+  - Im Spiel: `createHnFlaeche({ name: 'buehne-screen', art: 'buehne', seed })` aus `src/world/hn/hnFlaechen.js`, dann `.texture` auf `kfb_screen_slot` und `.update(dt, { sichtbar, abstand })`.
+  - Direkt am Kern: `createFlaeche({ ...kernOpts(), art: 'buehne', quellen: hnQuellen({ ohneSchrift: true }) })`, oder nur `intents: BUEHNE_SCREEN` aus `engine/hypernorm/adapter/fassade.mjs`.
+- `fassade-ring` bleibt unverändert.
+- **Beleg:** `buehne/buehne_screen_kontaktbogen.jpg` (8 Bilder über 48 s) gegen `vergleich_fassade_ring_kontaktbogen.jpg`.
+
+### Offen
+
+- **Tafeln im Startbild:** Ort und Anzahl wären eine Entscheidung für Georg oder WS0.
+- **Restbilder im Fenster:** Die übrigen Bilder von 200 ms beim Einhängen der Orte kommen aus Shader-Übersetzung und Kulisse (wie in R1c), nicht von HN und nicht von den Slops.
+- **Aufräumen:** Den Vergleichs-Worktree `hnc-vorher-wt` (1,5 GB `dist`) und `hnc-private` räume ich ab, wenn WS0 R1d angenommen hat.
+
+---
+
 ## R1c (Merge-Befund Runde 4: Hänger nach dem Start)
 
 ```text
