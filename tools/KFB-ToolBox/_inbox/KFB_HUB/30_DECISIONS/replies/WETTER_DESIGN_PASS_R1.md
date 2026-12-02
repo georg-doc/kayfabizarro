@@ -5,7 +5,7 @@ FÜR GEORG
 1. Was ist jetzt anders: Der Regen fällt jetzt in feinen Strichen statt in dicken Banden, im Fahren ziehen sie auf dich zu. Straßen werden nass: Laternen und Neon spiegeln sich wie bei Apex als lange Lichtbahnen. Der Blitz ist ein harter Dreifach-Schlag mit sichtbarer Bahn. Die Knet-Tropfen auf dem Bildschirm sind weg.
 2. Wo: nur intern, noch nicht veröffentlicht. Bilder und Videos liegen im Ordner WETTER_DESIGN_PASS_R1 neben dieser Datei.
 3. Veröffentlicht: nein. Es liegt hinter dem Schalter rainfx=r2 auf dem Zweig ws0/wetter-r1. WS0 nimmt es in den Stamm, WSA Stage veröffentlicht.
-4. Wer macht als Nächstes was: Die stille Prüfung ist knapp nicht bestanden: Alles ist besser als vorher, aber Startzone und Landstraße bei Nacht wirken noch zu wenig nass. WS0 entscheidet, ob du das per Hub-Karte mit Video selbst ansiehst oder ob eine weitere Runde läuft, und übernimmt danach den Zweig. WSA Kickoff schaltet den neuen Regen in Kickoff mit einem Schalter ein (Anleitung liegt bei). Der Himmel ist gebaut (Mond mit Phase, Sternbilder, Zeitregler; Schalter sky=r2). Die Himmelsaugen R2 sind als Konzept fertig und warten.
+4. Wer macht als Nächstes was: Die stille Prüfung ist knapp nicht bestanden: Alles ist besser als vorher, aber Startzone und Landstraße bei Nacht wirken noch zu wenig nass. WS0 entscheidet, ob du das per Hub-Karte mit Video selbst ansiehst oder ob eine weitere Runde läuft, und übernimmt danach den Zweig. WSA Kickoff schaltet den neuen Regen in Kickoff mit einem Schalter ein (Anleitung liegt bei). Der Himmel ist gebaut (Mond mit Phase, Sternbilder im Kreidestrich, Zeitregler; Schalter sky=r2). Die stille Prüfung des Himmels ist knapp nicht bestanden: besser als vorher, aber eine ferne Wolke vor Orion liest sich wie ein Fehler. Die Himmelsaugen R2 sind als Konzept fertig und warten.
 5. Was Georg tun muss: nichts. Zur Wetter-Manipulation kommen höchstens drei Bildfragen als Hub-Karte von WS0.
 ```
 
@@ -123,15 +123,34 @@ Getrennter Agent, nur Absicht, Ziel (Georgs Worte, paarweiser Vergleich, weil es
 
 ---
 
-## H1 · Himmel (gebaut, Schalter `sky=r2` zusätzlich zu `sky=r1`, `stars=1`; Commit 1af9f0e3)
+## H1 · Himmel (gebaut, Schalter `sky=r2` zusätzlich zu `sky=r1`, `stars=1`; Commits 1af9f0e3 → 2fadaf4b → 9eb1fcb4 → bc9c46bc → 7dc1a233)
 Bestand, schon da und übernommen: Sonnenscheibe mit Lichthof in Key-Richtung (Ü39, sky-r1), eine Lichtquelle des Rigs (driveAtmos: Sonne bzw. Mond), echte Sterne aus dem Yale-Katalog mit Drehung nach der Stunde und ruhiger Uhr (V-1211, V-2463), Wolken verdecken Sterne und dämpfen die Sonne. Das ist auch das Apex-Prinzip (eine Kuppel in einem Shader, Sonne mit Scheibe und Lichthof, nachts der Mond in Lichtrichtung).
 **Neu:**
-- **Mond mit Phase:** Bisher war der Mond nachts immer voll, weil er aus seiner eigenen Richtung beleuchtet wurde. Jetzt kommt das Licht von der Sonnenseite. Die Phase folgt Spieltag und Stunde (synodischer Monat 29,53 Spieltage, Start bei zunehmendem Halbmond), mit schwachem Erdschein auf der Schattenseite. Sie wirkt auch auf den gemalten Baseball-Mond aus dem Planeten-Atlas.
-- **Firmament mit Sternbildern:** Orion, Großer Wagen, Kassiopeia und Schwan als feine Linien auf denselben Katalogsternen (`src/data/looks/kfb-sternbilder.r1.json`). Alle 25 Katalognummern sind gegen Name und Lage geprüft, kein Stern ist erfunden. Die Linien erscheinen nur in klarer Nacht und werden wie die Sterne von Wolken und Körpern verdeckt. Ein Draw Call mehr.
-- **`setSkyTime(h)`** in `driveAtmos` (auch `window.__kfbDrive.atmos.setSkyTime`): stufenlos vor und zurück. Sonne, Mond, Sterne und Licht folgen im nächsten Bild, die Sterne springen sofort. Vorbereitet für Sonnenuhr-Diorama und Zeitreise.
+- **Mond mit Phase, Ort und Phase aus demselben Licht:** Bisher war der Mond nachts immer voll, weil er aus seiner eigenen Richtung beleuchtet wurde. Jetzt kommt sein Licht aus der echten Sonnenrichtung (dieselbe Lichtquelle). Der Mond läuft auf der Sonnenbahn, um sein Alter verzögert (Neumond bei der Sonne, Vollmond gegenüber); das Alter folgt Spieltag und Stunde (29,53 Spieltage, Start zunehmend). So passen die helle Seite und der Ort immer zusammen. Die Nachtseite ist fast himmelsfarben, mit schwachem Erdschein. Das gilt auch für den gemalten Baseball-Mond aus dem Planeten-Atlas.
+- **Firmament mit Sternbildern im Kreidestrich:** Orion, Großer Wagen, Kassiopeia und Schwan liegen auf denselben Katalogsternen (`src/data/looks/kfb-sternbilder.r1.json`). Alle 25 Katalognummern sind gegen Name und Lage geprüft, kein Stern ist erfunden. Die Linien sind in der Kuppel gemalt, mit dem Kreidestrich aus dem Bestand (INKLINE aus `bildparallel.js`: Dicke, Rauschen, Frequenz, Tempo). Sie stehen damit hinter der nahen Wolkenebene und erscheinen nur in klarer Nacht. Sterne an der Wolkenkante werden jetzt ganz verdeckt.
+- **Nachtwolken:** Der Mond beleuchtet sie (dasselbe Hauptlicht), heller zur Mondseite. Nachts sind sie kühl schiefergrau wie im Mondlicht und behalten die gemalte Schattierung; sie sind nie schwarze Felsbrocken und auch nicht weinrot. In der Dämmerung bleibt das Abendrot, der Wechsel läuft stufenlos.
+- **`setSkyTime(h)`** in `driveAtmos` (auch `window.__kfbDrive.atmos.setSkyTime`): stufenlos vor und zurück. Sonne, Mond, Sterne und Licht folgen im nächsten Bild. Gleiche Stunde gibt das gleiche Bild, es gibt keinen Nachlauf. Vorbereitet für Sonnenuhr-Diorama und Zeitreise.
+- **Bestand und Vorgabe, bewusst so gelassen:** Einzelne helle Sterne sind am Tag schwach zu sehen (V-1211: „tags schwach, nachts voll“). Die ferne, kleine Wolkenebene liegt hinter Mond und Planeten; das ist Georgs Festlegung vom 17.11., nur die nahe Ebene deckt sie ab.
 
-Belege in `WETTER_DESIGN_PASS_R1/h1_himmel/`: dieselbe Himmelskamera (nach Süden, 27° nach oben), Tag, Dämmerung und Nacht je vorher und nachher (`vorher_*.png`, `nachher_*.png`), dazu `zeitreise_setSkyTime.webm` (12 → 24 → 12 Uhr in 9 s). Tag und Dämmerung sind vorher und nachher gleich (die Sonne ist Bestand), der Unterschied liegt in der Nacht.
-**Offen:** Sternbilder nur für diese vier Figuren. Mehr Figuren gehen über dieselbe Datei, mit geprüften Katalognummern. Keine Blind-Kritik für H1 gelaufen.
+Belege in `WETTER_DESIGN_PASS_R1/h1_himmel/`, alle aus derselben Himmelskamera (nach Süden, 27° nach oben):
+- Tag, Dämmerung und Nacht je vorher und nachher (`vorher_*.png`, `nachher_*.png`).
+- Zeitreihe vor und zurück, 12 → 23 → 12 Uhr (`reihe_*.png`).
+- Dichte Reihe 18:24 bis 20 Uhr in 12-Minuten-Schritten als Beleg „ohne Sprünge“ (`dicht_*.png`).
+- `zeitreise_setSkyTime.webm`: 12 → 24 → 12 Uhr in 9,5 s.
+
+Tag und Dämmerung unterscheiden sich vorher und nachher wenig, weil die Sonne Bestand ist. Der Unterschied liegt bei Mond, Nacht und Übergang.
+
+**Blind-Kritik H1:** R1 6,5 → R2 6,7 → R3 7,3 → R4 6,8 → R5 7,0 (FAIL, die fünf Runden sind ausgeschöpft; in R5 lag nur Lesbarkeit unter 7).
+- R1: Beteigeuze schien durch die Wolke, die Mondphase war zu schwach, das Video hatte Versatz. Alles behoben.
+- R2: Die Wolken bekamen nachts kein Mondlicht. Behoben.
+- R3: Phase und Mondort widersprachen sich, Nachtwolken wirkten wie Felsbrocken, die Mond-Schattenseite war zu sichtbar. Alles behoben (bc9c46bc).
+- R4: Die Nachtwolken waren weinrot (Fehler meiner Reparatur aus R3), die Lichtgrenze des Mondes war hart. Beides behoben (7dc1a233).
+- R5, offen: Absicht 8, Ziel-Treue 7, Handwerk 7, Timing 7 (dichte Reihe ohne Sprung, Vor- und Rücklauf deckungsgleich), Lesbarkeit 6, Technik 7. Die Mängel aus R5:
+  1. **Wolkenebene:** Die mittelgroße obere Wolke liegt hinter dem Mond, verdeckt aber Orion. Sie gehört zur fernen Ebene, die laut Georgs Festlegung vom 17.11. hinter Mond und Planeten liegt. Sie ist aber nicht klein und sieht aus wie die nahen Wolken, darum liest sich das als Fehler. Das ist Bestand, die Festlegung habe ich nicht angefasst. Entscheidung für WS0: die ferne Ebene kleiner oder blasser machen, oder die Festlegung ändern.
+  2. **Nachtbild 23 Uhr:** Der Mond steht dort hinter der großen rechten Wolke, und die obere Wolke schneidet Orions Schultern ab. Das ist eine ungünstige Bildwahl, kein Fehler im Bau. Das Bild 20 Uhr (`reihe_3_20.png`, `dicht_8_20.png`) zeigt Mond mit Phase und Orion frei. Für eine Hub-Karte eignet sich 20 Uhr besser.
+  3. **Naht des Baseball-Monds:** Rote Nahtstücke reichen auf der Nachtseite noch leicht über die Lichtgrenze, weil die Naht aus einer eigenen Schicht des gemalten Monds kommt. Klein und offen.
+  4. **Nicht belegt:** Es fehlen eine dichte Reihe 16:00 bis 18:24 (Sonnenuntergang, der Mond erscheint), ein Handy-Bild und ein Konsolen- und Test-Log im Ordner. Konsole und die vier Unit-Tests (wetterR2, skyEyes, skyFlock, skyPlan) liefen bei mir fehlerfrei bzw. grün.
+**Offen:** Sternbilder gibt es nur für diese vier Figuren. Mehr Figuren gehen über dieselbe Datei, mit geprüften Katalognummern.
 
 ## H2 · Himmelsaugen R2 (Leistungskonzept, nicht gebaut)
 Heute kosten die Himmelsaugen R1 168 000 Dreiecke (V-2428): jedes Auge ist ein volles EyeRig mit Knetlid.
