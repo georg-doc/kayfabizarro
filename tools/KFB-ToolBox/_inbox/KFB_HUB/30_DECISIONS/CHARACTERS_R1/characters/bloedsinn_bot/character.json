@@ -1,0 +1,290 @@
+{
+  "schema": "kfb.character/1.1",
+  "id": "bloedsinn_bot",
+  "status": "draft-r1",
+  "kind": "custom_rig",
+  "identity": {
+    "name": {
+      "v": "(Brave New) Blödsinn Bot",
+      "src": "georg-doc/kayfabizarro@4fc1cd3b skills/chat/workflows/KFB_BLOEDSINN_BOT_DISPLAY_R2_2026-12-02/BRIEF_RETURN.md §0 (Arbeitstitel; Watchful Wally nur Meshy-Herkunft)",
+      "status": "GEORG"
+    },
+    "aliases": {
+      "v": [
+        "Blödsinn Bot",
+        "Bloedsinn Bot"
+      ],
+      "src": "R2.1 §0; Issue #178",
+      "status": "SOURCE"
+    },
+    "tier": {
+      "v": "performer",
+      "src": "BRIEF_WS0_BLOEDSINN_BOT_REGIEPULT_R1.md (Darsteller im Max-Headroom-Stil)",
+      "status": "GEORG"
+    }
+  },
+  "aliases": [
+    "Blödsinn Bot",
+    "Bloedsinn Bot"
+  ],
+  "story": {
+    "background": {
+      "v": "Wiederverwendbarer Bildschirm-Darsteller: satirischer Nachrichten-Kommentator, Erzähler, CCTV-Panoptikum; Kayfabe-Kyberiade (Lem), Brave New World, Überwachung/Transhumanismus und Hypernormalisierung; die eigenen Kategorien der Maschine sind Teil der Satire.",
+      "src": "georg-doc/kayfabizarro@4fc1cd3b skills/chat/workflows/KFB_BLOEDSINN_BOT_DISPLAY_R2_2026-12-02/BRIEF_RETURN.md §1",
+      "status": "SOURCE"
+    },
+    "inWorldRole": {
+      "v": "Steht vorn auf der Bühne Whispering Arches, kommentiert Karten-Beats im Alpha/Omega-Chatterbox-Stil; später Kartenmoderator als Zensur- und Propaganda-HyperNorm-Bot.",
+      "src": "BRIEF_WS0_BLOEDSINN_BOT_REGIEPULT_R1.md; BRIEF_WS0_BLOEDSINN_BOT_R2.md (Georg 02.12.)",
+      "status": "GEORG"
+    },
+    "place": {
+      "v": "Bühne Whispering Arches (Anker buehne_vorn)",
+      "src": "BRIEF_WS0_BLOEDSINN_BOT_REGIEPULT_R1.md",
+      "status": "GEORG"
+    },
+    "openQuestions": {
+      "v": [
+        "Begrüßung und Kartenkommentare (Writers Room Z-012)",
+        "sarkastische Einlagen zum Höhlengleichnis (Z-013)"
+      ],
+      "src": "WS0 02.12.",
+      "status": "SOURCE"
+    }
+  },
+  "lore": {},
+  "personality": {
+    "castRole": {
+      "v": "Max-Headroom-artiger Kommentator; Regie R2: „sauber auf Bühnenbrettern performen, tanzen, agieren und dabei Platon zitieren, mit passender Choreografie, emotionaler Expressivität bis zum cartoonigen Over-Acting und sarkastischen Einlagen von zynischer, menschen-kleinhaltender Meta-Awareness“",
+      "src": "Georg 02.12. über WS0 (BRIEF_WS0_BLOEDSINN_BOT_R2.md, Nachtrag)",
+      "status": "GEORG"
+    },
+    "traits": {
+      "v": null,
+      "status": "todo"
+    },
+    "quirks": {
+      "v": null,
+      "status": "todo"
+    }
+  },
+  "dialogue": {
+    "languageOwner": {
+      "v": "ChatterBox + BNWN-Bestand + Writers Room",
+      "src": "BRIEF_WS0_BLOEDSINN_BOT_REGIEPULT_R1.md (Sätze nur aus dem Bestand)",
+      "status": "SOURCE"
+    },
+    "toneRules": {
+      "v": [
+        "Satire von Fakten getrennt, Quellen genannt",
+        "keine erfundenen Zeilen; eigener Text nur Georgs Zeilen",
+        "News nur zusammengefasst mit Quelle und Datum, nie wörtlich",
+        "wörtlich nur Gemeinfreies",
+        "keine echten Personen verunglimpfen, keine KI-über-sich-Witze",
+        "Spieltext Englisch, als Daten"
+      ],
+      "src": "georg-doc/kayfabizarro@4fc1cd3b skills/chat/workflows/KFB_BLOEDSINN_BOT_DISPLAY_R2_2026-12-02/BRIEF_RETURN.md §1, §5; BRIEF_WS0_BLOEDSINN_BOT_R2.md GRENZEN; V-2098",
+      "status": "SOURCE"
+    },
+    "calls": {
+      "v": {
+        "bingo": "KayfaBINGO!",
+        "boggle": "KayfaBOGGLE?",
+        "bongo": "KayfaBONGO!",
+        "bloedsinn": "Blödsinn!"
+      },
+      "src": "V-334 (Schreibweise laut Brief R1; V-704/V-699 im Spiel)",
+      "status": "SOURCE"
+    },
+    "speechPatterns": {
+      "v": null,
+      "status": "todo"
+    },
+    "signatureLines": {
+      "v": null,
+      "status": "todo"
+    }
+  },
+  "voice": {
+    "engine": {
+      "v": "Kokoro-82M (im Pult live; Spiel vorab erzeugt, V-285)",
+      "src": "V-2522; BLOEDSINN_BOT_R1.md §3",
+      "status": "SOURCE"
+    },
+    "spec": {
+      "v": {
+        "mix": [
+          [
+            "af_alloy",
+            0.5
+          ],
+          [
+            "am_liam",
+            0.5
+          ]
+        ],
+        "speed": 0.96
+      },
+      "src": "VOICE_CASTING_R1.md (Animatronic-Mischung) mit eigenem Tempo nach Regel 3; Vorschlag der Bot-Sitzung",
+      "status": "DESIGN"
+    },
+    "lang": {
+      "v": [
+        "en"
+      ],
+      "src": "Kokoro v1.0 hat keine deutsche/altgriechische Stimme; DE/GRC als Untertitel (q998 offen)",
+      "status": "SOURCE"
+    },
+    "goldenLine": {
+      "v": null,
+      "status": "todo"
+    }
+  },
+  "chatter": {},
+  "preferences": {},
+  "dioramas": [],
+  "songs": [],
+  "variants": [],
+  "memory": {},
+  "appearance": {
+    "figureRef": {
+      "v": null,
+      "status": "todo",
+      "note": "keine Wally-Figurenkarte in FIGURES_R1; WSB-Modell siehe kitModel"
+    },
+    "kitModel": {
+      "v": {
+        "path": "assets/private wsb/wally-r1-r4b @490be746 50_BLENDER/WSB_WALLY_R1/_privat_meshy/KFB_Wally_broadcast.r4b.glb",
+        "variants": [
+          "field",
+          "broadcast",
+          "medical"
+        ],
+        "rig": "Quaternius + 17 Mixamo-Clips"
+      },
+      "src": "RETURN_wally_r1_r4b_boden.md",
+      "status": "SOURCE"
+    },
+    "face": {
+      "v": "Display statt Augen (kfb-display-face, LED-Raster, 13 Mundschlüssel, 15 Posen × 3 Stufen); Ausnahme vom KFB-Augen-Rig nur für Bildschirm-Roboter",
+      "src": "V-2515; georg-doc/kayfabizarro@4fc1cd3b skills/chat/workflows/KFB_BLOEDSINN_BOT_DISPLAY_R2_2026-12-02/BRIEF_RETURN.md §1, §3",
+      "status": "GEORG"
+    },
+    "renderStyle": {
+      "v": {
+        "default": "clay",
+        "clayProfile": "character"
+      },
+      "src": "kfb-clay v1.1 (Pult)",
+      "status": "SOURCE"
+    }
+  },
+  "performance": {
+    "idle": {
+      "v": "MX_IdleBreath",
+      "src": "Wally R4b Clip-Katalog",
+      "status": "DESIGN"
+    },
+    "preferredClips": {
+      "v": [
+        "Idle",
+        "Talk",
+        "React",
+        "Wave",
+        "Yes",
+        "No",
+        "ThumbsUp",
+        "Dance",
+        "MX_NodYes",
+        "MX_HeadNo",
+        "MX_Acknowledge",
+        "MX_PresentHappy",
+        "MX_Dismiss",
+        "MX_Sigh",
+        "MX_CockyLean",
+        "MX_Laugh",
+        "MX_IdleHappy",
+        "MX_IdleBreath",
+        "MX_IdleShift",
+        "MX_Defeat",
+        "MX_HipHop",
+        "MX_Chicken",
+        "MX_RunningMan",
+        "MX_Walk",
+        "MX_ReactSmall"
+      ],
+      "src": "KFB_Wally_broadcast.r4b.glb (Clip-Namen aus der Datei)",
+      "status": "SOURCE"
+    },
+    "displayModes": {
+      "v": [
+        "face",
+        "hypernorm",
+        "broadcast",
+        "system",
+        "human"
+      ],
+      "src": "src/modules/displayFace (R2.1 §5, Georg 02.12. Modus human)",
+      "status": "SOURCE"
+    },
+    "presentationHints": {
+      "v": null,
+      "status": "todo"
+    }
+  },
+  "views": {
+    "dramatis_personae": {
+      "present": false,
+      "cacheId": null,
+      "src": "KFB_HUB/30_DECISIONS/replies/WSA_DRAMATIS_PERSONAE_R1_SOURCE/data/dramatis-personae-cache.json"
+    }
+  },
+  "sourcesRead": [
+    "georg-doc/kayfabizarro@4fc1cd3b skills/chat/workflows/KFB_BLOEDSINN_BOT_DISPLAY_R2_2026-12-02/BRIEF_RETURN.md",
+    "BRIEF_WS0_BLOEDSINN_BOT_REGIEPULT_R1.md",
+    "BRIEF_WS0_BLOEDSINN_BOT_R2.md",
+    "VOICE_CASTING_R1.md",
+    "RETURN_wally_r1_r4b_boden.md"
+  ],
+  "fieldStatus": {
+    "identity.name": "filled",
+    "identity.aliases": "filled",
+    "identity.tier": "filled",
+    "story.background": "filled",
+    "story.inWorldRole": "filled",
+    "story.place": "filled",
+    "story.openQuestions": "filled",
+    "personality.castRole": "filled",
+    "personality.traits": "todo",
+    "personality.quirks": "todo",
+    "dialogue.languageOwner": "filled",
+    "dialogue.toneRules": "filled",
+    "dialogue.calls": "filled",
+    "dialogue.speechPatterns": "todo",
+    "dialogue.signatureLines": "todo",
+    "voice.engine": "filled",
+    "voice.spec": "filled",
+    "voice.lang": "filled",
+    "voice.goldenLine": "todo",
+    "appearance.figureRef": "todo",
+    "appearance.kitModel": "filled",
+    "appearance.face": "filled",
+    "appearance.renderStyle": "filled",
+    "performance.idle": "filled",
+    "performance.preferredClips": "filled",
+    "performance.displayModes": "filled",
+    "performance.presentationHints": "todo"
+  },
+  "todoFields": [
+    "personality.traits",
+    "personality.quirks",
+    "dialogue.speechPatterns",
+    "dialogue.signatureLines",
+    "voice.goldenLine",
+    "appearance.figureRef",
+    "performance.presentationHints"
+  ],
+  "provenance": {
+    "note": "Nichts erfunden: Werte aus R2.1, Georgs Worten (über WS0-Briefs) und Dateien; DESIGN = Vorschlag der Bot-Sitzung, kein Kanon bis Georg PASS."
+  }
+}

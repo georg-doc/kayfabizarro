@@ -1,10 +1,10 @@
 {
   "schema": "kfb.character-index/1",
   "characterSchema": "kfb.character/1.1",
-  "count": 113,
+  "count": 114,
   "byKind": {
     "cube_pet": 3,
-    "custom_rig": 8,
+    "custom_rig": 9,
     "faction_unit": 2,
     "hero": 5,
     "kit_character": 62,
@@ -452,6 +452,17 @@
       "figureRefs": 2,
       "dramatisPersonae": true,
       "file": "characters/black_knight/character.json"
+    },
+    {
+      "id": "bloedsinn_bot",
+      "name": "(Brave New) Blödsinn Bot",
+      "kind": "custom_rig",
+      "status": "draft-r1",
+      "filled": 20,
+      "todo": 7,
+      "figureRefs": 0,
+      "dramatisPersonae": false,
+      "file": "characters/bloedsinn_bot/character.json"
     },
     {
       "id": "brain_cyborg",
