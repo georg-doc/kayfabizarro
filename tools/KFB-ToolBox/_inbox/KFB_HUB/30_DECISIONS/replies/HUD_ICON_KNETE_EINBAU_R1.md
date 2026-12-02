@@ -157,3 +157,29 @@ Lack-Gläser im Rucksack sind seit `75021a3d` in Knete (Beleg in `HUD_LACKFLASCH
 - `por_<id>.webp`: 12 aus Büsten. `por_agent.webp` ist wieder die R2-Datei und damit gleich dem bisherigen Bestand.
 - `knete_{hero_blaster,w_sword,w_rocket,hero_granate,t_walk,t_jetpack,t_car}.png`: 7, ohne Faust.
 - `QUELLE.md`: Zeile angepasst (12 Porträts, 7 Knöpfe).
+
+## Nachtrag · Faust und Agent aus WSB r1c · 02.12.2026
+
+**Commit:** `c8d341e0` auf `hud/kiesel-r8-einbau`, auf `41f7f859`, gepusht. Quelle `wsb/icon-knete-r1c @6bf9d896`.
+1. **Faust:**
+   - `hud_v6_r1c/core/punch.png` (128 px) liegt jetzt in `src/assets/hud_v6/icons/core/punch.png`, damit auch im hudV6/Clay-HUD.
+   - Im Kiesel zeigt `fist.webp` wieder die Knete-Faust, eingepasst wie die anderen Knöpfe (`kiesel_r1/knete_fist.png`: Pixelgröße und Inhaltsrahmen der alten Glyphe).
+   - Plätze: Aktionsleiste, Handy-Angriff, Waffenwahl-Knopf, Waffen-Fächer.
+   - **Wirkung im Spiel:** hell im Hautton, Knöchel zum Betrachter, liest sich als Faust. Sie ist aber kantiger und lachsfarbener als die alte CD-Faust (`r1c_altneu_handy_faust.jpg`).
+2. **Agent:**
+   - `por_agent.webp` aus `HERO_R1/out_spiel_r5c_knete/agent/agent__bust.png`, im R2-Ausschnitt wie die anderen 12.
+   - Kopfhöhe Oberkante–Kinn R2 237 px, Büste 560 px, Maßstab 0,423. Anker Augenlinie und Augenmitte, neu am Raster abgelesen.
+   - Der Eintrag ist zurück in `por_bueste_knete_r1.anker.json`, mit `datei` für den r5c-Satz.
+   - **Wirkung:** gleicher Hautton wie die Spielfigur. Im Kasten wirkt er etwas gedeckter als das alte R2-Bild (`r1c_altneu_{d,p}_agent.jpg`).
+
+**Belege:** `SLICE1_HASH` + `hudkit=kiesel`, alt = `41f7f859`, gleiche Kamera, 0 Seitenfehler.
+- `r1c_altneu_handy_faust` (Zoom Handy)
+- `r1c_altneu_desktop_leiste`
+- `r1c_altneu_desktop_waffen` und `r1c_altneu_handy_waffen`
+- `r1c_altneu_d_agent` und `r1c_altneu_p_agent`
+
+**Private Dateien zur Übernahme in einem Schritt** (`src/private/70_HUD/kiesel_r1/`):
+- `por_<id>.webp` ×13: 12 aus r1b-Büsten, der Agent aus der r5c-Büste.
+- `knete_{fist,hero_blaster,w_sword,w_rocket,hero_granate,t_walk,t_jetpack,t_car}.png` ×8.
+- `QUELLE.md`: Zeile angepasst.
+- Dazu gehört `50_BLENDER/HERO_R1/out_spiel_r5c_knete/agent/agent__bust.png` aus dem WSB-Zweig. Er ist nur Schnittquelle und wird im Spiel nicht geladen.

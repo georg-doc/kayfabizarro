@@ -30,7 +30,12 @@ FÜR GEORG
    „bereit“: vorher 28,1 / 29,0 s, nachher 22,7 / 20,6 s (ohne Kuppel-Austritt). Kein Rückschritt messbar; die Maschine war durch andere Sitzungen belastet.
 7. **SLICE1_HASH:** `startdome=0` und `hn=r1` stehen in `src/siteHash.js` (SLICE1_SCHALTER). `flags.js`: `startdome` Status standard, `hn` prüfen. Unit `flags`, `flagsEn`, `hnR1` PASS.
 
-**Offen:** Spielkamera-Neigung nach Sprüngen (siehe 1). Die Echo-Tafel auf der Kuppel ist breiter als kurze Sätze (Satz links im Band). Den Prüflink-Pack (524 > 512) macht die Prüflink-Sitzung.
+**Nachtrag R1b (WS0-Rückfrage 02.12.):**
+- **03 Fassade, „Spray“ angeschnitten:** Der Satz war auf der Tafel vollständig; die Giebel-/Vordachkante des Hauses stand vor dem oberen linken Teil des Aufklebers. Jetzt sucht `hnFassadenEcho` eine ebene, frei sichtbare Wandstelle: 5 × 3 Strahlen über das ganze Rechteck müssen zuerst eine Wand treffen (kein Dach davor) und in einer Tiefe liegen; zusätzlich 11 × 3 Sichtstrahlen von der Kamera auf den Satz (Ampeln, Laternen, Straßen-Requisiten, Nachbarhäuser). Sonst tiefer, dann schmaler, dann das nächste von vier Häusern; ohne freie Stelle bleibt der Satz unsichtbar statt angeschnitten. Neuer Beleg `03_viertel_echo_spielerkamera.jpg` und Ausschnitt `04_viertel_echo_ausschnitt.jpg`: „Spray First, Ask / Questions Later.“ ganz und frei. Die frühere Nahansicht ist entfernt, weil sie aus anderem Winkel aufgenommen war als dem, für den die Stelle gewählt wurde (dort stand ein Ampelmast davor).
+- **01 („Thi“) und 05 („…over any / tro“):** Das sind Zwischenbilder der Schreibmaschinen-Einblendung: Die Sender-Ebene tippt den Satz Zeichen für Zeichen („Think. Resist. Create.“ bzw. eine lange News-Zeile, die umgebrochen weiterläuft). Nichts ist abgeschnitten; die fertigen Sätze zeigen `02_kuppel_nah_ein_satz.jpg` („Paint for Humanity.“) und `06_infinite_rooms_raum_B.jpg`.
+- Gepusht `ws0/hypernorm-r1` @`478a6616`.
+
+**Offen:** Spielkamera-Neigung nach Sprüngen (siehe 1, Warteschlange WS0). Die Echo-Tafel auf der Kuppel ist breiter als kurze Sätze (Satz links im Band). Den Prüflink-Pack (524 > 512) macht die Prüflink-Sitzung.
 
 ---
 

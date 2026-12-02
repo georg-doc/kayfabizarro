@@ -13,6 +13,9 @@ Erledigt, Einbau durch WS0 offen: FB Kragen R1 + R1b (wsb/fb-kragen-r1, wsb/fb-k
 - Nach dem Merge: Ticker-API (src/modules/hnTicker + INTEGRATION.md) an WSA Kickoff; Notiz replies/HYPERNORM_R1/NOTIZ_WS1_AQUARIUM.md an WS1; neuer Prüflink.
 - WSR Z-011 (BNWN-Reaktionen Kickoff) zurück → Hub-Karte an Georg (Ton-Urteil), danach Audio-Sitzung für die Aufnahme.
 - Mixamo R7 (258 Clips) in die Bewegungsbibliothek.
+- Blödsinn Bot: Chip „Display-Kern + Regiepult“ (V-2520/V-2522); danach WSV Remotion mit derselben Zeitleiste; später Mikro-Haltepunkt, Facecam/Mocap/Livestream.
+- WS1 fragen: Aquarium-Fische out_fische_r2 in Spiel-Knete neu (Georg q990-Notiz „wie alles“)?
+- HUD: private Dateien der Runde ICON_KNETE-Folge übernehmen (por ×13, knete_* ×8, QUELLE, agent__bust) – hud/kiesel-r8-einbau @c8d341e0.
 - Bühne Whispering Arches: Einbau-Chip (BRIEF_WS0_BUEHNE_ARCHES_EINBAU_R1, PASS); danach Ladeschirm/Moderator/Pausen-Clown mit Modi-Rahmen bzw. CD R13.
 - Umgebung: q990 Paletten abwarten; nächstes Biom erst mit WSB-Kandidatenbildern; WSB-Hinweis Stammtöne heller.
 - q989 beantwortet (A, Librarian privat, plus externe Chats brauchen Zugriff auf 3D-Suche, Props, Slops, Figuren-SSOT, Motion) → Librarian-Brief Gate PASS, Hub b663 (wartet auf Georgs Einfügen bei WSA Asset Librarian).
