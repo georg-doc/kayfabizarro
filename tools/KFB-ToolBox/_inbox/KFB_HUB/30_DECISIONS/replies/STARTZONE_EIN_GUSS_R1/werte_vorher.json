@@ -1,0 +1,344 @@
+{
+ "hash": "SLICE1_HASH,hosttest,mute,theater=arches",
+ "arm": {
+  "kolosseum": 49,
+  "turm": 49,
+  "garage": 49,
+  "buehne": 49
+ },
+ "startblick": {
+  "path": "test/out/startzone/beleg_vorher/01_startblick.jpg",
+  "luma": 123,
+  "licht": null
+ },
+ "ziele": {
+  "turm": {
+   "min": [
+    417.0029917200182,
+    -8.146178671895022,
+    -398.5969797703834
+   ],
+   "max": [
+    421.39790118884366,
+    -0.5234459792704007,
+    -394.20337836307544
+   ],
+   "vorn": [
+    0,
+    1
+   ]
+  },
+  "kolosseum": {
+   "min": [
+    402.3005276693299,
+    -9.891451456166203,
+    -391.4385025353366
+   ],
+   "max": [
+    409.6457552731141,
+    -0.14145145616620347,
+    -384.51605226909373
+   ],
+   "vorn": [
+    0.86925761461964,
+    0.4943593828640995
+   ]
+  },
+  "garage": {
+   "min": [
+    425.50431811176355,
+    -8.133851051330566,
+    -379.55926513671875
+   ],
+   "max": [
+    440.6851806640625,
+    -5.649878920733363,
+    -364.50468132527106
+   ],
+   "vorn": [
+    -0.8542764952268292,
+    -0.5198188816337527
+   ]
+  },
+  "buehne": {
+   "min": [
+    491.353707551783,
+    -7.160425322450684,
+    -461.3415504369323
+   ],
+   "max": [
+    504.02172497292844,
+    0.5933891298771039,
+    -448.70148900963414
+   ],
+   "vorn": [
+    -0.7193735210443859,
+    0.6946234499498289
+   ]
+  },
+  "sonne": [
+   -0.0016160449002934351,
+   0.9999986941985876
+  ]
+ },
+ "kolosseum": {
+  "satz": "Kolosseum-Tor",
+  "kamera": {
+   "hoehe": 9.75,
+   "abstand": 15.92,
+   "azimut": -20,
+   "lichtSeite": 0.76,
+   "rect": [
+    0.324,
+    0.019,
+    0.67,
+    0.871
+   ]
+  },
+  "foto": {
+   "path": "test/out/startzone/beleg_vorher/02_kolosseum.jpg",
+   "luma": 124,
+   "licht": {
+    "modus": "sonne",
+    "seite": 0.76,
+    "azimut": -20
+   }
+  }
+ },
+ "turm": {
+  "satz": "Blob-Corp-Turm",
+  "kamera": {
+   "hoehe": 7.623,
+   "abstand": 12.45,
+   "azimut": -20,
+   "lichtSeite": 0.94,
+   "rect": [
+    0.388,
+    0.078,
+    0.639,
+    0.833
+   ]
+  },
+  "foto": {
+   "path": "test/out/startzone/beleg_vorher/03_turm.jpg",
+   "luma": 128,
+   "licht": {
+    "modus": "sonne",
+    "seite": 0.94,
+    "azimut": -20
+   }
+  }
+ },
+ "garage": {
+  "satz": "Garage",
+  "kamera": {
+   "hoehe": 2.484,
+   "abstand": 15.37,
+   "azimut": 20,
+   "lichtSeite": -0.2,
+   "rect": [
+    0.005,
+    0.28,
+    1,
+    0.65
+   ],
+   "gegenlicht": true
+  },
+  "foto": {
+   "path": "test/out/startzone/beleg_vorher/04_garage.jpg",
+   "luma": 163,
+   "licht": {
+    "modus": "frei",
+    "seite": -0.2,
+    "azimut": 20
+   }
+  }
+ },
+ "buehne": {
+  "satz": "Bühne aus der Annäherung",
+  "kamera": {
+   "hoehe": 7.754,
+   "abstand": 19.61,
+   "azimut": 20,
+   "lichtSeite": 0.9,
+   "rect": [
+    0.296,
+    0.115,
+    0.775,
+    0.78
+   ]
+  },
+  "foto": {
+   "path": "test/out/startzone/beleg_vorher/05_buehne.jpg",
+   "luma": 150,
+   "licht": {
+    "modus": "sonne",
+    "seite": 0.9,
+    "azimut": 20
+   }
+  }
+ },
+ "fuss_kolosseum": {
+  "ort": {
+   "v": 1.138716676591205,
+   "x": 407.0691611706599,
+   "z": -386.4801807092131,
+   "nx": 0.1481996354560634,
+   "nz": 0.9889574652383639
+  },
+  "kamera": {
+   "hoehe": 1.3,
+   "abstand": 3.43,
+   "azimut": -12,
+   "lichtSeite": 1,
+   "rect": [
+    0,
+    0.234,
+    1,
+    1
+   ]
+  },
+  "foto": {
+   "path": "test/out/startzone/beleg_vorher/06_fuss_kolosseum.jpg",
+   "luma": 75,
+   "licht": {
+    "modus": "sonne",
+    "seite": 1,
+    "azimut": -12
+   }
+  }
+ },
+ "fuss_turm": {
+  "ort": {
+   "v": 0.5994366723254284,
+   "x": 415.328072549255,
+   "z": -395.2571484299935,
+   "nx": -0.8940373382607013,
+   "nz": 0.4479924528334379
+  },
+  "kamera": {
+   "hoehe": 1.3,
+   "abstand": 3.43,
+   "azimut": 12,
+   "lichtSeite": 0.62,
+   "rect": [
+    0.075,
+    0.218,
+    0.866,
+    1
+   ]
+  },
+  "foto": {
+   "path": "test/out/startzone/beleg_vorher/07_fuss_turm.jpg",
+   "luma": 155,
+   "licht": {
+    "modus": "sonne",
+    "seite": 0.62,
+    "azimut": 12
+   }
+  }
+ },
+ "fuss_garage": {
+  "ort": {
+   "v": 1.19588198587571,
+   "x": 430.2534412853454,
+   "z": -364.16080012084825,
+   "nx": -0.09226835946330189,
+   "nz": 0.9957341762950346
+  },
+  "kamera": {
+   "hoehe": 1.3,
+   "abstand": 3.43,
+   "azimut": 12,
+   "lichtSeite": 0.99,
+   "rect": [
+    0,
+    0.232,
+    1,
+    1
+   ]
+  },
+  "foto": {
+   "path": "test/out/startzone/beleg_vorher/08_fuss_garage.jpg",
+   "luma": 182,
+   "licht": {
+    "modus": "sonne",
+    "seite": 0.99,
+    "azimut": 12
+   }
+  }
+ },
+ "fuss_buehne": {
+  "ort": {
+   "v": 0.9682500390015104,
+   "x": 501.2861046066805,
+   "z": -452.7929769516659,
+   "nx": 0.6946234499498289,
+   "nz": 0.7193735210443859
+  },
+  "kamera": {
+   "hoehe": 1.3,
+   "abstand": 3.43,
+   "azimut": -12,
+   "lichtSeite": 0.85,
+   "rect": [
+    0.046,
+    0.219,
+    0.836,
+    1
+   ]
+  },
+  "foto": {
+   "path": "test/out/startzone/beleg_vorher/09_fuss_buehne.jpg",
+   "luma": 109,
+   "licht": {
+    "modus": "sonne",
+    "seite": 0.85,
+    "azimut": -12
+   }
+  }
+ },
+ "placeLog": {
+  "startSaum": 0,
+  "instances": 31488,
+  "cells": 52
+ },
+ "dioLicht": null,
+ "fehler_bilder": [],
+ "zeit": {
+  "p50_ms": 34.9,
+  "p95_ms": 53.3,
+  "calls": 227,
+  "tris": 824041
+ },
+ "fussOrte": {
+  "kolosseum": {
+   "v": 1.138716676591205,
+   "x": 407.0691611706599,
+   "z": -386.4801807092131,
+   "nx": 0.1481996354560634,
+   "nz": 0.9889574652383639
+  },
+  "turm": {
+   "v": 0.5994366723254284,
+   "x": 415.328072549255,
+   "z": -395.2571484299935,
+   "nx": -0.8940373382607013,
+   "nz": 0.4479924528334379
+  },
+  "garage": {
+   "v": 1.19588198587571,
+   "x": 430.2534412853454,
+   "z": -364.16080012084825,
+   "nx": -0.09226835946330189,
+   "nz": 0.9957341762950346
+  },
+  "buehne": {
+   "v": 0.9682500390015104,
+   "x": 501.2861046066805,
+   "z": -452.7929769516659,
+   "nx": 0.6946234499498289,
+   "nz": 0.7193735210443859
+  }
+ }
+}
