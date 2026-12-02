@@ -9,6 +9,8 @@ Alles Offene steckt im Sammelauftrag (Hub b661, replies/BRIEF_WSA_KICKOFF_SAMMEL
 Erledigt, Einbau durch WS0 offen: FB Kragen R1 + R1b (wsb/fb-kragen-r1, wsb/fb-kragen-r1b @544249e2: AG1–AG3 r7d; in mibCast alle drei auf r7d, BLOB-sha aktualisieren), IK-Kapseln R1 (für WS1), Meshy-Dioramen Tankstelle/Werkstatt R1 (für später); Messung Prüflink fertig. Lack-Flasche (b653) geliefert 02.12. (R2 in Knete). Reihenfolge (Georg 02.12.): ICON_KNETE_R1 (A+B geliefert und PASS, V-2512/V-2513; HUD-Sitzung baut ein nach BRIEF_HUD_ICON_KNETE_EINBAU_R1, Gate PASS; danach Bilder nach assets/private, Merge-Runde 4) → Bühne Whispering Arches (jetzt dran) → Wally R1 Hybrid (V-2515, #178) (WSB-Kanal 2026-12-02a) → Lorekeeper-Porträt (b654) → Aufkleber- und Anbauplätze (b645) → Strecken-Übergänge R4 (b641) → Flame-Dragster-Bruchteile (b640).
 
 ## WS0 als Nächstes
+- Figuren-Fix Lorekeeper: Pupillen durch geschlossene Lider, k11b-Haut ohne Knete (WSB b654) → kleine Figuren-Sitzung oder Kleinfix Runde 6; danach WSB-Neuaufnahme mit Lidschlag; por_lorekeeper schneiden (HUD-Sitzung).
+- Plato: Antworten q994–q996 abwarten → Scheiben-Briefs (WSA Rooms, Bühnen-/Bot-Sitzung, WSB, WSR).
 - Plato's Dungeon Raid: Konzept R0 als Chip bereit (V-2535); Rückweg → Bildkarte an Georg → Scheiben an WSA Rooms / WS0 / WSB.
 - Startzone aus einem Guss R1 läuft (Umgebungs-Sitzung, ws0/startzone-r1, V-2532): Dioramen heller, Materialcodes am Fuß, Umgebung im Start → danach Bildkarte vorher/nachher an Georg, dann SLICE1.
 - Ladebühne R1 läuft (Bühnen-Sitzung, ws0/ladebuehne-r1, V-2530); danach WSV: vorgerenderte HyperNorm-Schleife (≤ 2 MB) als Lade-Hintergrund aus der echten Engine.
@@ -26,7 +28,6 @@ Erledigt, Einbau durch WS0 offen: FB Kragen R1 + R1b (wsb/fb-kragen-r1, wsb/fb-k
 - q989 beantwortet (A, Librarian privat, plus externe Chats brauchen Zugriff auf 3D-Suche, Props, Slops, Figuren-SSOT, Motion) → Librarian-Brief Gate PASS, Hub b663 (wartet auf Georgs Einfügen bei WSA Asset Librarian).
 
 ## Backlog WS0 (erst bei Bedarf)
-- Slop-Atlanten verkleinern/kacheln/KTX2 (Hänger-Quelle am Start, HN R1c).
 - Aufräumen nach Georgs Ja: hnc-vorher-wt, hnc-alt-wt, hnc-private, buehne-wt-Reste, merge-wt-c nach Runde 5.
 - Himmelsaugen R2 (ehem. b623)
 - Ruf als Fahndungsstufe, Umlackieren, Fluff-Lack (ehem. b647)
