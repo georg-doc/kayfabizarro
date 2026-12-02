@@ -258,9 +258,18 @@ Belege in `WETTER_DESIGN_PASS_R1/h2_himmelsaugen/`:
 - `chemtrail({ from, dir, length, speed, alt })`: eine Flugzeug- bzw. Drohnenspur in 150–250 m. Die Wölkchen entstehen dicht, treiben mit dem Wind, gehen in 30–60 s zu einem Wolkenband auf und verblassen. Der Look ist Cartoon (Licht- und Schattenseite mit harter Stufe, Farben aus der Luft), ein Draw Call. Ereignis `weather:chemtrail`.
 - Beides lässt sich aus Karten bzw. Decks über `window.__kfbWeather` auslösen. Bild: `WETTER_DESIGN_PASS_R1/h3_chemtrail.png` (Band oben am Himmel, Fahrkamera; die Fahrkamera zeigt nur einen schmalen Himmelsstreifen, V-1161).
 
-**Offen für Georg** (höchstens drei Bildfragen, kommt als Hub-Karte über WS0):
-1. Trifft ein gezielter Blitz den Spieler mit Schaden, nur mit Schreck, oder gar nicht?
-2. Tin Foil Hat als Requisit, das man aufsetzt (sichtbar am Kopf), oder als unsichtbarer Perk?
-3. Chemtrails nur aus Karten und Decks, oder auch von selbst am Himmel bei hoher Auffälligkeit?
+**Bildfragen für Georg** (drei Fragen ohne Zahlen, WS0 macht daraus Hub-Karten). Grundlage sind Georgs Worte vom 02.12.: „Blitze des Wetters können den Spieler gezielt verfolgen und treffen, ggf. Tin Foil Hat zum Schutz … Chemtrail-VFX für die Conspiracy-Kontexte und -Decks.“
+1. **Was passiert, wenn ein Blitz FrizzleBob trifft?** Bild: `hafen_blitz.png`.
+   - A: Es tut weh, er verliert dabei etwas.
+   - B: Nur ein Schreck: Er zuckt und qualmt, sonst passiert nichts.
+   - C: Der Blitz schlägt knapp neben ihm ein, nie auf ihm.
+2. **Wie schützt der Tin Foil Hat?**
+   - A: Man sieht ihn auf FrizzleBobs Kopf, und Blitze prallen sichtbar daran ab.
+   - B: Er schützt unsichtbar, wie ein Bonus.
+   - C: Er schützt gar nicht, er ist nur Kostüm.
+3. **Wo tauchen Chemtrails auf?** Bild: `h3_chemtrail.png`.
+   - A: Nur in den Conspiracy-Decks und -Kontexten.
+   - B: In allen Decks, als Wetter-Karte.
+   - C: Auch von selbst am Himmel, ohne Karte.
 
 Spieltext ist noch keiner geschrieben (Englisch als Daten, sobald Georg entscheidet; keine interne Lore im Spieltext).
