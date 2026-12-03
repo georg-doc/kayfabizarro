@@ -1,7 +1,7 @@
 {
   "schema": "kfb.surface-board/2",
-  "revision": "2026-11-28.2",
-  "updatedAt": "2026-11-28T13:38:38.459Z",
+  "revision": "2026-12-03.1",
+  "updatedAt": "2026-12-03T15:05:00Z",
   "owner": "KFB Production Control",
   "syncMode": "LIVE_GITHUB_MAIN",
   "liveSource": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/kfb-hub/current-board.json",
@@ -450,6 +450,11 @@
     }
   ],
   "quickLinks": [
+    {
+      "title": "Dot / WS0 · DIY Garage & personal Dieselpunk Car Park",
+      "summary": "Concept / UNTRIAGED · Spin Legends, vehicle appearance recipes, Fluff, BYOM and existing Garage R3. WS0 issue #182; docs only, not a new game or acceptance gate.",
+      "url": "https://github.com/georg-doc/kayfabizarro/blob/b52f439617ba76bfe1b7326901aac645ac6a2ce9/skills/chat/workflows/KFB_GARAGE_PERSONALIZATION_R1_2026-12-03/CONCEPT_RETURN.md"
+    },
     {
       "title": "WS0 · Reality Remix Full Chat Meta Handoff 22.11.2026",
       "summary": "Direktes vollständig referenziertes Übergabeprotokoll: Vision, 17 Fachbriefings, Game-/License-/Asset-Belege, neuer WS0-Ausführungsauftrag. Draft PR #155, docs only, kein Stage.",
