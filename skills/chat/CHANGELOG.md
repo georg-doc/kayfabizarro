@@ -1,3 +1,9 @@
+## 2026-12-03 · WS0 / DOT CONCEPT INTAKE · DIY GARAGE / VEHICLE PERSONALIZATION R1
+
+**DOCS ONLY / UNTRIAGED.** [Design Bible addendum, source research, implementation proposal and Return](https://github.com/georg-doc/kayfabizarro/blob/b52f439617ba76bfe1b7326901aac645ac6a2ce9/skills/chat/workflows/KFB_GARAGE_PERSONALIZATION_R1_2026-12-03/CONCEPT_RETURN.md) · [owner issue #182](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/182) · [WS0 queue #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7382535484). Georg: personal Dieselpunk car park, cosmetic material/decal/attachment/FX edits, Frankenstein/BYOM, Fluff crafting and shared personal worlds; Pull don't gate. Preserve 29.11 Garage R3 (monitor, hero shots, Golden Rise/beam); optional tactile workbench. Same appearance recipe across mode-owned physics, no second owner. Spin Legends: 9 screenshots, no code/license/play audit; public benchmark links in Return. Stem @7fefb3addfbc5745ec8ad10409471d217bab353f unchanged. 12 planned NOT_RUN, 0 runtime/browser/CI, no Stage/Live/merge or actual dispatch. Dot-specific Bible path not resolved; this is the linked intake. Next WS0 checks R3 and proves one real Crimson tint + attachment + save/reload + unchanged drive.
+
+---
+
 ## 2026-12-01 · EMBERWICK / FAL MCP · WS0 workflow research R1
 
 - [Full audit, source evidence, model/setup/cost comparison, KFB transfer and execution brief](https://github.com/georg-doc/kayfabizarro/blob/b8732fc126e144b27c3e76e8d346a659aa79a1a4/skills/chat/workflows/KFB_WEB_DESIGN_ORCHESTRATION_R0_2026-11-30/EMBERWICK_FAL_WORKFLOW_R1.md); main router updated. Actual source blob decoded: 168 modules, native WebGL2, 15 room definitions, 202 MP3 blocks, no LICENSE in root. One-day claim and exact fal workflow/cost not independently reproducible; no playthrough.
