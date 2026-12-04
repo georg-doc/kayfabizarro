@@ -399,3 +399,44 @@ Diese Prüfschritte sind interne technische Milestones, keine getrennten Webseit
 WS0/aktiver Gameplay-, Resident- und WorldBuilder-Owner prüft die realen Module/Head und beweist innerhalb einer bestehenden Spielwelt **ein soziales Gruppenprojekt aus drei bereits vorhandenen NPCs, das als Konsequenz einer echten Karten- oder Weltereignis-Begegnung eine sichtbare und persistente Weltänderung bewirkt**. Ohne zweite Simulations-Engine, neue Figurenfamilie oder fingierte Revolution als geskriptete Vorführung.
 
 **RETURN R10:** Vollständiger Georg-Originaltext separat, Kommentare additiv. Docs-only; 0 Runtime-/Browser-/CI-/Dauerlauf-/Multiplayer-Tests. Kein Stage/Live, kein Merge. Die 24–48h-Fähigkeit ist ein aspiratives Ziel, nicht umgesetzt oder verifiziert.
+
+---
+
+## 2026-12-04 · Addendum R11: Selbstorganisierte Institutionen, NPC-Minigames und belebte Alltagswelt
+**GEORG PRIMÄRQUELLE, UNVERÄNDERT:** [GEORG_VERBATIM_INSTITUTIONS_EMERGENT_GAMES_2026-12-04.md](./GEORG_VERBATIM_INSTITUTIONS_EMERGENT_GAMES_2026-12-04.md). Diese Abschnitte sind ausdrücklich **ASSISTENTEN-KOMMENTARE/PROPOSALS**, keine kanonische Umformulierung des Wortlauts und keine schon umgesetzten Gameplay-Features.
+
+### 1 · Vom Zweierbündnis zum selbstverwalteten Stadtstaat — GEORG DIRECTION
+Schon zwei NPCs können gemeinsame Anliegen entdecken und einen Verein oder ein lose organisiertes Projekt gründen. Drei oder mehr können aus Interessen, Card-Weltwissen, Beruf, Bedürfnissen und Erfahrungen heraus Institutionen, eigene Regeln, Zeitungen, Banken, Stadtstaaten oder Gegenbewegungen entwickeln. Es gibt **keine vorgegebene Organisationsleiter**; auch kleine Initiativen, Zerfall, Fluktuation, Streit oder Rivalität sind gültige Ergebnisse. Die soziale Veränderung soll in Tätigkeiten, Zeichen, Gebäuden, Orten und alltäglichem Verhalten sichtbar werden, nicht bloß als Zahl im Dialogprofil.
+
+### 2 · Semantische Projektbildung statt Bank-Quest — GEORG-BEISPIEL / PROPOSAL
+Ein NPC-Verbund kann echte Deck-Cards zu Geldschöpfung interpretieren, auf die Idee einer eigenen Bank kommen, ein vorhandenes Bankgebäude aus dem Asset-Bestand suchen, mit der bestehenden Fluff-Ökonomie bauen und anschließend Gegenentwürfe erfinden. **Beispiel, keine verpflichtende Bank-/Bitcoin-Spielmechanik**. Die NPC-Aussage „Zentralbanksystem ist ein Ponzi-Scheme“ wäre eine Haltung/Behauptung *einer Figur innerhalb der KFB-Fiktion*, **kein durch das Spiel objektiv bewiesener wirtschaftlicher Befund**. Das Projekt kann durch Machtbeziehungen und institutionellen Widerstand scheitern, umgestaltet werden oder andere Gruppen inspirieren. Für glaubwürdige Projekte braucht es zunächst nur: Ziel, mögliche Aktionen, zulässige Ressourcen, Kollaboration, Eigentums-/Zugangsrechte, nachvollziehbare Welt- und Erinnerungseffekte.
+
+### 3 · Machtkonflikte ohne vorprogrammierte Revolution — GEORG DIRECTION
+Wachsende Organisationsfähigkeit kann institutionelle Reibungen mit dem bestehenden Kontrollapparat erzeugen, bis hin zu Machtfragen, Aufständen, Umsturz und dauerhaften Veränderungen, **wenn das aus den Handlungen folgt**. Georgs Beispiel von Bewohnern mit Mistgabeln und Fackeln vor King Kayfabians Burg beschreibt einen möglichen Cartoon-Ausgang, keinen beauftragten Aufstandslevel. KFBs satirische Machtverhältnisse bleiben erzählerische Ausgangsbedingungen, nicht automatisch mathematisch siegreiche Fraktionswerte. Die wenigen Kontrollfiguren dürfen Einfluss über vorhandene Institutionen und Medien entfalten; genau diese Abhängigkeiten sind spielerisch veränderbar.
+
+### 4 · NPCs erfinden Spiele aus vorhandenen Regeln — GEORG DIRECTION
+Spieler und NPCs können Basisobjekte, Orte und vorhandene Game-Module zur Entdeckung eigener Spielregeln verwenden. Eine örtliche Kickoff-Variante ist ein Beispiel; das von Georg beschriebene gegenseitige „Hacken der gehackten Systeme“ ist **fraktale Rückkopplung**, keine buchstäbliche Code- oder Sicherheitsumgehung. Das Ziel ist verhandeltes, selbstorganisiertes Regelspiel: Spieler/NPCs nutzen gleiche angebotene Aktionen, reagieren aufeinander, verändern Aufgaben/Ziele und können sich in der Folge auf neue Regeln einigen. Regeln eines lokalen Minigames sind **soziale Konventionen innerhalb der Simulation**, während Physik, Spielaktionen, Permissions und Save-Kontrakte der übergeordneten Engine stabil bleiben.
+
+### 5 · Potenziell jedes belebte Wesen als Akteur — GEORG DIRECTION
+Kreaturen und animierte Pflanzen dürfen als Charaktere mit charakteristischer Reaktion und eigener Interaktionsdynamik aufgefasst werden. **Kein LLM-Gehirn für jeden Grashalm.** Kleine gemeinsame Agenten-/Interaktionsfähigkeiten reichen für einfache Wesen aus, etwa Wahrnehmen, Erinnern von Wiederholung, Hüpfen, Fliehen, Aggro, Neugier, Mitspielen, Verfolgen oder Sich-Zurückziehen. Georgs Pilz kann nach einem Kick reagieren, später zum Fußballpartner werden oder aufgrund anderer Erfahrungen feindselig bleiben. Ein belebter Prop soll auch ohne ausgefeilte Dialoge in die bestehenden Bewegungs-/Kollisions-/Aggro-/Gruppenregeln eingebunden sein können; bloße unbelebte Deko wird dadurch nicht automatisch zum Resident.
+
+### 6 · KISS-Komposition für Institutionen und Spiele — ASSISTENTEN-PROPOSAL
+- **Actors:** dauerhafte ID, Fähigkeiten/Aktionsverben, Dispositionen, Card-Wissen, Beziehungen, Bedürfnisse, Erinnerungsereignisse.
+- **Groups:** Mitglieder, geteiltes Vorhaben, Regeln, Ressourcen, Treffpunkt, individuelle Zustimmung/Ausstieg und gruppenbezogene Aktivitätsliste.
+- **Artifacts:** vorhandene Card-Refs, Prop-/Gebäude-IDs, Place-Rezepte, Assets und von WorldBuilder validierte Änderungen.
+- **Local games:** Zielobjekt, Teilnahme-Einladung, Aktionen, Beobachtung einer physikalischen/sozialen Erfolgsbedingung; Regelverhandlung zwischen Teilnehmern.
+- **World results:** sichtbare Änderungen, Aktivitäten und kompaktes Living Memory, die Save/Reload und Player-Takeover überstehen.
+Diese Rubriken beschreiben **mögliche Felder/Seams**, keine neue Game-Engine, kein neuer fraktionaler Master und keinen Anspruch, dass die aktuellen KFB-Module bereits alle Kommandos liefern.
+
+### 7 · Vorkonfigurierte Starterbausteine, offene Ergebnisse — PROPOSAL
+Statt alle Regeln und Spielarten automatisch synthetisieren zu wollen, zunächst wenige kombinierbare *Aktionsbausteine* belegen: `invite`, `join`, `proposeGoal`, `gather`, `place`, `kick`, `react`, `observeOutcome`, `remember`. Die **Beziehungen der Bausteine** ermöglichen unerwartete Spiele und Institutionen. Ein bestehender Card-/Prop-/NPC-/Fluff-/Kickoff-Consumer sollte diese Aktionen validieren. Ziel ist kein voller unabhängiger Regel-Interpreter oder autonomes Programmieren von Spiellogik für den MVP.
+
+### 8 · Ein produktiver Nachweis und offene Fragen — PROPOSAL
+Ein realer bestehender kleiner Actor/Creature mit `kick → reaction`, zwei vorhandene Bewohner und ein vorhandener spielbarer Prop auf einer echten Game-Bühne. Bewohner entdecken ein gemeinsames Ziel, vereinbaren eine einfache Aktivität und reagieren individuell auf ein Ergebnis; danach hinterlassen sie eine kleine persistente Änderung (z. B. Prop-Position oder wiederkehrende Treffpunkt-Aktivität). Prüfen: identische physikalische Interaktion für Spieler und NPC, nachvollziehbare Entscheidung, Save/Reload, keine zweite Simulationsinstanz. Weitere Projekte wie Bank, Stadtstaat, gehostete Gesellschaft, Kickoff-Regelvarianten und Revolte sind **DEFERRED**, nicht als schon funktionsfähige Module ausgegeben.
+
+**Fragen für Fortsetzung (nicht vorentschieden):**
+1. Können Gruppen ihre selbst vereinbarten Regeln **gegen neue Mitglieder** durchsetzen, oder muss jede Teilnahme und jede Regeländerung individuell ausgehandelt werden?
+2. Soll ein in der Welt neu erfundenes Minigame automatisch als **wiederverwendbares Rezept** im Almanach/World-Recipe erscheinen, sodass Spieler und andere NPCs es an anderen Orten erneut aufbauen können?
+3. Welche kleinste **soziale Motivation** reicht aus, dass ein NPC aus Eigeninitiative ein Spiel startet statt nur eine Aufgabe zu erfüllen: Langeweile, Rivalität, Zuneigung, Neugier, Zugang zu Ressourcen oder etwas anderes? Mehrere Motive dürfen nebeneinander bestehen.
+
+**RETURN R11:** Georg-Eingabe separat wörtlich gespeichert und überprüft; Changelog additiv kommentiert. **0 Runtime-, Browser-, CI-, NPC-Gruppen- oder Minigame-Tests**; kein Stage/Live, keine GitHub-Merges. **Ein nächster Gate:** bestehender Gameplay-/Resident-Owner implementiert oder belegt im aktuellen Spiel einen kleinen `kick/react → gemeinsame Aktivität → persistente Weltänderung`-Loop auf echten vorhandenen Actors und Props.
