@@ -279,3 +279,36 @@ Auf dem aktuellen Game-Owner einen echten vorhandenen Character + POI/World-Seed
 - Dieses Addendum folgt R1–R6, verändert keine früheren Georg-Originaltexte und setzt keine neuen Stilregeln.
 
 **RETURN R7:** Docs-only. GitHub-Original eingelesen und als separate Datei zurückverifiziert, kommentierter Changelog additiv. **0 Runtime-, Browser-, CI-, NPC-Konflikt-, Multiplayer- oder Agentenspieltests.** Keine Stage/Live-Promotion, kein Merge. **Genau ein nächster produktiver Schritt:** WS0/aktiver Gameplay-Owner verifiziert reale Player-Control-/POI-/Save-Interfaces und baut einen kleinen `AUTO → MANUAL → AUTO`-End-to-End-Test mit einem vorhandenen Charakter im bestehenden Spiel.
+
+---
+
+## 2026-12-04 · Addendum R8: Autoplay ohne Wunsch-Rollback, vierte Wand und Rollenrebellion
+**GEORG VERBATIM:** [GEORG_VERBATIM_AUTOPLAY_AGENCY_FOURTH_WALL_2026-12-04.md](./GEORG_VERBATIM_AUTOPLAY_AGENCY_FOURTH_WALL_2026-12-04.md). Die Originalaussage bleibt unverändert. Alle folgenden Unterpunkte sind ausdrücklich **ASSISTENTEN-KOMMENTARE/PROPOSALS**, keine neuen fertigen Spielverträge.
+
+### A · Spielerfigur als eigenständiger Akteur — GEORG DIRECTION
+Autoplay soll aus derselben konsistenten emergenten Logik wie bei NPCs echte Entscheidungen ableiten. Rabbit Bot kann Beziehungen, Kartenübergaben, Konflikte, Allianzen, Wege und Handlungen selbst bestimmen; Spieler darf jederzeit die Kontrolle zurücknehmen. **Kein nachträglicher Wunsch-Rollback allein weil die autonome Figur etwas Unerwünschtes getan hat.** Das Risiko und die nicht vollständig kontrollierte Konsequenz sind ein gewünschter Spielreiz. Diese Aussage verbietet nicht technische Recovery nach Bugs, beschädigten Saves oder unzulässigen/unerlaubten Welt-Mutationen: solche Sicherheits- und Integritätsfälle sind eine andere Kategorie als Reue über eine regelkonforme Entscheidung.
+
+### B · Kontinuität zwischen Player-Mode und NPC-Mode — PROPOSAL
+Ein übernommener oder autonom laufender Rabbit Bot benötigt dieselbe stabile Actor-Identität, das gleiche Weltgedächtnis und denselben Ereignisverlauf wie im direkten Modus. Ein Kontrollwechsel darf keine neue Persönlichkeit erzeugen und keine fremden Karten unbemerkt in den Spieler-Almanach übertragen. Der Akteur kann sich sein autonomes Handeln erinnern und dies später gegen/mit dem Spieler kommentieren. **Autonome Agency ist keine Teleport-/Script-Sequenz und nicht bloß eine Fassade von zufälligen Dialogen.**
+
+### C · Vierte Wand und Kayfabe — GEORG DIRECTION + PROPOSAL
+Georg nennt den **Bruch der vierten Wand** ausdrücklich als passendes KFB-Stilmittel. Figuren können über Spieler, eigene Rollen, NPC-/Avatar-Kontrollwechsel und ihre dramaturgische Besetzung sprechen. Die Schauspieler-/Wrestling-Analogie: Eine Rolle wird ernst genommen, aber Rolle und Individuum sind nicht identisch. **Nicht alle Figuren müssen permanent Meta-Kommentare abgeben**; Wirkung braucht Timing, die Persönlichkeit der Figur und konkrete Ereignisse. Eine Meta-Reaktion soll möglichst aus einem tatsächlichen Geschehnis gespeist werden, nicht aus austauschbaren KI-Gags.
+
+### D · Rollenwandel und Rebellion — GEORG DIRECTION
+Ein NPC kann mit eigenständiger Persönlichkeitsentwicklung seine Rolle als „böses Red Monster“ oder „liebe Farmerin“ ablehnen. Dadurch können Motivation, Beziehungen, Aktivitäten, Aufenthaltsorte und Erscheinungsbild verändert werden. Diese Rollen sind Beispiele, **keine Pflicht-Storylines**. Anfangsrolle/Archetyp, gegenwärtige persönliche Haltung, gegenwärtige Beschäftigung und soziale Zuschreibung sollten modellseitig unterscheidbar bleiben. Ein Charakter muss auch gegen die Erwartungen der Spieler und des ursprünglichen World-Seed-Profils handeln dürfen, solange er die gemeinsame Sandbox-Logik beachtet.
+
+### E · Materielle Selbstdarstellung durch bestehende Module — PROPOSAL
+Props, Wearables, Accessoires, Kleidung und Fluff-Alchemie können der NPC-Selbstdarstellung dienen. Beispielsweise baut ein Bewohner einen neuen Hut und passt sich der lokalen Mode bzw. einem Biom an. Das ist ein illustrativer Fall, kein Hut-Crafting-Featureauftrag. Bestehende Inventory-/Appearance-/Rigging-/Fluff-/God-Mode-/World-Owner wiederverwenden; Asset-Fit, stabile Anker, Animation, Rechte und Save/Reload prüfen. Selbstdarstellung kann ein persistentes, sichtbares Resultat seiner Welt- und Persönlichkeitsänderung sein.
+
+### F · Trennung zwischen Worldview, Rollenmodell und Kamera-/Performance — PROPOSAL
+Die dramaturgische Performance kann vierte-Wand-Kommentare und Rollenkonflikte inszenieren, darf aber die persistente NPC-Weltlogik nicht stillschweigend überschreiben. Empfohlene Zustandsaspekte als **konzeptionelle Felder**: `actorId`, `publicRole`, `selfConcept`, `currentGoals`, `worldviewCardRefs`, `relationships`, `appearanceRecipe`, `recentAgencyEvents`, `currentController`. Diese Namen sind keine behaupteten bestehenden APIs. Der Player-Avatar darf in AUTO weiterlernen; der manuelle Spieler steuert danach dieselbe Figur weiter.
+
+### G · Fragen für den nächsten Konzeptdialog — OFFEN
+1. **Rollenbewusstsein:** Hat jeder Resident prinzipiell die Möglichkeit, seine Besetzung in KFB und die Zuschauer-/Spielerposition zu erkennen, oder ist das eine individuelle Erkenntnis, die aus konkreten Ereignissen erwachsen kann? Keine permanente Meta-Erklärpflicht.
+2. **Autonome Langzeitkonsequenzen:** Darf der Rabbit Bot während Autoplay aus eigener Entscheidung in eine andere Deckwelt umziehen, eine feste Beziehung aufbauen oder ein längerfristiges Projekt beginnen, sodass der Spieler beim Zurückkehren eine erheblich veränderte persönliche Situation vorfindet?
+3. **Rollenwechsel sozialer Realität:** Wenn eine Farmerin ihre Rolle ablehnt, wie reagieren andere Bewohner und die Institutionen ihrer Welt? Kann deren Beharren auf dem alten Rollenbild selbst zum emergenten Konflikt werden?
+4. **Zuschauermodus:** Soll die Kamera lediglich das tatsächlich geschehende Spielgeschehen wechselnd beobachten, oder darf eine bestehende Inszenierungsschicht Situationen filmisch auswählen und montieren, ohne die Simulation oder Ereignisfolgen umzuschreiben?
+
+### H · Kleinster produktiver Test und Return
+Bestehender aktiver Game-Owner prüft einen realen Actor unter `MANUAL → AUTO → MANUAL`: derselbe Actor führt im Autoplay eine zulässige, aber nicht vom Spieler ausdrücklich vorgegebene Interaktion durch; das Ereignis bleibt nach Übernahme und Save/Reload bestehen; ein vorhandener NPC/Chatter-Consumer kann darüber referieren. Keine simulierte Undo-Schaltfläche und keine neue Actor-/Dialog-Runtime. Als spätere Erweiterung Rollenwandel + Appearance-Rezept an echten Assets testen.
+**RETURN R8:** docs-only; Verbatim und Kommentar getrennt. 0 Runtime-/Browser-/CI-Tests, keine Stage/Live-Promotion, kein Merge. **Ein nächster Gate:** bestehender Gameplay-/NPC-Owner verifiziert aktuellen Actor-Control- und Persistenzpfad und testet eine einzige fortbestehende autonome Entscheidung nach Spieler-Takeover.
