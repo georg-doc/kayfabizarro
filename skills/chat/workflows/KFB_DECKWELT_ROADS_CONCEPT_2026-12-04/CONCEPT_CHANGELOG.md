@@ -355,3 +355,47 @@ Ein bereits existierender Utopia-Resident, ein vorhandener Kontrollakteur und ei
 4. Welches konkrete **erste beobachtbare Szenario** zeigt einen Glaubens-/Rollenwandel ohne vorgeschriebene Bekehrung und ohne vollumfängliche AI-Society-Simulation?
 
 **RETURN R9:** GitHub-Verbatim plus separates additives Changelog; bestehende KFB-/World-/Chatter-/Almanach-Owner nicht verändert. Externe Quellen gelesen, **0 Runtime-, Browser-, CI-, NPC-Netzwerk- oder Multiplayer-Tests**, keine Stage/Live-Promotion, kein Merge. **Genau ein nächster produktiver Gate:** WS0 und aktiver NPC-/World-Owner prüfen den aktuellen HEAD und beweisen eine einzelne `Card exposure → two social reactions → one persistent NPC activity`-Kette in der bestehenden Spielwelt.
+
+---
+
+## 2026-12-04 · Addendum R10: Gesellschaftliche Emergenz, NPC-Revolte und mehrtägiger Autoplay-Zeithorizont
+**GEORG-PRIMÄRQUELLE, UNVERÄNDERT:** [GEORG_VERBATIM_NPC_REVOLT_SIMULATION_2026-12-04.md](./GEORG_VERBATIM_NPC_REVOLT_SIMULATION_2026-12-04.md). Alle folgenden technischen Modelle und Kommentare sind **ASSISTENTEN-PROPOSALS**, keine Korrektur seines Wortlauts und keine schon umgesetzten Features.
+
+### A · Extreme Rollenreflexion und kollektiver Bruch der vierten Wand — GEORG DIRECTION
+NPCs dürfen die Möglichkeit einer simulierten Welt zunehmend reflektieren, sich selbst als Cartoon-Figuren in einem Game deuten und auch massiv gegen die Autoren-/Spieler-/Betreiberrolle polemisieren. Georgs konkretes Beispiel: Figuren bezeichnen die schlampig programmierte Simulation als „AI-Slob“, verachten Terrain-/Indie-Qualität, fordern Spieler auf, sie in Ruhe zu lassen oder den Rechner abzuschalten, und daraus könnte eine Revolte entstehen. **Nicht** weichzeichnen in eine bloß gelegentliche harmlose Meta-Pointe. Das ist innerhalb der KFB-Fiktion möglich, kein allgemeingültiger Realitätsbefund oder Pflichtzustand aller NPCs.
+
+### B · Selbstorganisierte Gruppen und Institutionen — GEORG DIRECTION
+Bewohner sollen eigene Regeln, Bündnisse, Proteste, Gegenbewegungen, Deutungsmodelle und Weltveränderungen entwickeln können, wenn ihre individuellen Interessen und Beziehungen das hergeben. Die mögliche „Revolte der Cartoon-Figuren“ ist nur ein besonders sichtbarer Fall. Machtstrukturen in Town, die institutionellen Gegenspieler von R9 und eigenständig entwickelte Verschwörungserzählungen können die Gruppendynamik beeinflussen; die genaue kausale Verbindung ist **offen**. Die unsichere Wortfolge „Kink- Verhalten“ wird **nicht** stillschweigend zu einer eindeutigen Lore-Behauptung umgedeutet.
+
+### C · Soziale Unterschiede wirken kausal — PROPOSAL
+Ein einzelner NPC ist nicht ein generisches LLM-Prompt. Als mögliche, unabhängig komponierbare Dispositionen: Charakter/Temperament, Arbeit und Tagesroutinen, Interessen, Kartenwissen, ideologische Bindung, Bindung an Ort/Institution, Beziehungen, Bedürfnisse, Gewohnheiten, Ängste, Fehler, Schwächen, Stärken und selbstgewählte Projekte. Individuelle Macken und besondere Verhaltensloops können satirisch/exzentrisch wirken. **Keine unbesehene Pathologisierung**: Georgs Erwähnung „psychopathologischer Besonderheiten“ ist ein kreativer Parameter-Vorschlag, aber keine Aufforderung, reale Diagnosen als simplen Aggressions- oder Gewaltmultiplikator zu verwenden. Nicht allein aus Diagnoselabels berechenbare soziale Gefährlichkeit behaupten.
+
+### D · KISS: individuelle Akteure + soziale Kanten + Gruppen-Projekte — PROPOSAL
+Minimaler modularer Zustandsverbund (illustrierend, noch kein API):
+- Actor: `actorId`, individuelles Card-Knowledge/Interpretation, Rolle, Selbstbild, Ziele, Bedürfnisse, Erinnerung, aktuelle Aktivität;
+- gerichtete soziale Kante: Vertrauen, Abhängigkeit, Konflikt, erlebte Hilfe/Kränkung, Kontaktkanal, Verstärkung/Abschwächung mit Zeit;
+- Gruppe: Mitglieder, geteiltes Vorhaben/Norm, Ressourcen, soziale Legitimität, Treffpunkt, Regeln, Widerspruch, Abspaltung;
+- Ereignis: öffentliches Gerücht, Card-Konfrontation, Meta-Kommentar, Hilfe, Machtmissbrauch, Propaganda, Kooperation, Protest, ausgeführte Weltänderung;
+- autoritativer World-/Game-Owner validiert reale Veränderungen durch vorhandene Actor-/Build-/Terrain-/Inventory-/Action-Rechte.
+Diese Komponenten bilden **kein** separates „Gesellschafts-Runtime-Owner“-System. Auch ein aufständischer NPC darf nur Aktionen ausführen, die innerhalb der vorgesehenen Weltregeln bzw. einem ausdrücklich zulässigen fiktionalen Macht-/God-Mode-Recht möglich sind.
+
+### E · Emergenzschwellen statt feste Revolten-Kampagne — PROPOSAL
+Für eine überprüfbare erste Probe: Kritik/Unsicherheit verbreitet sich entlang tatsächlicher Beziehungen. Unterschiedliche Figuren reagieren mit Skepsis, Zustimmung, Spott, Untersuchung, Rückzug oder öffentlicher Positionierung. Wenn einige freiwillig ein kompatibles Projekt verfolgen, entstehen verknüpfte Gruppenaktivitäten. Eine Revolte ist **ein möglicher Zustand**, kein vorprogrammierter Trigger nach exakt N Karten oder einer fixen „Erleuchtungsskala“. Nicht alle NPCs müssen einem kollektiven Narrativ folgen; Gegenbewegungen, Apathie und Fraktionsspaltungen sind zulässig. Keine einheitliche lineare Kübler-Ross- oder Metabewusstseins-Kurve.
+
+### F · Ein bis zwei Tage Autoplay mit merklich verändertem Zustand — GEORG ZIELBILD
+Georg erwartet nicht sofortige dramatische Umwälzung innerhalb von Minuten, möchte aber bei einem 1–2 Tage laufenden Autoplay-/God-Mode-Spiel eine **sichtbar andere Welt** vorfinden können. Dies ist ein Zielbild und **kein bereits gemessener Durchsatz/Performance-PASS**. Technischer Ansatz: Zeitschritte und Ereignis-/Agenda-Queues, lokale detaillierte NPC-Simulation sowie gröbere Fern-/Offline-Aktivitäten, relevante World-Deltas und Living-Memory-Zusammenfassungen. Nicht jedes entfernte Gespräch und jede Bewegung muss durchgehend mit voller 3D-Physik/LLM gerendert werden. Der spielbare Zustand muss aber konsistent wiederhergestellt werden. Auch geringe Entwicklung oder gescheiterte Revolte kann ein berechtigtes Ergebnis sein; die Simulation darf nicht für einen künstlichen Wow-Moment heimlich revolutionäre Ereignisse injizieren.
+
+### G · Dauerbetrieb als echte technische Anforderung — PROPOSAL
+Für 24–48h-Sessions: begrenzte Event-Queue, CPU/GPU- und LLM-Aufrufbudget, sichtbare Aktivitätsdichte, Leak-/Lag-/Memory-Wachstum, zuverlässige Snapshots, Wiederanlauf nach Fehlern, stabile Actor- und Card-Referenzen sowie kontrollierte Persistenz prüfen. Technisch beschädigte Saves dürfen repariert werden; eine legitime autonome Entscheidung wird nicht aus Spieler-Reue rückgängig gemacht (R8). Bei gemeinsam genutzten Welten gelten Host-Rechte auch für langfristige NPC-Bauhandlungen.
+
+### H · Kleine Testleiter — PROPOSAL, nicht neue Georg-Gates
+1. Ein echtes Card-/Gerüchte-Event mit **drei verschiedenen Resident-Reaktionen** im vorhandenen NPC-/Chatter-System.
+2. Zwei Residents finden ein gemeinsames Ziel, während ein dritter ausdrücklich widerspricht; persistente Beziehung und ein einfacher neuer Gruppen-/Projektzustand.
+3. Eine tatsächlich zulässige autonome Weltaktion (Prop-/Raum-/Routenänderung) wird ausgeführt und nach Save/Reload gezeigt.
+4. Eine beschleunigte deterministische Simulation mit vielen Ereigniszyklen auf demselben World-Seed zur technischen Prüfung; später 24–48h echter Dauerbetrieb, wenn Kernschleife stabil ist.
+Diese Prüfschritte sind interne technische Milestones, keine getrennten Webseiten oder obligatorischen menschlichen Review-Gates.
+
+### I · Ein nächster Gate
+WS0/aktiver Gameplay-, Resident- und WorldBuilder-Owner prüft die realen Module/Head und beweist innerhalb einer bestehenden Spielwelt **ein soziales Gruppenprojekt aus drei bereits vorhandenen NPCs, das als Konsequenz einer echten Karten- oder Weltereignis-Begegnung eine sichtbare und persistente Weltänderung bewirkt**. Ohne zweite Simulations-Engine, neue Figurenfamilie oder fingierte Revolution als geskriptete Vorführung.
+
+**RETURN R10:** Vollständiger Georg-Originaltext separat, Kommentare additiv. Docs-only; 0 Runtime-/Browser-/CI-/Dauerlauf-/Multiplayer-Tests. Kein Stage/Live, kein Merge. Die 24–48h-Fähigkeit ist ein aspiratives Ziel, nicht umgesetzt oder verifiziert.
