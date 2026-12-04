@@ -124,3 +124,40 @@ Georg berichtet von ungefähr **200 Dropbox-Dateien** unter/um eine `Storytellin
 Eine **einzige echte 2×2-Deckseite** aus kanonischem PDF/Registry nehmen und Originalreihenfolge, visuelle Anschlussstellen, semantisch begründetes Neuarrangement und eine tatsächliche NPC-/Almanach-Reaktion nachweisen. Zugleich ein einziges Paar nah/verwandt oder bewusst gegensätzlich bewerteter Deck-Welten anhand vorhandener Card-Daten verknüpfen, ohne zuvor WFC, einen neuen Atlas oder ein Writer's-Room-System zu implementieren. Beweis zunächst aus echtem Card-Source-Material in vorhandener UI/Game-Testbühne; keine extern neu gezeichnete Akzeptanzseite.
 
 **Return-Ergänzung R3:** Dokumentation und Querverweise, keine Runtime-, Deck-, Card- oder Dropbox-Mutation. 0 Tests / 0 Screenshots / 0 Stage- oder Live-Verifikation. Aktive Receiving-Owner für Almanach, WorldBuilder, ChatterBox und After Dawn bleiben vor Umsetzung zu verifizieren. **Ein nächster Gate:** WS0/Astra isoliert eine echte 2×2-Seite und führt einen kleinsten End-to-End-Card-/NPC-/Almanach-Test in bestehenden Modulen durch; Dropbox-KB bleibt ein gesonderter, nachfolgender Quellen-Inventarisierungsschritt.
+
+---
+
+## 2026-12-04 · Addendum R4: Player World Rearrangement / diegetischer Welt-Editor
+**VERBATIM:** [GEORG_VERBATIM_PLAYER_WORLD_REARRANGEMENT_2026-12-04.md](./GEORG_VERBATIM_PLAYER_WORLD_REARRANGEMENT_2026-12-04.md). Georg berichtet von früher bereits diskutierter, nicht weitergeführter Idee; seine aktuelle Eingabe ist die maßgebliche Primärquelle. Nachfolgend **ASSISTENTEN-KOMMENTARE / PROPOSAL**.
+
+### 1 · Autorisierte kreative Richtung — GEORG DIRECTION
+Der Spieler soll die Reihenfolge und Nähe von Deckwelten selbst verändern können, also Grenzen, Regionen und Deck-Nachbarschaften neu konfigurieren. Die Welt ist in diesem Sinne ein rearrangierbares Infinite Canvas. Eine persönliche Startwelt kann Lieblingsdecks, selbst gestaltete Regionen und per Terraforming geschaffene Objekte integrieren. Sie soll mit geringem Aufwand **durch Aktionen innerhalb des Spiels** editierbar, speicherbar und später mit Freunden/Community teilbar sein. Ziel ist eine offene, hackbare Welt, in der auch stark unterschiedliche Genre-Spielweisen möglich sind, etwa der von Georg genannte blutige Dungeon Crawler oder eine Vocal-Tanzparade, soweit rechtlich und technisch zulässig. Diese Beispiele sind **keine zwei konkreten zu implementierenden Spielmodi**, keine neue stilistische Einheitsnorm und keine Freigabe sämtlicher denkbarer importierter Assets.
+
+### 2 · Abgrenzung: keine zweite WorldBuilder-Engine — PROPOSAL
+Der vorhandene WorldBuilder / Game Owner bleibt zuständig. Hier wird nur die Anforderung ergänzt, dass Spieler die **Weltkonfiguration** manipulieren können. Vorschlag für eine mehrschichtige Bearbeitung:
+- **Topologie / Beziehung:** Deck-/Zonen-Nachbarschaft sowie Portale und Road-/Gutter-Highway-Anschlüsse umstecken.
+- **Räumliche Gestaltung:** Gelände, Biome, Farben, Props, selbst erstellte Objekte und NPC-/POI-Platzierungen im Rahmen der bestehenden Systeme verändern.
+- **Semantische Komposition:** Lieblingskarten/Decks, narrative Nachbarschaften und bewusste Kontraste kombinieren; Umordnung darf neue Begegnungen auslösen, **nicht** Card-Originalquellen überschreiben.
+- **Spieler-Eigentum / Sharing:** benannte persönliche Welten, versionierbare World-Recipes, persönliche Startpunkte, teilbare Presets und später gehostete Instanzen.
+
+Die drei Begriffe **Weltrezept**, **Spielstand** und **geteiltes Exportpaket** müssen getrennt bleiben. Ein World-Recipe kann einen Seed, stabile `deckId`-/Asset-Refs, semantische Nachbarschaften, Terrain-/Biome-Parameter, Transformations-/Placement-Deltas, Road-Graph und Versionsangaben enthalten. Das ist zunächst ein **Schemavorschlag**, keine bewiesene existierende Save-API.
+
+### 3 · Diegetisch statt Admin-Editor — PROPOSAL
+Die Welt wird über spielbare Handlungen arrangiert: Card-/Deck-Reihenfolge verändern, eine Region ziehen/verschieben, ein Tor/Portal anschließen, eine Route durchqueren, ein Objekt bauen oder einen Landschaftsabschnitt terraformen. Für größere Eingriffe kann ein optionales präzises Werkzeug nötig sein; es darf aber nicht der alleinige Zugang sein. Sofortige sichtbare Vorschau, Undo/Redo, Speicherstände und reproduzierbare Änderungen ermöglichen Experimentieren ohne unbeabsichtigten Verlust. Der Creator-Modus bleibt freiwillig; Spieler dürfen auch nur erkunden und sammeln.
+
+### 4 · Konsequenzen statt kosmetischer Weltkarte — PROPOSAL
+Das Verschieben einer Zone soll mehr als eine Miniatur auf einer Karte verändern können: befahrbare Verbindungen, Begegnungswahrscheinlichkeiten, Deck-Nachbarschaft, Biome-/Wetterübergänge und NPC-Reiserouten können sich mitverändern. **Aber:** Ein geänderter Nachbarschaftsgraph darf keine laufenden Autos/NPCs in unpassierbares Terrain setzen und keine Quest- oder Save-Referenzen still zerstören. Bestehende Weglogik aus R1 bleibt organisch geschwungen, keine eckigen Straßen und kein verpflichtendes sichtbares Hex-Raster. Vor dem Commit eines großen Eingriffs ist ein spielbarer Connectivity-/Collision-Check sinnvoll. Player-made Weltkomposition schlägt WFC-/„gute Nachbarschaft“-Defaults, soweit technische Mindestbedingungen erfüllt sind.
+
+### 5 · Spielerautonomie / Sandbox-Grenzen — PROPOSAL
+Der Spieler darf das Spiel möglichst weit verändern und vorhandene Systeme kombinieren; das ist eine **Capability-Ausrichtung**, keine Zusage unbegrenzter technischer oder rechtlicher Fähigkeiten. Separate Regeln für private lokale Experimente, einladungsbasierte Hosting-Welten und öffentlich geteilte Welten sind erforderlich. Bei externen Assets: Herkunft, Berechtigung und Lizenz prüfen; Größe, Dateityp, Scripting-/Netzwerkzugriff, Collision, Performance und Sicherheitsgrenzen validieren. Freies Storytelling/visuelle Absurdität darf nicht automatisch an eine globale Moderations- oder Progressionspflicht gebunden werden. Keine automatische Veröffentlichung persönlicher World-Recipes.
+
+### 6 · Bestehende Quellen/Owner
+- `skills/chat/masterplan/FRACTAL_CANVAS_NARRATORS_AND_PLAY_2026-09-14.md`: bereits bestehende Georg-Entscheidungsrichtung Infinite Canvas/Closure/Warburg/Sinnfelder – weiterverwenden.
+- `skills/chat/workflows/KFB_PLAYABLE_MVP_CONSOLIDATION_V1_2026-09-21/DECK_WORLD_SEED_CARD_PIPELINE_2026-10-04.md`: kanonische Deck-/Card- und World-Recipe-Anbindung, keine neue Card-Quelle.
+- `skills/chat/workflows/KFB_GARAGE_PERSONALIZATION_R1_2026-12-03/CONCEPT_RETURN.md`: vorhandene Richtung zu Player-Autonomie, BYOM, Fluff und Home-Zonen – derselbe Personalisierungsansatz, keine neue Economy.
+- R1 Deckwelt-Straßen, R2 NPC Worldviews, R3 Infinite Canvas dieses additiven Changelogs bleiben gültige Inputs. WSA/WS0 muss vor Implementierung die **aktuelle** Game-World- und Save-Ownership auf der produktiven Branch prüfen.
+
+### 7 · Minimaler produktiver Versuch — PROPOSAL
+An einer echten bestehenden Game-/WorldBuilder-Testbühne zwei Deck-Zonen mit realen Deck-IDs und vorhandenen Road-/Terrain-Donors umordnen; dadurch eine Nachbarschaft und die angeschlossene Straße/Portalverbindung ändern; die Änderung speichern, neu laden und in der Fahrkamera prüfen. Danach aus demselben Rezept eine zweite, reproduzierbare Weltinstanz herstellen, ohne eine neue Runtime zu eröffnen. Die spätere Freigabe für Community-Sharing ist **nicht** Teil dieses Tests.
+
+**Return-Ergänzung R4:** Verbatim-Quelle plus Kommentierung gesichert. Dokumentationsslice, **0 Runtime-, Browser-, CI- oder Multiplayer-Tests**, keine World-/Save-Implementierung, kein Stage/Live, keine Promotion. **Ein nächster Gate:** bestehender WS0/WorldBuilder-Owner prüft nach aktuellem HEAD den kleinsten realen rearrange → road reconnect → save/reload → drive-End-to-End-Proof. Keine neue Georg-Abnahmeseite.
