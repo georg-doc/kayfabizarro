@@ -18,6 +18,15 @@
   },
   "sites": [
     {
+      "id": "kfb-sandbox",
+      "owner": "WSA Sandbox",
+      "url": "https://kfb-sandbox.frizzlebob.chatgpt.site",
+      "status": "PUBLISHED_OWNER_PRIVATE",
+      "surfaceRole": "SPECIALIST_REVIEW_WORKBENCH",
+      "source": "KFB-Stunt-Car-Race PR #187 / docs/gameplay/ASTRA_GODOT_R1.md",
+      "notes": "Visual workbench for terrain studies, Almanac, residents and revision-specific feedback."
+    },
+    {
       "id": "kfb-production-hub",
       "owner": "KFB Production Hub / HUB-CTRL",
       "url": "https://kfb-production-hub.frizzlebob.chatgpt.site",
