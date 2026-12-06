@@ -1,4 +1,8 @@
 
+## Sandbox · AD und WS0-Abstimmung am 6. Dezember
+
+Der bestehende AD-Chat führt die Gestaltung weiter. Astra und Sol erproben die Echoschlucht auf 4711, danach die Übertragung auf 8729. WS0 koordiniert die spätere Stammübernahme über #153. [Backlog und nächste Fahrt](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/c68f33e04f6f55a818a4d08efb9df2f39b3ceb9e/docs/gameplay/weltentwurf-r1/watabou/BACKLOG_AB_SANDBOX_V22.md#generative-art-direction--produktionsfolge-ab-6-dezember) · [Game Design Bible](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/f4da48ac5ea9f973f0e648be5ea4a4350f188419/docs/kfb-wiki/Home.md).
+
 ## Streckenprofil und drei Biome · AD-Entwurf
 
 Das gemeinsame Fahrprofil verbindet Straße, Brücke, Dirt-Abzweig und Tunnel bündig. Drei AD-Render zeigen jeweils eine eigene Geländesilhouette und Palette. Astra erprobt den Ansatz zuerst an der bestehenden Seed-4711-Querung. Sol prüft beide Fahrtrichtungen. [Bildserie, Profil und Bauhinweise](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/c786566aa4fac463207920e3576b927e401de2e9/docs/gameplay/weltentwurf-r1/watabou/brueckenfahrt-r1/TRACK_BIOME_R1.md).
