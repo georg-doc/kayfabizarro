@@ -1,4 +1,8 @@
 
+## Streckenprofil und drei Biome · AD-Entwurf
+
+Das gemeinsame Fahrprofil verbindet Straße, Brücke, Dirt-Abzweig und Tunnel bündig. Drei AD-Render zeigen jeweils eine eigene Geländesilhouette und Palette. Astra erprobt den Ansatz zuerst an der bestehenden Seed-4711-Querung. Sol prüft beide Fahrtrichtungen. [Bildserie, Profil und Bauhinweise](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/c786566aa4fac463207920e3576b927e401de2e9/docs/gameplay/weltentwurf-r1/watabou/brueckenfahrt-r1/TRACK_BIOME_R1.md).
+
 ## Echoschlucht · Art-Direction-Auftrag nach v31
 
 Georg hat die Gestaltung der v31-Querung verworfen. Für ihre nächste Fassung sind die ursprünglichen Schichtland-Zielbilder, die Coconino-Modellblätter M01–M03 und J1/J2, die Joyride-Straßenblätter und Claybounds Canyonbild zusammengestellt. WSA AD liefert die zwei korrespondierenden Fahreransichten und den Uferquerschnitt, Astra baut deren Geländeprofil, Sol prüft beide Fahrtrichtungen. [Auftrag mit Originalquellen](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/ee261341ce6879e9784f01bf25912c066dfea346/docs/gameplay/weltentwurf-r1/watabou/brueckenfahrt-r1/AD_PROMPT_ECHOSCHLUCHT.md).
