@@ -1,3 +1,7 @@
+## 2026-12-06 · WSA Sandbox · Integrationsplan und Kuppelkarst-Fahrprüfung
+
+[Integrationsplan, Patch und 15 gezielte Tests für WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/85a237db4dab8db85f7c66ed0e668cbe808cc430/docs/gameplay/weltentwurf-r1/watabou/integration-2026-12-06/RETURN.md). Auf Site-21-Quelle beide Karstwege hin/zurück mit K2t, zwei WFC-Profile mitgeprüft. Nächster Anschluss im Astra-Owner #187: Wand-/Deckenkollision, Fahrkamera und Reload. Kein neuer Site-Build veröffentlicht.
+
 ## 2026-12-05 · WSA Sandbox · Zwei Fahrwelten aus einem Deck
 
 [WSA-Return für WS0, Quellpatch, Browserbilder und vollständiges Anschlussbriefing](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/1d53249e1ea698253eba9b1ddae3a8c355145ba7/docs/gameplay/weltentwurf-r1/watabou/fahrpaar-r1/RETURN.md) · [Draft #187](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/187). Private Werkstatt 18: Delta und Schwebearchipel mit Vireo, gleiches Deck und Seed 4711, drei kollisionsfreie K2t-Prüffahrten. Nächste Probe: Kuppelkarst mit Hohlraum, Oberweg und wechselnder Habitatbelegung. Hauptspielintegration offen.
