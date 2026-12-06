@@ -1,4 +1,8 @@
 
+## Sandbox v31 · Echoschlucht und Stadtkamera
+
+WSA hat den Brückenübergang bei Ironpoint und die Gebäudekollision aus Georgs privatem Greenbreezebridge-Beleg repariert. 186/186 Tests, sieben bewegte Browsertests und vier Radkontakte in 167 Brückenstichproben. Northern Crossing nutzt seinen bisherigen Übergang. Nächste Art-Direction-Fahrt: Gegenanfahrt am Fluss. [WS0-Übergabe, Fahrten und Recovery](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/7df20caeea8f8a7d42f62642fc6e16b8c416a331/docs/gameplay/weltentwurf-r1/watabou/brueckenfahrt-r1/RETURN.md) · [Game Design Bible und Wiki](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/eb5d516497961f2cefe9e016d178749684f12b74/docs/kfb-wiki/Home.md).
+
 ## Sandbox v30 · Echoschlucht, Kontakt und Fahrbild
 
 Die Echoschlucht und der Stufenpass nutzen das vorhandene R12-Geländematerial. Die KayKit-Büsche und Felsen setzen auf den echten Gelände-Dreiecken auf. Der gemeinsame Fahrhost interpoliert Vireo und Kamera zwischen Physikschritten. 178/178 native Prüfungen bestanden. Sols Softwarebrowser bestätigt den korrigierten Bildausschnitt. Die Bildzeit in Georgs Chrome bleibt offen. [Private Fahrt, Bildvergleich, Messungen und WS0-Übergabe](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/49cc168d0e1287a322df5b1fe48e0d5d3fd35c31/docs/gameplay/weltentwurf-r1/watabou/fahrbild-r1/RETURN.md)
