@@ -956,6 +956,10 @@ Status:
 
 This node is separate from SimBlood. It owns Flexikon Basic process-SVG production and its curator queue, not microscopy morphology.
 
+## 2026-12-06 · WSA Sandbox · Astra-Anschluss Watabou-Welten und Wegenetz
+
+[Übergabe, regionale Originalkarte, Streckenentwurf und Generatorenmatrix](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/b66c165638c34da03d3f593000d4586a83bfcb2f/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/astra-weltdesign-r1/RETURN.md). Georg bestätigte die Raven-Reach-Bildrichtung. WSA Sandbox/Astra hat die bestehenden Watabou-Anker und den durchgehenden Korridor Ironpoint → Raven Reach als erste zusammenhängende Umsetzung. 54 vorhandene v32-Quelltests bestanden. Owner-PR #187, WS0 koordiniert die spätere Integration.
+
 ## 2026-12-06 · KFB Art Direction · Watabou-Weltdesign R1
 
 [Gestaltungsentwurf und überarbeitete Bildtafeln](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/676886e50c21778177199651d72e28b19c6c2efd/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/art-design-r1/ART_DESIGN_WATABOU_R1.md). Watabou bleibt die geografische Grundlage, die frühe KFB-Bildwahl mit Schichtland und Nachtgarten liefert die allgemeine Formensprache. Die neue erste Tafel zeigt Materialzeichen und Pflanzennachbarschaften an der Querung vor Raven Reach. Mesa liegt als Spezialvariante im Bildbestand. Status ist Art-Direction-Entwurf zur Beurteilung durch Georg.
