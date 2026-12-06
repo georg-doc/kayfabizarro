@@ -1,3 +1,9 @@
+## 2026-12-06 · Rule Lab Site version 16 · First playable Tower Circuit turn
+
+- Published and verified on the existing private Site. [Try a turn](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=turn). Site source `49dbfd8a114a998a02dbac81be67639ad4d426cc`, build `1375434f2f1e`.
+- Starts from the legally replayed seed-42 checkpoint at command 33. Select one of four legal destinations on the 3D board or via a button, preview the actual path and confirm. Existing command application, hop rendering, gate rotation and bot policy play the move and the opponent reply. Reset and Back to arena restore their respective start states. This exercise runs for one player move plus one bot reply.
+- Changes: `lab/arena-first-turn.js`, `lab/app.js`, `lab/table-paths.js`, `lab/index.html`, `lab/style.css`, build fingerprint. Build, git diff check and 2,137 engine assertions passed. Tested picking a gold field, all four options, reset and back locally. Verified the expected live build, executed the two-step tower route, then ran the original replay to the tower hit. Browser keyboard automation timed out locally. The first-time human comprehension check is next.
+
 ## 2026-11-30 · Rule Lab Site version 15 · Native KayKit eye surfaces
 
 - Published and verified on the existing owner-private [Glow roster](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=glow). Site source `845cdfb1a5e06db924a4b094388fb3b12fb52d57`, build `2bef76b25932`.
