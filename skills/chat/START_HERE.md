@@ -1,3 +1,7 @@
+## 06.12.2026 · Forests / Vegetation Donors R1 · additive Sandbox research
+
+[Research-Return, source locks, recipes and A/B plan](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/7a67aa72e4f7be059848fe02096eb45efd583a63/docs/gameplay/webchat/research/forest-donors-r1/RETURN.md) · [Astra #187](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/187#issuecomment-7450306307) · [WS0 #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7450306862). Three open Patch repositories and two MIT upstreams checked; EZ-Tree pre-bake and existing habitat/LOD/weather integration prioritized. Docs only, no runtime/visual/GPU tests or publication, no second renderer, no new P0 or human gate. Existing v25 and the active Production Hub route remain authoritative.
+
 ## 6. Dezember · Zwei Decks und zwei Seeds am Steuer der Sandbox v25
 
 Löwenlagune und Echoschlucht sind an der Querung Ironpoint → Raven Reach einzeln umschaltbar. In der Lagune ändern sich Gelände und Bewuchs bei identischer Straße. In der Schlucht ändert sich auch die Fahrlinie. Acht automatisierte Vireo-Fahrten bestanden, die Sichtfahrt am privaten Host steht aus. [Vier Spieleinstiege, Messwerte und WS0-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/42752555c6d6484c35eb88abd4295caa74ffc289/docs/gameplay/weltentwurf-r1/watabou/deckvergleich-r1/RETURN.md)
