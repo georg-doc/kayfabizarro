@@ -1,4 +1,8 @@
 
+## Watabou · Cartoon-Stadt in zwei Ortsfahrten
+
+Echte Watabou-Straßen in Greenbreezebridge und Ironpoint mit schrägen Baukörpern, gestaffelten Firsten und unregelmäßigen Fenstern und Türen. Zwei lokale Fahrten mit Reload und 13 gezielte Prüfungen erfolgreich. WS0 koordiniert die Sichtfahrt im bestehenden Host. [Spielbilder, Zielbild und Quellpatch](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/320babda6e6069c7dccdde3f69d7a02cd1aff5ed/docs/gameplay/weltentwurf-r1/watabou/cartoon-stadt-r1/RETURN.md).
+
 ## Sandbox · AD und WS0-Abstimmung am 6. Dezember
 
 Der bestehende AD-Chat führt die Gestaltung weiter. Astra und Sol erproben die Echoschlucht auf 4711, danach die Übertragung auf 8729. WS0 koordiniert die spätere Stammübernahme über #153. [Backlog und nächste Fahrt](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/c68f33e04f6f55a818a4d08efb9df2f39b3ceb9e/docs/gameplay/weltentwurf-r1/watabou/BACKLOG_AB_SANDBOX_V22.md#generative-art-direction--produktionsfolge-ab-6-dezember) · [Game Design Bible](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/f4da48ac5ea9f973f0e648be5ea4a4350f188419/docs/kfb-wiki/Home.md).
