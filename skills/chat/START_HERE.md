@@ -1,3 +1,7 @@
+## 06.12.2026 · Produktionsbacklog ab Sandbox v22
+
+[Priorisierte Slices, Zuständigkeiten und Spielproben](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/18338e2ddc7e758ebff71d40edff7c20e5d305f0/docs/gameplay/weltentwurf-r1/watabou/BACKLOG_AB_SANDBOX_V22.md). Astra schließt die Karst-Sichtfahrt und baut die Archipel-Anstiege auf den Originalinseln auf. WS0 kann das hostgeprüfte Uferhaus parallel im Stamm anschließen. Danach folgen Deckrezept, Kartenfund und persistente Geländeänderung.
+
 ## 2026-12-06 · WSA Sandbox · Karstfahrt in Version 22
 
 [WS0-Return, Quellpatch und Testprotokoll](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/d7635147ae1908e414bec8b5048f27fc134760bc/docs/gameplay/weltentwurf-r1/watabou/karstfahrt-r1/RETURN.md). Pilzkarst und Wolkengarten bei Seed 4711 am selben Standort umschaltbar. Vier automatische Vireo-Fahrten, Wand-/Decken- und Kamerakontakt sowie Aussteigen und Reload auf beiden Ebenen geprüft. Nächste Probe ist die eingeloggte Sichtfahrt in der privaten Sandbox.
