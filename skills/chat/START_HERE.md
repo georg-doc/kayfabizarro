@@ -1,6 +1,8 @@
 
 ## Watabou-Weltdesign · AD-Neustart nach der Übergabe
 
+Das neue AD-Studio hat Ironpoint → Querung → Raven Reach für Echoschlucht und Löwenlagune auf 8729 ausgearbeitet. [Bildfolgen, korrigierte Gegenfahrt, vermessene Karte und Anschluss von Haus 6](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/9989c44376bbf5aa847fe66837c5350285d9eaf0/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/astra-weltdesign-r1/ad-studio/Korridor-R1.md).
+
 Georg findet die Richtung brauchbar, die Ausarbeitung noch unfertig. Sechs Entwurfstafeln, Raven Reach und das originale Wegenetz sind gesichert. Nächste gestalterische Arbeit ist die ganze Verbindung Ironpoint → Querung → Raven Reach, verglichen in Echoschlucht und Löwenlagune. [Bildbefund, Webchat-Eingänge und kopierbarer Auftrag](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/200b4d066b65dae3e039e65db4992fed20293f2d/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/astra-weltdesign-r1/AD_NEUSTART.md).
 
 ## AD v32 · Schichtland R3 nach Georgs FAIL zur Geländeprobe
