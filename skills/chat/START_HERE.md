@@ -956,6 +956,10 @@ Status:
 
 This node is separate from SimBlood. It owns Flexikon Basic process-SVG production and its curator queue, not microscopy morphology.
 
+## 2026-12-06 · KFB Art Direction · Watabou-Weltdesign R1
+
+[Gestaltungsentwurf und sechs Bildtafeln](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/85df6746a0d6b77f44d4964625c6c7440642e87e/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/art-design-r1/ART_DESIGN_WATABOU_R1.md). Geografische Grundlage sind die Watabou-Flüsse, Querungen, Straßen und Parzellen der aktuellen Sandbox. Die Tafeln zeigen sechs Biome, Farbschichten und Tonmaterialien, Straßenvarianten sowie Orts- und Vegetationsgestaltung. Status ist Art-Direction-Entwurf zur Beurteilung durch Georg.
+
 ## 2026-12-06 · WSA Sandbox · Nachtgarten und Biomvarianten
 
 **Statuskorrektur.** Georg hat die Bilder gestalterisch verworfen. Die Empfehlung zur Übergabe an WS0 und zum nächsten LOD-Fahrvergleich ist zurückgezogen. [Befund und räumlicher Streckenentwurf](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/63dae5df6d0712ce30132ef99bcfac09738442d6/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/AD_STRECKENENTWURF.md).
