@@ -1,4 +1,8 @@
 
+## Watabou-Weltdesign · AD-Neustart nach der Übergabe
+
+Georg findet die Richtung brauchbar, die Ausarbeitung noch unfertig. Sechs Entwurfstafeln, Raven Reach und das originale Wegenetz sind gesichert. Nächste gestalterische Arbeit ist die ganze Verbindung Ironpoint → Querung → Raven Reach, verglichen in Echoschlucht und Löwenlagune. [Bildbefund, Webchat-Eingänge und kopierbarer Auftrag](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/200b4d066b65dae3e039e65db4992fed20293f2d/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/astra-weltdesign-r1/AD_NEUSTART.md).
+
 ## AD v32 · Schichtland R3 nach Georgs FAIL zur Geländeprobe
 
 R2 bleibt als gestalterisch verworfener Vergleich erhalten. Die neue Echoschlucht-Formprobe bringt die räumliche Schichtführung der frühen AD-Entwürfe in den bestehenden Fahrhost zurück. Zwei lokale Fahrerbilder, Quellpatch und Transfer aus Claybound, Road Runner und weiteren Cartoon-Referenzen liegen vor. [Entwurf, Referenzen und Vergleich im Fahrhost](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/119d880b74c5a29c3d71a2c3063001d7295588de/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/schichtland-r3/RETURN.md).
