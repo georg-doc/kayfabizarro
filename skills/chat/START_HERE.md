@@ -1,3 +1,7 @@
+## 06.12.2026 · World Design Portfolio · AD-Wiedereinstieg
+
+[WIEDEREINSTIEG.md · 5 Fragen](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/docs/world-design-portfolio/WIEDEREINSTIEG.md) ist der einzige laufende Portfolio-Einstieg auf dem von WS0 vorgeschlagenen privaten Zweig. [R1-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/ec7223c68fc1969dea4c21fb412f14aa085a2792/docs/gameplay/webchat/research/world-design-portfolio-r1/RETURN.md) · [WS0 #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7465989360) · [Astra #187](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/187#issuecomment-7465990115). b703: der v32-Code liegt im [sandbox/main-Stamm](https://github.com/georg-doc/KFB-Stunt-Car-Race/tree/89a9035914319a0913f5e9b4aa0e2cac05822b80). V-2811 und WS0-Merge-Gate unverändert. Drei neue Deckstudien als Daten/analytische Tafel, 11/11 Strukturchecks, keine neue Bildfreigabe/Runtime/Stage. Kreative Exploration im Webchat, Integration erst aus ausgewählten Regeln. WS0 datiert Fassung im Register; bestehende Hub-Route bleibt.
+
 ## Watabou als Spielstamm · V-2811
 
 Der private three.js-Quellstand und die Umzugsreihenfolge liegen im [Astra-Plan](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/d886db70212eef671dca954e232fe360c44db5d3/docs/gameplay/weltentwurf-r1/watabou/SANDBOX_STAMM_R1.md). Das Merge-Gate liegt bei WS0. [Antwort in #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7465284578).
