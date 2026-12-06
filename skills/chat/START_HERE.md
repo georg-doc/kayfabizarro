@@ -1,3 +1,7 @@
+## 6. Dezember · Erster freiwilliger Kartenfund in Sandbox v24
+
+Auf dem Archipel-Direktanstieg lässt sich #16 *The SWIFT Operator* aus *Power, Plumbing & Pyramid Pimps* mit R oder per Schaltfläche aufnehmen. Der bestehende Fractal Almanac zeigt den Fund nach dem Neuladen genau einmal. Druckseite 5, Pack D, unten rechts ist am Original geprüft. Die automatisierten Fahrten und der Komponententest sind bestanden, die angemeldete Sichtfahrt steht aus. Danach vergleicht Astra zwei Seeds und ein zweites Deck. [Spieladresse, Reproduktion und Fahrprotokoll](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/c0ca6147f65a644a94e63c36b480d991dea90d13/docs/gameplay/weltentwurf-r1/watabou/kartenfahrt-r1/RETURN.md)
+
 ## 06.12.2026 · Astra übernimmt Sandbox-Produktion ab v23
 
 [Stand und nächster Spieltest](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/54a01e459e6287d80f0e62dc489187a8a4c1daad/docs/gameplay/weltentwurf-r1/watabou/RETURN.md) · [Produktionsplan mit Agenten](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/3aa560da4af41b4ded9fdf6de62bbb017e916ec6/docs/gameplay/weltentwurf-r1/watabou/BACKLOG_AB_SANDBOX_V22.md) · [Game Design Bible und Wiki](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/e4c78fcc9997f2bbd2d4aeec330fc18925080b0e/docs/kfb-wiki/Home.md).
