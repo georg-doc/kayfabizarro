@@ -1,3 +1,7 @@
+## 2026-12-06 · WSA Sandbox · Karstfahrt in Version 22
+
+[WS0-Return, Quellpatch und Testprotokoll](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/d7635147ae1908e414bec8b5048f27fc134760bc/docs/gameplay/weltentwurf-r1/watabou/karstfahrt-r1/RETURN.md). Pilzkarst und Wolkengarten bei Seed 4711 am selben Standort umschaltbar. Vier automatische Vireo-Fahrten, Wand-/Decken- und Kamerakontakt sowie Aussteigen und Reload auf beiden Ebenen geprüft. Nächste Probe ist die eingeloggte Sichtfahrt in der privaten Sandbox.
+
 ## 2026-12-06 · WSA Sandbox · Integrationsplan und Kuppelkarst-Fahrprüfung
 
 [Integrationsplan, Patch und 15 gezielte Tests für WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/85a237db4dab8db85f7c66ed0e668cbe808cc430/docs/gameplay/weltentwurf-r1/watabou/integration-2026-12-06/RETURN.md). Auf Site-21-Quelle beide Karstwege hin/zurück mit K2t, zwei WFC-Profile mitgeprüft. Nächster Anschluss im Astra-Owner #187: Wand-/Deckenkollision, Fahrkamera und Reload. Kein neuer Site-Build veröffentlicht.
