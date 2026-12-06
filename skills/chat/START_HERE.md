@@ -1,3 +1,7 @@
+## Watabou als Spielstamm · V-2811
+
+Der private three.js-Quellstand und die Umzugsreihenfolge liegen im [Astra-Plan](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/d886db70212eef671dca954e232fe360c44db5d3/docs/gameplay/weltentwurf-r1/watabou/SANDBOX_STAMM_R1.md). Das Merge-Gate liegt bei WS0. [Antwort in #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7465284578).
+
 
 ## Watabou-Weltdesign · AD-Neustart nach der Übergabe
 

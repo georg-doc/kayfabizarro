@@ -1,7 +1,7 @@
 {
   "schema": "kfb.surface-board/2",
-  "revision": "2026-12-06.3",
-  "updatedAt": "2026-12-06T21:13:17.055Z",
+  "revision": "2026-12-06.4",
+  "updatedAt": "2026-12-06T21:29:38Z",
   "owner": "KFB Production Control",
   "syncMode": "LIVE_GITHUB_MAIN",
   "liveSource": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/kfb-hub/current-board.json",
@@ -450,6 +450,11 @@
     }
   ],
   "quickLinks": [
+    {
+      "title": "Watabou · Spielstamm R1",
+      "summary": "V-2811, privater Quellstand und Umzugsplan. Erster Bildvergleich für Figur und Kiesel-HUD.",
+      "url": "https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/d886db70212eef671dca954e232fe360c44db5d3/docs/gameplay/weltentwurf-r1/watabou/SANDBOX_STAMM_R1.md"
+    },
     {
       "title": "WSA Sandbox v32 · Echoschlucht, Ortsfahrt und Korridorkarte",
       "summary": "Private Testfahrten auf 4711 und 8729, Cartoon-Häuser in beiden Orten, Bildvergleich mit AD und Übergabe an WS0 #153.",
