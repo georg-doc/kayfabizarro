@@ -958,4 +958,6 @@ This node is separate from SimBlood. It owns Flexikon Basic process-SVG producti
 
 ## 2026-12-06 · WSA Sandbox · Nachtgarten und Biomvarianten
 
+**Statuskorrektur.** Georg hat die Bilder gestalterisch verworfen. Die Empfehlung zur Übergabe an WS0 und zum nächsten LOD-Fahrvergleich ist zurückgezogen. [Befund und räumlicher Streckenentwurf](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/63dae5df6d0712ce30132ef99bcfac09738442d6/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/AD_STRECKENENTWURF.md).
+
 [AD-Return mit Tag-/Nacht-Fahrbildern, Formvergleichen, Packliste und Quellpatch](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/bf90aa88a1b93a36ebf57d5a457b1606398f6294/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/biom-varianten/RETURN.md). Die Mondscheinprobe baut auf Kartensaat R5 und den wieder eingesetzten Fließbändern auf. Der aktuelle Owner-Branch godot/astra-produktionsplan-r1 gehört zu [PR #187](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/187). 26 gezielte Tests bestanden. Nächster Prüfpunkt über WS0 ist die Tag-/Nacht-Fahrt mit Sichtprüfung und LOD-Messung auf Zielhardware.
