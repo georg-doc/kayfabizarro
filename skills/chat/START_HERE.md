@@ -1,3 +1,7 @@
+## 6. Dezember · Zwei Decks und zwei Seeds am Steuer der Sandbox v25
+
+Löwenlagune und Echoschlucht sind an der Querung Ironpoint → Raven Reach einzeln umschaltbar. In der Lagune ändern sich Gelände und Bewuchs bei identischer Straße. In der Schlucht ändert sich auch die Fahrlinie. Acht automatisierte Vireo-Fahrten bestanden, die Sichtfahrt am privaten Host steht aus. [Vier Spieleinstiege, Messwerte und WS0-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/42752555c6d6484c35eb88abd4295caa74ffc289/docs/gameplay/weltentwurf-r1/watabou/deckvergleich-r1/RETURN.md)
+
 ## 6. Dezember · Erster freiwilliger Kartenfund in Sandbox v24
 
 Auf dem Archipel-Direktanstieg lässt sich #16 *The SWIFT Operator* aus *Power, Plumbing & Pyramid Pimps* mit R oder per Schaltfläche aufnehmen. Der bestehende Fractal Almanac zeigt den Fund nach dem Neuladen genau einmal. Druckseite 5, Pack D, unten rechts ist am Original geprüft. Die automatisierten Fahrten und der Komponententest sind bestanden, die angemeldete Sichtfahrt steht aus. Danach vergleicht Astra zwei Seeds und ein zweites Deck. [Spieladresse, Reproduktion und Fahrprotokoll](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/c0ca6147f65a644a94e63c36b480d991dea90d13/docs/gameplay/weltentwurf-r1/watabou/kartenfahrt-r1/RETURN.md)
