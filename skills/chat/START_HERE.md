@@ -1,4 +1,8 @@
 
+## AD v32 · Echoschlucht und Löwenlagune als zusammenhängende Geländeform
+
+Die optionale Formprobe im v32-Fahrhost zeigt zwei Reliefprofile auf derselben Höhenfläche, durchgehenden Brückenbelag und den Grau-Vergleich auf 8729. Der Schnitt am sichtbaren Raven-Reach-Haus nutzt Grundriss 6 und den vermessenen Ortsweg. WS0 koordiniert Gelände- und Standortprüfung mit Astra und Sol. [Spielbilder, Schnitt und Quellpatch](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/5e9442925df74143783acdf8cc731ecf52983512/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/ad-form-r2/RETURN.md).
+
 ## Gelände und Ortslage · AD-Anschluss nach v32
 
 In Raven Reach zeigt Georgs Spielbild auf 4711 einen ungetragenen Gebäudeabschnitt am Hang. Zum nächsten Entwurf gehören der Schnitt von der Fahrbahn über die Tür zur Talseite, die sichtbare Materialführung über die Brückenfuge und die Entstehungsspuren zweier klar unterscheidbarer Landschaften. Für den Vergleich liegen echte Fahreransichten der Echoschlucht und der Löwenlagune auf 8729 vor. [Briefing an das bestehende AD-Studio, Szenenbeleg und Bildvergleich](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/4fd332855506997f4c24803a2d7fec8cd656c216/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/AD_ANSCHLUSS_V32.md).
