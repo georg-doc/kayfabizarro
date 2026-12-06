@@ -1,3 +1,9 @@
+## 2026-12-06 · Rule Lab Site version 17 · Courtyard runes and shadows
+
+- Published and verified on the existing private Site. [Try a turn](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=turn). Site source `72ace16139fec5ed6ecb09062234b2869221edc2`, build `31633a5a5e9f`.
+- Courtyard walls receive firelight without casting broad directional shadows onto the board. The arena shadow camera covers the board, preserving smaller shadows. Transparent colored runes expose the paving, with bronze ring links, muted dashed closed spokes, mint open spokes, bright gold reachable fields, and a brighter selected route. Uses the existing field positions and hit testing.
+- Changes: `lab/arena-runes.js`, `lab/table-paths.js`, `lab/table-light.js`, `lab/hex-arena-decor.js`, `lab/arena-first-turn.js`, `lab/index.html`, build fingerprint. Build, git diff check and 2,137 independent engine assertions passed. Checked both local cameras and the published board view. Clicked the inner rune on the published board, observed preview and gate closure, then reset. Next check is first-use legibility on Georg's device.
+
 ## 2026-12-06 · Rule Lab Site version 16 · First playable Tower Circuit turn
 
 - Published and verified on the existing private Site. [Try a turn](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=turn). Site source `49dbfd8a114a998a02dbac81be67639ad4d426cc`, build `1375434f2f1e`.
