@@ -1,3 +1,7 @@
+## 06.12.2026 · Zwei fahrbare Archipel-Anstiege in Sandbox v23
+
+[Astra-Return für WS0, Quellpatch, Routenkarte und Fahrprotokoll](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/5395d5073cf204c947b843d65b5f249749180c5a/docs/gameplay/weltentwurf-r1/watabou/archipelfahrt-s3/RETURN.md). Bestehende Höhenkette und Track-Core-Direktanstieg treffen auf Insel 5 zusammen. Vier Vireo-Fahrten, Wendemanöver und geometrische Sichtprobe bestanden. 134/134 im breiten Lauf. Eingeloggte Fahreransicht offen; C2 hat auf den realen Kuppen keine nachgewiesene Landung.
+
 ## 06.12.2026 · Produktionsbacklog ab Sandbox v22
 
 [Priorisierte Slices, Zuständigkeiten und Spielproben](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/18338e2ddc7e758ebff71d40edff7c20e5d305f0/docs/gameplay/weltentwurf-r1/watabou/BACKLOG_AB_SANDBOX_V22.md). Astra schließt die Karst-Sichtfahrt und baut die Archipel-Anstiege auf den Originalinseln auf. WS0 kann das hostgeprüfte Uferhaus parallel im Stamm anschließen. Danach folgen Deckrezept, Kartenfund und persistente Geländeänderung.
