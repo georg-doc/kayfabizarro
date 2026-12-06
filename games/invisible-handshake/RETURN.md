@@ -1,3 +1,9 @@
+## 2026-12-06 · Rule Lab Site version 18 · Rune links and tower claim
+
+- Published and verified on the existing private Site. [Try a turn](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=turn). Site source `6b8cc016249feb09afd8dcb1cda39a2f8e1cf0f8`, build `d7af93581f54`.
+- Ring links, spoke links and route previews stop outside the rune artwork. The practice board highlights the destinations currently clickable and changes the pointer over them. The status attached to the tower reports reach the inner seal, gate closed, ready to claim, or claimed. The exercise can now resolve a legal tower claim after waiting for the gate.
+- Changes: `lab/table-paths.js`, `lab/arena-first-turn.js`, `lab/app.js`, `lab/index.html`, `lab/style.css`. Build, whitespace, 2,137 engine assertions and 696 geometric link checks across all 16 ring/spoke sizes passed. The published test used a board click to move two steps inward, waited twice, then claimed and reset. Also checked locally that a click off the legal seals does not select a move and that the ring path and arena replay still complete. First-time human comprehension is not yet measured.
+
 ## 2026-12-06 · Rule Lab Site version 17 · Courtyard runes and shadows
 
 - Published and verified on the existing private Site. [Try a turn](https://the-invisible-handshake.frizzlebob.chatgpt.site/lab/?moment=arena&view=turn). Site source `72ace16139fec5ed6ecb09062234b2869221edc2`, build `31633a5a5e9f`.
