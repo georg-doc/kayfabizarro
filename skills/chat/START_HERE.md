@@ -1,4 +1,8 @@
 
+## Sandbox v30 · Echoschlucht, Kontakt und Fahrbild
+
+Die Echoschlucht und der Stufenpass nutzen das vorhandene R12-Geländematerial. Die KayKit-Büsche und Felsen setzen auf den echten Gelände-Dreiecken auf. Der gemeinsame Fahrhost interpoliert Vireo und Kamera zwischen Physikschritten. 178/178 native Prüfungen bestanden. Sols Softwarebrowser bestätigt den korrigierten Bildausschnitt. Die Bildzeit in Georgs Chrome bleibt offen. [Private Fahrt, Bildvergleich, Messungen und WS0-Übergabe](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/49cc168d0e1287a322df5b1fe48e0d5d3fd35c31/docs/gameplay/weltentwurf-r1/watabou/fahrbild-r1/RETURN.md)
+
 ## Sandbox v29 · Stufenpass bei Ironpoint
 
 Der S4-Anstieg ist Teil des bestehenden Felspasses mit Schichtland-Material und C1-Fahrkamera. Sol fuhr im lokalen Chromium auf die obere Terrasse, wendete und kehrte bis auf 0,31 m zum Start zurück. Der Stand-Reload erhält Fahrzeug und Orbit. Der Originalbaum Weeping Lantern sitzt auf 24 WFC-Plätzen mit Wind und fallenden Blättern. 172/172 Tests im finalen Worker. Die einzelnen Stufen bleiben in niedriger Kamera visuell schwach getrennt. [Private Fahrt, Fahrbilder, Quellpatch und WS0-Übergabe](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/86043534bf00ee8ecff37bbb8f8228eefe6ea027/docs/gameplay/weltentwurf-r1/watabou/stufenpass-r2/RETURN.md)
