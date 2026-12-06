@@ -1,3 +1,7 @@
+## 06.12.2026 · World Design Portfolio R3 · Quellen und Farbband-Kandidaten
+
+Aktueller Einstieg: [WIEDEREINSTIEG.md](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/docs/world-design-portfolio/WIEDEREINSTIEG.md). [R3-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/ab8a74c9995dc4381b3809f8c0c0ce5ed7ae32ab/docs/gameplay/webchat/research/world-design-portfolio-r3/RETURN.md) dokumentiert Messung und AD-Kandidaten, keine Freigabe. V-2819: bestehender Atlas als Gesamtportfolio; kein neuer Viewer, keine festen Routen. WS0/Astra informiert. R2/R1 unten sind Historie; bestehende Hub-Route bleibt unverändert.
+
 ## 06.12.2026 · World Design Portfolio R2 · E0-Katalog
 
 [WIEDEREINSTIEG.md](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/docs/world-design-portfolio/WIEDEREINSTIEG.md) bleibt einziger Einstieg. [R2-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/docs/world-design-portfolio/docs/gameplay/webchat/research/world-design-portfolio-r2/RETURN.md) dokumentiert den vollständigen Registerumfang und analytische Formtafeln, noch keine AD-Abnahme. Georgs/WS0s neue Reihenfolge: E0 für alle vor E1–E4; keine Microslices, keine Demo-Decks. Georg führt AD, Astra setzt ausgewählte Regeln um, WS0 koordiniert. Kein Runtime-Wechsel, kein Merge/Stage; bestehende Hub-Route unverändert. R1 unten ist Historie.
