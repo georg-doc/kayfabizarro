@@ -958,7 +958,7 @@ This node is separate from SimBlood. It owns Flexikon Basic process-SVG producti
 
 ## 2026-12-06 · KFB Art Direction · Watabou-Weltdesign R1
 
-[Gestaltungsentwurf und sechs Bildtafeln](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/85df6746a0d6b77f44d4964625c6c7440642e87e/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/art-design-r1/ART_DESIGN_WATABOU_R1.md). Geografische Grundlage sind die Watabou-Flüsse, Querungen, Straßen und Parzellen der aktuellen Sandbox. Die Tafeln zeigen sechs Biome, Farbschichten und Tonmaterialien, Straßenvarianten sowie Orts- und Vegetationsgestaltung. Status ist Art-Direction-Entwurf zur Beurteilung durch Georg.
+[Gestaltungsentwurf und überarbeitete Bildtafeln](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/676886e50c21778177199651d72e28b19c6c2efd/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/art-design-r1/ART_DESIGN_WATABOU_R1.md). Watabou bleibt die geografische Grundlage, die frühe KFB-Bildwahl mit Schichtland und Nachtgarten liefert die allgemeine Formensprache. Die neue erste Tafel zeigt Materialzeichen und Pflanzennachbarschaften an der Querung vor Raven Reach. Mesa liegt als Spezialvariante im Bildbestand. Status ist Art-Direction-Entwurf zur Beurteilung durch Georg.
 
 ## 2026-12-06 · WSA Sandbox · Nachtgarten und Biomvarianten
 
