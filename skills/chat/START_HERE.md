@@ -1,4 +1,8 @@
 
+## Sandbox v29 · Stufenpass bei Ironpoint
+
+Der S4-Anstieg ist Teil des bestehenden Felspasses mit Schichtland-Material und C1-Fahrkamera. Sol fuhr im lokalen Chromium auf die obere Terrasse, wendete und kehrte bis auf 0,31 m zum Start zurück. Der Stand-Reload erhält Fahrzeug und Orbit. Der Originalbaum Weeping Lantern sitzt auf 24 WFC-Plätzen mit Wind und fallenden Blättern. 172/172 Tests im finalen Worker. Die einzelnen Stufen bleiben in niedriger Kamera visuell schwach getrennt. [Private Fahrt, Fahrbilder, Quellpatch und WS0-Übergabe](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/86043534bf00ee8ecff37bbb8f8228eefe6ea027/docs/gameplay/weltentwurf-r1/watabou/stufenpass-r2/RETURN.md)
+
 ## Sandbox v27 · Szenenfeedback mit R05 und Mikrofon
 
 „Szenenfeedback“ hält den Fahrframe fest. Kommentar, Sprachaufnahme, Bildpunkt und die letzten 15 Sekunden R05-Diagnose ergeben einen privaten Beleg. Die GitHub-Vorschau enthält Beleg-ID und Link. Sieben Feedbacktests bestanden. Die erste reale Mikrofon-/Issue-Probe steht aus. [Spieleinstieg, Belegvertrag, Tests und WS0-Adapter](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/5c2c1275a3a10d25af9e91f4cd114273897c1e41/docs/gameplay/weltentwurf-r1/watabou/szenenfeedback-r1/RETURN.md)
