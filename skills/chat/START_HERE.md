@@ -1,4 +1,8 @@
 
+## AD v32 · Schichtland R3 nach Georgs FAIL zur Geländeprobe
+
+R2 bleibt als gestalterisch verworfener Vergleich erhalten. Die neue Echoschlucht-Formprobe bringt die räumliche Schichtführung der frühen AD-Entwürfe in den bestehenden Fahrhost zurück. Zwei lokale Fahrerbilder, Quellpatch und Transfer aus Claybound, Road Runner und weiteren Cartoon-Referenzen liegen vor. [Entwurf, Referenzen und Vergleich im Fahrhost](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/119d880b74c5a29c3d71a2c3063001d7295588de/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/schichtland-r3/RETURN.md).
+
 ## AD v32 · Echoschlucht und Löwenlagune als zusammenhängende Geländeform
 
 Die optionale Formprobe im v32-Fahrhost zeigt zwei Reliefprofile auf derselben Höhenfläche, durchgehenden Brückenbelag und den Grau-Vergleich auf 8729. Der Schnitt am sichtbaren Raven-Reach-Haus nutzt Grundriss 6 und den vermessenen Ortsweg. WS0 koordiniert Gelände- und Standortprüfung mit Astra und Sol. [Spielbilder, Schnitt und Quellpatch](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/5e9442925df74143783acdf8cc731ecf52983512/docs/gameplay/weltentwurf-r1/watabou/echofahrt-r2/ad-form-r2/RETURN.md).
