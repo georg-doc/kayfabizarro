@@ -1,3 +1,7 @@
+## 07.12.2026 · Watabou-Weltatlas R4 · private Sichtung
+
+V-2819 ist in Sandbox v33 im vorhandenen Atlas sichtbar. Der [Owner-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/da081eaf40362ac1032c35a36e8753922d67fd16/docs/watabou/weltatlas-r1/RETURN.md) dokumentiert 129 Weltformen, R3c-Farbrollen mit Clay im Proof-Stage-Licht, 203 native Tests und den bestehenden Draft [#194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194). WS0 führt das Stamm-Gate, Georg die Sichtung und Merge-Entscheidung. Die bestehende KFB-Hub-Route zur Sandbox bleibt gültig.
+
 ## 06.12.2026 · World Design Portfolio R3 · Quellen und Farbband-Kandidaten
 
 Aktueller Einstieg: [WIEDEREINSTIEG.md](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/docs/world-design-portfolio/WIEDEREINSTIEG.md). [R3-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/ab8a74c9995dc4381b3809f8c0c0ce5ed7ae32ab/docs/gameplay/webchat/research/world-design-portfolio-r3/RETURN.md) dokumentiert Messung und AD-Kandidaten, keine Freigabe. V-2819: bestehender Atlas als Gesamtportfolio; kein neuer Viewer, keine festen Routen. WS0/Astra informiert. R2/R1 unten sind Historie; bestehende Hub-Route bleibt unverändert.
