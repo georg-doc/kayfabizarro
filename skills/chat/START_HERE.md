@@ -1,3 +1,8 @@
+
+## Sandbox v25 · Messbasis für den Forests-Vergleich
+
+Vier bestehende Habitatvarianten sind vermessen. Sol übernimmt Fahrkamera, Reload und den Fernvergleich an der Originalpalme. Astra führt die spielbare S4-Geometrie weiter. [Ergebnisse und nächster Versuch](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/45a8f05293a441de6d53bae93345bbdacaa60a30/docs/gameplay/weltentwurf-r1/watabou/forest-ab-r1/RETURN.md)
+
 ## 06.12.2026 · Forests / Vegetation Donors R1 · additive Sandbox research
 
 [Research-Return, source locks, recipes and A/B plan](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/7a67aa72e4f7be059848fe02096eb45efd583a63/docs/gameplay/webchat/research/forest-donors-r1/RETURN.md) · [Astra #187](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/187#issuecomment-7450306307) · [WS0 #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7450306862). Three open Patch repositories and two MIT upstreams checked; EZ-Tree pre-bake and existing habitat/LOD/weather integration prioritized. Docs only, no runtime/visual/GPU tests or publication, no second renderer, no new P0 or human gate. Existing v25 and the active Production Hub route remain authoritative.
