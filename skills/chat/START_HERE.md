@@ -1,4 +1,9 @@
 
+## Sandbox v27 · Szenenfeedback mit R05 und Mikrofon
+
+„Szenenfeedback“ hält den Fahrframe fest. Kommentar, Sprachaufnahme, Bildpunkt und die letzten 15 Sekunden R05-Diagnose ergeben einen privaten Beleg. Die GitHub-Vorschau enthält Beleg-ID und Link. Sieben Feedbacktests bestanden. Die erste reale Mikrofon-/Issue-Probe steht aus. [Spieleinstieg, Belegvertrag, Tests und WS0-Adapter](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/5c2c1275a3a10d25af9e91f4cd114273897c1e41/docs/gameplay/weltentwurf-r1/watabou/szenenfeedback-r1/RETURN.md)
+
+
 ## Sandbox v26 · Fahrbare S4-Stufenpyramide
 
 Der Vireo erreicht über drei Rampen die obere Terrasse in 12 m Höhe, wendet und kehrt über dieselben Kanten zurück. 2.883 geprüfte Physikschritte mit vier Radkontakten, ohne Luftphase oder Treffer. Der visuelle Hosttest mit F5 oben liegt bei Sol. [Spieleinstieg, Fahrbilder, Quellpatch und WS0-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/c23c556b7895da9c3844dcace935000ce5328fcc/docs/gameplay/weltentwurf-r1/watabou/stufenpyramide-r1/RETURN.md). Sols Forests-Kandidat liegt separat zum A/B-Test bereit.
