@@ -1,3 +1,7 @@
+## 07.12.2026 · E0 Weltatlas · AD R8 Atmosphäre
+
+[AD R8](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/f2884e862b709e8ebdbeeb809d58108c1b277fc5/docs/watabou/weltatlas-r1/AD_ATMOSPHERE_R8.md) · [Wiedereinstieg](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/sandbox/wsa-weltatlas-r1/docs/watabou/weltatlas-r1/AD_WIEDEREINSTIEG.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7496487950). Sechs Atmosphärenfamilien, 96 Kandidatenkombinationen, 15 synthetische JS-Prüfungen; vorhandene WS1-/Environment-Owner, R6 bleibt laufender Auftrag. Nächste AD-Runde R9 Übergänge. Docs only, keine neue Runtime/Stage/Hub-Route.
+
 ## 07.12.2026 · E0 Weltatlas · AD-Wiedereinstieg / R7
 
 [AD-Wiedereinstieg (laufender Owner-Branch)](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/sandbox/wsa-weltatlas-r1/docs/watabou/weltatlas-r1/AD_WIEDEREINSTIEG.md) · [R7 Signature Design](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/bb679cabc3404c77773af3d584cc4f697ebf4ebe/docs/watabou/weltatlas-r1/AD_BIOME_SIGNATURE_R7.md) · [Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/bb679cabc3404c77773af3d584cc4f697ebf4ebe/docs/watabou/weltatlas-r1/RETURN.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7496351951). Alle 129 Träger + Regelcomic, 15 Operatoren mit Kompositionshinweisen, 10 Strukturchecks; R6 bleibt Astra-Implementierung, R8 Atmosphäre nächste AD-Konzeptarbeit nach aktuellem Return. Docs only, kein neuer Host/Stage/Gate, bestehende Hub-Route unverändert.
