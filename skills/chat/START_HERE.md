@@ -1,3 +1,7 @@
+## 07.12.2026 · E0 Weltatlas · P1 World Slices XL Research
+
+[Privater Transferbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/6d70b49621f9936303fa42f9f96d48a6129982de/docs/watabou/weltatlas-r1/AD_P1_WORLD_SLICES_TRANSFER.md) · [Owner-Wiedereinstieg](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/sandbox/wsa-weltatlas-r1/docs/watabou/weltatlas-r1/AD_WIEDEREINSTIEG.md). KFB-eigener analytischer Schichtland-Kandidat (18 synthetische JS-Checks), bestehende Fluss-/Schutzmasken, R6 unverändert. Astra prüft im vorgesehenen Relief-/R9-Anschluss; Sol echte Fahrt. Docs only, keine neue Runtime/Stage/Hub-Route.
+
 ## 07.12.2026 · E0 Weltatlas · AD R8 Atmosphäre
 
 [AD R8](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/f2884e862b709e8ebdbeeb809d58108c1b277fc5/docs/watabou/weltatlas-r1/AD_ATMOSPHERE_R8.md) · [Wiedereinstieg](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/sandbox/wsa-weltatlas-r1/docs/watabou/weltatlas-r1/AD_WIEDEREINSTIEG.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7496487950). Sechs Atmosphärenfamilien, 96 Kandidatenkombinationen, 15 synthetische JS-Prüfungen; vorhandene WS1-/Environment-Owner, R6 bleibt laufender Auftrag. Nächste AD-Runde R9 Übergänge. Docs only, keine neue Runtime/Stage/Hub-Route.
