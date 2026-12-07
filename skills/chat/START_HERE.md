@@ -1,3 +1,7 @@
+## 07.12.2026 · E0 Weltatlas · AD-Habitat/Licht/Material R4
+
+[Privater AD-R4-Auftrag](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/7d2c43b2cd4e86e1b21c36d519846b8f3d53fbf6/docs/watabou/weltatlas-r1/AD_HABITAT_LICHT_MATERIAL_R4.md) · [Owner-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/7d2c43b2cd4e86e1b21c36d519846b8f3d53fbf6/docs/watabou/weltatlas-r1/RETURN.md) · [Astra-Übergabe #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7494035982). R3 Habitat-only bleibt der nächste Schritt, nun mit stabilen Zellzufällen und zusammenhängenden Lebensräumen; danach isoliertes Highlands-Relief, Licht/Dunst/Wetter und Materialmaßstab. Docs only, kein neuer Georg-Gate, WS0 Integration; bestehende Sandbox v36 und Hub-Route unverändert.
+
 ## 07.12.2026 · E0 Weltatlas · AD-Raumkomposition R3
 
 [Privater AD-R3-Befund und Generatorregeln](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/e12ad9da6c0dffdea5edc470c07da789fcdcd86b/docs/watabou/weltatlas-r1/AD_RAUMKOMPOSITION_R3.md) · [Owner-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/e12ad9da6c0dffdea5edc470c07da789fcdcd86b/docs/watabou/weltatlas-r1/RETURN.md) auf Draft #194. Originalbildsichtung, sechs Regeln und Folgeaufträge; Astra setzt den Habitatvergleich im vorhandenen Atlas um, danach neutraler Reliefvergleich. WS0 Integration, bestehende Sandbox-/Hub-Route unverändert. Kein neuer Build oder Georg-Gate.
