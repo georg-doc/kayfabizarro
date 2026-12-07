@@ -246,6 +246,8 @@ def build_decks(
             "sourceRegistry": {"path": registry_path, "schema": source_schema, "provenance": "manifest-explicit"},
             "sourceCommit": commit,
         }
+        if raw.get("cardGrid"):
+            record["cardGrid"] = raw["cardGrid"]
         records.append(record)
 
     records.sort(key=lambda deck: deck["deckId"])
@@ -262,6 +264,7 @@ def build_decks(
         "qaReport": "decks/qa-report.json",
         "decks": [
             {key: record[key] for key in ("deckId", "title", "gameMode", "deckType", "role", "sets", "bundleSuggestion", "cardCount", "pdfPages", "coverOffset", "coverOffsetStatus", "mappingStatus", "representations", "tags", "schemaStatus", "gameUse")}
+            | ({"cardGrid": record["cardGrid"]} if "cardGrid" in record else {})
             | {"shard": f"decks/{record['deckId']}.json"}
             for record in records
         ],
