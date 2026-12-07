@@ -1,3 +1,7 @@
+## 07.12.2026 · E0 Weltatlas · AD R6 Materialcodes
+
+[Privater AD-R6-Auftrag](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/d238574f2f98af59c8ece567ddd360fedd643ea4/docs/watabou/weltatlas-r1/AD_MATERIALCODES_R6.md) · [Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/d238574f2f98af59c8ece567ddd360fedd643ea4/docs/watabou/weltatlas-r1/RETURN.md) · [Astra-Übergabe #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7495540377). Signature-Gruppen für Terrain/Prop-Füße und Gebäude-/Dioramenkanten, ausführbarer Referenzplaner mit 17 synthetischen Prüfungen. Nach L0/L1 und R5 im bestehenden WFC-/Flora-Owner integrieren. Keine neue Runtime/Stage/Freigabe, Hub-Route unverändert.
+
 ## 07.12.2026 · E0 Weltatlas · AD R5
 
 [Privater AD-R5-Auftrag](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/01fe0fbb8eef08b347b1481b0cb257d18ff1f709/docs/watabou/weltatlas-r1/AD_LEBENDIGE_BIOMWELTEN_R5.md) · [Owner-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/01fe0fbb8eef08b347b1481b0cb257d18ff1f709/docs/watabou/weltatlas-r1/RETURN.md) · [Astra-Übergabe #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7495288862). Neutraler L0/L1-Reliefvergleich zuerst, danach vollständige Biomgestaltung im bestehenden Atlas und später Ambient-Qualitätsprobe im Spielstamm. Docs only, keine neue Freigabestufe, bestehende private Sandbox und Hub-Route unverändert.
