@@ -8,6 +8,6 @@ FÜR GEORG
 
 Die 595 schon zuvor am Druckbild belegten Textkorrekturen bleiben erhalten. Die 36 weiteren OCR-Kandidaten wurden visuell geprüft und übernommen. Bei den 102 Typografiefällen bleibt die Druckschreibweise in `cardNamePrint`; der Spieltext folgt der dokumentierten Regel. Die 79 übrigen Stellen sind mit Kartennummer und Druckbild verlinkt; unlesbare Wörter wurden nicht geraten.
 
-Beim Prüfen der bestehenden Quelle wurde zusätzlich der PDF-Pfad von `medkayfab_pharmacology_02` korrigiert: Er zeigte fälschlich auf `Pharmacology 01`. Die eigenen 54 Kartentexte von Pharmacology 02 sind **nicht** Teil der alten 217er-Zählung und wurden mit dieser Rückgabe nicht neu indexiert oder umgeschrieben. Sie brauchen eine gesonderte, von WS0 beauftragte Textprüfung.
+Beim Prüfen der bestehenden Quelle wurde zusätzlich der PDF-Pfad von `medkayfab_pharmacology_02` korrigiert: Er zeigte fälschlich auf `Pharmacology 01`. Die eigenen 54 Kartentexte von Pharmacology 02 sind **nicht** Teil der alten 217er-Zählung und wurden nicht einzeln gegen das nun richtige Druck-PDF geprüft oder textlich umgeschrieben. Sie brauchen eine gesonderte, von WS0 beauftragte Textprüfung.
 
 Die 79 Druckbilder und ihre SHA-256-Werte stehen in [print-crops.index.json](print-crops.index.json). Die Dublettenliste enthält keine Löschung; konkrete Leser und Vorschläge stehen in [DUPLICATE_LOCATIONS.md](DUPLICATE_LOCATIONS.md).
