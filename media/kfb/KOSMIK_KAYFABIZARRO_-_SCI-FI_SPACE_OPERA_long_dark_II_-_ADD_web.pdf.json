@@ -130,9 +130,17 @@
       "cardName": "THE CRADLE WORLD",
       "grade": 1,
       "power": "Generate infinite diplomatic disputes. Draw 2 conflict cards per turn.",
-      "lore": "A paradise that everyone wants, resulting in an eternal, bloody stalemate. Only 1,200 exist; 49 caused wars.",
+      "lore": "A paradise that everyone wants, resulting in an eternal, bloody stalemate. Only 1,200 exist; 40 caused wars.",
       "gradeReason": "Infinite diplomatic disputes is a chair-leaning, voice-raising invitation.",
-      "artworkPrompt": "Style: lush watercolor. Subject: green earth-like world ringed by warships. Mood: contested paradise."
+      "artworkPrompt": "Style: lush watercolor. Subject: green earth-like world ringed by warships. Mood: contested paradise.",
+      "textSource": {
+        "source": "PDF v05 KOSMIK_KAYFABIZARRO_-_SCI-FI_SPACE_OPERA_long_dark_II - ADD web.pdf p5 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "A paradise that everyone wants, resulting in an eternal, bloody stalemate. Only 1,200 exist; 49 caused wars."
+      }
     },
     {
       "cardNumber": 14,
@@ -462,10 +470,18 @@
       "cardNumber": 50,
       "cardName": "THE MYCEL VERDANCY",
       "grade": 3,
-      "power": "Spread network presence. Overtake enemy bases passively.",
+      "power": "Spread network presence. Overtake enemy tiles passively.",
       "lore": "Their terraforming is irreversible. They are the galaxy's memory, running on spores.",
       "gradeReason": "Lovely lore, but the play is passive sprawl with no performance prompt.",
-      "artworkPrompt": "Style: spore-burst watercolor. Subject: towering fungal entity. Mood: slow inevitable colonization."
+      "artworkPrompt": "Style: spore-burst watercolor. Subject: towering fungal entity. Mood: slow inevitable colonization.",
+      "textSource": {
+        "source": "PDF v05 KOSMIK_KAYFABIZARRO_-_SCI-FI_SPACE_OPERA_long_dark_II - ADD web.pdf p14 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Spread network presence. Overtake enemy bases passively."
+      }
     },
     {
       "cardNumber": 51,

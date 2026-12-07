@@ -39,9 +39,17 @@
       "cardName": "The Mask of the Gimmick",
       "grade": 2,
       "power": "Ignore all ring effects this turn. You cannot attack.",
-      "lore": "The Mask is a survival mechanism that worked once, and is now your trap.",
+      "lore": "The gimmick is a survival mechanism that worked once, and is now your trap.",
       "gradeReason": "Sharp concept but wrestling 'gimmick' frame gates the instant read slightly.",
-      "artworkPrompt": "Style: ink-wash cartoon. Subject: masked character frozen mid-ring while fire burns around them. Mood: trapped by persona."
+      "artworkPrompt": "Style: ink-wash cartoon. Subject: masked character frozen mid-ring while fire burns around them. Mood: trapped by persona.",
+      "textSource": {
+        "source": "PDF v05 The_Kayfabe_Crucible_COMING_of_AGE - ADD web ID.pdf p2 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "The Mask is a survival mechanism that worked once, and is now your trap."
+      }
     },
     {
       "cardNumber": 4,

@@ -20,9 +20,17 @@
       "cardName": "The Monophonic Monastery",
       "grade": 2,
       "power": "Limit your opponent to playing one single melodic line card per turn.",
-      "lore": "From 400 AD to the 14th century, surviving religious music was entirely monophonic vocal chant. Common-practice tonality didn't exist yet.",
+      "lore": "From AD 900 to the 14th century, surviving religious music was entirely monophonic vocal chant. Common-practice tonality didn't exist yet.",
       "gradeReason": "Location card with clear function, but player controls not embodies; needs setup.",
-      "artworkPrompt": "Style: Ink-wash Gothic. Subject: Stern monks in medieval scriptorium enforcing one-note singing. Mood: Austere silence."
+      "artworkPrompt": "Style: Ink-wash Gothic. Subject: Stern monks in medieval scriptorium enforcing one-note singing. Mood: Austere silence.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p2 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "From 400 AD to the 14th century, surviving religious music was entirely monophonic vocal chant. Common-practice tonality didn't exist yet."
+      }
     },
     {
       "cardNumber": 2,
@@ -65,27 +73,52 @@
       "cardName": "Sonata Form",
       "grade": 3,
       "power": "Force your opponent to repeat their opening move at the exact end of the match.",
-      "lore": "The Classical era developed this dominant structure: create a theme, develop it in the middle, and lazily restate it at the end.",
+      "lore": "Joseph Haydn developed this dominant structure: state a theme, develop it in the middle, and lazily restate it at the end.",
       "gradeReason": "Structural/mechanical card that explains more than invites; abstract music theory concept.",
-      "artworkPrompt": "Style: Technical diagram parody. Subject: Confused owl drawing ABA diagram in a wrestling ring. Mood: Pedantic bureaucracy."
+      "artworkPrompt": "Style: Technical diagram parody. Subject: Confused owl drawing ABA diagram in a wrestling ring. Mood: Pedantic bureaucracy.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p3 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "The Classical era developed this dominant structure: create a theme, develop it in the middle, and lazily restate it at the end."
+      }
     },
     {
       "cardNumber": 7,
       "cardName": "The Concerto Duel",
       "grade": 2,
-      "power": "Tag in a solo instrument to dominate the larger orchestra for massive damage.",
+      "power": "Tag in a solo instrument to dominate the larger orchestra for massive ego damage.",
       "lore": "A compositional form where a solo instrument alternates passages with a full orchestra, popularized by spotlight-hungry performers.",
       "gradeReason": "Tag-team betrayal framing is fun; needs two players to land the spotlight-hungry narrative.",
-      "artworkPrompt": "Style: Action-movie poster. Subject: Lone fox with violin tag-teaming against entire animal orchestra. Mood: Diva solo hunger."
+      "artworkPrompt": "Style: Action-movie poster. Subject: Lone fox with violin tag-teaming against entire animal orchestra. Mood: Diva solo hunger.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p3 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Tag in a solo instrument to dominate the larger orchestra for massive damage."
+      }
     },
     {
       "cardNumber": 8,
       "cardName": "Common Time",
       "grade": 3,
-      "power": "Nullify all weird time signature cards; forcefully reset the match rhythm to an insufferably simple 4/4.",
-      "lore": "Codified in the Baroque era; Classical and Romantic composers used it almost nothing else, ensuring maximum predictable drudgery.",
+      "power": "Nullify all weird time signature cards; forcefully reset the match rhythm to an inescapable 4/4.",
+      "lore": "Codified in the Baroque era; Classical and Romantic composers used almost nothing else, ensuring maximum predictable drudgery.",
       "gradeReason": "Meta-mechanical rule nullifier; requires time signature knowledge to appreciate the insult.",
-      "artworkPrompt": "Style: Bureaucratic memo aesthetic. Subject: Bulldog referee stamping 4/4 on chaotic scoresheet. Mood: Oppressively predictable."
+      "artworkPrompt": "Style: Bureaucratic memo aesthetic. Subject: Bulldog referee stamping 4/4 on chaotic scoresheet. Mood: Oppressively predictable.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p3 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Nullify all weird time signature cards; forcefully reset the match rhythm to an insufferably simple 4/4.",
+        "lore": "Codified in the Baroque era; Classical and Romantic composers used it almost nothing else, ensuring maximum predictable drudgery."
+      }
     },
     {
       "cardNumber": 9,
@@ -119,9 +152,17 @@
       "cardName": "The Darmstadt School",
       "grade": 1,
       "power": "Lecture the crowd until they boo, converting their heat into sheer elitist power.",
-      "lore": "Post-WWII composers like Stockhausen and Boulez pushed the serialism of Schoenberg to its absolute mathematical, unlistenable extreme.",
+      "lore": "Post-WWII composers like Stockhausen and Boulez pushed the serialism of Arnold Schoenberg to its absolute mathematical, unlistenable extreme.",
       "gradeReason": "Lecture the crowd into booing you — instantly performable elitist heel faction energy.",
-      "artworkPrompt": "Style: Academic conference gone wrong. Subject: Smug snake at chalkboard lecturing as crowd pelts it with programs. Mood: Insufferable elitism."
+      "artworkPrompt": "Style: Academic conference gone wrong. Subject: Smug snake at chalkboard lecturing as crowd pelts it with programs. Mood: Insufferable elitism.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p4 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "Post-WWII composers like Stockhausen and Boulez pushed the serialism of Schoenberg to its absolute mathematical, unlistenable extreme."
+      }
     },
     {
       "cardNumber": 13,
@@ -146,9 +187,17 @@
       "cardName": "The Piano Trio",
       "grade": 2,
       "power": "Strike simultaneously with bowed string precision and percussive keyboard weight.",
-      "lore": "A tightly-knit assault unit consisting of a violin, a cello, and a piano, demanding equal technical chops from all three members.",
+      "lore": "A tightly knit assault unit consisting of a violin, a cello, and a piano, demanding equal technical chops from all three members.",
       "gradeReason": "Triple-threat team with clear attack logic; lore is informational but the power sings.",
-      "artworkPrompt": "Style: Action trio movie poster. Subject: Three cats in concert black executing perfectly synchronized wrestling triple-strike. Mood: Precise elegant brutality."
+      "artworkPrompt": "Style: Action trio movie poster. Subject: Three cats in concert black executing perfectly synchronized wrestling triple-strike. Mood: Precise elegant brutality.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p5 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "A tightly-knit assault unit consisting of a violin, a cello, and a piano, demanding equal technical chops from all three members."
+      }
     },
     {
       "cardNumber": 16,
@@ -218,18 +267,34 @@
       "cardName": "G.F. Handel",
       "grade": 1,
       "power": "Summon a massive chorus to prematurely declare your inevitable victory.",
-      "lore": "The composer behind the 'Hallelujah Chorus,' who leveraged the patron model to achieve undeniable rock-star status.",
+      "lore": "The composer behind the \"Hallelujah Chorus\", who leveraged the patron model to achieve undeniable rock-star status.",
       "gradeReason": "Summon chorus to prematurely declare your win — oratorio megastar energy, immediately hilarious.",
-      "artworkPrompt": "Style: Baroque triumph painting parody. Subject: Portly lion in wig triumphantly conducting 200-voice chorus around confused pinned opponent. Mood: Premature magnificent victory."
+      "artworkPrompt": "Style: Baroque triumph painting parody. Subject: Portly lion in wig triumphantly conducting 200-voice chorus around confused pinned opponent. Mood: Premature magnificent victory.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p7 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "The composer behind the 'Hallelujah Chorus,' who leveraged the patron model to achieve undeniable rock-star status."
+      }
     },
     {
       "cardNumber": 24,
       "cardName": "Toccata and Fugue",
       "grade": 2,
       "power": "Steal an opponent's signature move and successfully claim you invented it.",
-      "lore": "The most famous piece in D minor — which modern musicologists now believe Bach didn't actually compose at all.",
+      "lore": "The most famous piece in D minor—which many modern musicologists now believe Bach didn't actually compose at all.",
       "gradeReason": "Stolen finisher with historical irony is rich; needs the musicology backstory to hit full comedic force.",
-      "artworkPrompt": "Style: Court drama illustration. Subject: Raccoon performing stolen finisher while pointing at patent certificate. Mood: Confident intellectual theft."
+      "artworkPrompt": "Style: Court drama illustration. Subject: Raccoon performing stolen finisher while pointing at patent certificate. Mood: Confident intellectual theft.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p7 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "The most famous piece in D minor — which modern musicologists now believe Bach didn't actually compose at all."
+      }
     },
     {
       "cardNumber": 25,
@@ -254,9 +319,17 @@
       "cardName": "Fryderyk Chopin",
       "grade": 1,
       "power": "Dazzle the crowd with a lightning-fast flurry of solo piano strikes.",
-      "lore": "A Romantic-era master who pushed the limits of solo piano technique with blisteringly fast pieces like the 'Revolutionary' Etude.",
+      "lore": "A Romantic-era master who pushed the limits of solo piano technique with blisteringly fast pieces like the 'Revolutionary' Étude.",
       "gradeReason": "Lightning-fast piano-strike flurry — physically performable high-flyer move, instant crowd energy.",
-      "artworkPrompt": "Style: High-speed photography aesthetic. Subject: Elegant cat executing 40-hit piano-strike combo too fast to see. Mood: Blindingly beautiful violence."
+      "artworkPrompt": "Style: High-speed photography aesthetic. Subject: Elegant cat executing 40-hit piano-strike combo too fast to see. Mood: Blindingly beautiful violence.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p8 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "A Romantic-era master who pushed the limits of solo piano technique with blisteringly fast pieces like the 'Revolutionary' Etude."
+      }
     },
     {
       "cardNumber": 28,
@@ -272,36 +345,70 @@
       "cardName": "Richard Wagner",
       "grade": 1,
       "power": "Extend the match to 15 hours; your opponent quits out of sheer exhaustion.",
-      "lore": "Set the standard for epic film music today; he pioneered the Leitmotif to permanently brand his mythological characters into your brain.",
+      "lore": "Set the standard for epic film music today; pioneered the Leitmotif to permanently brand his operatic characters into your brain.",
       "gradeReason": "15-hour match until opponent quits — epic megalomaniac energy, immediately hilarious and playable.",
-      "artworkPrompt": "Style: Norse mythology epic poster. Subject: Viking wolf conductor insisting match must continue as opponent collapses from exhaustion. Mood: Magnificent unstoppable ego."
+      "artworkPrompt": "Style: Norse mythology epic poster. Subject: Viking wolf conductor insisting match must continue as opponent collapses from exhaustion. Mood: Magnificent unstoppable ego.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p9 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "Set the standard for epic film music today; he pioneered the Leitmotif to permanently brand his mythological characters into your brain."
+      }
     },
     {
       "cardNumber": 30,
       "cardName": "Pyotr Ilyich Tchaikovsky",
       "grade": 1,
-      "power": "Fire actual live artillery into the ring; obliterating area-of-effect damage.",
-      "lore": "A programmatic Romantic composer who legitimately thought classical music should feature literal cannons in chromatic concert halls.",
+      "power": "Fire actual live artillery into the ring; unblockable area-of-effect damage.",
+      "lore": "A programmatic Romantic composer who legitimately thought classical music should feature live cannons in crowded concert halls.",
       "gradeReason": "Firing actual cannons into the ring — peak absurdist power, embodied instantly with maximum joy.",
-      "artworkPrompt": "Style: 19th-century military pageant. Subject: Euphoric bear conducting cannon fire directly into wrestling ring. Mood: Gloriously excessive destruction."
+      "artworkPrompt": "Style: 19th-century military pageant. Subject: Euphoric bear conducting cannon fire directly into wrestling ring. Mood: Gloriously excessive destruction.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p9 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Fire actual live artillery into the ring; obliterating area-of-effect damage.",
+        "lore": "A programmatic Romantic composer who legitimately thought classical music should feature literal cannons in chromatic concert halls."
+      }
     },
     {
       "cardNumber": 31,
       "cardName": "Franz Liszt",
       "grade": 1,
-      "power": "Incite a riot in the crowd; opponent is trampled by adoring swooning elites.",
-      "lore": "A 19th-century virtuoso performer who was legitimately treated like a pop star by the swelling European middle classes.",
+      "power": "Incite a riot in the crowd; opponent is trampled by your swooning fans.",
+      "lore": "A 19th-century virtuoso performer who was legitimately treated like a modern rock star by the swelling European middle classes.",
       "gradeReason": "Rock star inciting crowd riot — opponent trampled by fans, immediately embodied pop-idol energy.",
-      "artworkPrompt": "Style: Rock concert chaos poster. Subject: Magnificent cat in tails at piano while swooning aristocrats mob and trample opponent. Mood: Unhinged celebrity adoration."
+      "artworkPrompt": "Style: Rock concert chaos poster. Subject: Magnificent cat in tails at piano while swooning aristocrats mob and trample opponent. Mood: Unhinged celebrity adoration.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p9 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Incite a riot in the crowd; opponent is trampled by adoring swooning elites.",
+        "lore": "A 19th-century virtuoso performer who was legitimately treated like a pop star by the swelling European middle classes."
+      }
     },
     {
       "cardNumber": 32,
       "cardName": "Orchestral Bombing",
       "grade": 2,
       "power": "Drop the entire brass and percussion section on the opponent's head simultaneously.",
-      "lore": "A trope where the orchestra hits its absolute emotional peak; carefully timed to underscore a violently dramatic moment.",
+      "lore": "A trope where the orchestra hits its absolute dynamic limit to forcefully underscore a violently dramatic moment.",
       "gradeReason": "Max-damage finisher is vivid; lore explains the trope more than it invites performance.",
-      "artworkPrompt": "Style: Action blockbuster explosion. Subject: Entire brass section descending from rafters simultaneously onto pinned opponent. Mood: Operatic overwhelming climax."
+      "artworkPrompt": "Style: Action blockbuster explosion. Subject: Entire brass section descending from rafters simultaneously onto pinned opponent. Mood: Operatic overwhelming climax.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p9 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "A trope where the orchestra hits its absolute emotional peak; carefully timed to underscore a violently dramatic moment."
+      }
     },
     {
       "cardNumber": 33,
@@ -343,46 +450,87 @@
       "cardNumber": 37,
       "cardName": "Gratuitous Italian/German",
       "grade": 2,
-      "power": "Scream performance instructions in Italian until the referee cannot understand your opponent.",
+      "power": "Scream performance instructions in Italian until the referee disqualifies your opponent.",
       "lore": "Performance instructions are marked in Italian, analytical terms in German. The genre inherently demands gratuitous foreign language.",
       "gradeReason": "Screaming Italian at the ref is fun but payoff depends on delivery confidence; context-dependent.",
-      "artworkPrompt": "Style: Opera stage chaos. Subject: Parrot screaming Presto Forte Pizzicato at bewildered zebra referee. Mood: Magnificently incomprehensible authority."
+      "artworkPrompt": "Style: Opera stage chaos. Subject: Parrot screaming Presto Forte Pizzicato at bewildered zebra referee. Mood: Magnificently incomprehensible authority.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p11 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Scream performance instructions in Italian until the referee cannot understand your opponent."
+      }
     },
     {
       "cardNumber": 38,
       "cardName": "The Cadenza",
       "grade": 2,
-      "power": "Pause the match to improvise up a solo so impressive, completely unblockable.",
+      "power": "Pause the match to make up a suitably impressive, completely unscripted solo attack.",
       "lore": "Indicated with a simple pause in the score, expecting the performer to improvise their way to glory.",
       "gradeReason": "Improv spot needs a performer willing to genuinely improvise something to earn the payoff.",
-      "artworkPrompt": "Style: Jazz club spotlight. Subject: Monkey with violin stopping wrestling match to solo while everyone watches mesmerized. Mood: Unblockable virtuoso spotlight."
+      "artworkPrompt": "Style: Jazz club spotlight. Subject: Monkey with violin stopping wrestling match to solo while everyone watches mesmerized. Mood: Unblockable virtuoso spotlight.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p11 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Pause the match to improvise up a solo so impressive, completely unblockable."
+      }
     },
     {
       "cardNumber": 39,
       "cardName": "The Leitmotif",
       "grade": 2,
-      "power": "Play your signature theme song; your opponent will break before you even enter the ring.",
-      "lore": "A recurring musical phrase associated with a particular person, place, or idea, heavily installed into our brains by Wagner.",
+      "power": "Play your signature theme song to mentally break your opponent before you even enter the ring.",
+      "lore": "A recurring musical phrase associated with a particular person, place, or idea, heavily codified into our brains by Wagner.",
       "gradeReason": "Strong entrance-theme psychology card; needs a player who knows their own leitmotif to embody Wagner fully.",
-      "artworkPrompt": "Style: Epic film entrance sequence. Subject: Wolf appearing at tunnel entrance while entire arena recognizes signature theme, opponent already visibly shaking. Mood: Psychological predetermined defeat."
+      "artworkPrompt": "Style: Epic film entrance sequence. Subject: Wolf appearing at tunnel entrance while entire arena recognizes signature theme, opponent already visibly shaking. Mood: Psychological predetermined defeat.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p11 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Play your signature theme song; your opponent will break before you even enter the ring.",
+        "lore": "A recurring musical phrase associated with a particular person, place, or idea, heavily installed into our brains by Wagner."
+      }
     },
     {
       "cardNumber": 40,
       "cardName": "Uncommon Time Signatures",
       "grade": 3,
-      "power": "Attack in 13/16 time; your opponent physically cannot time their counter.",
+      "power": "Attack in 13/16 time; your opponent physically cannot time their counters.",
       "lore": "Complex rhythms allowed classical music to develop beyond the basic, predictable brevity of pop song structures.",
       "gradeReason": "Attacking in 13/16 requires music theory knowledge; more informational than performative.",
-      "artworkPrompt": "Style: Mathematically chaotic diagram. Subject: Insect drummer playing in impossible time signature as opponent falls off rhythm completely. Mood: Unsettling rhythmic superiority."
+      "artworkPrompt": "Style: Mathematically chaotic diagram. Subject: Insect drummer playing in impossible time signature as opponent falls off rhythm completely. Mood: Unsettling rhythmic superiority.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p11 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Attack in 13/16 time; your opponent physically cannot time their counter."
+      }
     },
     {
       "cardNumber": 41,
       "cardName": "Ominous Latin Chanting",
       "grade": 2,
       "power": "Summon the wrath of a Requiem Mass to instantly drop the temperature in the arena.",
-      "lore": "Used to instantly signify impending doom, courtesy of compositions set to Latin by Verdi, Dvorak, and Mozart.",
+      "lore": "Used to instantly signify impending doom, courtesy of compositions set to Latin by Verdi, Dvořák, and Mozart.",
       "gradeReason": "Requiem-temperature drop needs group willingness to chant dramatically; high ceiling with right group.",
-      "artworkPrompt": "Style: Gothic horror church. Subject: Hooded animals chanting Latin as arena temperature visibly drops and opponent shivers. Mood: Summons inevitable doom."
+      "artworkPrompt": "Style: Gothic horror church. Subject: Hooded animals chanting Latin as arena temperature visibly drops and opponent shivers. Mood: Summons inevitable doom.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p12 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "Used to instantly signify impending doom, courtesy of compositions set to Latin by Verdi, Dvorak, and Mozart."
+      }
     },
     {
       "cardNumber": 42,
@@ -398,9 +546,17 @@
       "cardName": "At The Opera Tonight",
       "grade": 2,
       "power": "Fill the front row with cultured elites; their polite applause heals your damage.",
-      "lore": "When snobs and aristocrats attend a classical performance solely because it makes them look 'cultured' to their peers.",
+      "lore": "When nobs and snobs attend a classical performance solely because it makes them look 'cultured' to their peers.",
       "gradeReason": "Crowd buff via snob patronage; the polite-applause healing mechanic is fun but needs a supportive group.",
-      "artworkPrompt": "Style: Society portrait parody. Subject: Row of monocled animals golf-clapping while referee heals performing swan on stage. Mood: Repressed aristocratic enthusiasm."
+      "artworkPrompt": "Style: Society portrait parody. Subject: Row of monocled animals golf-clapping while referee heals performing swan on stage. Mood: Repressed aristocratic enthusiasm.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p12 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "When snobs and aristocrats attend a classical performance solely because it makes them look 'cultured' to their peers."
+      }
     },
     {
       "cardNumber": 44,
@@ -424,10 +580,18 @@
       "cardNumber": 46,
       "cardName": "True Art is Ancient",
       "grade": 3,
-      "power": "Immune to all modern attacks (new); nothing composed before 1820 can hurt you.",
+      "power": "Immune to all modern attacks; only moves invented before 1820 can hurt you.",
       "lore": "The deeply ingrained pretension that centuries-old music is inherently superior to anything recently composed.",
       "gradeReason": "Gatekeeper's shield describes cultural snobbery well but doesn't give player a character to step into.",
-      "artworkPrompt": "Style: Museum exhibit parody. Subject: Turtle in powdered wig standing behind impenetrable glass case labeled 1820 and Before. Mood: Impenetrable antique snobbery."
+      "artworkPrompt": "Style: Museum exhibit parody. Subject: Turtle in powdered wig standing behind impenetrable glass case labeled 1820 and Before. Mood: Impenetrable antique snobbery.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p13 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Immune to all modern attacks (new); nothing composed before 1820 can hurt you."
+      }
     },
     {
       "cardNumber": 47,
@@ -443,9 +607,17 @@
       "cardName": "Historically Informed Performance",
       "grade": 1,
       "power": "Force opponent to fight using painful, un-upgraded medieval equipment.",
-      "lore": "Painstakingly restoring ancient instruments and demanding composers wear Gorgeous Period Dress to achieve 'authenticity.'",
+      "lore": "Painstakingly restoring ancient instruments and demanding performers wear Gorgeous Period Dress to achieve \"authenticity.\"",
       "gradeReason": "Pedantic rules lawyer forcing period dress and medieval weapons — immediately embodied with costume and condescension.",
-      "artworkPrompt": "Style: Historical reenactment gone wrong. Subject: Prim academic ferret forcing opponent into full period costume before allowing them to wrestle. Mood: Authenticity-obsessed pedantry."
+      "artworkPrompt": "Style: Historical reenactment gone wrong. Subject: Prim academic ferret forcing opponent into full period costume before allowing them to wrestle. Mood: Authenticity-obsessed pedantry.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p13 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "Painstakingly restoring ancient instruments and demanding composers wear Gorgeous Period Dress to achieve 'authenticity.'"
+      }
     },
     {
       "cardNumber": 49,
@@ -460,10 +632,19 @@
       "cardNumber": 50,
       "cardName": "Rock is Authentic, Pop is Shallow",
       "grade": 2,
-      "power": "Pit two rival factions against each other while you sneak a pinfall attempt on the enemy with supreme superiority.",
-      "lore": "The endless industry argument, completely ignoring that heavily classically-trained musicians play in all styles.",
+      "power": "Pit two rival factions against each other while you sneak a pinfall.",
+      "lore": "The endless snobby debate over genre superiority, completely ignoring that heavily classically-trained musicians play in all styles.",
       "gradeReason": "Faction warfare while sneaking a pin is fun; the meta-commentary lands better with pop-culture context.",
-      "artworkPrompt": "Style: Culture war propaganda poster. Subject: Classical eagle sneaking pin attempt while rock and pop factions brawl obliviously. Mood: Smug opportunist superiority."
+      "artworkPrompt": "Style: Culture war propaganda poster. Subject: Classical eagle sneaking pin attempt while rock and pop factions brawl obliviously. Mood: Smug opportunist superiority.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p14 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Pit two rival factions against each other while you sneak a pinfall attempt on the enemy with supreme superiority.",
+        "lore": "The endless industry argument, completely ignoring that heavily classically-trained musicians play in all styles."
+      }
     },
     {
       "cardNumber": 51,
@@ -487,10 +668,18 @@
       "cardNumber": 53,
       "cardName": "Work Info Title",
       "grade": 3,
-      "power": "Confuse the opponent to death by naming your Finisher 'Symphony No. 9 in D Minor, Op. 125.'",
+      "power": "Confuse the opponent to death by naming your finisher 'Symphony No. 9 in D Minor, Op. 125.'",
       "lore": "A tremendous number of Classical works lack creative titles, using a simple statement of genre, number, and key.",
       "gradeReason": "Dry academic title as weapon — funny concept but requires classical music naming-convention knowledge.",
-      "artworkPrompt": "Style: Library catalogue bureaucracy. Subject: Confused opponent staring at impossibly long finisher name on official document. Mood: Death by administrative nomenclature."
+      "artworkPrompt": "Style: Library catalogue bureaucracy. Subject: Confused opponent staring at impossibly long finisher name on official document. Mood: Death by administrative nomenclature.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p15 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Confuse the opponent to death by naming your Finisher 'Symphony No. 9 in D Minor, Op. 125.'"
+      }
     },
     {
       "cardNumber": 54,
@@ -515,9 +704,17 @@
       "cardName": "Uncle FrizzleBob's Master Score",
       "grade": 1,
       "power": "Tear up the rulebook, pour watercolors on the ring, and declare yourself the winner.",
-      "lore": "The Kayfabe is real. The music is BIZZARO. The Kanon is KAYFAB. Stay fluffy, marks!",
+      "lore": "The Kayfabe is real. The music is rigged. The Kanon is BIZARRO. Stay fluffy, marks!",
       "gradeReason": "Tear up rulebook, pour watercolors, declare winner — peak FrizzleBob, immediate, joyful, definitive.",
-      "artworkPrompt": "Style: Glorious anarchic finale splash. Subject: FrizzleBob rabbit pouring watercolors over entire ring while shredding rulebook, declaring victory. Mood: Triumphant cartoon anarchy."
+      "artworkPrompt": "Style: Glorious anarchic finale splash. Subject: FrizzleBob rabbit pouring watercolors over entire ring while shredding rulebook, declaring victory. Mood: Triumphant cartoon anarchy.",
+      "textSource": {
+        "source": "PDF v05 Symphonic_Savagery - ADD web ID.pdf p15 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "The Kayfabe is real. The music is BIZZARO. The Kanon is KAYFAB. Stay fluffy, marks!"
+      }
     }
   ],
   "cardCount": 56,

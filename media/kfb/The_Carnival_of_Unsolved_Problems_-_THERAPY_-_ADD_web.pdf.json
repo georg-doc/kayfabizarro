@@ -6,11 +6,20 @@
   "cards": [
     {
       "name": "The Fairground Ticket",
-      "power": "Declare everything in play symbolic and open to reinterpretation",
-      "lore": "You enter a space where nothing is literal",
+      "power": "RULE: We are playing Attractions, not Diagnoses. Everything is symbolic.",
+      "lore": "\"Admit One to the Problem. We don't solve things here; we just light them better.\"",
       "grade": 1,
       "gradeReason": "Perfect frame setter",
-      "artworkPrompt": "Hand holding carnival ticket glowing entry portal messy fair"
+      "artworkPrompt": "Hand holding carnival ticket glowing entry portal messy fair",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p1 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Declare everything in play symbolic and open to reinterpretation",
+        "lore": "You enter a space where nothing is literal"
+      }
     },
     {
       "name": "Uncle FrizzleBob",
@@ -70,27 +79,54 @@
     },
     {
       "name": "The Apology You Never Got",
-      "power": "Introduce unresolved past interaction into scene",
-      "lore": "Closure rarely arrives",
+      "power": "BLOCK: Forgiveness is impossible. Narrator must reference the missing closure.",
+      "lore": "\"I keep waiting for them to say it. They never will.\"",
       "grade": 1,
       "gradeReason": "Emotional trigger",
-      "artworkPrompt": "Envelope unopened weighing scale guilt"
+      "artworkPrompt": "Envelope unopened weighing scale guilt",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p3 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Introduce unresolved past interaction into scene",
+        "lore": "Closure rarely arrives"
+      }
     },
     {
       "name": "The Stone of Old Guilt",
-      "power": "Make a past mistake physically present in scene",
-      "lore": "You carry it anyway",
+      "power": "WEIGHT: Adds weight to narration. Player cannot choose the \"easy\" path.",
+      "lore": "\"It's not even sharp anymore. It's just heavy. I'm used to it.\"",
       "grade": 1,
       "gradeReason": "Concrete metaphor",
-      "artworkPrompt": "Heavy stone on chest burden symbolism"
+      "artworkPrompt": "Heavy stone on chest burden symbolism",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p3 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Make a past mistake physically present in scene",
+        "lore": "You carry it anyway"
+      }
     },
     {
       "name": "The Need to Be Liked",
-      "power": "Force decisions based on approval seeking",
-      "lore": "Connection overrides truth",
+      "power": "FILTER: Every decision must be filtered through: \"Will this make them happy?\"",
+      "lore": "\"If they don't like me, do I even exist?\"",
       "grade": 1,
       "gradeReason": "Relatable engine",
-      "artworkPrompt": "Mask smiling cracked validation seeking"
+      "artworkPrompt": "Mask smiling cracked validation seeking",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p3 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Force decisions based on approval seeking",
+        "lore": "Connection overrides truth"
+      }
     },
     {
       "name": "The Promise to Younger Self",
@@ -117,36 +153,76 @@
       "artworkPrompt": "Turtle retreating into dark spiral shell"
     },
     {
-      "name": "Meta-Analysis Loop",
-      "power": "Analyze instead of acting repeatedly",
-      "lore": "Thinking replaces doing",
+      "name": "The Meta-Analysis Loop",
+      "power": "PARALYSIS: Explain the THEORY of the action but never take the action.",
+      "lore": "\"I am thinking about my thinking about my feelings.\"",
       "grade": 1,
       "gradeReason": "Very strong satire",
-      "artworkPrompt": "Brain analyzing itself infinite recursion"
+      "artworkPrompt": "Brain analyzing itself infinite recursion",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p4 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Meta-Analysis Loop",
+        "power": "Analyze instead of acting repeatedly",
+        "lore": "Thinking replaces doing"
+      }
     },
     {
-      "name": "I Can Fix Them Kit",
-      "power": "Treat others as projects instead of people",
-      "lore": "Control disguised as care",
+      "name": "The \"I Can Fix Them\" Kit",
+      "power": "ATTRACTION: Actor is drawn to the most dangerous element on the Stage.",
+      "lore": "\"They are a project, not a person. And I love projects.\"",
       "grade": 1,
       "gradeReason": "Brutal clarity",
-      "artworkPrompt": "Toolbox labeled fix them hearts wires"
+      "artworkPrompt": "Toolbox labeled fix them hearts wires",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p4 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "I Can Fix Them Kit",
+        "power": "Treat others as projects instead of people",
+        "lore": "Control disguised as care"
+      }
     },
     {
-      "name": "The Gatekeeper (Strike)",
-      "power": "Refuse access to vulnerable content",
-      "lore": "Protection shuts doors",
+      "name": "The Gatekeeper (On Strike)",
+      "power": "COLLAPSE: Actor cannot say 'No' until another player volunteers as Gatekeeper.",
+      "lore": "\"I used to say no. I forgot how. Now anyone can walk in.\"",
       "grade": 1,
       "gradeReason": "Important defense",
-      "artworkPrompt": "Guard blocking gate exhausted protest"
+      "artworkPrompt": "Guard blocking gate exhausted protest",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p5 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "The Gatekeeper (Strike)",
+        "power": "Refuse access to vulnerable content",
+        "lore": "Protection shuts doors"
+      }
     },
     {
-      "name": "Gatekeeper (Overcompensating)",
-      "power": "Overcontrol entry to avoid risk",
-      "lore": "Too much protection suffocates",
+      "name": "The Gatekeeper (Overcompensating)",
+      "power": "RIGIDITY: Actor rejects all help/Items until isolation becomes unbearable.",
+      "lore": "\"No one gets in. Ever. Not even me.\"",
       "grade": 1,
       "gradeReason": "Nice contrast",
-      "artworkPrompt": "Armored guard overlocking door paranoia"
+      "artworkPrompt": "Armored guard overlocking door paranoia",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p5 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Gatekeeper (Overcompensating)",
+        "power": "Overcontrol entry to avoid risk",
+        "lore": "Too much protection suffocates"
+      }
     },
     {
       "name": "The Exhausted Caretaker",
@@ -157,20 +233,39 @@
       "artworkPrompt": "Tired worker pouring from empty cup"
     },
     {
-      "name": "Inner Critic (Megaphone)",
-      "power": "Amplify negative commentary about actions",
-      "lore": "Failure is loud",
+      "name": "The Inner Critic (With Megaphone)",
+      "power": "COMMENTARY: Another player holds this and provides running cynical commentary.",
+      "lore": "\"You're doing it wrong. Everyone noticed.\"",
       "grade": 1,
       "gradeReason": "Table impact high",
-      "artworkPrompt": "Goblin shouting insults megaphone chaos"
+      "artworkPrompt": "Goblin shouting insults megaphone chaos",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p5 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Inner Critic (Megaphone)",
+        "power": "Amplify negative commentary about actions",
+        "lore": "Failure is loud"
+      }
     },
     {
       "name": "Future Self: The One Who Left",
-      "power": "Introduce version that escaped current situation",
-      "lore": "Another path existed",
+      "power": "JUDGMENT: Hovers above Actor. Judges every choice to 'stay' or 'endure'.",
+      "lore": "\"I left. It was hard. But I'm... lighter. And terrified.\"",
       "grade": 1,
       "gradeReason": "Perspective shift",
-      "artworkPrompt": "Glitch figure leaving timeline suitcase"
+      "artworkPrompt": "Glitch figure leaving timeline suitcase",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p6 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Introduce version that escaped current situation",
+        "lore": "Another path existed"
+      }
     },
     {
       "name": "Future Self: The One Who Stayed",
@@ -181,20 +276,40 @@
       "artworkPrompt": "Older self trapped room stagnant life"
     },
     {
-      "name": "Future Splitter",
-      "power": "Create multiple possible outcomes simultaneously",
-      "lore": "Choice branches reality",
+      "name": "The Future Splitter",
+      "power": "MECHANIC: Split the timeline. Narrate two contradictory outcomes (A and B).",
+      "lore": "\"A moment where the timeline cracks.\"",
       "grade": 1,
       "gradeReason": "Great engine",
-      "artworkPrompt": "Rail tracks splitting futures diverging"
+      "artworkPrompt": "Rail tracks splitting futures diverging",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p6 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Future Splitter",
+        "power": "Create multiple possible outcomes simultaneously",
+        "lore": "Choice branches reality"
+      }
     },
     {
-      "name": "Regretometer",
-      "power": "Quantify imagined past decisions",
-      "lore": "Should have dominates now",
+      "name": "The Regretometer",
+      "power": "ARTIFACT: If the gap is too wide, Actor takes psychic damage (loses turn).",
+      "lore": "\"Measuring the gap between intent and action.\"",
       "grade": 2,
       "gradeReason": "Slightly abstract",
-      "artworkPrompt": "Machine measuring regret glowing meters"
+      "artworkPrompt": "Machine measuring regret glowing meters",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p6 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Regretometer",
+        "power": "Quantify imagined past decisions",
+        "lore": "Should have dominates now"
+      }
     },
     {
       "name": "Wait… What?",
@@ -205,12 +320,22 @@
       "artworkPrompt": "Duck confused neon symbols glitch"
     },
     {
-      "name": "Spiritual Ego Check",
-      "power": "Call out performative enlightenment",
-      "lore": "Awakening becomes identity",
+      "name": "The Spiritual Ego Check",
+      "power": "INTERRUPT: Play if someone says \"What this really means is...\" Sentence ends.",
+      "lore": "Enlightenment inflation detected.",
       "grade": 1,
       "gradeReason": "Satire strong",
-      "artworkPrompt": "Guru dissolving rainbow ego exposure"
+      "artworkPrompt": "Guru dissolving rainbow ego exposure",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p7 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Spiritual Ego Check",
+        "power": "Call out performative enlightenment",
+        "lore": "Awakening becomes identity"
+      }
     },
     {
       "name": "I Need a Snack",
@@ -222,43 +347,92 @@
     },
     {
       "name": "Cosmic PowerPoint (Broken)",
-      "power": "Explain something profound but fail structurally",
-      "lore": "Insight without clarity",
+      "power": "CONSTRAINT: Complex feelings must be explained via bullet points and hand gestures.",
+      "lore": "Overexplained revelation.",
       "grade": 2,
       "gradeReason": "Funny niche",
-      "artworkPrompt": "Broken chart glitch presentation surreal"
+      "artworkPrompt": "Broken chart glitch presentation surreal",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p7 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Explain something profound but fail structurally",
+        "lore": "Insight without clarity"
+      }
     },
     {
-      "name": "Clown Shoe Shuffle",
-      "power": "Exaggerate physical behavior absurdly",
-      "lore": "Body becomes joke",
+      "name": "The Clown Shoe Shuffle",
+      "power": "ACTION: Walk/talk like you're wearing giant shoes. Exaggerate the limp.",
+      "lore": "\"Makes seriousness impossible.\"",
       "grade": 2,
       "gradeReason": "Light but fun",
-      "artworkPrompt": "Oversized clown shoe tripping slapstick"
+      "artworkPrompt": "Oversized clown shoe tripping slapstick",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p8 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Clown Shoe Shuffle",
+        "power": "Exaggerate physical behavior absurdly",
+        "lore": "Body becomes joke"
+      }
     },
     {
-      "name": "Miracle Tonic Pitch",
-      "power": "Sell false solution confidently",
-      "lore": "Hope packaged",
+      "name": "The Miracle Tonic Pitch",
+      "power": "ACTION: Sell your trauma as a product. \"Step right up! Get your avoidance here!\"",
+      "lore": "\"Expose the con you're running on yourself.\"",
       "grade": 1,
       "gradeReason": "Great satire",
-      "artworkPrompt": "Fox salesman tonic bottle snake oil"
+      "artworkPrompt": "Fox salesman tonic bottle snake oil",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p8 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Miracle Tonic Pitch",
+        "power": "Sell false solution confidently",
+        "lore": "Hope packaged"
+      }
     },
     {
-      "name": "Stage Whisper",
-      "power": "Reveal secret dramatically",
-      "lore": "Truth leaks sideways",
+      "name": "The Stage Whisper",
+      "power": "ACTION: Tell the secret to the back row in a loud, dramatic whisper.",
+      "lore": "\"Secrets lose power when performed.\"",
       "grade": 1,
       "gradeReason": "Nice trigger",
-      "artworkPrompt": "Face whispering amplified secrets"
+      "artworkPrompt": "Face whispering amplified secrets",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p8 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Stage Whisper",
+        "power": "Reveal secret dramatically",
+        "lore": "Truth leaks sideways"
+      }
     },
     {
-      "name": "Juggling Act",
-      "power": "Balance incompatible demands visibly",
-      "lore": "Drop is inevitable",
+      "name": "The Juggling Act",
+      "power": "ACTION: Mime juggling while talking. Drop one ball. Acknowledge it.",
+      "lore": "\"You can't hold everything. That's okay.\"",
       "grade": 1,
       "gradeReason": "Strong metaphor",
-      "artworkPrompt": "Figure juggling work love sanity chaos"
+      "artworkPrompt": "Figure juggling work love sanity chaos",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p8 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Juggling Act",
+        "power": "Balance incompatible demands visibly",
+        "lore": "Drop is inevitable"
+      }
     },
     {
       "name": "The Mask That Stuck",
@@ -270,19 +444,38 @@
     },
     {
       "name": "Trophy of Meaningless Suffering",
-      "power": "Turn pain into status",
-      "lore": "Look what I endured",
+      "power": "VALIDATION: Validates a struggle without resolving it.",
+      "lore": "\"At least it was hard. If it was hard, it must matter.\"",
       "grade": 1,
       "gradeReason": "Sharp critique",
-      "artworkPrompt": "Award statue labeled suffering pride"
+      "artworkPrompt": "Award statue labeled suffering pride",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p9 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Turn pain into status",
+        "lore": "Look what I endured"
+      }
     },
     {
-      "name": "Bridge We Never Cross",
-      "power": "Keep conflict unresolved intentionally",
-      "lore": "Avoidance stabilizes distance",
+      "name": "The Bridge We Never Cross",
+      "power": "OBSTACLE: Defines a permanent obstacle in the relationship/story.",
+      "lore": "\"We talk about it. We look at it. We never walk on it.\"",
       "grade": 1,
       "gradeReason": "Relational tension",
-      "artworkPrompt": "Broken bridge over fog gap"
+      "artworkPrompt": "Broken bridge over fog gap",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p9 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Bridge We Never Cross",
+        "power": "Keep conflict unresolved intentionally",
+        "lore": "Avoidance stabilizes distance"
+      }
     },
     {
       "name": "Exit Sign (That Moves)",
@@ -301,12 +494,22 @@
       "artworkPrompt": "Pen scribbling chaotic page no structure"
     },
     {
-      "name": "Therapist & Client",
-      "power": "Assign roles of speaker and witness",
-      "lore": "Structure holds chaos",
+      "name": "Recipe: Therapist & Client",
+      "power": "SETUP: Therapist = Navigator. Client = Actors + Rucksack. Quest = Pattern Visibility.",
+      "lore": "\"The Therapist holds the frame, not the answers.\"",
       "grade": 1,
       "gradeReason": "Play mode strong",
-      "artworkPrompt": "Two chairs facing session setup minimal"
+      "artworkPrompt": "Two chairs facing session setup minimal",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p10 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Therapist & Client",
+        "power": "Assign roles of speaker and witness",
+        "lore": "Structure holds chaos"
+      }
     },
     {
       "name": "The Grey Stone",
@@ -317,76 +520,165 @@
       "artworkPrompt": "Stone placed outside labeled burden"
     },
     {
-      "name": "7-Day Witness",
-      "power": "Observe pattern across time",
-      "lore": "Boring reveals truth",
+      "name": "Recipe: The 7-Day Witness",
+      "power": "SOLO RULE: Play for 7 days. Don't fix anything. Just watch.",
+      "lore": "\"Boring is progress.\"",
       "grade": 2,
       "gradeReason": "Slow effect",
-      "artworkPrompt": "Calendar repeating eye symbols observation"
+      "artworkPrompt": "Calendar repeating eye symbols observation",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p10 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "7-Day Witness",
+        "power": "Observe pattern across time",
+        "lore": "Boring reveals truth"
+      }
     },
     {
-      "name": "Couple’s Swap",
-      "power": "Play from another perspective",
-      "lore": "You can’t unhear it",
+      "name": "Recipe: The Couple's Swap",
+      "power": "MECHANIC: Swap Actors. Play your partner's grievance from THEIR perspective.",
+      "lore": "\"You can't unhear it once you've voiced it.\"",
       "grade": 1,
       "gradeReason": "Empathy driver",
-      "artworkPrompt": "Couple swapping positions mirrored"
+      "artworkPrompt": "Couple swapping positions mirrored",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p11 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Couple’s Swap",
+        "power": "Play from another perspective",
+        "lore": "You can’t unhear it"
+      }
     },
     {
-      "name": "Family Constellation",
-      "power": "Assign roles instead of choosing",
-      "lore": "System speaks through you",
+      "name": "Recipe: Family Constellation",
+      "power": "MECHANIC: Role Rotation. When Quest Die hits 3, pass Role Card to the left.",
+      "lore": "\"Roles are assigned, not chosen.\"",
       "grade": 1,
       "gradeReason": "Systemic engine",
-      "artworkPrompt": "Hanging mobiles family roles constellation"
+      "artworkPrompt": "Hanging mobiles family roles constellation",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p11 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Family Constellation",
+        "power": "Assign roles instead of choosing",
+        "lore": "System speaks through you"
+      }
     },
     {
-      "name": "Workplace Hazard",
-      "power": "Explain why nothing is your fault",
-      "lore": "System absorbs blame",
+      "name": "Recipe: Workplace Hazard",
+      "power": "SETUP: Zone = Rationalization Booth. Everyone explains why it's not their fault.",
+      "lore": "\"90% role dynamics, 10% actual work.\"",
       "grade": 1,
       "gradeReason": "Satirical hit",
-      "artworkPrompt": "Water cooler corporate absurdity blame shift"
+      "artworkPrompt": "Water cooler corporate absurdity blame shift",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p11 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Workplace Hazard",
+        "power": "Explain why nothing is your fault",
+        "lore": "System absorbs blame"
+      }
     },
     {
-      "name": "FrizzleBob’s Guarantee",
-      "power": "End with unresolved ambiguity",
-      "lore": "No neat endings",
+      "name": "FrizzleBob's Guarantee",
+      "power": "META-CARD: Use to end any dispute about rules. The house always wins.",
+      "lore": "\"No Refunds on Epiphanies.\"",
       "grade": 1,
       "gradeReason": "Perfect closer",
-      "artworkPrompt": "Void stamp carnival ticket chaotic"
+      "artworkPrompt": "Void stamp carnival ticket chaotic",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p11 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "FrizzleBob’s Guarantee",
+        "power": "End with unresolved ambiguity",
+        "lore": "No neat endings"
+      }
     },
     {
-      "name": "The Bardo",
-      "power": "Mix realities and dissolve boundaries",
-      "lore": "Between states",
+      "name": "Link: The Bardo (Psychedelic)",
+      "power": "LINK: Mix with \"Doors Were Never Closed\". Entities speak through Carnival Barkers.",
+      "lore": "\"The Hall of Mirrors is a Bardo space.\"",
       "grade": 1,
       "gradeReason": "Expansion strong",
-      "artworkPrompt": "Portal carnival merging worlds psychedelic"
+      "artworkPrompt": "Portal carnival merging worlds psychedelic",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p12 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "The Bardo",
+        "power": "Mix realities and dissolve boundaries",
+        "lore": "Between states"
+      }
     },
     {
-      "name": "The Codependent Tango",
-      "power": "Turn relationship into performance loop",
-      "lore": "Love becomes pattern",
+      "name": "Link: The Codependent Tango",
+      "power": "LINK: Mix with \"Love & Bonding\". Relationship dynamics become Attractions.",
+      "lore": "\"Performed on the Grand Ringmaster Stage.\"",
       "grade": 1,
       "gradeReason": "Relational engine",
-      "artworkPrompt": "Skeleton couple dancing loop stage"
+      "artworkPrompt": "Skeleton couple dancing loop stage",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p12 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "The Codependent Tango",
+        "power": "Turn relationship into performance loop",
+        "lore": "Love becomes pattern"
+      }
     },
     {
       "name": "The Maintenance Crew",
-      "power": "Resolve leftover fragments quietly",
-      "lore": "Someone cleans the mess",
+      "power": "NPC: They arrive to end the session or \"clean up\" a messy narrative thread.",
+      "lore": "\"Someone has to clean up the epiphany.\"",
       "grade": 2,
       "gradeReason": "Low drama",
-      "artworkPrompt": "Workers sweeping broken heart pieces"
+      "artworkPrompt": "Workers sweeping broken heart pieces",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p12 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Resolve leftover fragments quietly",
+        "lore": "Someone cleans the mess"
+      }
     },
     {
-      "name": "Back Cover / Manifesto",
-      "power": "Declare symbolic play philosophy",
-      "lore": "Stay symbolic stay theatrical",
+      "name": "The Back Cover / Manifesto",
+      "power": "CLOSING: Your problems don't need solving, they need stage lighting.",
+      "lore": "\"Stay symbolic. Stay theatrical. Stay fluffy.\"",
       "grade": 1,
       "gradeReason": "Meta anchor",
-      "artworkPrompt": "Poster rabbit manifesto theatrical pose"
+      "artworkPrompt": "Poster rabbit manifesto theatrical pose",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p12 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "name": "Back Cover / Manifesto",
+        "power": "Declare symbolic play philosophy",
+        "lore": "Stay symbolic stay theatrical"
+      }
     }
   ],
   "qa": {

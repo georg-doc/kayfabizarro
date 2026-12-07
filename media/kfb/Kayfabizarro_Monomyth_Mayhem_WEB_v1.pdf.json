@@ -21,10 +21,19 @@
       "cardNumber": 1,
       "cardName": "The Ordinary World",
       "grade": 1,
-      "power": "Stasis Loop. Play this to cancel any Quest progression this turn. Narrate why nothing can change.",
-      "lore": "Dysfunction isn't just a state; it's a habit. We normalize the abnormal until the extraordinary seems impossible.",
+      "power": "Stasis Loop. Play this to cancel any Quest progression this turn. Narrate why nothing changes.",
+      "lore": "Dysfunction isn't just a state; it's a habit. We normalize the pain until it feels like home.",
       "gradeReason": "Canceling Quest IS the stasis — mechanic mirrors the psychology exactly. Zero gap.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit frozen in grey domestic routine loop. Mood: comfortable numbness."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit frozen in grey domestic routine loop. Mood: comfortable numbness.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p2 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Stasis Loop. Play this to cancel any Quest progression this turn. Narrate why nothing can change.",
+        "lore": "Dysfunction isn't just a state; it's a habit. We normalize the abnormal until the extraordinary seems impossible."
+      }
     },
     {
       "cardNumber": 2,
@@ -57,10 +66,19 @@
       "cardNumber": 5,
       "cardName": "Crossing the Threshold",
       "grade": 1,
-      "power": "Point of No Return. Move Quest Die +2. Discard your hand and draw 3 new cards. The old world is gone.",
-      "lore": "Commitment is the moment fear becomes movement. You can't un-take the step.",
+      "power": "Point of No Return. Move Quest Die +2. Discard your hand and draw 3 new cards. The old self is dead.",
+      "lore": "Commitment is the moment fear becomes movement. You can't un-take the pill.",
       "gradeReason": "Discard your hand — you literally can't go back. Commitment as mechanical irreversibility.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit mid-leap over flaming threshold line. Mood: terrifying elation."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit mid-leap over flaming threshold line. Mood: terrifying elation.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p3 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Point of No Return. Move Quest Die +2. Discard your hand and draw 3 new cards. The old world is gone.",
+        "lore": "Commitment is the moment fear becomes movement. You can't un-take the step."
+      }
     },
     {
       "cardNumber": 6,
@@ -75,37 +93,73 @@
       "cardNumber": 7,
       "cardName": "Road of Trials",
       "grade": 1,
-      "power": "Grindset. Narrate 3 small problems. For each one you 'solve' in the fiction, gain +1 to your next roll.",
-      "lore": "Recovery is practice. The hero who survives the trials is not the hero who entered them.",
+      "power": "Grindset. Narrate 3 small problems. For each one you 'solve' in the story, draw 1 card.",
+      "lore": "Recovery is practice. The hero who survives the trials is not the same animal who started them.",
       "gradeReason": "Name three problems, solve them in fiction — grindset as narrative accumulation. Improv workout.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit trudging uphill path strewn with small obstacles. Mood: exhausted determination."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit trudging uphill path strewn with small obstacles. Mood: exhausted determination.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p3 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Grindset. Narrate 3 small problems. For each one you 'solve' in the fiction, gain +1 to your next roll.",
+        "lore": "Recovery is practice. The hero who survives the trials is not the hero who entered them."
+      }
     },
     {
       "cardNumber": 8,
       "cardName": "Meeting the Goddess",
       "grade": 1,
-      "power": "Self-Love Bomb. Narrate a moment of acceptance. Quest Die +1 for every player who agrees you deserve it.",
-      "lore": "The experience of being fully seen. The internal integration of opposites into unconditional love.",
+      "power": "Self-Love Bomb. Narrate a moment of acceptance. Quest Die +1 for every player who nods in agreement.",
+      "lore": "The experience of being fully seen. The internal integration of the anima. Bliss is a valid game state.",
       "gradeReason": "Other players vote your acceptance — the whole table performs the therapeutic moment together.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit bathed in radiant feminine light, arms wide open. Mood: overwhelming acceptance."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit bathed in radiant feminine light, arms wide open. Mood: overwhelming acceptance.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p3 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Self-Love Bomb. Narrate a moment of acceptance. Quest Die +1 for every player who agrees you deserve it.",
+        "lore": "The experience of being fully seen. The internal integration of opposites into unconditional love."
+      }
     },
     {
       "cardNumber": 9,
       "cardName": "Woman as Temptress",
       "grade": 1,
-      "power": "Regression Pull. Tempt another player to discard a 'Safety' card. If they do, they gain a reward but lose 2 on the Quest Die.",
-      "lore": "The siren song of comfort. The familiar cage feels safer than the unknown field.",
+      "power": "Regression Pull. Tempt another player to discard a 'Safety' card. If they do, Quest Die -1.",
+      "lore": "The siren song of comfort. The familiar cage feels safer than the unfamiliar freedom.",
       "gradeReason": "You ARE the temptation — player must perform seduction of another player's regression.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: cozy comfort-trap cage with soft pillow, door invitingly ajar. Mood: seductive regression."
+      "artworkPrompt": "Style: ink-watercolor. Subject: cozy comfort-trap cage with soft pillow, door invitingly ajar. Mood: seductive regression.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p4 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Regression Pull. Tempt another player to discard a 'Safety' card. If they do, they gain a reward but lose 2 on the Quest Die.",
+        "lore": "The siren song of comfort. The familiar cage feels safer than the unknown field."
+      }
     },
     {
       "cardNumber": 10,
       "cardName": "Atonement with the Father",
       "grade": 1,
-      "power": "Daddy Issues. Identify an Authority Card on the Stage. Destroy it or Integrate it. Both options work differently.",
-      "lore": "Confront the source of authority. Kill the internal 'should' to find the authentic 'want.'",
+      "power": "Daddy Issues. Identify an Authority Card on stage. Destroy it or Integrate it (take into hand).",
+      "lore": "Confront the source of authority. Kill the internal 'should' to claim your own values.",
       "gradeReason": "Destroy or Integrate — player chooses how to handle authority. Binary decision IS the scene.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit facing giant stern authority figure, scissors in one paw. Mood: confrontational catharsis."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit facing giant stern authority figure, scissors in one paw. Mood: confrontational catharsis.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p4 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Daddy Issues. Identify an Authority Card on the Stage. Destroy it or Integrate it. Both options work differently.",
+        "lore": "Confront the source of authority. Kill the internal 'should' to find the authentic 'want.'"
+      }
     },
     {
       "cardNumber": 11,
@@ -120,55 +174,109 @@
       "cardNumber": 12,
       "cardName": "The Ultimate Boon",
       "grade": 1,
-      "power": "The Elixir. Gain a permanent 'Treasure' token. Use it once to auto-succeed on any Quest roll.",
-      "lore": "Integration of the lesson. It's not the object, it's the internal shift the object represents.",
+      "power": "The Elixir. Gain a permanent 'Treasure' token. Use it once to auto-succeed a Quest Die roll.",
+      "lore": "Integration of the lesson. It's not the object, it's the internal transformation externalized.",
       "gradeReason": "Permanent Treasure token — reward as embodied integration, not just a mechanical bonus.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: glowing elixir bottle held aloft in triumphant rabbit paw. Mood: quiet triumph."
+      "artworkPrompt": "Style: ink-watercolor. Subject: glowing elixir bottle held aloft in triumphant rabbit paw. Mood: quiet triumph.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p4 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "The Elixir. Gain a permanent 'Treasure' token. Use it once to auto-succeed on any Quest roll.",
+        "lore": "Integration of the lesson. It's not the object, it's the internal shift the object represents."
+      }
     },
     {
       "cardNumber": 13,
       "cardName": "Refusal of the Return",
       "grade": 1,
-      "power": "Stay in Narnia. You may choose to end the game for your Actor here. They do not return. They transcend.",
-      "lore": "Why go back to the mundane when you've touched the transcendent? The ordinary world is terrible by comparison.",
+      "power": "Stay in Narnia. You may choose to end the game for your Actor here. They do not return. They stay in the magic.",
+      "lore": "Why go back to the mundane when you've touched the transcendent? The old life feels too small.",
       "gradeReason": "Staying is a real game choice — refusing return as honorable actor exit.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit at portal edge looking back at luminous magical world. Mood: reluctant transcendence."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit at portal edge looking back at luminous magical world. Mood: reluctant transcendence.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p5 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Stay in Narnia. You may choose to end the game for your Actor here. They do not return. They transcend.",
+        "lore": "Why go back to the mundane when you've touched the transcendent? The ordinary world is terrible by comparison."
+      }
     },
     {
       "cardNumber": 14,
       "cardName": "The Magic Flight",
       "grade": 1,
-      "power": "Escape Velocity. End the Quest immediately. Roll a D6. Even: You keep the Boon. Odd: The Boon is lost in transit.",
-      "lore": "Old patterns don't release easily. The ego will chase you to the threshold.",
+      "power": "Escape Velocity. End the Quest immediately. Roll a D6. Even: You keep the Boon. Odd: You lose it on the way home.",
+      "lore": "Old patterns don't release easily. The ego will chase you to reclaim what was surrendered.",
       "gradeReason": "Gamble your Boon on escape — tension of whether the transformation survives the return.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit sprinting, old shadow-self reaching from behind. Mood: desperate velocity."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit sprinting, old shadow-self reaching from behind. Mood: desperate velocity.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p5 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Escape Velocity. End the Quest immediately. Roll a D6. Even: You keep the Boon. Odd: The Boon is lost in transit.",
+        "lore": "Old patterns don't release easily. The ego will chase you to the threshold."
+      }
     },
     {
       "cardNumber": 15,
       "cardName": "Rescue from Without",
       "grade": 1,
-      "power": "Intervention. Play this on another player who is stuck. You automatically provide the next card they need.",
-      "lore": "You can't do it all alone. Community is necessary. Independence is a trauma response.",
+      "power": "Intervention. Play this on another player who is stuck. You automatically fix their current narrative problem.",
+      "lore": "You can't do it all alone. Community is necessary; Independence is a trauma response.",
       "gradeReason": "Mechanical community act — you intervene in another player's story. Corpus-best lore line.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit hand reaching down to lift another rabbit from a pit. Mood: communal grace."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit hand reaching down to lift another rabbit from a pit. Mood: communal grace.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p5 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Intervention. Play this on another player who is stuck. You automatically provide the next card they need.",
+        "lore": "You can't do it all alone. Community is necessary. Independence is a trauma response."
+      }
     },
     {
       "cardNumber": 16,
       "cardName": "Crossing the Return Threshold",
       "grade": 1,
-      "power": "Re-Entry Shock. Draw 1 card for yourself, give 1 to a neighbor. The gift must be explained in character.",
-      "lore": "The hardest stage. Can you maintain your transformation while re-entering the old context?",
+      "power": "Re-Entry Shock. Draw 1 card for yourself, give 1 to a neighbor. The gift must be shared to be kept.",
+      "lore": "The hardest stage. Can you maintain your transformation while living in the world that shaped your old self?",
       "gradeReason": "Gift explained in character — re-entry shock as in-fiction social performance.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit stepping back through gate carrying a gift box. Mood: re-entry shock."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit stepping back through gate carrying a gift box. Mood: re-entry shock.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p5 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Re-Entry Shock. Draw 1 card for yourself, give 1 to a neighbor. The gift must be explained in character.",
+        "lore": "The hardest stage. Can you maintain your transformation while re-entering the old context?"
+      }
     },
     {
       "cardNumber": 17,
       "cardName": "Master of Two Worlds",
       "grade": 1,
-      "power": "Code Switch. You may play cards from the Discard Pile as if they were in your hand for this turn.",
-      "lore": "No split between 'spiritual' and 'mundane.' You are whole. You are both.",
+      "power": "Code Switch. You may play cards from the Discard Pile as if they were in your hand.",
+      "lore": "No split between 'spiritual' and 'mundane.' You are whole. You are amphibious.",
       "gradeReason": "Play from discard — mechanical integration of past into present. Wholeness as game power.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit standing at crossroads of two worlds, grounded and luminous. Mood: integrated wholeness."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit standing at crossroads of two worlds, grounded and luminous. Mood: integrated wholeness.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p6 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Code Switch. You may play cards from the Discard Pile as if they were in your hand for this turn.",
+        "lore": "No split between 'spiritual' and 'mundane.' You are whole. You are both."
+      }
     },
     {
       "cardNumber": 18,
@@ -183,73 +291,141 @@
       "cardNumber": 19,
       "cardName": "The Anti-Journey",
       "grade": 1,
-      "power": "Tragedy of Stagnation. Cancel a 'Call to Adventure.' Nothing happens. The story ends before it begins.",
-      "lore": "Many refuse the call until they die. This is not a moral failure, it is a statistical reality.",
+      "power": "Tragedy of Stagnation. Cancel a 'Call to Adventure.' Nothing happens. The story ends in quiet desperation.",
+      "lore": "Many refuse the call until they die. This is not a moral failure, but a tragedy of fear winning.",
       "gradeReason": "[R:0][A:0][F:0] — nothing happens IS the performance. Tragedy made into a playable mechanic.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit standing at threshold, turning away, world going flat grey. Mood: quiet tragedy."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit standing at threshold, turning away, world going flat grey. Mood: quiet tragedy.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p6 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Tragedy of Stagnation. Cancel a 'Call to Adventure.' Nothing happens. The story ends before it begins.",
+        "lore": "Many refuse the call until they die. This is not a moral failure, it is a statistical reality."
+      }
     },
     {
       "cardNumber": 20,
       "cardName": "The Circular Journey",
       "grade": 1,
-      "power": "Eternal Recurrence. Reset the Quest Die to [3]. Start the exact same story over, but you know it now.",
+      "power": "Eternal Recurrence. Reset the Quest Die to [3]. Start the exact same story over, but with different adjectives.",
       "lore": "The spiral goes up. Or down. But it definitely goes around.",
       "gradeReason": "[R:6][A:6][F:6] — same story again, spiral confirmed. Eternal return as reset.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit on infinite spiral staircase, same glowing door at every level. Mood: vertiginous infinity."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit on infinite spiral staircase, same glowing door at every level. Mood: vertiginous infinity.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p6 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Eternal Recurrence. Reset the Quest Die to [3]. Start the exact same story over, but you know it now."
+      }
     },
     {
       "cardNumber": 21,
       "cardName": "The Hero",
       "grade": 1,
       "power": "Main Character Energy. You may re-roll the Quest Die once per turn.",
-      "lore": "The one who transforms. The ego vehicle. Often confused, usually earnest, always the protagonist.",
+      "lore": "The one who transforms. The ego vehicle. Often confused, usually reluctant.",
       "gradeReason": "Re-roll once per turn — protagonist privilege as embodied mechanic.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit in heroic stance, dice glowing in paw. Mood: confused confidence."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit in heroic stance, dice glowing in paw. Mood: confused confidence.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p7 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "The one who transforms. The ego vehicle. Often confused, usually earnest, always the protagonist."
+      }
     },
     {
       "cardNumber": 22,
       "cardName": "The Shadow",
       "grade": 1,
-      "power": "Projection. Force another player to face a negative consequence you were supposed to face.",
-      "lore": "The dark mirror. The antagonist is just the part of you that you haven't accepted yet.",
+      "power": "Projection. Force another player to face a negative consequence you avoided.",
+      "lore": "The dark mirror. The antagonist is just the part of you that you locked in the basement.",
       "gradeReason": "Force another player to face what you avoided — projection as literal game mechanic.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit casting dark mirror-shadow that lunges toward another player. Mood: confrontational darkness."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit casting dark mirror-shadow that lunges toward another player. Mood: confrontational darkness.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p7 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Projection. Force another player to face a negative consequence you were supposed to face.",
+        "lore": "The dark mirror. The antagonist is just the part of you that you haven't accepted yet."
+      }
     },
     {
       "cardNumber": 23,
       "cardName": "The Shapeshifter",
       "grade": 1,
       "power": "Trust Issues. Change the 'Suit' or 'Type' of any card on the Stage.",
-      "lore": "Loyalty is ambiguous. Keeps the hero off-balance. Is it love or is it strategy?",
+      "lore": "Loyalty is ambiguous. Keeps the hero off-balance. Is it love or is it a trap?",
       "gradeReason": "Change any card's type — ambiguity is literally a tool you wield at the table.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit with shifting multiple faces, cards morphing mid-air. Mood: unsettling fluidity."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit with shifting multiple faces, cards morphing mid-air. Mood: unsettling fluidity.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p7 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "Loyalty is ambiguous. Keeps the hero off-balance. Is it love or is it strategy?"
+      }
     },
     {
       "cardNumber": 24,
       "cardName": "The Herald",
       "grade": 1,
-      "power": "Wake Up Call. Play immediately when a Quest ends to start a new one automatically.",
-      "lore": "Brings the Call. The Inciting Incident personified. Annoying, but structurally necessary.",
+      "power": "Wake Up Call. Play immediately when a Quest ends to start a new one instantly.",
+      "lore": "Brings the Call. The Inciting Incident personified. Annoying, but necessary.",
       "gradeReason": "Instant new Quest — you ARE the next inciting incident. Herald as mechanic.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit blowing trumpet at closed door, new quest scroll unfurling. Mood: insistent disruption."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit blowing trumpet at closed door, new quest scroll unfurling. Mood: insistent disruption.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p7 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Wake Up Call. Play immediately when a Quest ends to start a new one automatically.",
+        "lore": "Brings the Call. The Inciting Incident personified. Annoying, but structurally necessary."
+      }
     },
     {
       "cardNumber": 25,
       "cardName": "Threshold Guardian",
       "grade": 1,
-      "power": "Gatekeeping. Block a player from playing a card on the Stage unless they justify it in character.",
-      "lore": "Tests the hero's resolve. If you can't get past the doorman, you don't get in.",
+      "power": "Gatekeeping. Block a player from playing a card on the Stage unless they discard a card from hand.",
+      "lore": "Tests the hero's resolve. If you can't get past the doorman, you can't face the boss.",
       "gradeReason": "Block unless they perform justification in-character — gatekeeping as improv demand.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: armored rabbit blocking stone archway, arms folded. Mood: stern challenge."
+      "artworkPrompt": "Style: ink-watercolor. Subject: armored rabbit blocking stone archway, arms folded. Mood: stern challenge.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p8 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Gatekeeping. Block a player from playing a card on the Stage unless they justify it in character.",
+        "lore": "Tests the hero's resolve. If you can't get past the doorman, you don't get in."
+      }
     },
     {
       "cardNumber": 26,
       "cardName": "The Trickster",
       "grade": 1,
       "power": "Chaos Agent. Swap the hands of two players. Laugh.",
-      "lore": "Disrupts the status quo. Reveals truth through absurdity. Also, very annoying at parties.",
+      "lore": "Disrupts the status quo. Reveals truth through absurdity. Also, comic relief.",
       "gradeReason": "Swap hands. Laugh. Full stop. Chaos as one-sentence performance instruction. Corpus best mechanic.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: grinning rabbit juggling cards between two bewildered players. Mood: joyful chaos."
+      "artworkPrompt": "Style: ink-watercolor. Subject: grinning rabbit juggling cards between two bewildered players. Mood: joyful chaos.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p8 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "Disrupts the status quo. Reveals truth through absurdity. Also, very annoying at parties."
+      }
     },
     {
       "cardNumber": 27,
@@ -273,19 +449,35 @@
       "cardNumber": 29,
       "cardName": "Quest Die",
       "grade": 2,
-      "power": "Pressure Cooker. Use this card to set the limits [1] and [6]. If it tips, the reality breaks.",
+      "power": "Pressure Cooker. Use this card to set the limits [1] and [6]. If it tips, scream 'Kayfa-BOOM!'",
       "lore": "Chaos is a valid game state. If the die tips, the reality breaks.",
       "gradeReason": "Engine card — describes the mechanic rather than inviting a performance. Clear but not Grade 1.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: oversized die balanced on seesaw between order and chaos. Mood: precarious tension."
+      "artworkPrompt": "Style: ink-watercolor. Subject: oversized die balanced on seesaw between order and chaos. Mood: precarious tension.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p9 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Pressure Cooker. Use this card to set the limits [1] and [6]. If it tips, the reality breaks."
+      }
     },
     {
       "cardNumber": 30,
       "cardName": "BLÖDSINN!",
       "grade": 1,
-      "power": "Nonsense Check. Play anytime. Force the narrator to pause, clarify, and fix a logic failure. Then laugh.",
+      "power": "Nonsense Check. Play anytime. Force the narrator to pause, clarify, and fix a plot hole.",
       "lore": "'It is not an accusation. It is a reset button. Laughter breaks nothing.'",
       "gradeReason": "Force a pause AND laugh — reset button as community performance act. Structurally necessary.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit holding giant red BLÖDSINN! button with theatrical authority. Mood: absurd authority."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit holding giant red BLÖDSINN! button with theatrical authority. Mood: absurd authority.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p9 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Nonsense Check. Play anytime. Force the narrator to pause, clarify, and fix a logic failure. Then laugh."
+      }
     },
     {
       "cardNumber": 31,
@@ -310,18 +502,34 @@
       "cardName": "Mood — Fearful",
       "grade": 1,
       "power": "Paralysis. You cannot initiate a Quest. You can only react.",
-      "lore": "The cave you fear to enter holds the treasure. But the cave is very dark.",
+      "lore": "The cave you fear to enter holds the treasure. But the cave is also dark and scary.",
       "gradeReason": "Can only react — fear as embodied mechanical constraint. Player must perform reactive hesitation.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit frozen mid-step, wide eyes, dark tunnel entrance looming. Mood: paralyzed dread."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit frozen mid-step, wide eyes, dark tunnel entrance looming. Mood: paralyzed dread.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p10 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "The cave you fear to enter holds the treasure. But the cave is very dark."
+      }
     },
     {
       "cardNumber": 34,
       "cardName": "Mood — Reckless",
       "grade": 1,
       "power": "Leeroy Jenkins. You must play the first card you touch. No thinking allowed.",
-      "lore": "Action without thought. Sometimes it's bravery, sometimes it's a wall.",
+      "lore": "Action without thought. Sometimes it's bravery, sometimes it's a death wish.",
       "gradeReason": "First card you touch, you play — recklessness as mandatory improv constraint. No room to hedge.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit mid-sprint, cards flying everywhere, zero hesitation. Mood: kinetic bravado."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit mid-sprint, cards flying everywhere, zero hesitation. Mood: kinetic bravado.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p10 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "Action without thought. Sometimes it's bravery, sometimes it's a wall."
+      }
     },
     {
       "cardNumber": 35,
@@ -363,10 +571,19 @@
       "cardNumber": 39,
       "cardName": "Diplomacy",
       "grade": 1,
-      "power": "Chill. Prevent a 'Kayfa-BOOM' (Quest Collapse) by negotiating the Die back into safe range.",
-      "lore": "'The art of telling someone to go to hell in such a way that they look forward to the trip.'",
+      "power": "Chill. Prevent a 'Kayfa-BOOM' (Quest Collapse) by negotiating the Die back to [3].",
+      "lore": "'The art of telling someone to go to hell in such a way that they ask for directions.'",
       "gradeReason": "Social performance prevents mechanical collapse — diplomacy as literal survival act at the table.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit at round table, hands spread wide in negotiation. Mood: calm authority."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit at round table, hands spread wide in negotiation. Mood: calm authority.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p11 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Chill. Prevent a 'Kayfa-BOOM' (Quest Collapse) by negotiating the Die back into safe range.",
+        "lore": "'The art of telling someone to go to hell in such a way that they look forward to the trip.'"
+      }
     },
     {
       "cardNumber": 40,
@@ -408,10 +625,19 @@
       "cardNumber": 44,
       "cardName": "Fractal Narrative",
       "grade": 1,
-      "power": "Zoom In. Play a card *inside* another card (place it underneath). It is a story within the story.",
-      "lore": "The spiral goes down. Every story contains a smaller story waiting to unspool.",
+      "power": "Zoom In. Play a card *inside* another card (place it underneath). It is now a subplot.",
+      "lore": "The spiral goes down. Every story contains a smaller story waiting to get out.",
       "gradeReason": "Place a card beneath another — story within story as literal spatial mechanic.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit placing tiny card beneath large card, recursive layers visible. Mood: vertiginous depth."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit placing tiny card beneath large card, recursive layers visible. Mood: vertiginous depth.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p12 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Zoom In. Play a card *inside* another card (place it underneath). It is a story within the story.",
+        "lore": "The spiral goes down. Every story contains a smaller story waiting to unspool."
+      }
     },
     {
       "cardNumber": 45,
@@ -480,46 +706,86 @@
       "cardNumber": 52,
       "cardName": "The Black Helicopter",
       "grade": 1,
-      "power": "Game Over. The game ends immediately. Everyone loses? Everyone wins? Scramble the data.",
+      "power": "Game Over. The game ends immediately. Everyone loses? Everyone wins?",
       "lore": "They found us. Scramble the data.",
       "gradeReason": "Game ends, win/lose ambiguous — paranoid finality as a performance choice.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: black helicopter silhouette over card table, everyone looking up. Mood: paranoid finality."
+      "artworkPrompt": "Style: ink-watercolor. Subject: black helicopter silhouette over card table, everyone looking up. Mood: paranoid finality.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p14 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Game Over. The game ends immediately. Everyone loses? Everyone wins? Scramble the data."
+      }
     },
     {
       "cardNumber": 53,
       "cardName": "How to Use This Deck",
       "grade": 2,
-      "power": "[INSTRUCTIONS] PRINT on thick paper. CUT along the lines. MIX with your other Kayfabizarro cards.",
+      "power": "1. PRINT on thick paper. 2. CUT along the lines. 3. MIX with your other Kayfabizarro cards. 4. TELL stories about trauma and rabbits.",
       "lore": "Do not eat the cards. Unless necessary for the plot.",
       "gradeReason": "Instruction card with FrizzleBob voice — tells you what to do rather than inviting performance.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: instruction card with scissors and shuffle diagram, FrizzleBob footer. Mood: playful clarity."
+      "artworkPrompt": "Style: ink-watercolor. Subject: instruction card with scissors and shuffle diagram, FrizzleBob footer. Mood: playful clarity.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p15 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "[INSTRUCTIONS] PRINT on thick paper. CUT along the lines. MIX with your other Kayfabizarro cards."
+      }
     },
     {
       "cardNumber": 54,
       "cardName": "The License",
       "grade": 2,
-      "power": "[APPROVED BY NOBODY] CC BY-NC-SA 4.0. Steal this culture. Remix it. Do not sell it without asking.",
+      "power": "[APPROVED BY NOBODY] CC BY-NC-SA 4.0. Steal this culture. Remix it. Do not sell it to a corporation. Uncle FrizzleBob is watching.",
       "lore": "Copyright is a psyop.",
       "gradeReason": "CC BY-NC-SA in FrizzleBob voice — legally precise but not a performance invitation.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: APPROVED BY NOBODY stamp over copyright document. Mood: anarchic legitimacy."
+      "artworkPrompt": "Style: ink-watercolor. Subject: APPROVED BY NOBODY stamp over copyright document. Mood: anarchic legitimacy.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p15 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "[APPROVED BY NOBODY] CC BY-NC-SA 4.0. Steal this culture. Remix it. Do not sell it without asking."
+      }
     },
     {
       "cardNumber": 55,
       "cardName": "QR Code (Lore)",
       "grade": 3,
-      "power": "[SCAN ME] Scan for: Extended Essays, Deep Dives, and The Infinite Backrooms.",
+      "power": "Scan for: Extended Essays, Deep Dives, and The Infinite Canvas.",
       "lore": "The truth is online. Or maybe it's a rickroll.",
       "gradeReason": "Print element, no game mechanic — scan for content, not a performance card.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: QR code wrapped in rabbit spiral doodles. Mood: playful mystery."
+      "artworkPrompt": "Style: ink-watercolor. Subject: QR code wrapped in rabbit spiral doodles. Mood: playful mystery.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p15 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "[SCAN ME] Scan for: Extended Essays, Deep Dives, and The Infinite Backrooms."
+      }
     },
     {
       "cardNumber": 56,
       "cardName": "Card Back Design",
       "grade": 3,
-      "power": "[CARD BACK] Stay Fluffy. / Use this card as a coaster.",
+      "power": "Use this card as a coaster.",
       "lore": "Stay Fluffy.",
       "gradeReason": "Card back is brand identity, not a play card — design element, not a mechanic.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: Krazy Kayfabizarro spiral-eye pattern, deep purple-teal. Mood: hypnotic brand identity."
+      "artworkPrompt": "Style: ink-watercolor. Subject: Krazy Kayfabizarro spiral-eye pattern, deep purple-teal. Mood: hypnotic brand identity.",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p15 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "[CARD BACK] Stay Fluffy. / Use this card as a coaster."
+      }
     }
   ],
   "cardCount": 56,

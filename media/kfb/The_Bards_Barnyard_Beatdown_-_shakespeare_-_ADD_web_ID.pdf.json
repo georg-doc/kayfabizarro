@@ -97,9 +97,17 @@
       "cardName": "The Rib-Breaker",
       "grade": 1,
       "power": "THE FALL: Flip a coin. If heads, opponent loses 3 Ribs (HP).",
-      "lore": "He that escapes not without some shaky limb shall acquit him well.",
+      "lore": "He that escapes me without some shaky limb shall acquit him well.",
       "gradeReason": "Wrestler who breaks ribs with a coin flip. Name + mechanic = instant embodiment.",
-      "artworkPrompt": "Style: vintage wrestling poster. Subject: bear in Victorian wrestling stance. Mood: gleeful brutality."
+      "artworkPrompt": "Style: vintage wrestling poster. Subject: bear in Victorian wrestling stance. Mood: gleeful brutality.",
+      "textSource": {
+        "source": "PDF v05 The_Bards_Barnyard_Beatdown - shakespeare - ADD web ID.pdf p2 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "He that escapes not without some shaky limb shall acquit him well."
+      }
     },
     {
       "cardNumber": 2,
@@ -295,18 +303,34 @@
       "cardName": "The Purple Flower",
       "grade": 1,
       "power": "CUPID'S FLOWER: Attach to any card; that card must defend the next card played, regardless of team.",
-      "lore": "The juice of it on sleeping eye-lids said.",
+      "lore": "The juice of it on sleeping eye-lids laid.",
       "gradeReason": "Love potion that corrupts team allegiance. Mechanic IS the flower's power. Table chaos guaranteed.",
-      "artworkPrompt": "Style: botanical illustration gone wrong. Subject: glowing purple pansy with a human face. Mood: dreamy menace."
+      "artworkPrompt": "Style: botanical illustration gone wrong. Subject: glowing purple pansy with a human face. Mood: dreamy menace.",
+      "textSource": {
+        "source": "PDF v05 The_Bards_Barnyard_Beatdown - shakespeare - ADD web ID.pdf p7 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "The juice of it on sleeping eye-lids said."
+      }
     },
     {
       "cardNumber": 24,
       "cardName": "The Moon",
       "grade": 3,
-      "power": "WANING: All moon effects end at the end of the turn.",
+      "power": "WANING: All magic effects end at the end of the turn.",
       "lore": "This dog, my dog.",
       "gradeReason": "Rules clarification card disguised as a character. 'The Moon' is Starveling with a lantern but this is just a timer reset.",
-      "artworkPrompt": "Style: folk illustration. Subject: old dog holding a paper lantern in moonlight. Mood: weary pageantry."
+      "artworkPrompt": "Style: folk illustration. Subject: old dog holding a paper lantern in moonlight. Mood: weary pageantry.",
+      "textSource": {
+        "source": "PDF v05 The_Bards_Barnyard_Beatdown - shakespeare - ADD web ID.pdf p7 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "WANING: All moon effects end at the end of the turn."
+      }
     },
     {
       "cardNumber": 25,
@@ -583,9 +607,17 @@
       "cardName": "The Mask",
       "grade": 1,
       "power": "MISTAKEN IDENTITY: Redirect a targeted attack to an adjacent card.",
-      "lore": null,
+      "lore": "PROP DEPT.",
       "gradeReason": "Wearing a mask to misdirect attacks IS the masquerade. Prop that performs its own function.",
-      "artworkPrompt": "Style: Venetian still life. Subject: ornate mask on a velvet cushion with ribbons. Mood: beautiful deception."
+      "artworkPrompt": "Style: Venetian still life. Subject: ornate mask on a velvet cushion with ribbons. Mood: beautiful deception.",
+      "textSource": {
+        "source": "PDF v05 The_Bards_Barnyard_Beatdown - shakespeare - ADD web ID.pdf p15 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": null
+      }
     },
     {
       "cardNumber": 56,

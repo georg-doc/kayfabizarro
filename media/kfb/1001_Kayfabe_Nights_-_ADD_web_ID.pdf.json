@@ -48,10 +48,18 @@
       "cardNumber": 4,
       "cardName": "WARNING",
       "grade": 2,
-      "power": "WARNING: Contains traces of existential dread, botched spots, and unauthorized magic. Not fluffle for lost souls.",
+      "power": "WARNING: Contains traces of existential dread, botched spots, and unauthorized magic. Not liable for lost souls.",
       "lore": null,
       "gradeReason": "Solid flavor warning; reads as label rather than invitation to act.",
-      "artworkPrompt": "Style: hazard-tape poster. Subject: starry void with caution stripes. Mood: ominous funhouse."
+      "artworkPrompt": "Style: hazard-tape poster. Subject: starry void with caution stripes. Mood: ominous funhouse.",
+      "textSource": {
+        "source": "PDF v05 1001_Kayfabe_Nights - ADD web ID.pdf p1 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "WARNING: Contains traces of existential dread, botched spots, and unauthorized magic. Not fluffle for lost souls."
+      }
     },
     {
       "cardNumber": 5,
@@ -76,9 +84,17 @@
       "cardName": "DUNYAZAD, THE HYPE WOMAN",
       "grade": 1,
       "power": "Ringside Distraction. Sister, tell him the one about the apples! We aren't tapping out tonight!",
-      "lore": "THE VALET: She keeps the heat alive when the main event drags. Power: 90.",
+      "lore": "THE VALET: She keeps the heat alive when the main event drags. Power: 45.",
       "gradeReason": "Tag-team valet move written as a shout-line you'd actually use.",
-      "artworkPrompt": "Style: ink-wash. Subject: bull and weasel ringside, shouting cues. Mood: pep-rally chaos."
+      "artworkPrompt": "Style: ink-wash. Subject: bull and weasel ringside, shouting cues. Mood: pep-rally chaos.",
+      "textSource": {
+        "source": "PDF v05 1001_Kayfabe_Nights - ADD web ID.pdf p2 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "lore": "THE VALET: She keeps the heat alive when the main event drags. Power: 90."
+      }
     },
     {
       "cardNumber": 8,
@@ -426,10 +442,18 @@
       "cardNumber": 46,
       "cardName": "THE TAILOR",
       "grade": 1,
-      "power": "Stitching the Squash. Returns destroyed card as 'Zombie'.",
+      "power": "Stitching the Script. Returns destroyed card as 'Zombie'.",
       "lore": "Just wanted to fix the body so no one would notice. Power: 30.",
       "gradeReason": "Resurrect-the-jobber mechanic with perfect tailor visual gag.",
-      "artworkPrompt": "Style: noir ink. Subject: spider-tailor stitching corpse. Mood: macabre seamstress."
+      "artworkPrompt": "Style: noir ink. Subject: spider-tailor stitching corpse. Mood: macabre seamstress.",
+      "textSource": {
+        "source": "PDF v05 1001_Kayfabe_Nights - ADD web ID.pdf p12 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Stitching the Squash. Returns destroyed card as 'Zombie'."
+      }
     },
     {
       "cardNumber": 47,
@@ -534,10 +558,19 @@
       "cardNumber": 58,
       "cardName": "THE MONTREAL SCREWJOB",
       "grade": 1,
-      "power": "Pull Strings. Steals opponent of Title/Artifact without a clean finish.",
-      "lore": "Massive Heat. Unfair reset. The boss wins. Power: Riser!",
+      "power": "Promoter's Fiat. Strips opponent of Title/Artifact without a clean finish.",
+      "lore": "Massive Heat. Unfair reset. The boss wins. Power: Reset",
       "gradeReason": "Real wrestling lore mapped to one move; players will cackle.",
-      "artworkPrompt": "Style: ringside ink. Subject: ref grabbing belt while wrestler protests. Mood: betrayed shock."
+      "artworkPrompt": "Style: ringside ink. Subject: ref grabbing belt while wrestler protests. Mood: betrayed shock.",
+      "textSource": {
+        "source": "PDF v05 1001_Kayfabe_Nights - ADD web ID.pdf p15 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      },
+      "jsonLegacy": {
+        "power": "Pull Strings. Steals opponent of Title/Artifact without a clean finish.",
+        "lore": "Massive Heat. Unfair reset. The boss wins. Power: Riser!"
+      }
     },
     {
       "cardNumber": 59,
