@@ -1,63 +1,63 @@
 FÜR GEORG
-1. Was ist jetzt anders: Dungeon Crawler mit 56 Karten ist im Katalogentwurf; Seite 9 ist als waagerechte Viererreihe erfasst und wird in der Karten-Vorschau entsprechend zugeschnitten.
-2. Wo: Zweig `data/decks-eine-quelle-r1`, Entwurfs-PR #489.
-3. Veröffentlicht: nein; keine Site-Veröffentlichung und kein Merge.
-4. Wer macht als Nächstes was: WSA klärt die von WS0 genannten 35 Decks gegen die Druck-PDFs. Die verfügbare Bestandsliste vom 03.12. nennt noch 41 Decks; genaue 07.12.-Auswahl ist nicht in dieser Liste enthalten.
-5. Was Georg tun muss: nichts; die Nachfrage nach dem Pfad der 35er-Liste läuft.
+1. Was ist jetzt anders: Dungeon Crawler ist mit 56 Karten im Register; Seite 9 hat ein eigenes 1×4-Raster. Zusätzlich sind 595 am unveränderten Druck-PDF belegte Textkorrekturen in 35 Deckdateien als Kandidat übernommen. Alte Werte und Quellenverweise bleiben je Karte erhalten.
+2. Wo: Zweig `data/decks-eine-quelle-r1`, [Entwurfs-PR #489](https://github.com/georg-doc/kayfabizarro/pull/489), [kartenweise Prüfliste](print-audit.r1.json).
+3. Veröffentlicht: nein; kein Merge und keine neue Site-Veröffentlichung.
+4. Wer macht als Nächstes was: WSA/WS0 klären 181 weiterhin ungesicherte Kartenfälle gegen die Druckseiten. 36 weitere Karten passen im OCR exakt zum früheren Druckstand, sind aber zur manuellen Kontrolle noch nicht übernommen. Die alte Bestandsliste zählt 41 Decks, WS0s neue Angabe lautet 35; die genaue 07.12.-Auswahl fehlt weiterhin.
+5. Was Georg tun muss: nichts; die Nachfrage nach der 35er-Liste läuft.
 
-# Decks: Druckabgleich R1 · Arbeitsstand 07.12.2026
+# Eine Quelle für Decktexte · Prüfstand 07.12.2026
 
-## Belege und Grenzen
+## Methode und Grenzen
 
-- Quelle Dungeon: `media/kfb/PLATO_S_KAYFABE_DUNGEON_CRAWLER_-_ADD_web.pdf.json` und das gleichnamige Web-PDF auf `kayfabizarro/main` @4060fd3. Die 56 Nummern wurden mit den PDF-Seitenbildern per OCR abgeglichen; Seite 9 (Karten 29–32) zusätzlich visuell. Karte 15 und 28 wurden wegen gestörter OCR-Titel getrennt gelesen. Es wurde kein Kartentext geändert.
-- Register: `registry/assets/v1/decks` enthält nun 131 Decks und 7.041 Karten. Das deckeigene `cardGrid` legt für Seite 9 4 Spalten und 1 Zeile fest; die übrigen Seiten bleiben 2×2.
-- Prüfung: AR3-Unit-Tests und `deck-grid.test.mjs` grün; `git diff --check` grün. Der volle Asset-Registry-Bau wurde lokal wegen des großen, absichtlich nur teilweise ausgecheckten 3D-Archivs nicht erneut ausgeführt.
-- Der frühere WS0-Bericht `docs/verfuegbarkeit-r1/decks_main.csv` auf `ws0/verfuegbarkeit-r1` zählt 41 Decks / 760 Textabweichungen gegen den damaligen Druckstand. Das ist ein Befund vom 03.12., **keine bestätigte 35er-Liste für den Auftrag vom 07.12.** Weder dieser Vergleich noch der alte Korrekturzweig wurden als neuer Druckwortlaut übernommen.
+- Ausgang: `media/kfb/index.json` und die dort genannten Web-PDFs und Karten-JSONs. Außer dem neuen Dungeon-PDF sind die PDFs seit dem dokumentierten Druckabgleich @0c20db91 bytegleich. Die 595 Änderungen stammen ausschließlich aus Karten mit individuellem `textSource.method=visual-check` und ohne `printTypo` oder offenen `print`-Block. `cardNamePrint` erhält die Druckschreibweise statt der späteren Titel-Kapitalisierung. Vorwerte stehen in `jsonLegacy`.
+- Dungeon Crawler: PDF ohne Textebene; Karten 1–56 per Bild-OCR verglichen, Seite 9 und die OCR-Störfälle #15/#28 zusätzlich visuell. Das Register enthält 131 Decks und 7.041 Karten; Karten 29–32 nutzen Seite 9 als waagerechte Viererreihe.
+- Noch offen: 106 Karten ohne individuellen visuellen Altbeleg (davon 36 per OCR sehr gut bestätigt, aber nicht eingetragen), 102 Karten mit Drucktypografie, die nicht stillschweigend geglättet wird, und 9 Karten ohne passende Nummer im alten Druck-Pin. Das ergibt 217 offene Kartenfälle. Nicht lesbare oder unklare Schrift bleibt offen; es wurde nichts erfunden.
+- Tests: AR3-Unit-Tests und `deck-grid.test.mjs` grün; `git diff --check` grün; JSON-Index und Kartenanzahl geprüft. Der vollständige Asset-Registry-Bau ist lokal wegen des absichtlich nur teilweise ausgecheckten 3D-Bestands nicht gelaufen. Die PR bleibt Entwurf.
 
-## Vorläufige Deck-Liste aus dem älteren Befund
+## Befund je Deck
 
-Die Zahl ist die damalige Anzahl abweichender Karten. Für jeden Eintrag ist die erneute Sichtung gegen das Druck-PDF offen.
+Die Spalte „alter Befund“ stammt aus [WS0s Bestandsliste vom 03.12.](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/ws0/verfuegbarkeit-r1/docs/verfuegbarkeit-r1/decks_main.csv) und bezeichnet damals abweichende Karten gegen den Spiel-Druckstand. „Übernommen“ zählt jetzt einzeln am Druckbild belegte Korrekturen. Die verbleibenden Fälle stehen mit Kartennummer und Grund im [Prüfbogen](print-audit.r1.json).
 
-| Deck | Alter Befund: Karten | Status 07.12. |
-|---|---:|---|
-| `1001_kayfabe_nights` | 3 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `ai_kayfabe` | 50 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `anti_rules_toolkit` | 6 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `big_bad_brain_wrestling` | 6 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `brain_flipper_image_spots` | 40 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `cinematic_kayfabizarro_2` | 32 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `cosmic_grift_dark_journalism` | 5 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `ignore_dystopia` | 6 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `dream_wrestling_with_kayfabe_freud` | 2 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `frizzlebob_s_ego_mania_narcissist` | 34 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `frizzlebob_s_kayfabizarro_kompendium_elender_wic` | 11 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `frizzlebob_s_mission_control` | 46 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `help_i_am_a_human` | 1 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `human_nature_uncut_hilfe_ich_bin_ein_mensch` | 8 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `kosmik_kayfabizarro_sci_fi_space_opera` | 5 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `kayfabizarro_monomyth_mayhem` | 36 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `kayfabizarro_philosophy` | 49 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `kayfabizarro_pulitzer_punk` | 19 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `reality_redrawn` | 8 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `kayfabizarro_siege_tower_wall_siege_kampaigns` | 2 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `kreative_kayfab_creative_hero_journey` | 52 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `museum_of_modern_mess` | 1 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `nibelungen_booster_pack_design` | 16 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `pharaoh_piledriver` | 10 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `romantic_kayfabe` | 16 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `sonic_warfare_music_history_01` | 1 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `saboteur_sketchbook_medicine_history_psyops_add_` | 49 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `secret_spy_suplexes` | 4 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `suppressed_book_deck` | 3 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `symphonic_savagery` | 24 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `the_bards_barnyard_beatdown` | 4 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `the_biology_of_rebellion_hilfe_ich_bin_ein_mensc` | 7 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `the_carnival_of_unsolved_problems_therapy` | 48 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `the_kayfabe_crucible_coming_of_age` | 2 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `the_kayfabe_money_trail_9_11` | 6 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `the_kayfabizarro_manifesto_cover_up` | 4 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `the_move_id` | 7 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `uncle_frizzlebob_s_tragic_flaws_shakespeare` | 56 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `trust_and_betrayal` | 54 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `unspoken_systems_kayfabizarro_meta_deck_01` | 1 | Noch offen: 07.12.-Auswahl und Drucksichtung |
-| `woad_and_warriors` | 26 | Noch offen: 07.12.-Auswahl und Drucksichtung |
+| Deck | Alter Befund | Übernommen | OCR-Kandidaten | Weiter offen |
+|---|---:|---:|---:|---:|
+| `1001_kayfabe_nights` | 3 | 4 | 0 | 0 |
+| `ai_kayfabe` | 50 | 41 | 0 | 10 |
+| `anti_rules_toolkit` | 6 | 0 | 1 | 6 |
+| `big_bad_brain_wrestling` | 6 | 4 | 1 | 1 |
+| `brain_flipper_image_spots` | 40 | 42 | 0 | 1 |
+| `cinematic_kayfabizarro_2` | 32 | 34 | 0 | 1 |
+| `cosmic_grift_dark_journalism` | 5 | 0 | 0 | 5 |
+| `ignore_dystopia` | 6 | 6 | 0 | 0 |
+| `dream_wrestling_with_kayfabe_freud` | 2 | 1 | 0 | 1 |
+| `frizzlebob_s_ego_mania_narcissist` | 34 | 0 | 19 | 30 |
+| `frizzlebob_s_kayfabizarro_kompendium_elender_wic` | 11 | 8 | 0 | 3 |
+| `frizzlebob_s_mission_control` | 46 | 0 | 14 | 42 |
+| `help_i_am_a_human` | 1 | 0 | 0 | 1 |
+| `human_nature_uncut_hilfe_ich_bin_ein_mensch` | 8 | 10 | 0 | 0 |
+| `kosmik_kayfabizarro_sci_fi_space_opera` | 5 | 2 | 0 | 3 |
+| `kayfabizarro_monomyth_mayhem` | 36 | 31 | 0 | 5 |
+| `kayfabizarro_philosophy` | 49 | 49 | 0 | 1 |
+| `kayfabizarro_pulitzer_punk` | 19 | 15 | 0 | 4 |
+| `reality_redrawn` | 8 | 1 | 0 | 7 |
+| `kayfabizarro_siege_tower_wall_siege_kampaigns` | 2 | 2 | 0 | 0 |
+| `kreative_kayfab_creative_hero_journey` | 52 | 52 | 0 | 0 |
+| `museum_of_modern_mess` | 1 | 1 | 0 | 0 |
+| `nibelungen_booster_pack_design` | 16 | 14 | 0 | 3 |
+| `pharaoh_piledriver` | 10 | 3 | 0 | 7 |
+| `romantic_kayfabe` | 16 | 18 | 0 | 1 |
+| `sonic_warfare_music_history_01` | 1 | 2 | 0 | 0 |
+| `saboteur_sketchbook_medicine_history_psyops_add_` | 49 | 32 | 0 | 17 |
+| `secret_spy_suplexes` | 4 | 3 | 0 | 1 |
+| `suppressed_book_deck` | 3 | 4 | 0 | 0 |
+| `symphonic_savagery` | 24 | 24 | 0 | 3 |
+| `the_bards_barnyard_beatdown` | 4 | 4 | 0 | 0 |
+| `the_biology_of_rebellion_hilfe_ich_bin_ein_mensc` | 7 | 9 | 0 | 0 |
+| `the_carnival_of_unsolved_problems_therapy` | 48 | 30 | 0 | 18 |
+| `the_kayfabe_crucible_coming_of_age` | 2 | 1 | 0 | 1 |
+| `the_kayfabe_money_trail_9_11` | 6 | 5 | 0 | 1 |
+| `the_kayfabizarro_manifesto_cover_up` | 4 | 5 | 0 | 0 |
+| `the_move_id` | 7 | 6 | 0 | 1 |
+| `uncle_frizzlebob_s_tragic_flaws_shakespeare` | 56 | 49 | 0 | 7 |
+| `trust_and_betrayal` | 54 | 54 | 0 | 0 |
+| `unspoken_systems_kayfabizarro_meta_deck_01` | 1 | 0 | 1 | 0 |
+| `woad_and_warriors` | 26 | 29 | 0 | 0 |
