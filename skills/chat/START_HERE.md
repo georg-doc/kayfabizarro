@@ -1,3 +1,7 @@
+## 07.12.2026 · E0 Weltatlas · Stadtgrammatik / Environmental Storytelling
+
+[Privater AD-Anschlussbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/a864e22ee636c852f23740407fc2a756d7d6d413/docs/watabou/weltatlas-r1/AD_STADTGRAMMATIK_STORYTELLING.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7498306691). Bestehende Stadtfassaden erweitern, sechs Nutzungsrollen, Slot-/Vignettenvertrag und zwölf Kandidaten; WS0 ordnet P2/P3 im vorhandenen Owner ein. R6/R9 unverändert, docs only, keine neue Runtime/Stage/Hub-Route.
+
 ## 07.12.2026 · E0 Weltatlas · P1 World Slices XL Research
 
 [Privater Transferbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/6d70b49621f9936303fa42f9f96d48a6129982de/docs/watabou/weltatlas-r1/AD_P1_WORLD_SLICES_TRANSFER.md) · [Owner-Wiedereinstieg](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/sandbox/wsa-weltatlas-r1/docs/watabou/weltatlas-r1/AD_WIEDEREINSTIEG.md). KFB-eigener analytischer Schichtland-Kandidat (18 synthetische JS-Checks), bestehende Fluss-/Schutzmasken, R6 unverändert. Astra prüft im vorgesehenen Relief-/R9-Anschluss; Sol echte Fahrt. Docs only, keine neue Runtime/Stage/Hub-Route.
