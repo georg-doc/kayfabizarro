@@ -92,19 +92,41 @@
       "cardNumber": 6,
       "cardName": "Dragon Blood (The Juice)",
       "grade": 2,
-      "power": "Thick Skin: Ignore all damage from non-magical weapons. You smell great. You are legally invincible.",
-      "lore": "Bathe in the blood of your enemies — it's great for your skin. Also great for people who don't moisturize.",
+      "power": "Thick Skin: Ignore all damage from non-magical weapons. You smell like sulfur and ego.",
+      "lore": "Bathe in the blood of your enemies. It's great for the pores and makes you legally invincible.",
       "gradeReason": "Strong concept but lore partially obscured at this resolution; power is clear and playable.",
-      "artworkPrompt": "Style: vivid fantasy. Subject: golden retriever bathing in black dragon-blood cauldron. Mood: triumphant self-care."
+      "artworkPrompt": "Style: vivid fantasy. Subject: golden retriever bathing in black dragon-blood cauldron. Mood: triumphant self-care.",
+      "jsonLegacy": {
+        "power": "Thick Skin: Ignore all damage from non-magical weapons. You smell great. You are legally invincible.",
+        "lore": "Bathe in the blood of your enemies — it's great for your skin. Also great for people who don't moisturize."
+      },
+      "cardNamePrint": "Dragon Blood (The Juice)",
+      "printTypo": "Druck-Schrift: 'froa non-magical'",
+      "textSource": {
+        "source": "PDF v05 Nibelungen_Booster_Pack_Design - ADD web ID.pdf p2 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 7,
       "cardName": "The Linden Leaf (The Target)",
       "grade": 1,
-      "power": "Critical Fall: Play on an opponent's Hero Card. Their Defense drops to 0.",
-      "lore": "One tiny leaf. The giant design flaw. Every great hero hates perfection.",
+      "power": "Critical Fail: Play on an opponent's Siegfried. Their Defense drops to 0.",
+      "lore": "One tiny leaf. One giant design flaw. Proof that nature hates perfection.",
       "gradeReason": "Instant comprehension: you find the one weakness, you drop it, done.",
-      "artworkPrompt": "Style: close-up botanical. Subject: tiny leaf on hero's back forming crosshair target. Mood: design flaw revealed."
+      "artworkPrompt": "Style: close-up botanical. Subject: tiny leaf on hero's back forming crosshair target. Mood: design flaw revealed.",
+      "jsonLegacy": {
+        "power": "Critical Fall: Play on an opponent's Hero Card. Their Defense drops to 0.",
+        "lore": "One tiny leaf. The giant design flaw. Every great hero hates perfection."
+      },
+      "cardNamePrint": "The Linden Leaf (The Target)",
+      "printTypo": "Druck: 'One tiny lesf'",
+      "textSource": {
+        "source": "PDF v05 Nibelungen_Booster_Pack_Design - ADD web ID.pdf p2 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 8,
@@ -430,9 +452,19 @@
       "cardName": "Volker (The Mantis)",
       "grade": 1,
       "power": "Violent Music: Your attacks count as 'Art'. Ignore armor.",
-      "lore": "The Fiddler. He plays a tune that says you want to dance, but also takes your head off. The bard of the apocalypse.",
+      "lore": "The Fiddler. He plays a tune that makes you want to dance, then cuts your head off. The bard of the apocalypse.",
       "gradeReason": "\"Your attacks count as Art\" is a license. The bard of the apocalypse plays this card exactly that way.",
-      "artworkPrompt": "Style: baroque action. Subject: mantis fiddler playing violin serenely as battle rages around him. Mood: apocalyptic joy."
+      "artworkPrompt": "Style: baroque action. Subject: mantis fiddler playing violin serenely as battle rages around him. Mood: apocalyptic joy.",
+      "jsonLegacy": {
+        "lore": "The Fiddler. He plays a tune that says you want to dance, but also takes your head off. The bard of the apocalypse."
+      },
+      "cardNamePrint": "Volker (The Mantis)",
+      "printTypo": "Druck-Schrift: 'Vielent', 'armer', 'aakes yeu', 'apecalypse'",
+      "textSource": {
+        "source": "PDF v05 Nibelungen_Booster_Pack_Design - ADD web ID.pdf p10 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 39,

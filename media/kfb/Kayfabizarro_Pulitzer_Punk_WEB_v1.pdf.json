@@ -21,10 +21,21 @@
       "cardNumber": 1,
       "cardName": "The Outer Shell",
       "grade": 1,
-      "power": "Surface Tension. Deflect 1 attack using \"Traits.\" Opponent must address your haircut instead of your core.",
-      "lore": "The psychic economy of the character. The traits, the green shirt, the tan insignia — a delicate shell hiding the rot inside.",
+      "power": "Surface Tension. Deflect 1 attack using \"Traits.\" Opponent must describe your haircut instead of your trauma.",
+      "lore": "The psychic economy of the character. The traits, the green shirt, the insignia. A delicate dance hiding the rot inside.",
       "gradeReason": "Mechanic and metaphor are one — deflect with surface, hide the rot.",
-      "artworkPrompt": "Style: Ink wash, parchment. Subject: split face mask, smooth exterior / rotten interior. Mood: unsettling calm."
+      "artworkPrompt": "Style: Ink wash, parchment. Subject: split face mask, smooth exterior / rotten interior. Mood: unsettling calm.",
+      "jsonLegacy": {
+        "power": "Surface Tension. Deflect 1 attack using \"Traits.\" Opponent must address your haircut instead of your core.",
+        "lore": "The psychic economy of the character. The traits, the green shirt, the tan insignia — a delicate shell hiding the rot inside."
+      },
+      "cardNamePrint": "The Outer Shell",
+      "printTypo": "Druck: 'PONER', 'dellcate'",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Pulitzer_Punk_WEB_v1 ID.pdf p1 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 2,
@@ -64,10 +75,21 @@
       "cardNumber": 4,
       "cardName": "The Onion Weep",
       "grade": 1,
-      "power": "Tear Gas. All players skip 1 turn remembering Their \"Glowing Core.\"",
-      "lore": "Push them to the wall. Peel back the layers — the smiles, the costumes — until someone ends in tears.",
+      "power": "Tear Gas. All players skip a turn to process their childhood trauma.",
+      "lore": "Push them to the wall. Peel back the layers until there is nowhere left to hide. It always ends in tears.",
       "gradeReason": "Involuntary emotional interruption — everyone freezes, remembering their truth.",
-      "artworkPrompt": "Style: Ink wash, parchment. Subject: giant eyeball in jar weeping, onion layers dissolved. Mood: involuntary grief."
+      "artworkPrompt": "Style: Ink wash, parchment. Subject: giant eyeball in jar weeping, onion layers dissolved. Mood: involuntary grief.",
+      "jsonLegacy": {
+        "power": "Tear Gas. All players skip 1 turn remembering Their \"Glowing Core.\"",
+        "lore": "Push them to the wall. Peel back the layers — the smiles, the costumes — until someone ends in tears."
+      },
+      "cardNamePrint": "The Onion Weep",
+      "printTypo": "Druck: 'Push then', 'ends in tsars'",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Pulitzer_Punk_WEB_v1 ID.pdf p1 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 5,
@@ -109,9 +131,19 @@
       "cardName": "The 10,000 Stories",
       "grade": 1,
       "power": "Cliché Storm. Nullify a unique effect by citing a trope.",
-      "lore": "Honesty vs. Specificity. You can't have both. That specific agony? That's the generator for ten thousand stories.",
+      "lore": "Honesty vs. Fidelity. You can't have both. That specific specific agony? That's the generator for ten thousand stories.",
       "gradeReason": "Weaponize the cliché — your private agony is also everyone's story.",
-      "artworkPrompt": "Style: Ink wash, parchment. Subject: skeleton writing the same story endlessly, ten thousand scrolls stacked. Mood: cosmic repetition."
+      "artworkPrompt": "Style: Ink wash, parchment. Subject: skeleton writing the same story endlessly, ten thousand scrolls stacked. Mood: cosmic repetition.",
+      "jsonLegacy": {
+        "lore": "Honesty vs. Specificity. You can't have both. That specific agony? That's the generator for ten thousand stories."
+      },
+      "cardNamePrint": "The 10,000 Stories",
+      "printTypo": "Druck: 'That specific specific agony?' (Wort doppelt)",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Pulitzer_Punk_WEB_v1 ID.pdf p2 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 9,
@@ -349,9 +381,19 @@
       "cardName": "The Pencil Dream",
       "grade": 2,
       "power": "Nostalgia Trip. Revert the game state to the previous turn.",
-      "lore": "Rockets. Outlandish cars. Mastered areas. The architecture of an 8-year-old's boredom.",
+      "lore": "Rockets. Outlandish cars. Masted armies. The architecture of an 8-year-old's boredom.",
       "gradeReason": "Revert via childhood memory — charming but mechanic needs the metaphor to arrive.",
-      "artworkPrompt": "Style: Ink wash, parchment. Subject: child's notebook blueprint of rocket and outlandish car, pencil in foreground. Mood: innocent invention."
+      "artworkPrompt": "Style: Ink wash, parchment. Subject: child's notebook blueprint of rocket and outlandish car, pencil in foreground. Mood: innocent invention.",
+      "jsonLegacy": {
+        "lore": "Rockets. Outlandish cars. Mastered areas. The architecture of an 8-year-old's boredom."
+      },
+      "cardNamePrint": "The Pencil Dream",
+      "printTypo": "'Masted armies' so gedruckt (vermutlich 'Massed')",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Pulitzer_Punk_WEB_v1 ID.pdf p8 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 33,

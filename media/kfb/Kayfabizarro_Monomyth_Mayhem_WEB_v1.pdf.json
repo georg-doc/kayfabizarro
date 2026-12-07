@@ -39,28 +39,61 @@
       "cardNumber": 2,
       "cardName": "The Call to Adventure",
       "grade": 1,
-      "power": "Cognitive Dissonance. Increase Quest Die by +1. Force another player to introduce a conflict that disrupts their current plans.",
-      "lore": "The universe doesn't knock. It throws a brick. The disruption of normalcy is always the beginning.",
+      "power": "Cognitive Dissonance. Increase Quest Die by +1. Force another player to introduce a crisis that ruins their current plans.",
+      "lore": "The universe doesn't knock. It throws a brick. The disruption of the status quo is not a request.",
       "gradeReason": "You ARE the disruption — forcing another player to break their story is pure performative chaos.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit startled by cosmic brick crashing through a window. Mood: electric shock."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit startled by cosmic brick crashing through a window. Mood: electric shock.",
+      "jsonLegacy": {
+        "power": "Cognitive Dissonance. Increase Quest Die by +1. Force another player to introduce a conflict that disrupts their current plans.",
+        "lore": "The universe doesn't knock. It throws a brick. The disruption of normalcy is always the beginning."
+      },
+      "cardNamePrint": "The Call to Adventure",
+      "printTypo": "Druck: 'Cognitive Dissenance', 'anether', 'Intreducs'",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p2 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 3,
       "cardName": "Refusal of the Call",
       "grade": 1,
-      "power": "Rational Panic. Pause the Quest for one turn. All players must explain why they can't possibly go on the adventure.",
-      "lore": "Fear is realistic self-preservation. Change means death of the familiar self. The familiar self is terrible at math.",
+      "power": "Rational Panic. Pause the Quest for one turn. All players must explain why they are too busy/tired/scared to save the world.",
+      "lore": "Fear is realistic self-preservation. Change means death of the current identity. The ego fights to stay small.",
       "gradeReason": "Everyone voices their avoidance aloud — collective embodied improv from a single mechanic. Ensemble gold.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit backing away from glowing open door, arms crossed. Mood: fearful hesitation."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit backing away from glowing open door, arms crossed. Mood: fearful hesitation.",
+      "jsonLegacy": {
+        "power": "Rational Panic. Pause the Quest for one turn. All players must explain why they can't possibly go on the adventure.",
+        "lore": "Fear is realistic self-preservation. Change means death of the familiar self. The familiar self is terrible at math."
+      },
+      "cardNamePrint": "Refusal of the Call",
+      "printTypo": "Druck: 'too kusy/tired/scared'",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p2 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 4,
       "cardName": "Meeting the Mentor",
       "grade": 1,
-      "power": "External Hard Drive. Draw 2 cards. Give 1 to another player. Wisdom is useless until it's shared.",
-      "lore": "The Mentor cannot go with you. They provide the map, not the legs.",
+      "power": "External Hard Drive. Draw 2 cards. Give 1 to another player. Wisdom is useless unless you give it away.",
+      "lore": "The Mentor cannot go with you. They provide the map, not the legs. If they stay too long, they become a crutch.",
       "gradeReason": "Draw-and-give mechanic enacts the wisdom transfer — can't keep the map, only share it.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: elder rabbit handing a scroll to young rabbit. Mood: bittersweet generosity."
+      "artworkPrompt": "Style: ink-watercolor. Subject: elder rabbit handing a scroll to young rabbit. Mood: bittersweet generosity.",
+      "jsonLegacy": {
+        "power": "External Hard Drive. Draw 2 cards. Give 1 to another player. Wisdom is useless until it's shared.",
+        "lore": "The Mentor cannot go with you. They provide the map, not the legs."
+      },
+      "cardNamePrint": "Meeting the Mentor",
+      "printTypo": "Druck: 'too leng'; letztes Wort teils vom Signatur-Logo verdeckt ('crut…')",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p2 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 5,
@@ -84,10 +117,21 @@
       "cardNumber": 6,
       "cardName": "Belly of the Whale",
       "grade": 1,
-      "power": "Digestion. All players discard 1 card. No Quest progress this turn. Next turn, the Quest Die doubles.",
-      "lore": "Liminal space. No longer who you were, not yet who you'll become.",
+      "power": "Digestion. All players discard 1 card. No Quest progress this turn. Next turn, progress is doubled.",
+      "lore": "Liminal space. No longer who you were, not yet who you'll become. Transformation requires dissolution.",
       "gradeReason": "All players pause with you — collective liminal suspension enacted at the table.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit curled inside dark whale belly, faint light ahead. Mood: suspended dissolution."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit curled inside dark whale belly, faint light ahead. Mood: suspended dissolution.",
+      "jsonLegacy": {
+        "power": "Digestion. All players discard 1 card. No Quest progress this turn. Next turn, the Quest Die doubles.",
+        "lore": "Liminal space. No longer who you were, not yet who you'll become."
+      },
+      "cardNamePrint": "Belly of the Whale",
+      "printTypo": "Druck: 'Nest turn'",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p3 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 7,
@@ -165,10 +209,21 @@
       "cardNumber": 11,
       "cardName": "Apotheosis",
       "grade": 1,
-      "power": "Ego Death. Discard your Actor Marker. You are now a Formlessness. You may intervene in any scene as a nameless force.",
-      "lore": "The caterpillar is liquid. The butterfly is inevitable.",
+      "power": "Ego Death. Discard your Actor Marker. You are now a flonsiousness. You may intervene in any story without being present.",
+      "lore": "The caterpillar is liquid. The butterfly is inevitable. Self-actualization is messy.",
       "gradeReason": "Discard your identity marker — dissolution of self as literal mechanical act. Most existential move in deck.",
-      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit dissolving into spiral light, actor marker floating away. Mood: terrifying transcendence."
+      "artworkPrompt": "Style: ink-watercolor. Subject: rabbit dissolving into spiral light, actor marker floating away. Mood: terrifying transcendence.",
+      "jsonLegacy": {
+        "power": "Ego Death. Discard your Actor Marker. You are now a Formlessness. You may intervene in any scene as a nameless force.",
+        "lore": "The caterpillar is liquid. The butterfly is inevitable."
+      },
+      "cardNamePrint": "Apotheosis",
+      "printTypo": "'flonsiousness' so gedruckt; gemeintes Wort unklar (JSON hatte 'Formlessness')",
+      "textSource": {
+        "source": "PDF v05 Kayfabizarro_Monomyth_Mayhem_WEB_v1 ID.pdf p4 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 12,

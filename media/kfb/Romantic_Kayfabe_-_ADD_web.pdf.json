@@ -382,10 +382,20 @@
       "cardNumber": 31,
       "cardName": "Seasonal Overheating",
       "grade": 1,
-      "power": "Apply \"Summer\" modifier: Maximum intensity, zero patience.",
+      "power": "Apply 'Summer' modifier: Maximum intensity, zero patience.",
       "lore": "Spring is hope, winter is isolation, fall is maturity. Summer is pure, suffocating escalation. The weather is your feelings.",
       "gradeReason": "'Maximum intensity, zero patience' — apply it. Immediately deployable seasonal modifier.",
-      "artworkPrompt": "Style: Ink with scorched orange watercolor. Subject: Lizard on hot pavement mid-argument with iguana. Mood: Heat-amplified emotional crisis."
+      "artworkPrompt": "Style: Ink with scorched orange watercolor. Subject: Lizard on hot pavement mid-argument with iguana. Mood: Heat-amplified emotional crisis.",
+      "jsonLegacy": {
+        "power": "Apply \"Summer\" modifier: Maximum intensity, zero patience."
+      },
+      "cardNamePrint": "Seasonal Overheating",
+      "printTypo": "Druck: öffnendes einfaches und schließendes doppeltes Anführungszeichen ('Summer\")",
+      "textSource": {
+        "source": "PDF v05 Romantic_Kayfabe - ADD web ID.pdf p9 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 32,

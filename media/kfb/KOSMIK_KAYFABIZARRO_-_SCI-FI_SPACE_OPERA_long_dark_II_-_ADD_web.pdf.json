@@ -246,9 +246,19 @@
       "cardName": "THE BLOCKADE RUN",
       "grade": 2,
       "power": "Force a delivery through an opponent's defense. Survive on sheer luck.",
-      "lore": "Because access is a right that force can deny, but cannot legitimate denying.",
+      "lore": "Because access is a right that force can deny, but cannot legitimise denying.",
       "gradeReason": "Solid Han-Solo vibe, but lore moralizes instead of inviting performance.",
-      "artworkPrompt": "Style: dogfight watercolor. Subject: freighter dodging laser net. Mood: white-knuckle run."
+      "artworkPrompt": "Style: dogfight watercolor. Subject: freighter dodging laser net. Mood: white-knuckle run.",
+      "jsonLegacy": {
+        "lore": "Because access is a right that force can deny, but cannot legitimate denying."
+      },
+      "cardNamePrint": "THE BLOCKADE RUN",
+      "printTypo": "Schreibmaschinen-Schrift mit Glyphenfehlern (z. B. 'POWEB', 'slaply', 'eodition'); gemeintes Wort transkribiert",
+      "textSource": {
+        "source": "PDF v05 KOSMIK_KAYFABIZARRO_-_SCI-FI_SPACE_OPERA_long_dark_II - ADD web.pdf p8 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 26,
@@ -273,9 +283,19 @@
       "cardName": "THE CLASSIFIED BRIEFING",
       "grade": 1,
       "power": "Lock down a piece of information. All six players must agree to reveal it (they won't).",
-      "lore": "The intel the six powers collectively agreed to be terrifying to exploit. Achieved exactly once in 12,000 years.",
+      "lore": "The intel the six powers collectively agreed is too terrifying to exploit. Achieved exactly once in 12,000 years.",
       "gradeReason": "All-six-must-agree is a social meta-mechanic that creates instant table drama.",
-      "artworkPrompt": "Style: war-room watercolor. Subject: cloaked figures around glowing dossier. Mood: ratified secrecy."
+      "artworkPrompt": "Style: war-room watercolor. Subject: cloaked figures around glowing dossier. Mood: ratified secrecy.",
+      "jsonLegacy": {
+        "lore": "The intel the six powers collectively agreed to be terrifying to exploit. Achieved exactly once in 12,000 years."
+      },
+      "cardNamePrint": "THE CLASSIFIED BRIEFING",
+      "printTypo": "Schreibmaschinen-Schrift mit Glyphenfehlern (z. B. 'POWEB', 'slaply', 'eodition'); gemeintes Wort transkribiert",
+      "textSource": {
+        "source": "PDF v05 KOSMIK_KAYFABIZARRO_-_SCI-FI_SPACE_OPERA_long_dark_II - ADD web.pdf p8 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 29,
@@ -532,10 +552,21 @@
       "cardNumber": 56,
       "cardName": "THE THIRTY-THOUSAND-YEAR NOTE",
       "grade": 1,
-      "power": "The Vael haven't updated this file in 30,000 years because the answer hasn't changed.",
-      "lore": "\"We are not the first ones here, and we are not the last ones coming.\"",
+      "power": "The Vael haven't updated this file in 30,000 years. Because the answer hasn't changed.",
+      "lore": "scrattched in frant an ancient runes rawes, in translation, thick deep pressure marks, withs: \"We are not the first ones here, and we are not the last ones coming.\"",
       "gradeReason": "That line. Read aloud, in any voice, lands. The whole deck closes itself.",
-      "artworkPrompt": "Style: parchment-and-flame watercolor. Subject: rabbit MC reading from ancient slab. Mood: cosmic full-stop."
+      "artworkPrompt": "Style: parchment-and-flame watercolor. Subject: rabbit MC reading from ancient slab. Mood: cosmic full-stop.",
+      "jsonLegacy": {
+        "power": "The Vael haven't updated this file in 30,000 years because the answer hasn't changed.",
+        "lore": "\"We are not the first ones here, and we are not the last ones coming.\""
+      },
+      "cardNamePrint": "THE THIRTY-THOUSAND-YEAR NOTE",
+      "printTypo": "Lore steht als Handschrift auf Pergament im Bild, mit verballhornter Einleitung ('scrattched in frant …'); wörtlich übernommen",
+      "textSource": {
+        "source": "PDF v05 KOSMIK_KAYFABIZARRO_-_SCI-FI_SPACE_OPERA_long_dark_II - ADD web.pdf p15 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     }
   ],
   "cardCount": 56,

@@ -30,11 +30,21 @@
     {
       "num": 3,
       "name": "The Maze",
-      "power": "Cognitive Loop — Force opponent to shuffle their hand into deck and redraw one less.",
-      "lore": "Find an exit to the level. Spoiler: there is no outside.",
+      "power": "Cognitive Loop - Force opponent to shuffle their hand into their deck and redraw the same number minus one.",
+      "lore": "Find an exit to the level. Spoilers: there is no outside.",
       "grade": 1,
       "gradeReason": "Trapping players in loops is perfect existential mechanic.",
-      "artworkPrompt": "Style: labyrinth comic. Subject: raccoon stuck in impossible maze. Mood: trapped confusion."
+      "artworkPrompt": "Style: labyrinth comic. Subject: raccoon stuck in impossible maze. Mood: trapped confusion.",
+      "jsonLegacy": {
+        "power": "Cognitive Loop — Force opponent to shuffle their hand into deck and redraw one less.",
+        "lore": "Find an exit to the level. Spoiler: there is no outside."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p2",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 4,
@@ -57,20 +67,40 @@
     {
       "num": 6,
       "name": "Escape Sequence",
-      "power": "Scripted Collapse — Destroy a resource in play. Everyone starts running.",
-      "lore": "Run away from danger until you reach safety. Safety is cutscene.",
+      "power": "Scripted Collapse - Destroy all resource cards currently in play. Everyone starts running.",
+      "lore": "Run away from danger until you reach safety. Safety is a cutscene.",
       "grade": 1,
       "gradeReason": "Forced chaos movement is perfect cinematic nonsense.",
-      "artworkPrompt": "Style: action comic. Subject: raccoon fleeing exploding corridor. Mood: chaotic escape."
+      "artworkPrompt": "Style: action comic. Subject: raccoon fleeing exploding corridor. Mood: chaotic escape.",
+      "jsonLegacy": {
+        "power": "Scripted Collapse — Destroy a resource in play. Everyone starts running.",
+        "lore": "Run away from danger until you reach safety. Safety is cutscene."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p3",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 7,
       "name": "Rise to the Challenge",
-      "power": "Rising Sludge — Discard the bottom three cards of everyone’s deck.",
-      "lore": "Climb up until you reach safety. Gravity is now microaggression.",
+      "power": "Rising Sludge - Discard the bottom three cards of everyone's deck.",
+      "lore": "Climb up until you reach safety. Gravity is now a microtransaction.",
       "grade": 2,
       "gradeReason": "Funny premise, but weaker social trigger.",
-      "artworkPrompt": "Style: surreal comic. Subject: squirrel climbing slime tower. Mood: absurd struggle."
+      "artworkPrompt": "Style: surreal comic. Subject: squirrel climbing slime tower. Mood: absurd struggle.",
+      "jsonLegacy": {
+        "power": "Rising Sludge — Discard the bottom three cards of everyone’s deck.",
+        "lore": "Climb up until you reach safety. Gravity is now microaggression."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p3",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 8,
@@ -174,20 +204,39 @@
     {
       "num": 19,
       "name": "Hold the Line",
-      "power": "Attrition — Neither you nor your opponent can draw cards for 2 turns.",
+      "power": "Attrition - Neither you nor your opponent can draw new cards for 2 turns.",
       "lore": "Survive by not letting the enemy win. Stand in this circle until we say you can leave.",
       "grade": 1,
       "gradeReason": "Stalemate forces tension and table negotiation instantly.",
-      "artworkPrompt": "Style: siege comic. Subject: hedgehog defending tiny hut. Mood: stubborn defense."
+      "artworkPrompt": "Style: siege comic. Subject: hedgehog defending tiny hut. Mood: stubborn defense.",
+      "jsonLegacy": {
+        "power": "Attrition — Neither you nor your opponent can draw cards for 2 turns."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p6",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 20,
       "name": "Save the Princess",
-      "power": "Damsel Tax — Steal an opponent’s highest-value card and hide it until they defeat it.",
-      "lore": "Rescue someone who’s been kidnapped. Again. Try harder next time.",
+      "power": "Damsel Tax - Steal an opponent's highest-value card and hide it under this card until they defeat it.",
+      "lore": "Rescue someone who's been kidnapped. Again. Try better locks next time.",
       "grade": 1,
       "gradeReason": "Recurring objective satire plus theft—clean, cruel, memorable.",
-      "artworkPrompt": "Style: fairytale satire comic. Subject: flamingo princess in cage, bored. Mood: repetitive quest."
+      "artworkPrompt": "Style: fairytale satire comic. Subject: flamingo princess in cage, bored. Mood: repetitive quest.",
+      "jsonLegacy": {
+        "power": "Damsel Tax — Steal an opponent’s highest-value card and hide it until they defeat it.",
+        "lore": "Rescue someone who’s been kidnapped. Again. Try harder next time."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p6",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 21,
@@ -300,20 +349,40 @@
     {
       "num": 33,
       "name": "Stock Video Game Puzzle",
-      "power": "Sliding Blocks — Rearrange the top 5 cards of any deck.",
-      "lore": "Solve a puzzle because the ancient architect loved pushing blocks around.",
+      "power": "Sliding Blocks - Rearrange the order of the top 5 cards of any deck.",
+      "lore": "Solve a puzzle. Because the ancient architect loved pushing ice blocks around.",
       "grade": 2,
       "gradeReason": "Recognizable trope but less socially explosive.",
-      "artworkPrompt": "Style: puzzle comic. Subject: tiger moving colored blocks. Mood: methodical frustration."
+      "artworkPrompt": "Style: puzzle comic. Subject: tiger moving colored blocks. Mood: methodical frustration.",
+      "jsonLegacy": {
+        "power": "Sliding Blocks — Rearrange the top 5 cards of any deck.",
+        "lore": "Solve a puzzle because the ancient architect loved pushing blocks around."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p10",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 34,
       "name": "Mini-Game",
-      "power": "Distraction Game — Both players must roll a die; highest roll steals a card.",
-      "lore": "Play a smaller game within the game. Pacing is a myth.",
+      "power": "Distraction Game - Both players must roll a die; highest roll steals a card from the lowest.",
+      "lore": "Play a smaller game with its own rules. Pacing is a myth.",
       "grade": 1,
       "gradeReason": "Nested games create delightful chaos and derail momentum.",
-      "artworkPrompt": "Style: arcade comic. Subject: dragon playing tiny arcade cabinet. Mood: chaotic diversion."
+      "artworkPrompt": "Style: arcade comic. Subject: dragon playing tiny arcade cabinet. Mood: chaotic diversion.",
+      "jsonLegacy": {
+        "power": "Distraction Game — Both players must roll a die; highest roll steals a card.",
+        "lore": "Play a smaller game within the game. Pacing is a myth."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p10",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 35,
@@ -327,11 +396,20 @@
     {
       "num": 36,
       "name": "Instant-Win Condition",
-      "power": "Deus Ex Machina — If you play this card for 5 consecutive turns without playing others, you win.",
+      "power": "Deus Ex Machina - If you hold this card for 5 consecutive turns without playing it, you win the game.",
       "lore": "Reaching the most important objective. Press X to end the simulation.",
       "grade": 1,
       "gradeReason": "Arbitrary victory condition perfectly mocks game logic.",
-      "artworkPrompt": "Style: surreal comic. Subject: sleeping creature beside red button. Mood: anticlimactic power."
+      "artworkPrompt": "Style: surreal comic. Subject: sleeping creature beside red button. Mood: anticlimactic power.",
+      "jsonLegacy": {
+        "power": "Deus Ex Machina — If you play this card for 5 consecutive turns without playing others, you win."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p10",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 37,
@@ -389,30 +467,63 @@
     },
     {
       "num": 43,
-      "name": "Permadeath",
-      "power": "No Return — Destroyed cards cannot be recovered this game.",
-      "lore": "Actions have consequences. Rarely used, always feared.",
+      "name": "No Item Use for You",
+      "power": "Elixir Hoarder - Opponent cannot use item cards for 3 turns.",
+      "lore": "Don't use your items. Hoard the mega-elixirs until the credits roll.",
       "grade": 1,
       "gradeReason": "Irreversibility raises stakes and shifts behavior immediately.",
-      "artworkPrompt": "Style: grim comic. Subject: skull marker on fallen character. Mood: finality."
+      "artworkPrompt": "Style: grim comic. Subject: skull marker on fallen character. Mood: finality.",
+      "jsonLegacy": {
+        "name": "Permadeath",
+        "power": "No Return — Destroyed cards cannot be recovered this game.",
+        "lore": "Actions have consequences. Rarely used, always feared."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p12",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 44,
-      "name": "Checkpoint",
-      "power": "Save State — Restore your hand to what it was 2 turns ago.",
-      "lore": "Progress is fragile. Memory is selective.",
+      "name": "No-Gear Level",
+      "power": "Confiscated Inventory - All players must discard their currently equipped items.",
+      "lore": "Don't use weapons or equipment. A sudden, arbitrary strip search by the developers.",
       "grade": 2,
       "gradeReason": "Strong utility, but less socially explosive than harsher systems.",
-      "artworkPrompt": "Style: game UI comic. Subject: rewind arrow around character. Mood: cautious reset."
+      "artworkPrompt": "Style: game UI comic. Subject: rewind arrow around character. Mood: cautious reset.",
+      "jsonLegacy": {
+        "name": "Checkpoint",
+        "power": "Save State — Restore your hand to what it was 2 turns ago.",
+        "lore": "Progress is fragile. Memory is selective."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p12",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 45,
-      "name": "Difficulty Spike",
-      "power": "Sudden Punish — Opponent takes double damage next turn.",
-      "lore": "The curve was a lie. Welcome to suffering.",
+      "name": "Speedrun",
+      "power": "Sequence Break - Skip your opponent's next turn.",
+      "lore": "Complete objectives as quickly as possible. Skip the story, break the physics.",
       "grade": 1,
       "gradeReason": "Unfair escalation creates immediate table outrage.",
-      "artworkPrompt": "Style: spike comic. Subject: hedgehog exploding into spikes suddenly. Mood: brutal surprise."
+      "artworkPrompt": "Style: spike comic. Subject: hedgehog exploding into spikes suddenly. Mood: brutal surprise.",
+      "jsonLegacy": {
+        "name": "Difficulty Spike",
+        "power": "Sudden Punish — Opponent takes double damage next turn.",
+        "lore": "The curve was a lie. Welcome to suffering."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p13",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 46,
@@ -434,12 +545,23 @@
     },
     {
       "num": 48,
-      "name": "Cutscene",
-      "power": "Loss of Control — Skip your turn while another player narrates.",
-      "lore": "Sit back and watch. Agency is temporarily revoked for drama.",
+      "name": "No-Damage Run",
+      "power": "Glass Cannon - If you take any damage, discard your entire hand.",
+      "lore": "Don't get hurt. One microscopic pixel of a hitbox ruins five hours of work.",
       "grade": 1,
       "gradeReason": "Removing agency creates instant frustration and comedy.",
-      "artworkPrompt": "Style: cinematic comic. Subject: character frozen while story plays. Mood: passive spectacle."
+      "artworkPrompt": "Style: cinematic comic. Subject: character frozen while story plays. Mood: passive spectacle.",
+      "jsonLegacy": {
+        "name": "Cutscene",
+        "power": "Loss of Control — Skip your turn while another player narrates.",
+        "lore": "Sit back and watch. Agency is temporarily revoked for drama."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p13",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 49,
@@ -479,12 +601,23 @@
     },
     {
       "num": 53,
-      "name": "Beta Test",
-      "power": "Bugged Play — Random card fails to resolve.",
-      "lore": "You are the tester. The system is unfinished.",
+      "name": "Scoring Points",
+      "power": "High Score - Gain 100 meaningless points. They do nothing, but you feel great.",
+      "lore": "Completing an objective to watch a digital integer increase. Dopamine achieved.",
       "grade": 1,
       "gradeReason": "Failure as feature is peak anti-system humor.",
-      "artworkPrompt": "Style: glitch satire comic. Subject: broken UI collapsing. Mood: chaotic failure."
+      "artworkPrompt": "Style: glitch satire comic. Subject: broken UI collapsing. Mood: chaotic failure.",
+      "jsonLegacy": {
+        "name": "Beta Test",
+        "power": "Bugged Play — Random card fails to resolve.",
+        "lore": "You are the tester. The system is unfinished."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p15",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 54,
@@ -497,12 +630,23 @@
     },
     {
       "num": 55,
-      "name": "Speedrun",
-      "power": "Skip Everything — Ignore all conditions for one turn.",
-      "lore": "Break the system. Reach the end before it notices.",
+      "name": "Gold Sink",
+      "power": "Inflation - All cards cost double to play this turn.",
+      "lore": "A mechanic designed purely to delete the wealth you spent 40 hours accumulating.",
       "grade": 1,
       "gradeReason": "Rule-breaking efficiency embodies Kayfabizarro philosophy.",
-      "artworkPrompt": "Style: glitch comic. Subject: character clipping through walls. Mood: rebellious mastery."
+      "artworkPrompt": "Style: glitch comic. Subject: character clipping through walls. Mood: rebellious mastery.",
+      "jsonLegacy": {
+        "name": "Speedrun",
+        "power": "Skip Everything — Ignore all conditions for one turn.",
+        "lore": "Break the system. Reach the end before it notices."
+      },
+      "textSource": {
+        "source": "media/kfb/FrizzleBob_s_Mission_Control - ADD web ID.pdf p15",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 56,

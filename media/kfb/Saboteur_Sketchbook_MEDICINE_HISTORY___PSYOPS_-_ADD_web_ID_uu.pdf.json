@@ -31,18 +31,38 @@
       "cardName": "The Philanthropic Apparatus",
       "grade": 2,
       "power": "Pay 5 coins to rewrite the rulebook in your favor.",
-      "lore": "Rockefeller grants ensuring only the academics teaching the pill-pushing curriculum survive the winter.",
+      "lore": "Rockefeller grants ensuring only the academies teaching the pill-pushing curriculum survive the winter.",
       "gradeReason": "Octopus with a green cross is sharp — role clicks on second beat, not first.",
-      "artworkPrompt": "Style: editorial cartoon. Subject: octopus in top hat clutching medical textbooks and money bags. Mood: benevolent menace."
+      "artworkPrompt": "Style: editorial cartoon. Subject: octopus in top hat clutching medical textbooks and money bags. Mood: benevolent menace.",
+      "jsonLegacy": {
+        "lore": "Rockefeller grants ensuring only the academics teaching the pill-pushing curriculum survive the winter."
+      },
+      "cardNamePrint": "The Philanthropic Apparatus",
+      "printTypo": "Druck: '5 ooins'",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p2 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 3,
       "cardName": "The German University Model",
       "grade": 2,
       "power": "Convert 3 organic resources into 1 synthetic, patentable asset.",
-      "lore": "Standardized, rigorously sterile, and perfectly calibrated to prescribe the funder's products.",
+      "lore": "Standardised, rigorously sterile, and perfectly calibrated to prescribe the funder's products.",
       "gradeReason": "Power is clever but 'German University Model' is a concept, not a role to embody.",
-      "artworkPrompt": "Style: satirical academic. Subject: robot bear in lab coat manufacturing pills from vegetables. Mood: sterile efficiency."
+      "artworkPrompt": "Style: satirical academic. Subject: robot bear in lab coat manufacturing pills from vegetables. Mood: sterile efficiency.",
+      "jsonLegacy": {
+        "lore": "Standardized, rigorously sterile, and perfectly calibrated to prescribe the funder's products."
+      },
+      "cardNamePrint": "The German University Model",
+      "printTypo": "Druck-Schrift: 'erganie', 'synthetie'",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p2 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 4,
@@ -301,28 +321,61 @@
       "cardNumber": 21,
       "cardName": "The mRNA Platform",
       "grade": 2,
-      "power": "Play a card bypassing all standard research safety checks. Emergency conditions apply.",
-      "lore": "[partially obscured — references emergency bypassing of standard research protocols]",
+      "power": "Play a card instantly, ignoring all resource costs and mandatory safety checks.",
+      "lore": "Decades of failed safety checks bypassed in a single night by an emergency slingshot.",
       "gradeReason": "Deliberately charged — strong provocateur card, but complexity needs table literacy.",
-      "artworkPrompt": "Style: biotech thriller. Subject: glowing syringe launching from a rocket labeled EMERGENCY, skipping safety checkpoints. Mood: accelerated urgency."
+      "artworkPrompt": "Style: biotech thriller. Subject: glowing syringe launching from a rocket labeled EMERGENCY, skipping safety checkpoints. Mood: accelerated urgency.",
+      "jsonLegacy": {
+        "power": "Play a card bypassing all standard research safety checks. Emergency conditions apply.",
+        "lore": "[partially obscured — references emergency bypassing of standard research protocols]"
+      },
+      "cardNamePrint": "The mRNA Platform",
+      "printTypo": "Druck-Schrift: 'ignering', 'Nandatory', 'eNergency'",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p7 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 22,
       "cardName": "Emergency Use Authorization",
       "grade": 2,
-      "power": "Button off ongoing regulatory review outside normal timeline. Emergency conditions apply.",
-      "lore": "The rules exist. The emergency pauses them. The emergency never quite ends.",
+      "power": "Shatter all ongoing defensive spells and regulatory shields on the board.",
+      "lore": "Smashing the red tape glass to unleash a highly profitable planetary experiment.",
       "gradeReason": "Recognizable post-2020 — clear role but dense text obscured mechanics at this resolution.",
-      "artworkPrompt": "Style: bureaucratic emergency. Subject: rhinoceros rubber-stamping APPROVED at speed, documents scattered. Mood: approved chaos."
+      "artworkPrompt": "Style: bureaucratic emergency. Subject: rhinoceros rubber-stamping APPROVED at speed, documents scattered. Mood: approved chaos.",
+      "jsonLegacy": {
+        "power": "Button off ongoing regulatory review outside normal timeline. Emergency conditions apply.",
+        "lore": "The rules exist. The emergency pauses them. The emergency never quite ends."
+      },
+      "cardNamePrint": "Emergency Use Authorization",
+      "printTypo": "Druck: 'prefitable'",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p7 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 23,
       "cardName": "The 75-Year Delay",
       "grade": 1,
-      "power": "Delay the effects of an opponent's outcome unless they pay to open it. Winning is deferred.",
-      "lore": "Releasing the clinical trial data only after everyone who analyzed it has died.",
+      "power": "Delay the effects of an opponent's successful attack against you for 75 turns.",
+      "lore": "Releasing the clinical trial safety data only after everyone who took the product is dead.",
       "gradeReason": "The lore is one of the darkest in the corpus. Immediately playable saboteur move.",
-      "artworkPrompt": "Style: dark archive satire. Subject: vault labeled 2096 ONLY with skeletons of scientists outside. Mood: bureaucratic eternity."
+      "artworkPrompt": "Style: dark archive satire. Subject: vault labeled 2096 ONLY with skeletons of scientists outside. Mood: bureaucratic eternity.",
+      "jsonLegacy": {
+        "power": "Delay the effects of an opponent's outcome unless they pay to open it. Winning is deferred.",
+        "lore": "Releasing the clinical trial data only after everyone who analyzed it has died."
+      },
+      "cardNamePrint": "The 75-Year Delay",
+      "printTypo": "Druck: 'far 75 turns'",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p7 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 24,
@@ -346,19 +399,41 @@
       "cardNumber": 25,
       "cardName": "The Regulatory Gecko",
       "grade": 2,
-      "power": "Rotate between public defense and private profit with the same credentials.",
-      "lore": "The revolving door between regulator and regulated. Same gecko, different badge.",
+      "power": "Swap your faction affiliation mid-turn to avoid any regulatory penalty.",
+      "lore": "Moving between public defense and private profit with extraordinary, legal grace.",
       "gradeReason": "Revolving door concept is clear — but 'gecko' as mascot needs a beat to land.",
-      "artworkPrompt": "Style: political cartoon. Subject: chameleon in FDA uniform on one side, pharma exec suit on the other, spinning through a door. Mood: seamless corruption."
+      "artworkPrompt": "Style: political cartoon. Subject: chameleon in FDA uniform on one side, pharma exec suit on the other, spinning through a door. Mood: seamless corruption.",
+      "jsonLegacy": {
+        "power": "Rotate between public defense and private profit with the same credentials.",
+        "lore": "The revolving door between regulator and regulated. Same gecko, different badge."
+      },
+      "cardNamePrint": "The Regulatory Gecko",
+      "printTypo": "Druck-Schrift: 'PONER', 'Noving'",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p8 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 26,
       "cardName": "The User Fee Mechanism (PDUFA)",
       "grade": 3,
-      "power": "The regulator's operational budget depends entirely on approving the one it's supposed to review.",
-      "lore": "A regulatory agency funded by the industry it regulates. The umpire is on the payroll.",
+      "power": "Insert a coin to automatically force a Yes from the Game Master.",
+      "lore": "The regulator's operational budget depends entirely on approving the client's products quickly.",
       "gradeReason": "PDUFA acronym is a table-stopper. Lore explains it but the name requires a handout.",
-      "artworkPrompt": "Style: financial satire. Subject: referee accepting an envelope from a player mid-game while holding a rulebook. Mood: institutional capture."
+      "artworkPrompt": "Style: financial satire. Subject: referee accepting an envelope from a player mid-game while holding a rulebook. Mood: institutional capture.",
+      "jsonLegacy": {
+        "power": "The regulator's operational budget depends entirely on approving the one it's supposed to review.",
+        "lore": "A regulatory agency funded by the industry it regulates. The umpire is on the payroll."
+      },
+      "cardNamePrint": "The User Fee Mechanism (PDUFA)",
+      "printTypo": "Druck: 'Game Naster'",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p8 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 27,
@@ -616,91 +691,201 @@
       "cardNumber": 41,
       "cardName": "Clinical Trial Design Architect",
       "grade": 2,
-      "power": "Design the dice that, when rolled, are guaranteed to succeed. Call it methodology.",
-      "lore": "Build the trial around a proven placebo instead of the active drug. Guarantee a win. Publish anyway.",
+      "power": "Rig the dice. Your next roll is mathematically guaranteed to succeed.",
+      "lore": "Comparing the new drug to a placebo instead of the existing cure to guarantee a win.",
       "gradeReason": "Technical but perfect for medical or academic tables — mechanics are sharp.",
-      "artworkPrompt": "Style: rigged science satire. Subject: architect cat designing a trial where all paths lead to EFFICACY. Mood: engineered certainty."
+      "artworkPrompt": "Style: rigged science satire. Subject: architect cat designing a trial where all paths lead to EFFICACY. Mood: engineered certainty.",
+      "jsonLegacy": {
+        "power": "Design the dice that, when rolled, are guaranteed to succeed. Call it methodology.",
+        "lore": "Build the trial around a proven placebo instead of the active drug. Guarantee a win. Publish anyway."
+      },
+      "cardNamePrint": "Clinical Trial Design Architect",
+      "printTypo": "Druck-Schrift ersetzt m/w durch N/W-Glyphen ('PONER', 'Nedical'); gemeintes Wort transkribiert",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p12 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 42,
       "cardName": "The Alternative Practitioner",
       "grade": 2,
-      "power": "Provide alternative healing. Do not exceed 2x a clinical trial claim or face license revocation.",
-      "lore": "The credibility-testing zone in the therapeutic market. Operate at the margin or be removed from it.",
+      "power": "Provide alternative healing to an ally, but roll a D6: on a 1, lose your medical license.",
+      "lore": "Healing patients while continuously dodging laser-guided regulatory missiles.",
       "gradeReason": "Clear regulatory satire on the licensing threat — works well but is reactive rather than active.",
-      "artworkPrompt": "Style: tightrope satire. Subject: naturopath hedgehog balancing between healing and a REVOKED LICENCE sign. Mood: constrained legitimacy."
+      "artworkPrompt": "Style: tightrope satire. Subject: naturopath hedgehog balancing between healing and a REVOKED LICENCE sign. Mood: constrained legitimacy.",
+      "jsonLegacy": {
+        "power": "Provide alternative healing. Do not exceed 2x a clinical trial claim or face license revocation.",
+        "lore": "The credibility-testing zone in the therapeutic market. Operate at the margin or be removed from it."
+      },
+      "cardNamePrint": "The Alternative Practitioner",
+      "printTypo": "Druck-Schrift ersetzt m/w durch N/W-Glyphen ('PONER', 'Nedical'); gemeintes Wort transkribiert",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p12 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 43,
       "cardName": "The Licensing Board",
       "grade": 2,
-      "power": "Revoke any player's ability to use healing cards for 2 full turns.",
-      "lore": "A gatekeeper entity created by a trade group to define who gets to practice. Gatekeeping as a service.",
+      "power": "Strip an opponent of their ability to use any item cards for 2 full turns.",
+      "lore": "Vultures on a high bench dispensing dissolution, threats, and corporate protectionism.",
       "gradeReason": "Clear but generic — the mechanic is solid, the name doesn't pop.",
-      "artworkPrompt": "Style: bureaucratic authority. Subject: pompous bear tribunal stamping REVOKED on a medical license. Mood: institutional power trip."
+      "artworkPrompt": "Style: bureaucratic authority. Subject: pompous bear tribunal stamping REVOKED on a medical license. Mood: institutional power trip.",
+      "jsonLegacy": {
+        "power": "Revoke any player's ability to use healing cards for 2 full turns.",
+        "lore": "A gatekeeper entity created by a trade group to define who gets to practice. Gatekeeping as a service."
+      },
+      "cardNamePrint": "The Licensing Board",
+      "printTypo": "Druck: 'iten cards'",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p12 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 44,
       "cardName": "The Migratory Bureaucrat Swarm",
       "grade": 2,
-      "power": "Activate your full bureaucracy to any corporate or regulatory board position simultaneously.",
-      "lore": "The institutional pipeline that ensures every regulatory body has the right people in the right chairs.",
+      "power": "Relocate your units instantly to any corporate or regulatory zone on the board.",
+      "lore": "Locusts in suits migrating seamlessly between public regulation and private industry.",
       "gradeReason": "'Migratory Bureaucrat Swarm' is a great name — power text slightly abstract on first read.",
-      "artworkPrompt": "Style: migration parody. Subject: suited locusts swarming between FDA, WHO, and pharma offices in one motion. Mood: systemic occupation."
+      "artworkPrompt": "Style: migration parody. Subject: suited locusts swarming between FDA, WHO, and pharma offices in one motion. Mood: systemic occupation.",
+      "jsonLegacy": {
+        "power": "Activate your full bureaucracy to any corporate or regulatory board position simultaneously.",
+        "lore": "The institutional pipeline that ensures every regulatory body has the right people in the right chairs."
+      },
+      "cardNamePrint": "The Migratory Bureaucrat Swarm",
+      "printTypo": "Satzende am GW-Logo angeschnitten",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p12 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 45,
       "cardName": "The 4-Hour Waiting Room",
       "grade": 1,
       "power": "Force an opponent to completely skip their turn due to administrative delay.",
-      "lore": "A system best designed to prevent a patient from ever asking the questions that count.",
+      "lore": "A purgatorial cobweb chamber specifically designed to break your spirit and lower your standards.",
       "gradeReason": "Everyone has lived this. The cover image. Zero explanation needed. Universal G1.",
-      "artworkPrompt": "Style: chaotic animal waiting room. Subject: overcrowded clinic, clock showing 4 hours, patients resigned. Mood: systemic exhaustion."
+      "artworkPrompt": "Style: chaotic animal waiting room. Subject: overcrowded clinic, clock showing 4 hours, patients resigned. Mood: systemic exhaustion.",
+      "jsonLegacy": {
+        "lore": "A system best designed to prevent a patient from ever asking the questions that count."
+      },
+      "cardNamePrint": "The 4-Hour Waiting Room",
+      "printTypo": "Druck-Schrift ersetzt m/w durch N/W-Glyphen ('PONER', 'Nedical'); gemeintes Wort transkribiert",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p13 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 46,
       "cardName": "The 14-Minute Doctor",
       "grade": 1,
-      "power": "Play a card without reading it. Write a script. Get them out.",
-      "lore": "The appointment-level decision. The prescription was ready before the consultation began.",
+      "power": "Play a card blindly from your hand without reading it to save time.",
+      "lore": "A blur of motion scribbling scripts without making eye contact with the human being.",
       "gradeReason": "'Write a script, get them out' — devastating and universal. Pure performative role.",
-      "artworkPrompt": "Style: medical satire. Subject: dog doctor glancing at clipboard for 2 seconds before handing a prescription. Mood: efficient dismissal."
+      "artworkPrompt": "Style: medical satire. Subject: dog doctor glancing at clipboard for 2 seconds before handing a prescription. Mood: efficient dismissal.",
+      "jsonLegacy": {
+        "power": "Play a card without reading it. Write a script. Get them out.",
+        "lore": "The appointment-level decision. The prescription was ready before the consultation began."
+      },
+      "cardNamePrint": "The 14-Minute Doctor",
+      "printTypo": "Druck-Schrift ersetzt m/w durch N/W-Glyphen ('PONER', 'Nedical'); gemeintes Wort transkribiert",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p13 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 47,
-      "cardName": "The Medication Ad",
+      "cardName": "The Recalled Medication Ad",
       "grade": 2,
-      "power": "[partially obscured] Side effects listed cheerfully in the final two seconds.",
-      "lore": "[partially obscured] Gets the patient pre-sold on the product before the appointment.",
+      "power": "Deal heavy damage to a foe, but take equal damage next turn as side effects hit.",
+      "lore": "Glossy billboards for miracle pills that are quietly pulled from the market two years later.",
       "gradeReason": "RECALLED stamp is a sharp visual — power text resolution too muddy for full read.",
-      "artworkPrompt": "Style: DTC pharma ad parody. Subject: happy cartoon animal holding pills, RECALLED stamped across the poster. Mood: belated honesty."
+      "artworkPrompt": "Style: DTC pharma ad parody. Subject: happy cartoon animal holding pills, RECALLED stamped across the poster. Mood: belated honesty.",
+      "jsonLegacy": {
+        "cardName": "The Medication Ad",
+        "power": "[partially obscured] Side effects listed cheerfully in the final two seconds.",
+        "lore": "[partially obscured] Gets the patient pre-sold on the product before the appointment."
+      },
+      "cardNamePrint": "The Recalled Medication Ad",
+      "printTypo": "Druck: 'nest turn'",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p13 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 48,
       "cardName": "The Side-Effect Scroll",
       "grade": 2,
-      "power": "Attach to a buffed roll. It takes 1 damage per turn for every roll it's currently buffing until it expires.",
-      "lore": "A regulatory mechanism longer than the medication's clinical justification, read by no one.",
+      "power": "Attach to a buffed unit. It takes 1 damage per turn for every buff it currently has.",
+      "lore": "The list of adverse events is mathematically longer than the description of the benefit.",
       "gradeReason": "Clever cascading damage mechanic — requires one explanation but then plays cleanly.",
-      "artworkPrompt": "Style: absurdist legal satire. Subject: turtle unrolling an impossibly long side-effects scroll across the table. Mood: mandatory incomprehension."
+      "artworkPrompt": "Style: absurdist legal satire. Subject: turtle unrolling an impossibly long side-effects scroll across the table. Mood: mandatory incomprehension.",
+      "jsonLegacy": {
+        "power": "Attach to a buffed roll. It takes 1 damage per turn for every roll it's currently buffing until it expires.",
+        "lore": "A regulatory mechanism longer than the medication's clinical justification, read by no one."
+      },
+      "cardNamePrint": "The Side-Effect Scroll",
+      "printTypo": "Satzende am GW-Logo angeschnitten ('benefit…')",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p13 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 49,
       "cardName": "The Fine vs. The Profit",
       "grade": 1,
-      "power": "Break any rule, pay 2 coins, keep all other profits. The fine is a cost of doing business.",
-      "lore": "A single percent of the victim pool weighted against the total haul. This is not a deterrent. This is a tariff.",
+      "power": "Break any rule, pay 1 coin in fines, and keep 100 coins in profit.",
+      "lore": "A single peanut on the scales of justice weighed against the GDP of a small nation.",
       "gradeReason": "'The fine is a cost of doing business' — instant executive role, zero ambiguity.",
-      "artworkPrompt": "Style: scales-of-justice satire. Subject: scales tipped by a tiny fine versus a mountain of profit, both labeled RESOLVED. Mood: legal farce."
+      "artworkPrompt": "Style: scales-of-justice satire. Subject: scales tipped by a tiny fine versus a mountain of profit, both labeled RESOLVED. Mood: legal farce.",
+      "jsonLegacy": {
+        "power": "Break any rule, pay 2 coins, keep all other profits. The fine is a cost of doing business.",
+        "lore": "A single percent of the victim pool weighted against the total haul. This is not a deterrent. This is a tariff."
+      },
+      "cardNamePrint": "The Fine vs. The Profit",
+      "printTypo": "Druck-Schrift ersetzt m/w durch N/W-Glyphen ('PONER', 'Nedical'); gemeintes Wort transkribiert",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p14 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 50,
       "cardName": "Efficacy vs. Management",
       "grade": 2,
-      "power": "Convert a dead-end healing loop into a permanent, repeating disease management protocol.",
-      "lore": "Efficacy remains a dead end. Management is a recurring, perfectly held revenue stream.",
+      "power": "Convert a one-time healing bonus into a permanent, smaller, recurring income stream.",
+      "lore": "Cure is a dead end. Management is a smoothly paved, endless toll road.",
       "gradeReason": "The distinction is razor-sharp — requires one beat to parse but lands perfectly after.",
-      "artworkPrompt": "Style: business model satire. Subject: two arrows — CURE pointing to a cliff, MANAGE pointing to an infinite loop. Mood: engineered dependency."
+      "artworkPrompt": "Style: business model satire. Subject: two arrows — CURE pointing to a cliff, MANAGE pointing to an infinite loop. Mood: engineered dependency.",
+      "jsonLegacy": {
+        "power": "Convert a dead-end healing loop into a permanent, repeating disease management protocol.",
+        "lore": "Efficacy remains a dead end. Management is a recurring, perfectly held revenue stream."
+      },
+      "cardNamePrint": "Efficacy vs. Management",
+      "printTypo": "Druck-Schrift ersetzt m/w durch N/W-Glyphen ('PONER', 'Nedical'); gemeintes Wort transkribiert",
+      "textSource": {
+        "source": "PDF v05 Saboteur_Sketchbook_MEDICINE_HISTORY_&_PSYOPS_-_ADD web ID.pdf p14 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 51,

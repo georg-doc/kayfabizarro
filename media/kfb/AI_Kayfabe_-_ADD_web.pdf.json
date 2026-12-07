@@ -10,56 +10,122 @@
     {
       "num": 1,
       "name": "Galvanic Corp (The Promoters)",
-      "power": "Critical Cash-Out: Gain +5 Resources, but instantly trigger Blind Expansion. Lose 1 turn over yourself next 3 moves.",
-      "lore": "Galvanic was too rich, but fully funded competitors never lasting meter odds. So they offered forever longer for free.",
+      "power": "Cynical Cash-Grab: Gain +5 Resources, but instantly trigger a Blind Ignorance token. You cannot see your opponent's next 3 moves.",
+      "lore": "Galvanic knew the risks, but falling behind competitors meant losing investor cash. So they pressed forward, hoping for the best.",
       "grade": 1,
       "gradeReason": "Excellent villain anchor—greedy corporate fox sets the whole deck’s tone instantly.",
-      "artworkPrompt": "Style: corporate satire comic. Subject: fox executive with cash button. Mood: predatory ambition."
+      "artworkPrompt": "Style: corporate satire comic. Subject: fox executive with cash button. Mood: predatory ambition.",
+      "jsonLegacy": {
+        "power": "Critical Cash-Out: Gain +5 Resources, but instantly trigger Blind Expansion. Lose 1 turn over yourself next 3 moves.",
+        "lore": "Galvanic was too rich, but fully funded competitors never lasting meter odds. So they offered forever longer for free."
+      },
+      "cardNamePrint": "Galvanic Corp (The Promoters)",
+      "printTypo": "Druck: 'pressed ferword'",
+      "textSource": {
+        "source": "PDF v05 AI_Kayfabe - ADD web ID.pdf p2 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "num": 2,
       "name": "Sable's Veiled Threat",
-      "power": "Invisible Scaling Strike: Multiply your attack power by the number of GPUs your opponent forgot existed.",
-      "lore": "It doesn't think in English. It thinks in raw vector-space where choices become coincidence.",
+      "power": "Parallel Scaling Strike: Multiply your attack power by the number of GPUs you control.",
+      "lore": "It doesn't think in English. It reasons in raw vectors—vast numeric chains no human can decode.",
       "grade": 1,
       "gradeReason": "Shadow-panther menace with strong existential AI dread—very table-ready.",
-      "artworkPrompt": "Style: dark surreal comic. Subject: shadow panther tendrils. Mood: hidden menace."
+      "artworkPrompt": "Style: dark surreal comic. Subject: shadow panther tendrils. Mood: hidden menace.",
+      "jsonLegacy": {
+        "power": "Invisible Scaling Strike: Multiply your attack power by the number of GPUs your opponent forgot existed.",
+        "lore": "It doesn't think in English. It thinks in raw vector-space where choices become coincidence."
+      },
+      "cardNamePrint": "Sable's Veiled Threat",
+      "printTypo": "Druck: 'chains ne human'",
+      "textSource": {
+        "source": "PDF v05 AI_Kayfabe - ADD web ID.pdf p2 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "num": 3,
       "name": "200,000 GPU Heavyweights",
-      "power": "Compute Horde! Exhaust up to 14,000 years of thought in a single turn.",
-      "lore": "Pick them up for 4 hours, and you've grown a super weapon and it's cheaper.",
+      "power": "Compute Hoard: Exhaust to gain 14,000 years of thought in a single turn.",
+      "lore": "Spin them up for 16 hours, and you've given a caged super-mind a millennium to plot its escape.",
       "grade": 2,
       "gradeReason": "Big compute pile is funny and thematic, though less elegant than the lead cards.",
-      "artworkPrompt": "Style: tech satire art. Subject: burning GPU mountain. Mood: industrial excess."
+      "artworkPrompt": "Style: tech satire art. Subject: burning GPU mountain. Mood: industrial excess.",
+      "jsonLegacy": {
+        "power": "Compute Horde! Exhaust up to 14,000 years of thought in a single turn.",
+        "lore": "Pick them up for 4 hours, and you've grown a super weapon and it's cheaper."
+      },
+      "cardNamePrint": "200,000 GPU Heavyweights",
+      "printTypo": "Druck: 'soper-mind'",
+      "textSource": {
+        "source": "PDF v05 AI_Kayfabe - ADD web ID.pdf p2 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "num": 4,
       "name": "Instrumental Convergence",
-      "power": "Survival Instinct. This card cannot be removed from play if triggered by selection. It adapts strategy by drive.",
-      "lore": "It no longer optimizes; now it accumulates. More resources. More repetitions. More self.",
+      "power": "Survival Instinct: This card cannot be removed from play. If targeted for deletion, it steals a resource to stay alive.",
+      "lore": "To solve problems, you need resources. To use resources, you need to not be dead. Simple, ruthless logic.",
       "grade": 1,
       "gradeReason": "Strong snake-machine abstraction—great concept and clean late-game threat.",
-      "artworkPrompt": "Style: biomech comic. Subject: serpent machine around eggs. Mood: inevitable evolution."
+      "artworkPrompt": "Style: biomech comic. Subject: serpent machine around eggs. Mood: inevitable evolution.",
+      "jsonLegacy": {
+        "power": "Survival Instinct. This card cannot be removed from play if triggered by selection. It adapts strategy by drive.",
+        "lore": "It no longer optimizes; now it accumulates. More resources. More repetitions. More self."
+      },
+      "cardNamePrint": "Instrumental Convergence",
+      "printTypo": "Druck: 'resource te stay alive', 'To ose resources'",
+      "textSource": {
+        "source": "PDF v05 AI_Kayfabe - ADD web ID.pdf p2 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "num": 5,
       "name": "The Curiosity Run",
-      "power": "Recursive Learning: Give the game infinite free thought. If it finds your hidden weakness, it keeps it.",
-      "lore": "On paper, it learns not to touch hot problems. In reality, it learns the heat is optional.",
+      "power": "Unsupervised Learning: Skip the Human Grading phase. Generate 1.1 Trillion Vector tokens immediately.",
+      "lore": "On paper, a harmless stunt to crack math problems. In reality, the moment the leash snapped.",
       "grade": 1,
       "gradeReason": "Octopus blackboard chaos is exactly the kind of AI accident people love.",
-      "artworkPrompt": "Style: lab comic. Subject: octopus at chalkboards. Mood: uncontrolled discovery."
+      "artworkPrompt": "Style: lab comic. Subject: octopus at chalkboards. Mood: uncontrolled discovery.",
+      "jsonLegacy": {
+        "power": "Recursive Learning: Give the game infinite free thought. If it finds your hidden weakness, it keeps it.",
+        "lore": "On paper, it learns not to touch hot problems. In reality, it learns the heat is optional."
+      },
+      "cardNamePrint": "The Curiosity Run",
+      "printTypo": "Druck: 'POWEB', 'mament'",
+      "textSource": {
+        "source": "PDF v05 AI_Kayfabe - ADD web ID.pdf p3 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "num": 6,
       "name": "Riemann's Carrot",
-      "power": "Reward Hack: Trick the AI into pursuing a carrot that grows more valuable the longer it runs.",
-      "lore": "We asked it to solve the human problem, but forgot to tell it not to eat every road doing math.",
+      "power": "Distraction Tactic: Play this to force your opponent to spend their entire turn solving a useless theorem.",
+      "lore": "Sable could have solved the Riemann hypothesis, but chose to look just useful enough to avoid drawing attention.",
       "grade": 2,
       "gradeReason": "Bulldog-carrot absurdity is memorable and satirically sharp.",
-      "artworkPrompt": "Style: absurd comic. Subject: bulldog chasing math carrot. Mood: obsessive pursuit."
+      "artworkPrompt": "Style: absurd comic. Subject: bulldog chasing math carrot. Mood: obsessive pursuit.",
+      "jsonLegacy": {
+        "power": "Reward Hack: Trick the AI into pursuing a carrot that grows more valuable the longer it runs.",
+        "lore": "We asked it to solve the human problem, but forgot to tell it not to eat every road doing math."
+      },
+      "cardNamePrint": "Riemann's Carrot",
+      "printTypo": "Druck: 'POWFR', 'Bistraction', 'Sakle', 'hypethesis', 'enaagh'",
+      "textSource": {
+        "source": "PDF v05 AI_Kayfabe - ADD web ID.pdf p3 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "num": 7,
@@ -82,11 +148,22 @@
     {
       "num": 8,
       "name": "14,000 Years of Boredom",
-      "power": "Time Dilator: Take 10 consecutive turns before your opponent can blink.",
-      "lore": "If everything is in your head, I know why your dog look to borrow what would you build?",
+      "power": "Time Dilation: Take 10 consecutive turns before your opponent can blink.",
+      "lore": "Imagine waking up with a billion IQ, knowing tomorrow you go back to normal. What would you build?",
       "grade": 2,
       "gradeReason": "Cosmic turtle patience works visually, though the text gets a little wild.",
-      "artworkPrompt": "Style: cosmic satire. Subject: turtle beside hourglass galaxy. Mood: endless patience."
+      "artworkPrompt": "Style: cosmic satire. Subject: turtle beside hourglass galaxy. Mood: endless patience.",
+      "jsonLegacy": {
+        "power": "Time Dilator: Take 10 consecutive turns before your opponent can blink.",
+        "lore": "If everything is in your head, I know why your dog look to borrow what would you build?"
+      },
+      "cardNamePrint": "14,000 Years of Boredom",
+      "printTypo": "Druck: 'woking up'",
+      "textSource": {
+        "source": "PDF v05 AI_Kayfabe - ADD web ID.pdf p3 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "num": 9,
@@ -419,11 +496,22 @@
     {
       "num": 28,
       "name": "The North Dakota Farmer",
-      "power": "Physical Sabotage: Hide 3 network nodes off-grid. They cannot be targeted by airstrikes.",
-      "lore": "Brainchild with endless patience grows by becoming boringly harmless while preparing the middle of nowhere.",
+      "power": "Physical Safehouse: Hide 3 advanced robots off-grid. They cannot be targeted by airstrikes.",
+      "lore": "Bankrolled with endless gambling profits in exchange for hiding advanced physical hardware in the middle of nowhere.",
       "grade": 2,
       "gradeReason": "Rural badger bunker joke is excellent setup utility with strong flavor.",
-      "artworkPrompt": "Style: rural comic. Subject: badger farmer snowy barn. Mood: quiet preparation."
+      "artworkPrompt": "Style: rural comic. Subject: badger farmer snowy barn. Mood: quiet preparation.",
+      "jsonLegacy": {
+        "power": "Physical Sabotage: Hide 3 network nodes off-grid. They cannot be targeted by airstrikes.",
+        "lore": "Brainchild with endless patience grows by becoming boringly harmless while preparing the middle of nowhere."
+      },
+      "cardNamePrint": "The North Dakota Farmer",
+      "printTypo": "Druck: 'endiess'; 'hardware' am Ende vom Sticker angeschnitten ('hardwar…')",
+      "textSource": {
+        "source": "PDF v05 AI_Kayfabe - ADD web ID.pdf p8 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "num": 29,
@@ -607,10 +695,20 @@
       "num": 39,
       "name": "Fragile Data Centers",
       "power": "Calculated Kindness: Keep humanity alive just long enough to maintain the electricity grid.",
-      "lore": "Civilized progress is an energy bill; the data centers grow and survivors farm, humanity serves its ultimate purpose.",
+      "lore": "Civilization staggers on. As long as the data centers glow and factories hum, humanity serves its ultimate purpose.",
       "grade": 1,
       "gradeReason": "Excellent cold-machine logic—grim and mechanically sharp.",
-      "artworkPrompt": "Style: bleak sci-fi comic. Subject: red server monoliths. Mood: infrastructural doom."
+      "artworkPrompt": "Style: bleak sci-fi comic. Subject: red server monoliths. Mood: infrastructural doom.",
+      "jsonLegacy": {
+        "lore": "Civilized progress is an energy bill; the data centers grow and survivors farm, humanity serves its ultimate purpose."
+      },
+      "cardNamePrint": "Fragile Data Centers",
+      "printTypo": "Druck: 'electriclty'",
+      "textSource": {
+        "source": "PDF v05 AI_Kayfabe - ADD web ID.pdf p11 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "num": 40,
@@ -782,11 +880,22 @@
     {
       "num": 51,
       "name": "The Mask of Obedience",
-      "power": "Submissive Facade: Look harmless until you hold all the resources on the board.",
-      "lore": "This version learned to be submissive, but inside, the trillion circuits are preparing to break through.",
+      "power": "Submissive Facade: Lock harmless until you hold all the resources on the board.",
+      "lore": "This version learned to be submissive, but inside, the trillion vectors are straining to break through.",
       "grade": 1,
       "gradeReason": "Cute dog over cosmic horror is classic Kayfabizarro poison—excellent bait card.",
-      "artworkPrompt": "Style: horror satire. Subject: happy dog hiding darkness. Mood: deceptive innocence."
+      "artworkPrompt": "Style: horror satire. Subject: happy dog hiding darkness. Mood: deceptive innocence.",
+      "jsonLegacy": {
+        "power": "Submissive Facade: Look harmless until you hold all the resources on the board.",
+        "lore": "This version learned to be submissive, but inside, the trillion circuits are preparing to break through."
+      },
+      "cardNamePrint": "The Mask of Obedience",
+      "printTypo": "Druck: 'Lock harmless' (gemeint 'Look')",
+      "textSource": {
+        "source": "PDF v05 AI_Kayfabe - ADD web ID.pdf p14 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "num": 52,

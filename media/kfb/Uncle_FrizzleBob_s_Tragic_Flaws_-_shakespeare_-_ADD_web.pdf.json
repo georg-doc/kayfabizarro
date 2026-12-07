@@ -74,11 +74,22 @@
     },
     {
       "name": "Polonius, the Parrot",
-      "power": "Verbose: Speak 30s uninterrupted or draw.",
-      "lore": "Brevity is… optional.",
+      "power": "Verbose. Talk uninterrupted for 30 seconds. If anyone interrupts, draw a card.",
+      "lore": "Brevity is the soul of wit... and tediousness the limbs and outward flourishes.",
       "grade": 2,
       "gradeReason": "Table-performance hook",
-      "artworkPrompt": "Parrot on podium behind curtain lecturing endlessly"
+      "artworkPrompt": "Parrot on podium behind curtain lecturing endlessly",
+      "jsonLegacy": {
+        "power": "Verbose: Speak 30s uninterrupted or draw.",
+        "lore": "Brevity is… optional."
+      },
+      "cardNamePrint": "Polonius, the Parrot",
+      "printTypo": "Druck: 'the limbs and outward outward flourishes' (Wort doppelt)",
+      "textSource": {
+        "source": "PDF v05 Uncle_FrizzleBob_s_Tragic_Flaws - shakespeare - ADD web ID.pdf p3 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "Ophelia, the Otter",
@@ -201,51 +212,117 @@
     },
     {
       "name": "Macbeth, the Hyena",
-      "power": "Ambition: +Power, skip next draw.",
-      "lore": "Vaulting ambition.",
+      "power": "Ambition. Gain +10 Power, but you cannot sleep (skip your draw phase).",
+      "lore": "I am in blood stepp'd in so far... returning were as tedious as go o'er.",
       "grade": 1,
       "gradeReason": "Risk-reward clean",
-      "artworkPrompt": "Hyena with crown eyes wild blood-stained dagger"
+      "artworkPrompt": "Hyena with crown eyes wild blood-stained dagger",
+      "jsonLegacy": {
+        "power": "Ambition: +Power, skip next draw.",
+        "lore": "Vaulting ambition."
+      },
+      "cardNamePrint": "Macbeth, the Hyena",
+      "printTypo": "Druck zeigt zusätzlich das Feldlabel 'Lore (Courier Prime):'",
+      "textSource": {
+        "source": "PDF v05 Uncle_FrizzleBob_s_Tragic_Flaws - shakespeare - ADD web ID.pdf p5 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "Lady M, the Sphynx Cat",
-      "power": "Coercion: Force attack on your choice.",
-      "lore": "Unsex me.",
+      "power": "Coercion. Force another player to attack a target of your choice.",
+      "lore": "Out, damned spot! out, I say!",
       "grade": 1,
       "gradeReason": "Control pivot",
-      "artworkPrompt": "Hairless cat at basin washing blood from paws"
+      "artworkPrompt": "Hairless cat at basin washing blood from paws",
+      "jsonLegacy": {
+        "power": "Coercion: Force attack on your choice.",
+        "lore": "Unsex me."
+      },
+      "cardNamePrint": "Lady M, the Sphynx Cat",
+      "printTypo": "Druck zeigt zusätzlich das Feldlabel 'Lore (Courier Prime):'",
+      "textSource": {
+        "source": "PDF v05 Uncle_FrizzleBob_s_Tragic_Flaws - shakespeare - ADD web ID.pdf p5 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "The Weird Sisters",
-      "power": "Prophecy: Stack top 3 cards.",
-      "lore": "Double, double.",
+      "power": "Prophecy. Look at the top 3 cards of the deck. Arrange them to screw over your friends.",
+      "lore": "Double, double toil and trouble; Fire burn and cauldron bubble.",
       "grade": 1,
       "gradeReason": "Setup engine",
-      "artworkPrompt": "Three toads around cauldron brewing glowing potion"
+      "artworkPrompt": "Three toads around cauldron brewing glowing potion",
+      "jsonLegacy": {
+        "power": "Prophecy: Stack top 3 cards.",
+        "lore": "Double, double."
+      },
+      "cardNamePrint": "The Weird Sisters",
+      "printTypo": "Druck zeigt zusätzlich das Feldlabel 'Lore (Courier Prime):'",
+      "textSource": {
+        "source": "PDF v05 Uncle_FrizzleBob_s_Tragic_Flaws - shakespeare - ADD web ID.pdf p5 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "Banquo, the Ghost Dog",
-      "power": "Guilt: Highest card player skips actions.",
-      "lore": "Haunting feast.",
+      "power": "Guilt. The player with the most cards cannot play any Actions this turn.",
+      "lore": "Thou canst not say I did it; never shake thy gory locks at me.",
       "grade": 2,
       "gradeReason": "Conditional lock",
-      "artworkPrompt": "Ghost dog at banquet table staring silently"
+      "artworkPrompt": "Ghost dog at banquet table staring silently",
+      "jsonLegacy": {
+        "power": "Guilt: Highest card player skips actions.",
+        "lore": "Haunting feast."
+      },
+      "cardNamePrint": "Banquo, the Ghost Dog",
+      "printTypo": "Druck zeigt zusätzlich das Feldlabel 'Lore (Courier Prime):'",
+      "textSource": {
+        "source": "PDF v05 Uncle_FrizzleBob_s_Tragic_Flaws - shakespeare - ADD web ID.pdf p5 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "Macduff, the Ram",
-      "power": "Not Born of Woman: Auto-defeat tyrant.",
-      "lore": "From his mother’s womb untimely ripped.",
+      "power": "Not Born of Woman. Defeat any card with the 'Tyrant' tag automatically.",
+      "lore": "Macduff was from his mother's womb untimely ripp'd.",
       "grade": 1,
       "gradeReason": "Hard counter",
-      "artworkPrompt": "Armored ram charging through storm heroic"
+      "artworkPrompt": "Armored ram charging through storm heroic",
+      "jsonLegacy": {
+        "power": "Not Born of Woman: Auto-defeat tyrant.",
+        "lore": "From his mother’s womb untimely ripped."
+      },
+      "cardNamePrint": "Macduff, the Ram",
+      "printTypo": "Druck zeigt zusätzlich das Feldlabel 'Lore (Courier Prime):'",
+      "textSource": {
+        "source": "PDF v05 Uncle_FrizzleBob_s_Tragic_Flaws - shakespeare - ADD web ID.pdf p6 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "Lady Macduff, the Bird",
-      "power": "Innocence: On death, attacker loses Reputation.",
-      "lore": "Poor bird.",
+      "power": "Innocence. If this card is destroyed, the attacker loses 10 Reputation.",
+      "lore": "Poor bird! thou'ldst never fear the net nor lime.",
       "grade": 2,
       "gradeReason": "Punishes aggression",
-      "artworkPrompt": "Small bird in nest under looming shadow"
+      "artworkPrompt": "Small bird in nest under looming shadow",
+      "jsonLegacy": {
+        "power": "Innocence: On death, attacker loses Reputation.",
+        "lore": "Poor bird."
+      },
+      "cardNamePrint": "Lady Macduff, the Bird",
+      "printTypo": "Druck zeigt zusätzlich das Feldlabel 'Lore (Courier Prime):'",
+      "textSource": {
+        "source": "PDF v05 Uncle_FrizzleBob_s_Tragic_Flaws - shakespeare - ADD web ID.pdf p6 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "The Porter, the Badger",

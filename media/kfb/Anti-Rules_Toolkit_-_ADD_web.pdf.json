@@ -504,12 +504,23 @@
     },
     {
       "num": 56,
-      "name": "The Strange Alertness",
-      "power": "Awareness: +1 to rolls if you are visibly uncomfortable.",
-      "lore": "Uncomfortable, irritated, or strangely alert.",
+      "name": "The End",
+      "power": "Consensus: The group decides when it is done. No winner.",
+      "lore": "When the group feels done.",
       "grade": 2,
       "gradeReason": "Eye paranoia card is weirdly strong and fits the deck’s social weirdness.",
-      "artworkPrompt": "Style: surreal comic. Subject: giant observing eye. Mood: hyper-awareness."
+      "artworkPrompt": "Style: surreal comic. Subject: giant observing eye. Mood: hyper-awareness.",
+      "jsonLegacy": {
+        "name": "The Strange Alertness",
+        "power": "Awareness: +1 to rolls if you are visibly uncomfortable.",
+        "lore": "Uncomfortable, irritated, or strangely alert."
+      },
+      "textSource": {
+        "source": "media/kfb/Anti-Rules_Toolkit - ADD web ID.pdf p15",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "num": 57,

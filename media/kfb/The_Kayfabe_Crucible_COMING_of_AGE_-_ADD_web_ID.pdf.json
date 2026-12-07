@@ -20,10 +20,21 @@
       "cardNumber": 1,
       "cardName": "The Blanket of Innocence",
       "grade": 1,
-      "power": "Block 1 attack, but permanently reduce your Max Health.",
-      "lore": "The illusion of safety only delays the beating. Innocence must be sacrificed to gain wisdom. To refuse is to remain a victim.",
+      "power": "Block 1 attack, but permanently reduce your Max Health. The illusion of safety only delays the beating.",
+      "lore": "Innocence must be sacrificed to gain wisdom. To refuse is to remain a victim.",
       "gradeReason": "Protection-as-trap is instantly embodied. No explanation needed.",
-      "artworkPrompt": "Style: ink-wash cartoon. Subject: small puppy hiding under torn blanket while giant bear looms. Mood: false security."
+      "artworkPrompt": "Style: ink-wash cartoon. Subject: small puppy hiding under torn blanket while giant bear looms. Mood: false security.",
+      "jsonLegacy": {
+        "power": "Block 1 attack, but permanently reduce your Max Health.",
+        "lore": "The illusion of safety only delays the beating. Innocence must be sacrificed to gain wisdom. To refuse is to remain a victim."
+      },
+      "cardNamePrint": "The Blanket of Innocence",
+      "printTypo": "Druck: 'delaya the beating'; der Satz steht im Druck vor dem LORE-Label (also im POWER-Block)",
+      "textSource": {
+        "source": "PDF v05 The_Kayfabe_Crucible_COMING_of_AGE - ADD web ID.pdf p2 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 2,

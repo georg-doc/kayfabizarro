@@ -23,59 +23,140 @@
     },
     {
       "name": "Uncle FrizzleBob",
-      "power": "Frame tragedy as comedy and invite absurd reinterpretation",
-      "lore": "Nothing is sacred, everything is playable",
+      "power": "AVATAR: Acts as Narrator. Allows the player to reframe any tragedy as a comedy.",
+      "lore": "\"I'm not a healer. I'm a story-wrestler. Welcome to the mess.\"",
       "grade": 1,
       "gradeReason": "Tone anchor",
-      "artworkPrompt": "Chaotic rabbit host grinning carnival ringmaster surreal"
+      "artworkPrompt": "Chaotic rabbit host grinning carnival ringmaster surreal",
+      "jsonLegacy": {
+        "power": "Frame tragedy as comedy and invite absurd reinterpretation",
+        "lore": "Nothing is sacred, everything is playable"
+      },
+      "cardNamePrint": "Uncle FrizzleBob",
+      "printTypo": "Druck-Schrift mit Glyphenfehlern (m/n/e verformt, z. B. 'Sosstimes', 'MECIIARIC', 'thea'); gemeintes Wort transkribiert",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p1 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "The Safety Whistle",
-      "power": "Pause escalation and reset emotional intensity",
-      "lore": "Someone can always stop the spiral",
+      "power": "MECHANIC: Immediate safety break. Stops the session instantly.",
+      "lore": "\"Sometimes the clown gets too close. Blow this to stop the show.\"",
       "grade": 1,
       "gradeReason": "Essential safety valve",
-      "artworkPrompt": "Metal whistle steaming emergency brake symbolic"
+      "artworkPrompt": "Metal whistle steaming emergency brake symbolic",
+      "jsonLegacy": {
+        "power": "Pause escalation and reset emotional intensity",
+        "lore": "Someone can always stop the spiral"
+      },
+      "cardNamePrint": "The Safety Whistle",
+      "printTypo": "Druck-Schrift mit Glyphenfehlern (m/n/e verformt, z. B. 'Sosstimes', 'MECIIARIC', 'thea'); gemeintes Wort transkribiert: 'Sosstimes', 'MECIIARIC: Iasediate safety bresk'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p1 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "The Invisible Rucksack",
-      "power": "Introduce unseen burden another player must carry",
-      "lore": "You carry more than you show",
+      "power": "RULE: Players must draw Rucksack Cards to start the session.",
+      "lore": "\"You are carrying things that no one sees. Put them on the table.\"",
       "grade": 1,
       "gradeReason": "Strong empathy engine",
-      "artworkPrompt": "Backpack floating heavy invisible weight straps digging"
+      "artworkPrompt": "Backpack floating heavy invisible weight straps digging",
+      "jsonLegacy": {
+        "power": "Introduce unseen burden another player must carry",
+        "lore": "You carry more than you show"
+      },
+      "cardNamePrint": "The Invisible Rucksack",
+      "printTypo": "Druck-Schrift mit Glyphenfehlern (m/n/e verformt, z. B. 'Sosstimes', 'MECIIARIC', 'thea'); gemeintes Wort transkribiert: 'thea', 'RULB', 'sust'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p1 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
-      "name": "Hall of Distorting Mirrors",
-      "power": "Force players to exaggerate or distort traits",
-      "lore": "Identity bends under reflection",
+      "name": "The Hall of Distorting Mirrors",
+      "power": "Players must narrate contradictory self-images. No single truth allowed.",
+      "lore": "\"In this mirror, I'm confident. In that one, I'm a fraud. Which is real? Both.\"",
       "grade": 1,
       "gradeReason": "Immediate roleplay",
-      "artworkPrompt": "Mirror maze warped faces stretching carnival"
+      "artworkPrompt": "Mirror maze warped faces stretching carnival",
+      "jsonLegacy": {
+        "name": "Hall of Distorting Mirrors",
+        "power": "Force players to exaggerate or distort traits",
+        "lore": "Identity bends under reflection"
+      },
+      "cardNamePrint": "The Hall of Distorting Mirrors",
+      "printTypo": "Druck-Schrift mit Glyphenfehlern (m/n/e verformt, z. B. 'Sosstimes', 'MECIIARIC', 'thea'); gemeintes Wort transkribiert: 'mirror' als 'sirror', 'frand', 'Beth', 'Ro single'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p2 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
-      "name": "Tent of Unnamed Feelings",
-      "power": "Describe emotions without naming them directly",
-      "lore": "Language fails before feeling",
+      "name": "The Tent of Unnamed Feelings",
+      "power": "Describe only somatic sensations (colors, textures, weights). No emotion labels.",
+      "lore": "\"There's a weight. Not sadness. Not anger. Just... heavy.\"",
       "grade": 1,
       "gradeReason": "Great constraint",
-      "artworkPrompt": "Foggy tent filled with colored clouds emotions"
+      "artworkPrompt": "Foggy tent filled with colored clouds emotions",
+      "jsonLegacy": {
+        "name": "Tent of Unnamed Feelings",
+        "power": "Describe emotions without naming them directly",
+        "lore": "Language fails before feeling"
+      },
+      "cardNamePrint": "The Tent of Unnamed Feelings",
+      "printTypo": "Druck-Schrift mit Glyphenfehlern (m/n/e verformt, z. B. 'Sosstimes', 'MECIIARIC', 'thea'); gemeintes Wort transkribiert: 'celers, teatures', 'Ro eaotien labels'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p2 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
-      "name": "Rationalization Booth",
-      "power": "Explain any action as logical after the fact",
-      "lore": "We always have reasons",
+      "name": "The Rationalization Fortune Booth",
+      "power": "ZONE: Intellectualize everything until interrupted by: \"Yes, but how does it FEEL?\"",
+      "lore": "\"I can explain my trauma with perfect academic vocabulary.\"",
       "grade": 1,
       "gradeReason": "Sharp satire",
-      "artworkPrompt": "Brain in jar spinning excuses carnival booth"
+      "artworkPrompt": "Brain in jar spinning excuses carnival booth",
+      "jsonLegacy": {
+        "name": "Rationalization Booth",
+        "power": "Explain any action as logical after the fact",
+        "lore": "We always have reasons"
+      },
+      "cardNamePrint": "The Rationalization Fortune Booth",
+      "printTypo": "Druck-Schrift mit Glyphenfehlern (m/n/e verformt, z. B. 'Sosstimes', 'MECIIARIC', 'thea'); gemeintes Wort transkribiert: 'ZORE', 'everytkiog aetil isterraptsd ky'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p2 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
-      "name": "Grand Ringmaster Stage",
-      "power": "One player defines reality for a moment",
-      "lore": "Authority is performance",
+      "name": "The Grand Ringmaster Stage",
+      "power": "ZONE: Narrate as a Performance vs. Narrate as the Backstage Reality.",
+      "lore": "\"I'm fine! Look how competent I am! (Please don't look behind the curtain).\"",
       "grade": 1,
       "gradeReason": "Power pivot",
-      "artworkPrompt": "Ringmaster on stage spotlight commanding crowd"
+      "artworkPrompt": "Ringmaster on stage spotlight commanding crowd",
+      "jsonLegacy": {
+        "name": "Grand Ringmaster Stage",
+        "power": "One player defines reality for a moment",
+        "lore": "Authority is performance"
+      },
+      "cardNamePrint": "The Grand Ringmaster Stage",
+      "printTypo": "Druck-Schrift mit Glyphenfehlern (m/n/e verformt, z. B. 'Sosstimes', 'MECIIARIC', 'thea'); gemeintes Wort transkribiert: 'LORZ', 'POWEB: ZORE', 'Rarrate', 'curtala'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p2 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "The Apology You Never Got",
@@ -129,28 +210,62 @@
       }
     },
     {
-      "name": "The Promise to Younger Self",
-      "power": "Reintroduce abandoned goal or value",
-      "lore": "You said you would",
+      "name": "The Promise to the Younger Self",
+      "power": "RIGIDITY: The Actor cannot compromise on values, even if it hurts them.",
+      "lore": "\"I said I'd never become this. Oops.\"",
       "grade": 1,
       "gradeReason": "Strong callback",
-      "artworkPrompt": "Skeleton pinky promise child hand memory"
+      "artworkPrompt": "Skeleton pinky promise child hand memory",
+      "jsonLegacy": {
+        "name": "The Promise to Younger Self",
+        "power": "Reintroduce abandoned goal or value",
+        "lore": "You said you would"
+      },
+      "cardNamePrint": "The Promise to the Younger Self",
+      "printTypo": "Druck-Schrift mit Glyphenfehlern (m/n/e verformt, z. B. 'Sosstimes', 'MECIIARIC', 'thea'); gemeintes Wort transkribiert: 'cannet compromise en values'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p3 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "The Rescue Loop",
-      "power": "Repeat helping behavior even when it fails",
-      "lore": "Saving others avoids self",
+      "power": "COMPULSION: Actor MUST intervene in others' stories, causing complications.",
+      "lore": "\"I save people who didn't ask. Then I'm angry they aren't grateful.\"",
       "grade": 1,
       "gradeReason": "Clear loop",
-      "artworkPrompt": "Boat rescue repeating drowning cycle"
+      "artworkPrompt": "Boat rescue repeating drowning cycle",
+      "jsonLegacy": {
+        "power": "Repeat helping behavior even when it fails",
+        "lore": "Saving others avoids self"
+      },
+      "cardNamePrint": "The Rescue Loop",
+      "printTypo": "Druck: 'I ssve'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p4 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "The Shutdown Spiral",
-      "power": "Withdraw further each time conflict appears",
-      "lore": "Silence becomes system",
+      "power": "TRIGGER: Conflict triggers silence. Player skips turn or narrates \"fade to black.\"",
+      "lore": "\"You get loud. I go quiet. We both disappear.\"",
       "grade": 1,
       "gradeReason": "Behavioral realism",
-      "artworkPrompt": "Turtle retreating into dark spiral shell"
+      "artworkPrompt": "Turtle retreating into dark spiral shell",
+      "jsonLegacy": {
+        "power": "Withdraw further each time conflict appears",
+        "lore": "Silence becomes system"
+      },
+      "cardNamePrint": "The Shutdown Spiral",
+      "printTypo": "Druck: 'We beth'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p4 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "The Meta-Analysis Loop",
@@ -226,11 +341,22 @@
     },
     {
       "name": "The Exhausted Caretaker",
-      "power": "Continue helping despite depletion",
-      "lore": "Care without self",
+      "power": "ROLE: Gains tokens for helping, loses tokens for asking for help.",
+      "lore": "\"I'm fine. I just need to sleep for three years.\"",
       "grade": 1,
       "gradeReason": "Strong archetype",
-      "artworkPrompt": "Tired worker pouring from empty cup"
+      "artworkPrompt": "Tired worker pouring from empty cup",
+      "jsonLegacy": {
+        "power": "Continue helping despite depletion",
+        "lore": "Care without self"
+      },
+      "cardNamePrint": "The Exhausted Caretaker",
+      "printTypo": "Druck: 'sleep fer'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p5 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "The Inner Critic (With Megaphone)",
@@ -269,11 +395,22 @@
     },
     {
       "name": "Future Self: The One Who Stayed",
-      "power": "Show consequence of not changing",
-      "lore": "Endurance becomes fate",
+      "power": "FAILURE: Hovers above Actor. Makes 'endurance' feel like failure.",
+      "lore": "\"I can't believe you stayed this long. It never get better.\"",
       "grade": 1,
       "gradeReason": "Contrast strong",
-      "artworkPrompt": "Older self trapped room stagnant life"
+      "artworkPrompt": "Older self trapped room stagnant life",
+      "jsonLegacy": {
+        "power": "Show consequence of not changing",
+        "lore": "Endurance becomes fate"
+      },
+      "cardNamePrint": "Future Self: The One Who Stayed",
+      "printTypo": "'It never get better' so gedruckt",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p6 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "The Future Splitter",
@@ -313,11 +450,22 @@
     },
     {
       "name": "Wait… What?",
-      "power": "Force confusion and reinterpretation of current scene",
-      "lore": "Meaning collapses suddenly",
+      "power": "PAUSE: Another player must restate the revelation in the dumbest possible way.",
+      "lore": "Cognitive lag. Delayed integration.",
       "grade": 1,
       "gradeReason": "Reset tool",
-      "artworkPrompt": "Duck confused neon symbols glitch"
+      "artworkPrompt": "Duck confused neon symbols glitch",
+      "jsonLegacy": {
+        "power": "Force confusion and reinterpretation of current scene",
+        "lore": "Meaning collapses suddenly"
+      },
+      "cardNamePrint": "Wait… What?",
+      "printTypo": "Druck: 'integrstion'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p7 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "The Spiritual Ego Check",
@@ -339,11 +487,22 @@
     },
     {
       "name": "I Need a Snack",
-      "power": "Interrupt intensity with basic need",
-      "lore": "Body breaks narrative",
+      "power": "BREAK: Play pauses for 30 seconds. Everyone breathes. Silence. Eating.",
+      "lore": "Embodiment reminder. You have a body. Feed it.",
       "grade": 1,
       "gradeReason": "Grounding tool",
-      "artworkPrompt": "Taco glowing eye hunger comic relief"
+      "artworkPrompt": "Taco glowing eye hunger comic relief",
+      "jsonLegacy": {
+        "power": "Interrupt intensity with basic need",
+        "lore": "Body breaks narrative"
+      },
+      "cardNamePrint": "I Need a Snack",
+      "printTypo": "Druck: 'You have s body'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p7 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "Cosmic PowerPoint (Broken)",
@@ -436,11 +595,22 @@
     },
     {
       "name": "The Mask That Stuck",
-      "power": "A temporary role becomes permanent",
-      "lore": "Performance becomes identity",
+      "power": "STUCK: Actor cannot change behavior pattern, even when falling.",
+      "lore": "\"I forgot who is under it. The role became the skin.\"",
       "grade": 1,
       "gradeReason": "Excellent arc",
-      "artworkPrompt": "Mask fused to face horror realization"
+      "artworkPrompt": "Mask fused to face horror realization",
+      "jsonLegacy": {
+        "power": "A temporary role becomes permanent",
+        "lore": "Performance becomes identity"
+      },
+      "cardNamePrint": "The Mask That Stuck",
+      "printTypo": "'even when falling' so gedruckt (evtl. 'failing' gemeint)",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p9 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "Trophy of Meaningless Suffering",
@@ -478,20 +648,44 @@
       }
     },
     {
-      "name": "Exit Sign (That Moves)",
-      "power": "Offer escape that constantly shifts",
-      "lore": "Leaving isn’t simple",
+      "name": "The Exit Sign (That Moves)",
+      "power": "EXTENSION: Extends the Quest difficulty just as it is about to end.",
+      "lore": "\"The goalpost shift. Just when you thought you were done.\"",
       "grade": 1,
       "gradeReason": "Strong metaphor",
-      "artworkPrompt": "Moving exit sign hallway endless"
+      "artworkPrompt": "Moving exit sign hallway endless",
+      "jsonLegacy": {
+        "name": "Exit Sign (That Moves)",
+        "power": "Offer escape that constantly shifts",
+        "lore": "Leaving isn’t simple"
+      },
+      "cardNamePrint": "The Exit Sign (That Moves)",
+      "printTypo": "Druck: 'were dons'; 'The goalpost shift' so gedruckt",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p9 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
-      "name": "Solo Anti-Journaling",
-      "power": "Express without explaining meaning",
-      "lore": "Witness without fixing",
+      "name": "Recipe: Solo Anti-Journaling",
+      "power": "SETUP: 1 Player. 5 Actors. No Quest. Just witness the patterns.",
+      "lore": "\"Cognitive weather tracking without performance.\"",
       "grade": 2,
       "gradeReason": "Soft but useful",
-      "artworkPrompt": "Pen scribbling chaotic page no structure"
+      "artworkPrompt": "Pen scribbling chaotic page no structure",
+      "jsonLegacy": {
+        "name": "Solo Anti-Journaling",
+        "power": "Express without explaining meaning",
+        "lore": "Witness without fixing"
+      },
+      "cardNamePrint": "Recipe: Solo Anti-Journaling",
+      "printTypo": "Ziffer gedruckt wie 'S Actors'; als '5' gelesen",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p10 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "Recipe: Therapist & Client",
@@ -512,12 +706,24 @@
       }
     },
     {
-      "name": "The Grey Stone",
-      "power": "Externalize burden into object",
-      "lore": "Name it, place it",
+      "name": "Recipe: The Grey Stone",
+      "power": "TECHNIQUE: If a client feels something, put a card on table. Name it. It is now outside.",
+      "lore": "\"Externalization technique.\"",
       "grade": 1,
       "gradeReason": "Clean ritual",
-      "artworkPrompt": "Stone placed outside labeled burden"
+      "artworkPrompt": "Stone placed outside labeled burden",
+      "jsonLegacy": {
+        "name": "The Grey Stone",
+        "power": "Externalize burden into object",
+        "lore": "Name it, place it"
+      },
+      "cardNamePrint": "Recipe: The Grey Stone",
+      "printTypo": "Druck: 'tabie'",
+      "textSource": {
+        "source": "PDF v05 The_Carnival_of_Unsolved_Problems - THERAPY - ADD web ID.pdf p10 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "name": "Recipe: The 7-Day Witness",

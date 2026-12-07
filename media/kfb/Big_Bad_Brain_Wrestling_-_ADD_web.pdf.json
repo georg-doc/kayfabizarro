@@ -493,12 +493,23 @@
     },
     {
       "cardNumber": 50,
-      "cardName": "The Ring Post",
+      "cardName": "The Steel Steps",
       "grade": 2,
-      "power": "Unforgiving Steel. If you miss a charge, you take max damage.",
-      "lore": "Smashed into the post. The hardest object in the building.",
+      "power": "+2 Damage. Counts as 'Environment' not 'Weapon' (usually).",
+      "lore": "Brawling and hardcore techniques. Weaponized furniture.",
       "gradeReason": "Physical prop is clear but 'charging the post' requires knowing the spot.",
-      "artworkPrompt": "Style: Impact physics. Subject: Fox missing charge, smashing face-first into steel post. Mood: Immediate regret."
+      "artworkPrompt": "Style: Impact physics. Subject: Fox missing charge, smashing face-first into steel post. Mood: Immediate regret.",
+      "jsonLegacy": {
+        "cardName": "The Ring Post",
+        "power": "Unforgiving Steel. If you miss a charge, you take max damage.",
+        "lore": "Smashed into the post. The hardest object in the building."
+      },
+      "textSource": {
+        "source": "media/kfb/Big_Bad_Brain_Wrestling - ADD web.pdf p14",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "cardNumber": 51,

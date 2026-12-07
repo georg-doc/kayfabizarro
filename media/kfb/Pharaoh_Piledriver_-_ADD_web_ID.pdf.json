@@ -441,10 +441,20 @@
       "cardNumber": 45,
       "cardName": "THE DUAT (BACKSTAGE AREA)",
       "grade": 2,
-      "power": null,
+      "power": "Graveyard cards can attack from here.",
       "lore": "The Underworld. Dangerous, full of snakes, and you have to pass 12 gates to leave.",
       "gradeReason": "\"Backstage Area\" for the underworld is brilliant — graveyard-attacks mechanic needs rules context.",
-      "artworkPrompt": "Style: Underworld wrestling venue. Subject: Dark tunnel with 12 gates, dead cards warming up backstage. Mood: Ominous preparation."
+      "artworkPrompt": "Style: Underworld wrestling venue. Subject: Dark tunnel with 12 gates, dead cards warming up backstage. Mood: Ominous preparation.",
+      "jsonLegacy": {
+        "power": null
+      },
+      "cardNamePrint": "THE DUAT (BACKSTAGE AREA)",
+      "printTypo": "Druck zeigt den Schriftnamen 'Architects Daughter' als Feldlabel (Layout-Artefakt); Power als 'EFFECT:'",
+      "textSource": {
+        "source": "PDF v05 Pharaoh_Piledriver - ADD web ID.pdf p13 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 46,
@@ -459,55 +469,115 @@
       "cardNumber": 47,
       "cardName": "HELIOPOLIS (THE MAIN STAGE)",
       "grade": 2,
-      "power": null,
+      "power": "Solar gods get +2 Stats.",
       "lore": "City of the Sun. Where the Ennead holds their board meetings.",
       "gradeReason": "\"Board meetings\" for the divine council is strong; solar-gods-only bonus is a standard buff location.",
-      "artworkPrompt": "Style: Corporate sun city. Subject: Obelisk-ringed city with solar gods in boardroom suits. Mood: Divine bureaucracy."
+      "artworkPrompt": "Style: Corporate sun city. Subject: Obelisk-ringed city with solar gods in boardroom suits. Mood: Divine bureaucracy.",
+      "jsonLegacy": {
+        "power": null
+      },
+      "cardNamePrint": "HELIOPOLIS (THE MAIN STAGE)",
+      "printTypo": "Druck zeigt den Schriftnamen 'Architects Daughter' als Feldlabel (Layout-Artefakt); Power als 'EFFECT:'",
+      "textSource": {
+        "source": "PDF v05 Pharaoh_Piledriver - ADD web ID.pdf p13 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 48,
       "cardName": "THE PRIMEVAL MOUND (THE RING MAT)",
       "grade": 1,
-      "power": null,
+      "power": "First card played gets \"High Ground\" advantage.",
       "lore": "The first solid ground. Everything starts here. King of the Hill rules apply.",
       "gradeReason": "\"King of the Hill rules apply\" — every player knows this. First ground = home advantage, instantly understood.",
-      "artworkPrompt": "Style: Creation mythology wrestling. Subject: First island rising from chaos waters with title belt on the peak. Mood: Ancient origin energy."
+      "artworkPrompt": "Style: Creation mythology wrestling. Subject: First island rising from chaos waters with title belt on the peak. Mood: Ancient origin energy.",
+      "jsonLegacy": {
+        "power": null
+      },
+      "cardNamePrint": "THE PRIMEVAL MOUND (THE RING MAT)",
+      "printTypo": "Druck zeigt den Schriftnamen 'Architects Daughter' als Feldlabel (Layout-Artefakt); Power als 'EFFECT:'",
+      "textSource": {
+        "source": "PDF v05 Pharaoh_Piledriver - ADD web ID.pdf p13 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 49,
       "cardName": "THE LETTUCE INCIDENT",
       "grade": 1,
-      "power": null,
+      "power": "Public Humiliation: Opponent loses all \"Cool\" points.",
       "lore": "Set ate salad with Horus's... dressing. A gold disk appeared on his head. Awkward.",
       "gradeReason": "\"Public Humiliation: opponent loses all Cool points\" — the actual myth does the work, no rules needed.",
-      "artworkPrompt": "Style: Mythological cringe comedy. Subject: Set at salad bar with golden disk materializing on head. Mood: Cosmic embarrassment."
+      "artworkPrompt": "Style: Mythological cringe comedy. Subject: Set at salad bar with golden disk materializing on head. Mood: Cosmic embarrassment.",
+      "jsonLegacy": {
+        "power": null
+      },
+      "cardNamePrint": "THE LETTUCE INCIDENT",
+      "printTypo": "Druck zeigt den Schriftnamen 'Architects Daughter' als Feldlabel (Layout-Artefakt)",
+      "textSource": {
+        "source": "PDF v05 Pharaoh_Piledriver - ADD web ID.pdf p14 TL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 50,
       "cardName": "THE RED BEER TRICK",
       "grade": 1,
-      "power": null,
+      "power": "Forced Sleep: Remove the strongest attacker from play.",
       "lore": "She thought it was blood. It was dyed beer. The original hangover.",
       "gradeReason": "\"The original hangover\" — Sekhmet gets drunk on fake blood, removes strongest attacker. Myth IS the rule.",
-      "artworkPrompt": "Style: Mythological bar prank. Subject: Lioness goddess passed out in red beer field, strongest fighter card slumping. Mood: Divine overcorrection."
+      "artworkPrompt": "Style: Mythological bar prank. Subject: Lioness goddess passed out in red beer field, strongest fighter card slumping. Mood: Divine overcorrection.",
+      "jsonLegacy": {
+        "power": null
+      },
+      "cardNamePrint": "THE RED BEER TRICK",
+      "printTypo": "Druck zeigt den Schriftnamen 'Architects Daughter' als Feldlabel (Layout-Artefakt)",
+      "textSource": {
+        "source": "PDF v05 Pharaoh_Piledriver - ADD web ID.pdf p14 TR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 51,
       "cardName": "THE MISSING PIECE",
       "grade": 2,
-      "power": null,
+      "power": "Prosthetic Power: Replace a lost limb with gold (+5 stats).",
       "lore": "Isis found 13 pieces of Osiris. The fish ate the 14th. Had to make a gold replacement.",
       "gradeReason": "The censored fish visual is the best single gag in the deck; prosthetic +5 mechanic is standard.",
-      "artworkPrompt": "Style: Mythological reconstruction. Subject: Isis with 13 pieces, golden prosthetic glowing, CENSORED fish card nearby. Mood: Pragmatic mythology."
+      "artworkPrompt": "Style: Mythological reconstruction. Subject: Isis with 13 pieces, golden prosthetic glowing, CENSORED fish card nearby. Mood: Pragmatic mythology.",
+      "jsonLegacy": {
+        "power": null
+      },
+      "cardNamePrint": "THE MISSING PIECE",
+      "printTypo": "Druck zeigt den Schriftnamen 'Architects Daughter' als Feldlabel (Layout-Artefakt)",
+      "textSource": {
+        "source": "PDF v05 Pharaoh_Piledriver - ADD web ID.pdf p14 BL",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     },
     {
       "cardNumber": 52,
       "cardName": "THE EXTRA 5 DAYS",
       "grade": 2,
-      "power": null,
+      "power": "Overtime: Take an extra turn.",
       "lore": "Nut couldn't give birth in the 360 day year. Thoth won 5 extra days gambling. Loophole!",
       "gradeReason": "\"Loophole!\" is a perfect closing word; extra turn mechanic is standard but mythologically earned.",
-      "artworkPrompt": "Style: Calendar mythology. Subject: Thoth at gambling table winning days from calendar god. Mood: Triumphant technicality."
+      "artworkPrompt": "Style: Calendar mythology. Subject: Thoth at gambling table winning days from calendar god. Mood: Triumphant technicality.",
+      "jsonLegacy": {
+        "power": null
+      },
+      "cardNamePrint": "THE EXTRA 5 DAYS",
+      "printTypo": "Druck zeigt den Schriftnamen 'Architects Daughter' als Feldlabel (Layout-Artefakt)",
+      "textSource": {
+        "source": "PDF v05 Pharaoh_Piledriver - ADD web ID.pdf p14 BR",
+        "method": "visual-check",
+        "checkedAt": "2026-10-14"
+      }
     }
   ],
   "cardCount": 52,

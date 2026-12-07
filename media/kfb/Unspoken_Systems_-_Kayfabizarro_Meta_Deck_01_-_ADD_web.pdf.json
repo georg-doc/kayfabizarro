@@ -352,12 +352,22 @@
     },
     {
       "cardNumber": 38,
-      "cardName": "TIGHT LOOP",
+      "cardName": "Trust Loop",
       "grade": 2,
       "power": "Requires another player to change what you just said — the story becomes its own corrections.",
       "lore": "Each correction made the original statement more true than it was before being corrected.",
       "gradeReason": "Elegant loop mechanic, needs a willing partner and scene momentum to fire.",
-      "artworkPrompt": "Style: crosshatch ink. Subject: two animals batting a sentence back and forth like a ball. Mood: playful, precise, accelerating."
+      "artworkPrompt": "Style: crosshatch ink. Subject: two animals batting a sentence back and forth like a ball. Mood: playful, precise, accelerating.",
+      "jsonLegacy": {
+        "cardName": "TIGHT LOOP"
+      },
+      "cardNamePrint": "TRUST LOOP",
+      "textSource": {
+        "source": "media/kfb/Unspoken_Systems_-_Kayfabizarro_Meta_Deck_01 - ADD web.pdf p11",
+        "method": "visual-check",
+        "checkedAt": "2026-12-07",
+        "note": "card crop inspected after OCR match"
+      }
     },
     {
       "cardNumber": 39,
