@@ -1,3 +1,7 @@
+## 07.12.2026 · E0 Weltatlas · AD-Raumkomposition R3
+
+[Privater AD-R3-Befund und Generatorregeln](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/e12ad9da6c0dffdea5edc470c07da789fcdcd86b/docs/watabou/weltatlas-r1/AD_RAUMKOMPOSITION_R3.md) · [Owner-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/e12ad9da6c0dffdea5edc470c07da789fcdcd86b/docs/watabou/weltatlas-r1/RETURN.md) auf Draft #194. Originalbildsichtung, sechs Regeln und Folgeaufträge; Astra setzt den Habitatvergleich im vorhandenen Atlas um, danach neutraler Reliefvergleich. WS0 Integration, bestehende Sandbox-/Hub-Route unverändert. Kein neuer Build oder Georg-Gate.
+
 ## 07.12.2026 · E0 Weltatlas · AD-Landschaftsgrammatik R2
 
 [Privater AD-R2-Auftrag](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/5c1cb59e30367185b8b0d8626952cf8fd0d36059/docs/watabou/weltatlas-r1/AD_E0_LANDSCAPE_GRAMMAR_R2.md) und [Owner-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/5c1cb59e30367185b8b0d8626952cf8fd0d36059/docs/watabou/weltatlas-r1/RETURN.md) auf Draft #194. Acht kombinierbare Landschaftsformen, Terrain-Quellenvertrag, Raumkomposition und bestehende Übergänge. R1-Farbvergleich bleibt offen; Astra bereitet die Formarbeit im selben Atlas vor, WS0 hält Integration. Bestehende Sandbox-/Hub-Route unverändert, docs only.
