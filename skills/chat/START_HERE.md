@@ -1,3 +1,7 @@
+## 07.12.2026 · World Design Portfolio · Look R1
+
+Georgs nächster Auftrag ist World-/Terrain-/Farb-/Licht-/Vibe-Design als Paintover der echten Atlas-Quellaufnahmen, nicht weiterer Formenkatalog. [Privater Wiedereinstieg](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/docs/world-design-portfolio/WIEDEREINSTIEG.md) ist aktualisiert. Quellenpaket und Capture-Evidence verifiziert; Bildbearbeitung noch offen. Keine Veröffentlichung der Medien, keine neue Runtime oder Hub-Route; Georgs Bildentscheidung vor WS0 #153. Bestehende Sandbox v33 und Draft #194 bleiben unverändert.
+
 ## 07.12.2026 · Watabou-Weltatlas R4 · private Sichtung
 
 V-2819 ist in Sandbox v33 im vorhandenen Atlas sichtbar. Der [Owner-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/da081eaf40362ac1032c35a36e8753922d67fd16/docs/watabou/weltatlas-r1/RETURN.md) dokumentiert 129 Weltformen, R3c-Farbrollen mit Clay im Proof-Stage-Licht, 203 native Tests und den bestehenden Draft [#194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194). WS0 führt das Stamm-Gate, Georg die Sichtung und Merge-Entscheidung. Die bestehende KFB-Hub-Route zur Sandbox bleibt gültig.
