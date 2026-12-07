@@ -1,3 +1,7 @@
+## 07.12.2026 · E0 Weltatlas · AD-Landschaft R1
+
+Aktueller [privater AD-Auftrag](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/323a300b9eed3fa18a391a4527fe8da72c2194d1/docs/watabou/weltatlas-r1/AD_E0_LANDSCHAFT_R1.md) und [Owner-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/323a300b9eed3fa18a391a4527fe8da72c2194d1/docs/watabou/weltatlas-r1/RETURN.md) auf Draft #194. Farb-/Licht-/Übergangskandidaten für Astra im vollständigen bestehenden Atlas; Georgs Bildentscheidung steht aus, WS0 hält die Integration. Die bisherige Sandbox-/Hub-Route bleibt unverändert. Kein neuer Build, keine Veröffentlichung.
+
 ## 07.12.2026 · World Design Portfolio · Look R1
 
 Georgs nächster Auftrag ist World-/Terrain-/Farb-/Licht-/Vibe-Design als Paintover der echten Atlas-Quellaufnahmen, nicht weiterer Formenkatalog. [Privater Wiedereinstieg](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/docs/world-design-portfolio/WIEDEREINSTIEG.md) ist aktualisiert. Quellenpaket und Capture-Evidence verifiziert; [drei private Original-PNG-Archive](https://github.com/georg-doc/KFB-Stunt-Car-Race/tree/docs/world-design-portfolio/look-r1/source-packs) sind zurückgelesen (18 Decks + 2 Folgeaufnahmen). Bildbearbeitung noch offen: Originale direkt als Bildreferenz/Ebene in einen bildfähigen Editor übergeben; keine fertigen Paintovers. Keine Veröffentlichung der Medien, keine neue Runtime oder Hub-Route; Georgs Bildentscheidung vor WS0 #153. Bestehende Sandbox v33 und Draft #194 bleiben unverändert.
