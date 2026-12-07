@@ -1,6 +1,6 @@
 {
-  "cardCount": 6985,
-  "deckCount": 130,
+  "cardCount": 7041,
+  "deckCount": 131,
   "pageCountMismatches": [
     {
       "deckId": "1001_kayfabe_nights",
@@ -144,21 +144,13 @@
     }
   ],
   "schema": "kfb.deck-data-qa/1",
-  "sourceCommit": "073b79c3fb4052f7f4691976663ffc0c9449f7f3",
+  "sourceCommit": "4060fd3d518bc4a8d22fea90f4246240bb79b42b",
   "sourceCorrections": [
     {
       "assetPath": "media/kfb/Uncle_FrizzleBob's_Kayfabizarro_-_Geopolitical_Thrillers_and_Conspiracy_Theories - ADD web ID.pdf",
       "deckId": "geopolitical_thrillers_conspiracy_theories",
       "detail": "manifest path resolves to tracked file media/kfb/Uncle_FrizzleBob’s_Kayfabizarro_-_Geopolitical_Thrillers_and_Conspiracy_Theories - ADD web ID.pdf",
       "problemId": "DECK_PATH_NORMALIZED:geopolitical_thrillers_conspiracy_theories",
-      "provenance": "manifest-explicit",
-      "type": "DECK_PATH_NORMALIZED"
-    },
-    {
-      "assetPath": "media/kfb/Plato's_Dungeon_Raid - Hero Set 01 - ADD web.pdf",
-      "deckId": "platos_dungeon_raid_hero_set_01",
-      "detail": "manifest path resolves to tracked file media/kfb/Plato’s_Dungeon_Raid - Hero Set 01 - ADD web.pdf",
-      "problemId": "DECK_PATH_NORMALIZED:platos_dungeon_raid_hero_set_01",
       "provenance": "manifest-explicit",
       "type": "DECK_PATH_NORMALIZED"
     }
