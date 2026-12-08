@@ -1,3 +1,7 @@
+## 08.12.2026 · E0 Weltatlas · R6 AD-Rückgabe
+
+[Privater AD-Anschluss](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/f05b24c49ed8521b715a9657c245906a4fc9f1d7/docs/watabou/weltatlas-r1/AD_R6_BILDFEEDBACK_2026-12-08.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194). Bestehender Owner und Wiedereinstieg aktualisiert; V-2956 unverändert. Docs only, keine neue Runtime/Stage/Hub-Route.
+
 ## 08.12.2026 · E0 Weltatlas · AD R11 Environmental Storytelling
 
 [Privater AD-Anschlussbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/a0e64e0e88dc2b0211e58a3e0c37c0a12018fc54/docs/watabou/weltatlas-r1/AD_ENVIRONMENTAL_STORYTELLING_R11.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7527692437). Zwölf Vignetten, 14 Prop-IDs, 12/12 Strukturchecks, Originalplatzstudie. Levelplan auf Masterplan-Zweig gefunden; GD/WE/Librarian-Prüfung offen. R12/R13 nach WS0-Priorisierung; docs only, keine neue Runtime/Stage/Hub-Route.
