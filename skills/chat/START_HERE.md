@@ -1,3 +1,7 @@
+## 08.12.2026 · E0 Weltatlas · AD R10 Gebäudebaukasten
+
+[Privater AD-Anschlussbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/d1507f474bfbae60f665e29a60458ff8453a596a/docs/watabou/weltatlas-r1/AD_BUILDING_KIT_R10.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7525912443). Sechs Fassaden-Look-Kandidaten auf belegten Ortsgrundrissen, 12/12 Datenchecks; tatsächliche Nutzung/Kontakt offen beim bestehenden Owner. R11 nächster AD-Job; WS0 priorisiert R12/R13. Keine Runtime/Stage/Hub-Route geändert.
+
 ## 08.12.2026 · E0 Weltatlas · AD R9 Biomübergänge
 
 [Privater AD-Anschlussbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/b7f75454cfdab78c7450bacf189cff3936686721/docs/watabou/weltatlas-r1/AD_BIOME_TRANSITIONS_R9.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7525279750). Quellgebundene Nachbarschaft Winterfield, 13/13 Datenchecks, docs only; reale Trägerfahrt und Sichtprüfung offen. R6/R8 bleiben in Produktion, R10 nach WS0-Ownerklärung. Keine neue Runtime/Stage/Hub-Route.
