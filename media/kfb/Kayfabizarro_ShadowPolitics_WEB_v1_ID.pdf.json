@@ -10,7 +10,11 @@
   "extractionTool": "cowork_task_v3",
   "RAF": true,
   "gradingMode": "satirical",
-  "deckFunction": ["game", "satire", "education"],
+  "deckFunction": [
+    "game",
+    "satire",
+    "education"
+  ],
   "seriesId": "kayfabizarro_main",
   "cards": [
     {
@@ -447,12 +451,20 @@
     }
   ],
   "cardCount": 48,
-  "gradeDistribution": {"G1": 28, "G2": 19, "G3": 1},
+  "gradeDistribution": {
+    "G1": 28,
+    "G2": 19,
+    "G3": 1
+  },
   "overallScore": 9,
   "verdict": "ShadowPolitics is the deck that FrizzleBob was born to introduce. With 58% G1 cards, nearly every card is a performance instruction in a costume — from the devastating silence of The Syphilis Syringe to the chaotic joy of MK-Mind Melter. The Gumroad ID release confirms this as a polished final product. Weakness: Replacement Migration leans into contested conspiracy framing without the satirical distance that protects the other cards. Table-ready: YES.",
   "blurb": "52 cards of political kayfabe from organized crime to bio-security doctrine. For anyone who suspects the game was rigged before they sat down.",
   "viralScore": 9,
-  "qa": {"readability": 9, "artworkConsistency": 8, "overall": 9},
+  "qa": {
+    "readability": 9,
+    "artworkConsistency": 8,
+    "overall": 9
+  },
   "coverQA": {
     "coverVisual": "5 — FrizzleBob as deranged yellow rabbit atop pile of smashed TVs flanked by badger suits; immediately iconic",
     "coverTitle": "5 — Ruled by Organized Kayfabe-Krime is perfect punk-political branding with dripping blood-font",
@@ -465,8 +477,15 @@
   "coverScore": 4.8,
   "fontArtifactCount": 0,
   "notes": "Gumroad ID release of Kayfabizarro_ShadowPolitics_WEB_v1.pdf (previously analyzed). Same 48 cards, same artwork. Differences: QR code on page 13 linking to www.CancelThisComic.SubStack.com/t/Kayfabizarro. Corner RAF-markers vary by page theme: BLODSINN! (p2, systemic cards), KayfaBONGO! (p3-5, economic/bio cards), HUMBUG! (p6-9, experiments/surveillance), KayfaBIZARRO! (p11, uprising cards), Stay fluffy! (p12, resistance/hope cards), KayfaBOGGLE! (p13, meta cards). Page 6 features large background JUSTICE watermark across the state-experiments section — intentional design. Page 13 uses MECHANIC label instead of POWER for cards 45, 46, 48. Replacement Migration contains a typo: birth rates rates (double rates). Card 11 lore ends at die. — iron bear trap is illustration label, not lore text.",
-  "topCards": ["UNCLE FRIZZLEBOB'S BLESSING", "THE SYPHILIS SYRINGE", "THE WEAPON OF HUMOR"],
-  "worstCards": ["REPLACEMENT MIGRATION", "THE FALLOUT PIG"],
+  "topCards": [
+    "UNCLE FRIZZLEBOB'S BLESSING",
+    "THE SYPHILIS SYRINGE",
+    "THE WEAPON OF HUMOR"
+  ],
+  "worstCards": [
+    "REPLACEMENT MIGRATION",
+    "THE FALLOUT PIG"
+  ],
   "todos": {
     "urgent": [
       "Replacement Migration presents a contested far-right conspiracy theory (Ersatzmigration) as factual UN strategy without satirical framing distance — consider adding FrizzleBob QA note or reframing lore to expose manipulation rather than confirm the premise",
@@ -482,9 +501,30 @@
       "Consider linking the 4 investigative-historical cards (Tuskegee/Edgewood/Fallout Pig/Space Dose) as a sub-faction with bonus combo effect"
     ]
   },
-  "hashtags": ["#KayfaBIZARRO", "#ShadowPolitics", "#OrganizedKayfabeKrime", "#UnclefrizzleBob", "#PoliticalSatire", "#ConspiracyCards", "#StayFluffy", "#Kayfabizarro", "#CardGame", "#KayfaBONGO"],
+  "hashtags": [
+    "#KayfaBIZARRO",
+    "#ShadowPolitics",
+    "#OrganizedKayfabeKrime",
+    "#UnclefrizzleBob",
+    "#PoliticalSatire",
+    "#ConspiracyCards",
+    "#StayFluffy",
+    "#Kayfabizarro",
+    "#CardGame",
+    "#KayfaBONGO"
+  ],
   "genre": "conspiracy",
   "bundle": "CONSPIRACY_THEORY",
-  "exhibitions": ["workshop", "conference", "improv"],
-  "channels": ["Gumroad", "TikTok", "Substack", "Instagram", "YouTube"]
+  "exhibitions": [
+    "workshop",
+    "conference",
+    "improv"
+  ],
+  "channels": [
+    "Gumroad",
+    "TikTok",
+    "Substack",
+    "Instagram",
+    "YouTube"
+  ]
 }

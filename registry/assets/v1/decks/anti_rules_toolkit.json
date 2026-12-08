@@ -611,6 +611,7 @@
       "mappingVerified": true,
       "page": 14,
       "power": "Incompetence: An Actor forgets their SKILL for this scene.",
+      "printReview": "open",
       "quadrant": 2,
       "sourcePosition": 51
     },
@@ -623,6 +624,7 @@
       "mappingVerified": true,
       "page": 14,
       "power": "Tip: Instantly change the Quest Goal by 1/2.",
+      "printReview": "open",
       "quadrant": 3,
       "sourcePosition": 52
     },
@@ -635,6 +637,7 @@
       "mappingVerified": true,
       "page": 15,
       "power": "Disconnect: Interrupt a story connection that feels forced.",
+      "printReview": "open",
       "quadrant": 0,
       "sourcePosition": 53
     },
@@ -647,6 +650,7 @@
       "mappingVerified": true,
       "page": 15,
       "power": "Game Over: End the game if everyone at the table feels “fluffy” (relaxed/confused).",
+      "printReview": "open",
       "quadrant": 1,
       "sourcePosition": 54
     },
@@ -659,6 +663,7 @@
       "mappingVerified": true,
       "page": 15,
       "power": "Victory: Win the game instantly if you shout “BINGO!” for no reason.",
+      "printReview": "open",
       "quadrant": 2,
       "sourcePosition": 55
     },
@@ -683,6 +688,7 @@
       "mappingVerified": true,
       "page": 16,
       "power": "Consensus: The group decides when it is done. No winner.",
+      "printReview": "open",
       "quadrant": 0,
       "sourcePosition": 57
     }
@@ -705,7 +711,7 @@
         "path": "media/kfb/Anti-Rules_Toolkit_-_ADD_web.pdf.json",
         "provenance": "manifest-explicit",
         "rawLatest": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/media/kfb/Anti-Rules_Toolkit_-_ADD_web.pdf.json",
-        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/1462d82e1eda6885e70ddad91236bbac53a32a2a/media/kfb/Anti-Rules_Toolkit_-_ADD_web.pdf.json",
+        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/17043885fed61391c894e005f70aa31c0bbceaa2/media/kfb/Anti-Rules_Toolkit_-_ADD_web.pdf.json",
         "sourceField": "data"
       }
     ],
@@ -717,7 +723,7 @@
         "path": "media/kfb/Anti-Rules_Toolkit - ADD web ID.pdf",
         "provenance": "manifest-explicit",
         "rawLatest": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/media/kfb/Anti-Rules_Toolkit%20-%20ADD%20web%20ID.pdf",
-        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/1462d82e1eda6885e70ddad91236bbac53a32a2a/media/kfb/Anti-Rules_Toolkit%20-%20ADD%20web%20ID.pdf",
+        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/17043885fed61391c894e005f70aa31c0bbceaa2/media/kfb/Anti-Rules_Toolkit%20-%20ADD%20web%20ID.pdf",
         "sourceField": "pdf"
       }
     ],
@@ -728,9 +734,9 @@
   "schema": "kfb.asset-deck.v2",
   "schemaStatus": "normalized-num-name",
   "sets": [],
-  "sourceCommit": "1462d82e1eda6885e70ddad91236bbac53a32a2a",
+  "sourceCommit": "17043885fed61391c894e005f70aa31c0bbceaa2",
   "sourceRegistry": {
-    "path": "media/kfb/index.json",
+    "path": "registry/assets/v1/decks/source/index.json",
     "provenance": "manifest-explicit",
     "schema": "kfb-deck-registry/v2"
   },

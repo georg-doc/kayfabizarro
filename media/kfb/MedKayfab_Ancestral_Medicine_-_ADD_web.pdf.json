@@ -10,7 +10,10 @@
   "extractionTool": "cowork_task_v3",
   "RAF": false,
   "gradingMode": "educational",
-  "deckFunction": ["educational", "narrative"],
+  "deckFunction": [
+    "educational",
+    "narrative"
+  ],
   "seriesId": "medkayfab",
   "cards": [
     {
@@ -519,12 +522,20 @@
     }
   ],
   "cardCount": 56,
-  "gradeDistribution": {"G1": 28, "G2": 28, "G3": 0},
+  "gradeDistribution": {
+    "G1": 28,
+    "G2": 28,
+    "G3": 0
+  },
   "overallScore": 9,
   "verdict": "Ancestral Arena drops 52 historical heavyweights plus Doc FrizzleBob and three Temporal Quests — and a full 50% fire at G1 with zero deadweight. The hyphenated-archetype naming system is at peak form: Galen-the-Dogma-King, Tus-kegee-the-Shadow-Match, and Semmel-the-Wash-Outcast are deck-defining moments that invite pure performance. Weakness: the G2 half leans on obscure pioneers whose names don't self-decode (Fracas, Einthov, Lauter), and some power/lore text blocks are dense for fast table reads. One factual flag: card 46 labels Einthoven's invention 'First EEG' — it's ECG. Table-ready? Yes.",
   "blurb": "From Imhotep's first patient record to Karikó's mRNA breakthrough — 56 figures from medicine's ancestral arena, each named to embody, each ready to fight. For students, educators, and anyone who's ever asked who actually figured this stuff out.",
   "viralScore": 8,
-  "qa": {"readability": 7, "artworkConsistency": 9, "overall": 8},
+  "qa": {
+    "readability": 7,
+    "artworkConsistency": 9,
+    "overall": 8
+  },
   "coverQA": {
     "coverVisual": "5 — Three-character spread (plague-crow, FrizzleBob rabbit, robot-cheetah) in layered ancient-to-digital library. Rich composition.",
     "coverTitle": "5 — 'History of Medicine: The Ancestral Arena' is genre-clear and perfectly KFB-branded.",
@@ -537,16 +548,52 @@
   "coverScore": 4.6,
   "fontArtifactCount": 0,
   "notes": "15 pages: 1 cover + 13 card pages (4 cards each = 52 figure cards) + 1 special final page (Doc FrizzleBob + 3 Temporal Quest cards) = 56 total. Temporal Quest cards use Quest/Combo-Play structure instead of Power/Lore — power field holds Quest scenario, lore field holds Combo Play. No RAF boxes observed. Text density high on some cards but legible. Factual error on card 46: labeled 'First EEG' should be 'First ECG' (Einthoven invented the electrocardiograph, not electroencephalograph). The ADD suffix likely indicates this is the extended/additional content version.",
-  "topCards": ["Galen-the-Dogma-King", "Tus-kegee-the-Shadow-Match", "Semmel-the-Wash-Outcast", "Salk-the-Polio-Stopper", "Mendel-the-Pea-Priest"],
-  "worstCards": ["Fracas-the-Germ-Prophet", "Einthov-the-Electric-Grapher"],
+  "topCards": [
+    "Galen-the-Dogma-King",
+    "Tus-kegee-the-Shadow-Match",
+    "Semmel-the-Wash-Outcast",
+    "Salk-the-Polio-Stopper",
+    "Mendel-the-Pea-Priest"
+  ],
+  "worstCards": [
+    "Fracas-the-Germ-Prophet",
+    "Einthov-the-Electric-Grapher"
+  ],
   "todos": {
-    "urgent": ["Fix card 46 factual error: 'First EEG' should be 'First ECG' (Einthoven invented electrocardiograph)"],
-    "quickWins": ["Consider condensing power/lore text on densest cards (Galen, Avicenna, Halsted) for faster table reads", "Add brief era-marker headers between page groups (Ancient / Renaissance / Industrial / Modern / Molecular)"],
-    "niceToHave": ["Temporal Quest format could be signaled visually as different card type", "Fracas-the-Germ-Prophet name could be sharpened — 'Fracas-the-Seed-Prophet' might land cleaner"]
+    "urgent": [
+      "Fix card 46 factual error: 'First EEG' should be 'First ECG' (Einthoven invented electrocardiograph)"
+    ],
+    "quickWins": [
+      "Consider condensing power/lore text on densest cards (Galen, Avicenna, Halsted) for faster table reads",
+      "Add brief era-marker headers between page groups (Ancient / Renaissance / Industrial / Modern / Molecular)"
+    ],
+    "niceToHave": [
+      "Temporal Quest format could be signaled visually as different card type",
+      "Fracas-the-Germ-Prophet name could be sharpened — 'Fracas-the-Seed-Prophet' might land cleaner"
+    ]
   },
-  "hashtags": ["#MedKayfab", "#HistoryOfMedicine", "#AncestralArena", "#Kayfabizarro", "#MedicalHistory", "#ScienceHistory", "#MedEd", "#CardGame"],
+  "hashtags": [
+    "#MedKayfab",
+    "#HistoryOfMedicine",
+    "#AncestralArena",
+    "#Kayfabizarro",
+    "#MedicalHistory",
+    "#ScienceHistory",
+    "#MedEd",
+    "#CardGame"
+  ],
   "genre": "medical",
   "bundle": "EDUCATION",
-  "exhibitions": ["classroom", "conference", "workshop", "online"],
-  "channels": ["Gumroad", "Substack", "YouTube", "Instagram"]
+  "exhibitions": [
+    "classroom",
+    "conference",
+    "workshop",
+    "online"
+  ],
+  "channels": [
+    "Gumroad",
+    "Substack",
+    "YouTube",
+    "Instagram"
+  ]
 }

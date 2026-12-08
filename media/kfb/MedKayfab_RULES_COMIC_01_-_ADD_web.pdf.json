@@ -10,15 +10,25 @@
   "extractionTool": "cowork_task_v3",
   "RAF": false,
   "gradingMode": "rules",
-  "deckFunction": ["rules"],
+  "deckFunction": [
+    "rules"
+  ],
   "cards": [],
   "cardCount": 0,
-  "gradeDistribution": {"G1": 0, "G2": 0, "G3": 0},
+  "gradeDistribution": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0
+  },
   "overallScore": 9,
   "verdict": "The Anti-Rule Book is the missing piece every MedKayfab table needs. Fifteen comic spreads replace a 40-page PDF manual without a single yawn. Strongest asset: 'Calls from the Ringside' (BINGO/BONGO/BOGGLE/BLÖDSINN) hands players a living table vocabulary before they've touched a card. The Quest Die Arc (p.11) is the only page that risks cognitive overload on first read — dense but recoverable. Table-ready: YES.",
   "blurb": "The only rulebook that burns its own genre to the ground. One comic, 15 spreads, and you're running your first clinical story wrestling match in under two minutes.",
   "viralScore": 8,
-  "qa": {"readability": 9, "artworkConsistency": 9, "overall": 9},
+  "qa": {
+    "readability": 9,
+    "artworkConsistency": 9,
+    "overall": 9
+  },
   "coverQA": {
     "coverVisual": "5 — FrizzleBob torching medical textbooks surrounded by lucha libre pathogens. Full-bleed, explosive, immediately signals anarchy + medicine.",
     "coverTitle": "5 — 'Mnemetic Medicine Mayhem' is alliterative gold. Subtitle ('Anti-Rule Book for the Clinical Story Wrestling Game') delivers the elevator pitch in one breath.",
@@ -35,12 +45,37 @@
   "worstCards": [],
   "todos": {
     "urgent": [],
-    "quickWins": ["Add 'Common Mistakes' or FAQ micro-panel to the Quick Start spread", "Consider a one-page visual index mapping deck types to Quest Die stages"],
-    "niceToHave": ["German-language version", "Versioned update mechanism as gameplay evolves", "QR code on cheat sheet linking to digital Mechanism Log template"]
+    "quickWins": [
+      "Add 'Common Mistakes' or FAQ micro-panel to the Quick Start spread",
+      "Consider a one-page visual index mapping deck types to Quest Die stages"
+    ],
+    "niceToHave": [
+      "German-language version",
+      "Versioned update mechanism as gameplay evolves",
+      "QR code on cheat sheet linking to digital Mechanism Log template"
+    ]
   },
-  "hashtags": ["#MedKayfab", "#ClinicalStoryWrestling", "#MedicalEducation", "#Kayfabizarro", "#DocFrizzleBob", "#MedEdGame", "#MedicalCardGame", "#GameDesign"],
+  "hashtags": [
+    "#MedKayfab",
+    "#ClinicalStoryWrestling",
+    "#MedicalEducation",
+    "#Kayfabizarro",
+    "#DocFrizzleBob",
+    "#MedEdGame",
+    "#MedicalCardGame",
+    "#GameDesign"
+  ],
   "genre": "education",
   "bundle": "EDUCATION",
-  "exhibitions": ["workshop", "classroom", "conference"],
-  "channels": ["Gumroad", "TikTok", "YouTube", "Substack"]
+  "exhibitions": [
+    "workshop",
+    "classroom",
+    "conference"
+  ],
+  "channels": [
+    "Gumroad",
+    "TikTok",
+    "YouTube",
+    "Substack"
+  ]
 }

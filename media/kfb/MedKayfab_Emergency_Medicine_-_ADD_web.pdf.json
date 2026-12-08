@@ -10,7 +10,10 @@
   "extractionTool": "cowork_task_v3",
   "RAF": false,
   "gradingMode": "educational",
-  "deckFunction": ["educational", "medical_training"],
+  "deckFunction": [
+    "educational",
+    "medical_training"
+  ],
   "seriesId": "medkayfab",
   "cards": [
     {
@@ -519,12 +522,20 @@
     }
   ],
   "cardCount": 56,
-  "gradeDistribution": {"G1": 47, "G2": 9, "G3": 0},
+  "gradeDistribution": {
+    "G1": 47,
+    "G2": 9,
+    "G3": 0
+  },
   "overallScore": 9,
   "verdict": "The Golden Hour Gauntlet is the sharpest emergency medicine deck FrizzleBob has produced — 56 cards that cover ABCDE through resuscitation, rhythms, shocks, drugs, toxicology, and triage in a coherent curriculum that builds on itself. Named strength: the character naming system (Epi-Eric, V-Fib-Vinnie, Adenosine-Andy) makes pharmacology stick like nothing else in med ed — 'The 6-Second Flatline' alone is worth the price of admission. Named weakness: the three Synthesis Quest cards break the character card format, and there are three different Bens (Breathing, Burn, Beta-Blocker) creating table-level naming collisions. Table-ready? Yes — this is a complete emergency medicine curriculum in card form.",
   "blurb": "56 emergency medicine cards built for instant recall — from ABCDE to cardiac rhythms, shock types, toxicology, prehospital care, and resuscitation. For medical students, residents, and anyone who needs to act when the alarm goes off.",
   "viralScore": 8,
-  "qa": {"readability": 9, "artworkConsistency": 8, "overall": 9},
+  "qa": {
+    "readability": 9,
+    "artworkConsistency": 8,
+    "overall": 9
+  },
   "coverQA": {
     "coverVisual": "5 — FrizzleBob with defibrillator paddles in a boxing ring with medical organs (heart, lungs) fighting as boxers; explosive energy perfectly matches EM chaos",
     "coverTitle": "5 — 'THE GOLDEN HOUR GAUNTLET / Resuscitation, Rhythms & The Triage Tempest' is punchy, memorable, and accurate",
@@ -537,8 +548,15 @@
   "coverScore": 4.6,
   "fontArtifactCount": 1,
   "notes": "Beautifully structured curriculum: ABCDE → Rhythms → Shock types → Emergency drugs → Environmental emergencies → Toxicology → Special populations → Equipment → Neurology → Diagnostics → Prehospital → Resuscitation team → Synthesis quizzes. The Synthesis Quest cards (54-56) are intentional quiz/scenario cards that break the character format — a deliberate pedagogical choice. Three 'Ben' characters (Breathing-Ben card 2, Burn-Ben card 24, Beta-Blocker-Ben card 27) create potential table confusion. Font artifact on card 23 (Drowning-Drake): second POWER line reads 'Palm-Pippo let air out' — likely a rendering artifact from decorative font. Card 23 also appears to have no STAT box visible. 'ADD web' suffix indicates this is the Annotated Detail Deck format from the MedKayfab MegaPack release.",
-  "topCards": ["Adenosine-Andy (The 6-Second Flatline)", "V-Fib-Vinnie (The Static Storm)", "Doc FrizzleBob (The Final Decision)"],
-  "worstCards": ["Drowning-Drake (The Fluid Barrier)", "Scoop vs Stay (The Tactical Choice)"],
+  "topCards": [
+    "Adenosine-Andy (The 6-Second Flatline)",
+    "V-Fib-Vinnie (The Static Storm)",
+    "Doc FrizzleBob (The Final Decision)"
+  ],
+  "worstCards": [
+    "Drowning-Drake (The Fluid Barrier)",
+    "Scoop vs Stay (The Tactical Choice)"
+  ],
   "todos": {
     "urgent": [
       "Resolve font artifact on Card 23 (Drowning-Drake) — second POWER line reads 'Palm-Pippo let air out'",
@@ -553,9 +571,30 @@
       "Add explicit cross-reference icons between linked cards (Epi-Eric ↔ Anaphylaxis-Annie, Larry ↔ Airway-Annie, Otto ↔ Alice)"
     ]
   },
-  "hashtags": ["#MedKayfab", "#EmergencyMedicine", "#MedEd", "#GoldenHour", "#Resuscitation", "#Kayfabizarro", "#MedStudentLife", "#EMResident", "#CardiacArrest", "#FrizzleBob"],
+  "hashtags": [
+    "#MedKayfab",
+    "#EmergencyMedicine",
+    "#MedEd",
+    "#GoldenHour",
+    "#Resuscitation",
+    "#Kayfabizarro",
+    "#MedStudentLife",
+    "#EMResident",
+    "#CardiacArrest",
+    "#FrizzleBob"
+  ],
   "genre": "medical",
   "bundle": "EDUCATION",
-  "exhibitions": ["classroom", "conference", "online"],
-  "channels": ["Gumroad", "TikTok", "Substack", "Instagram", "YouTube"]
+  "exhibitions": [
+    "classroom",
+    "conference",
+    "online"
+  ],
+  "channels": [
+    "Gumroad",
+    "TikTok",
+    "Substack",
+    "Instagram",
+    "YouTube"
+  ]
 }
