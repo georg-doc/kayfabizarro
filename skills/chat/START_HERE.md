@@ -1,3 +1,7 @@
+## 08.12.2026 · E0 Weltatlas · AD R9 Biomübergänge
+
+[Privater AD-Anschlussbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/b7f75454cfdab78c7450bacf189cff3936686721/docs/watabou/weltatlas-r1/AD_BIOME_TRANSITIONS_R9.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7525279750). Quellgebundene Nachbarschaft Winterfield, 13/13 Datenchecks, docs only; reale Trägerfahrt und Sichtprüfung offen. R6/R8 bleiben in Produktion, R10 nach WS0-Ownerklärung. Keine neue Runtime/Stage/Hub-Route.
+
 ## 07.12.2026 · E0 Weltatlas · Stadtgrammatik / Environmental Storytelling
 
 [Privater AD-Anschlussbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/a864e22ee636c852f23740407fc2a756d7d6d413/docs/watabou/weltatlas-r1/AD_STADTGRAMMATIK_STORYTELLING.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7498306691). Bestehende Stadtfassaden erweitern, sechs Nutzungsrollen, Slot-/Vignettenvertrag und zwölf Kandidaten; WS0 ordnet P2/P3 im vorhandenen Owner ein. R6/R9 unverändert, docs only, keine neue Runtime/Stage/Hub-Route.
