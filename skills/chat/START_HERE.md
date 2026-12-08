@@ -1,3 +1,7 @@
+## 08.12.2026 · E0 Weltatlas · AD R13/R12 (V-2956)
+
+[Privater Klangbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/a7ed0d816e5221a430f54ca3607bcd0e4c3acb6d/docs/watabou/weltatlas-r1/AD_SOUND_BUBBLE_FM_R13.md) · [Privater Tätigkeitsbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/a7ed0d816e5221a430f54ca3607bcd0e4c3acb6d/docs/watabou/weltatlas-r1/AD_AMBIENT_ACTIVITY_R12.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194). 24/24 Strukturchecks, bestehende Zuständigkeiten und R8-Reihenfolge unverändert. Docs only, keine neue Runtime/Stage/Hub-Route.
+
 ## 08.12.2026 · E0 Weltatlas · R6 AD-Rückgabe
 
 [Privater AD-Anschluss](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/f05b24c49ed8521b715a9657c245906a4fc9f1d7/docs/watabou/weltatlas-r1/AD_R6_BILDFEEDBACK_2026-12-08.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194). Bestehender Owner und Wiedereinstieg aktualisiert; V-2956 unverändert. Docs only, keine neue Runtime/Stage/Hub-Route.
