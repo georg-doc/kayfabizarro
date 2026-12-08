@@ -1,3 +1,7 @@
+## 08.12.2026 · E0 Weltatlas · R10 Architektur-Donoren
+
+[Privater Donorbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/214b03d366ed3201b67dcc9aad2b6f6d9090abce/docs/watabou/weltatlas-r1/AD_R10_ARCHITECTURE_DONORS_R1.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7527008607). 45 Bestandskandidaten, 12 Header-Auslesungen, 11/12 URI-Pfade vollständig, externe Kits nur bedarfsbezogen. Librarian/WE/GD/Astra im bestehenden Owner; R11 nächste AD-Runde. Docs only, keine neue Runtime/Stage/Hub-Route.
+
 ## 08.12.2026 · E0 Weltatlas · AD R10 Gebäudebaukasten
 
 [Privater AD-Anschlussbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/d1507f474bfbae60f665e29a60458ff8453a596a/docs/watabou/weltatlas-r1/AD_BUILDING_KIT_R10.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7525912443). Sechs Fassaden-Look-Kandidaten auf belegten Ortsgrundrissen, 12/12 Datenchecks; tatsächliche Nutzung/Kontakt offen beim bestehenden Owner. R11 nächster AD-Job; WS0 priorisiert R12/R13. Keine Runtime/Stage/Hub-Route geändert.
