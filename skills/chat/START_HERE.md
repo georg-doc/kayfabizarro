@@ -1,3 +1,7 @@
+## 08.12.2026 · E0 Weltatlas · AD R11 Environmental Storytelling
+
+[Privater AD-Anschlussbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/a0e64e0e88dc2b0211e58a3e0c37c0a12018fc54/docs/watabou/weltatlas-r1/AD_ENVIRONMENTAL_STORYTELLING_R11.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7527692437). Zwölf Vignetten, 14 Prop-IDs, 12/12 Strukturchecks, Originalplatzstudie. Levelplan auf Masterplan-Zweig gefunden; GD/WE/Librarian-Prüfung offen. R12/R13 nach WS0-Priorisierung; docs only, keine neue Runtime/Stage/Hub-Route.
+
 ## 08.12.2026 · E0 Weltatlas · R10 Architektur-Donoren
 
 [Privater Donorbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/214b03d366ed3201b67dcc9aad2b6f6d9090abce/docs/watabou/weltatlas-r1/AD_R10_ARCHITECTURE_DONORS_R1.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194#issuecomment-7527008607). 45 Bestandskandidaten, 12 Header-Auslesungen, 11/12 URI-Pfade vollständig, externe Kits nur bedarfsbezogen. Librarian/WE/GD/Astra im bestehenden Owner; R11 nächste AD-Runde. Docs only, keine neue Runtime/Stage/Hub-Route.
