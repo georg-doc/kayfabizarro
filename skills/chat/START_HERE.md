@@ -1,3 +1,7 @@
+## 09.12.2026 · Psychonauts 2 Deep Dive · Infinite Rooms Benchmark
+
+[Privates HTML-Dossier](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/eff43f1e61f8eb89e761137f06a2f3c0a5f4fa27/docs/gameplay/webchat/research/game-ui-rooms-ad-r1/KFB_Psychonauts2_Dossier.html) · [Research-/Donor-/Meshy-Roster](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/eff43f1e61f8eb89e761137f06a2f3c0a5f4fa27/docs/gameplay/webchat/research/game-ui-rooms-ad-r1/PSYCHONAUTS2_DEEP_DIVE_R1.md) · [WS0 Intake #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7555102237). Georg bestätigt Referenzrichtung inklusive Schachbrett-Raumstrukturen. Bestehende Owner, Donor-first; keine Runtime oder Stage-/Hub-Produktänderung. WS0 koordiniert Astra AD und Rooms-Owner zur aktuellen Spielkamera-Bildserie. HTML lokal und GitHub identisch; Browser-Navigation im Research-Host blockiert.
+
 ## 09.12.2026 · Game UI/UX × Infinite Rooms · AD R1
 
 [Privater gemeinsamer AD-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/85d9140de027db8fca3795a34025d0e1b03f2680/docs/gameplay/webchat/research/game-ui-rooms-ad-r1/RETURN.md) · [WS0 Intake #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7553807977). Konzept/Referenzen und Bildstudien; vorhandene Owner unverändert. Kein neuer Build, keine neue Stage-/Hub-Route. WS0 koordiniert den nächsten AD-Anschluss im bestehenden Workflow.
