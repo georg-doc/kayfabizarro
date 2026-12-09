@@ -1,3 +1,7 @@
+## 09.12.2026 · Game UI/UX × Infinite Rooms · AD R1
+
+[Privater gemeinsamer AD-Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/85d9140de027db8fca3795a34025d0e1b03f2680/docs/gameplay/webchat/research/game-ui-rooms-ad-r1/RETURN.md) · [WS0 Intake #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7553807977). Konzept/Referenzen und Bildstudien; vorhandene Owner unverändert. Kein neuer Build, keine neue Stage-/Hub-Route. WS0 koordiniert den nächsten AD-Anschluss im bestehenden Workflow.
+
 ## 08.12.2026 · E0 Weltatlas · AD R13/R12 (V-2956)
 
 [Privater Klangbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/a7ed0d816e5221a430f54ca3607bcd0e4c3acb6d/docs/watabou/weltatlas-r1/AD_SOUND_BUBBLE_FM_R13.md) · [Privater Tätigkeitsbrief](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/a7ed0d816e5221a430f54ca3607bcd0e4c3acb6d/docs/watabou/weltatlas-r1/AD_AMBIENT_ACTIVITY_R12.md) · [Astra #194](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/194). 24/24 Strukturchecks, bestehende Zuständigkeiten und R8-Reihenfolge unverändert. Docs only, keine neue Runtime/Stage/Hub-Route.
