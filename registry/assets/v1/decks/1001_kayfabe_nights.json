@@ -46,7 +46,7 @@
       "lore": "",
       "mappingVerified": true,
       "page": 1,
-      "power": "WARNING: Contains traces of existential dread, botched spots, and unauthorized magic. Not fluffle for lost souls.",
+      "power": "WARNING: Contains traces of existential dread, botched spots, and unauthorized magic. Not liable for lost souls.",
       "quadrant": 3,
       "sourcePosition": 4
     },
@@ -79,7 +79,7 @@
       "cardNumber": 7,
       "deckId": "1001_kayfabe_nights",
       "grade": 1,
-      "lore": "THE VALET: She keeps the heat alive when the main event drags. Power: 90.",
+      "lore": "THE VALET: She keeps the heat alive when the main event drags. Power: 45.",
       "mappingVerified": true,
       "page": 2,
       "power": "Ringside Distraction. Sister, tell him the one about the apples! We aren't tapping out tonight!",
@@ -550,7 +550,7 @@
       "lore": "Just wanted to fix the body so no one would notice. Power: 30.",
       "mappingVerified": true,
       "page": 12,
-      "power": "Stitching the Squash. Returns destroyed card as 'Zombie'.",
+      "power": "Stitching the Script. Returns destroyed card as 'Zombie'.",
       "quadrant": 1,
       "sourcePosition": 46
     },
@@ -691,10 +691,10 @@
       "cardNumber": 58,
       "deckId": "1001_kayfabe_nights",
       "grade": 1,
-      "lore": "Massive Heat. Unfair reset. The boss wins. Power: Riser!",
+      "lore": "Massive Heat. Unfair reset. The boss wins. Power: Reset",
       "mappingVerified": true,
       "page": 15,
-      "power": "Pull Strings. Steals opponent of Title/Artifact without a clean finish.",
+      "power": "Promoter's Fiat. Strips opponent of Title/Artifact without a clean finish.",
       "quadrant": 1,
       "sourcePosition": 58
     },
@@ -730,7 +730,7 @@
   "gameMode": "KFB",
   "gameUse": "review",
   "groupingStatus": "explicit",
-  "indexPages": 16,
+  "indexPages": 15,
   "mappingStatus": "verified",
   "pdfPages": 15,
   "representations": {
@@ -741,7 +741,7 @@
         "path": "media/kfb/1001_Kayfabe_Nights_-_ADD_web_ID.pdf.json",
         "provenance": "manifest-explicit",
         "rawLatest": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/media/kfb/1001_Kayfabe_Nights_-_ADD_web_ID.pdf.json",
-        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/073b79c3fb4052f7f4691976663ffc0c9449f7f3/media/kfb/1001_Kayfabe_Nights_-_ADD_web_ID.pdf.json",
+        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/17043885fed61391c894e005f70aa31c0bbceaa2/media/kfb/1001_Kayfabe_Nights_-_ADD_web_ID.pdf.json",
         "sourceField": "data"
       }
     ],
@@ -753,7 +753,7 @@
         "path": "media/kfb/1001_Kayfabe_Nights - ADD web ID.pdf",
         "provenance": "manifest-explicit",
         "rawLatest": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/media/kfb/1001_Kayfabe_Nights%20-%20ADD%20web%20ID.pdf",
-        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/073b79c3fb4052f7f4691976663ffc0c9449f7f3/media/kfb/1001_Kayfabe_Nights%20-%20ADD%20web%20ID.pdf",
+        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/17043885fed61391c894e005f70aa31c0bbceaa2/media/kfb/1001_Kayfabe_Nights%20-%20ADD%20web%20ID.pdf",
         "sourceField": "pdf"
       }
     ],
@@ -764,9 +764,9 @@
   "schema": "kfb.asset-deck.v2",
   "schemaStatus": "canonical",
   "sets": [],
-  "sourceCommit": "073b79c3fb4052f7f4691976663ffc0c9449f7f3",
+  "sourceCommit": "17043885fed61391c894e005f70aa31c0bbceaa2",
   "sourceRegistry": {
-    "path": "media/kfb/index.json",
+    "path": "registry/assets/v1/decks/source/index.json",
     "provenance": "manifest-explicit",
     "schema": "kfb-deck-registry/v2"
   },

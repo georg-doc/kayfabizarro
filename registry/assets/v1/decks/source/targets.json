@@ -1,0 +1,1141 @@
+{
+  "schema": "kfb.deck-targets/1",
+  "note": "Erzeugungsvertrag für alle Dateien, die alte Apps per Dateiname lesen (N-356). Quelle der Texte: decks/<deckId>.json und index.json in diesem Ordner.",
+  "compatOmitCardKeys": [
+    "textSource",
+    "jsonLegacy",
+    "cardNamePrint",
+    "printTypo",
+    "printReview"
+  ],
+  "index": {
+    "path": "media/kfb/index.json",
+    "format": {
+      "indent": 2,
+      "ensureAscii": false,
+      "trailingNewline": true
+    },
+    "omitDeckKeys": [
+      "cardGrid"
+    ]
+  },
+  "media": {
+    "root": "media/kfb",
+    "formats": {
+      "1001_kayfabe_nights": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "ai_kayfabe": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "academic_anarchy_intellectual": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "anti_rules_toolkit": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "big_bad_brain_wrestling": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "brain_flipper_image_spots": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "cinematic_kayfabizarro_2": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "cosmic_grift_dark_journalism": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "forget_utopia": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "ignore_dystopia": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "embrace_protopia": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "deep_state_plumbing": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "dream_wrestling_with_kayfabe_freud": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "epistemic_sabotage": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "federal_kayfabe": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "frizzlebob_s_ego_mania_narcissist": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "frizzlebob_s_kayfabizarro_kompendium_elender_wic": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "frizzlebob_s_mission_control": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "grimms_kayfabe_legends_expansion_set_02": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "help_i_am_a_human": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "human_nature_uncut_hilfe_ich_bin_ein_mensch": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "ideology_wrestling": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "jung_and_shinn_a_guide_to_cosmic_cringe": {
+        "indent": 0,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "kayfabizarro_1_morale_ethics": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "kosmik_kayfabizarro_sci_fi_space_opera": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "kayfabizarro_monopolies_manipulation_murder_vol": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "kayfabizarro_improv_comedy": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "mind_traps": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "kayfabizarro_monomyth_mayhem": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "kayfabizarro_philosophy": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "protopia_web": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "kayfabizarro_pulitzer_punk": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "reality_redrawn": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "shadow_politics": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "kayfabizarro_siege_tower_wall_siege_kampaigns": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "what_work_was_for": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "kayfabizarros_ontological_hazards": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "kayfabizzaro_politics": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "kreative_kayfab_creative_hero_journey": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "medkayfab_ancestral_medicine": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "medkayfab_biochemistry": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_cardiology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_clinical_cases": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_differential_diagnosis": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_dentistry": {
+        "indent": 1,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_dermatology_01": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_dermatology_02": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_diagnostic_tools": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_disease_timelines": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_emergency_medicine": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "medkayfab_endocrinology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_gastrology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_geriatrics": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_gross_anatomy": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_hematology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_histology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_hospital_hierarchy": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_immunology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "medkayfab_internal_medicine": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_laboratory_medicine": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_microbiology_infectiology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_neonatal_medicine": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_nephrology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_neuroanatomy": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "medkayfab_neurology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_nursing_care": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_obstetrics_gynaecology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "medkayfab_oncology": {
+        "indent": 1,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_ophthalmology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_orthopedics_trauma": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "medkayfab_otolaryngology_ent": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_pathology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_pediatrics": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_pharmacology_01": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_pharmacology_02": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_physiology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_pneumology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_psychiatry": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_rules_comic_01": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "medkayfab_science": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_surgery": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "medkayfab_the_bedside_ballet": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_thinking_traps": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_tropical_medicine": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_urology_01": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_urology_02": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_atomic_elements": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_essential_pharmacology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_genetics": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "medkayfab_intensive_care_medicine": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "medkayfab_radiology": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "museum_of_modern_mess": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "nibelungen_booster_pack_design": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "observation_underground": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "pharaoh_piledriver": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "philosopher_dungeon_raid": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "platos_dungeon_raid_hero_set_01": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "platos_dungeon_raid_v05": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "platos_kayfabe_dungeon_crawler": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "plot_pusher_posse": {
+        "indent": 0,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "programming_the_whole_child": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "project_gateway_kayfabe": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "romantic_kayfabe": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "sonic_warfare_music_history_01": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "saboteur_sketchbook_medicine_history_psyops_add_": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "secret_spy_suplexes": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "shadow_monopoly_blackrock_vanguard_co": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "shakespearean_animal_beatdown": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "sonic_slaughterhouse": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "suppressed_book_deck": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "symphonic_savagery": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "the_move_1": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "the_bards_barnyard_beatdown": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "the_biological_metropolis": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "the_biology_of_rebellion_hilfe_ich_bin_ein_mensc": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "the_carnival_of_unsolved_problems_therapy": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "the_importance_of_being_kayfab_earnest": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "the_kayfabe_crucible_coming_of_age": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "the_kayfabe_money_trail_9_11": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "the_kayfabizarro_manifesto_cover_up": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "the_move_id": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "the_pharaoh_script_psychology_of_evil": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "the_uruk_rumble": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "geopolitical_thrillers_conspiracy_theories": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "uncle_frizzlebob_s_tragic_flaws_shakespeare": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "uncle_frizzlebob_s_tragic_flaws_id": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "trust_and_betrayal": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "unspoken_systems_kayfabizarro_meta_deck_01": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "bullshit_jobs_uncut": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "woad_and_warriors": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "wrinkle_rumble": {
+        "indent": 0,
+        "ensureAscii": false,
+        "trailingNewline": false
+      }
+    },
+    "omitDeckKeys": {
+      "epistemic_sabotage": [
+        "marketingText",
+        "marketingEdition"
+      ]
+    }
+  },
+  "viewer": [
+    {
+      "path": "KFB Comic Card Deck Viewer v4 (WS0)/decks/deck_a_utopia.json",
+      "deckId": "forget_utopia",
+      "format": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "deckKeys": [
+        "sourceFile",
+        "deckTitle",
+        "deckType",
+        "bundleSuggestion",
+        "pageCount",
+        "analysisVersion",
+        "generatedAt",
+        "savedAt",
+        "extractionTool",
+        "RAF",
+        "gradingMode",
+        "deckFunction",
+        "exhibitionRole",
+        "cards",
+        "cardCount",
+        "gradeDistribution",
+        "overallScore",
+        "verdict",
+        "blurb",
+        "viralScore",
+        "qa",
+        "coverQA",
+        "coverScore",
+        "fontArtifactCount",
+        "notes",
+        "topCards",
+        "worstCards",
+        "todos",
+        "hashtags",
+        "genre",
+        "bundle",
+        "exhibitions",
+        "channels",
+        "marketingText",
+        "marketingEdition"
+      ],
+      "cardKeys": [
+        "cardNumber",
+        "cardName",
+        "grade",
+        "power",
+        "lore",
+        "gradeReason",
+        "artworkPrompt"
+      ]
+    },
+    {
+      "path": "KFB Comic Card Deck Viewer v4 (WS0)/decks/deck_b_dystopia.json",
+      "deckId": "ignore_dystopia",
+      "format": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "deckKeys": [
+        "sourceFile",
+        "deckTitle",
+        "deckType",
+        "bundleSuggestion",
+        "pageCount",
+        "analysisVersion",
+        "generatedAt",
+        "savedAt",
+        "extractionTool",
+        "RAF",
+        "gradingMode",
+        "deckFunction",
+        "exhibitionRole",
+        "seriesId",
+        "cards",
+        "cardCount",
+        "gradeDistribution",
+        "overallScore",
+        "verdict",
+        "blurb",
+        "viralScore",
+        "qa",
+        "coverQA",
+        "coverScore",
+        "fontArtifactCount",
+        "notes",
+        "topCards",
+        "worstCards",
+        "todos",
+        "hashtags",
+        "genre",
+        "bundle",
+        "exhibitions",
+        "channels",
+        "marketingText",
+        "marketingEdition"
+      ],
+      "cardKeys": [
+        "cardNumber",
+        "cardName",
+        "grade",
+        "power",
+        "lore",
+        "gradeReason",
+        "artworkPrompt"
+      ]
+    },
+    {
+      "path": "KFB Comic Card Deck Viewer v4 (WS0)/decks/deck_c_protopia.json",
+      "deckId": "embrace_protopia",
+      "format": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "deckKeys": [
+        "sourceFile",
+        "deckTitle",
+        "deckType",
+        "bundleSuggestion",
+        "pageCount",
+        "analysisVersion",
+        "generatedAt",
+        "savedAt",
+        "extractionTool",
+        "RAF",
+        "gradingMode",
+        "deckFunction",
+        "exhibitionRole",
+        "seriesId",
+        "cards",
+        "cardCount",
+        "gradeDistribution",
+        "overallScore",
+        "verdict",
+        "blurb",
+        "viralScore",
+        "qa",
+        "coverQA",
+        "coverScore",
+        "fontArtifactCount",
+        "notes",
+        "topCards",
+        "worstCards",
+        "todos",
+        "hashtags",
+        "genre",
+        "bundle",
+        "exhibitions",
+        "channels",
+        "marketingText",
+        "marketingEdition"
+      ],
+      "cardKeys": [
+        "cardNumber",
+        "cardName",
+        "grade",
+        "power",
+        "lore",
+        "gradeReason",
+        "artworkPrompt"
+      ]
+    },
+    {
+      "path": "KFB Comic Card Deck Viewer v4 (WS0)/decks/epistemic_sabotage.json",
+      "deckId": "epistemic_sabotage",
+      "format": {
+        "indent": 0,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "deckKeys": [
+        "sourceFile",
+        "deckTitle",
+        "deckType",
+        "bundleSuggestion",
+        "pageCount",
+        "analysisVersion",
+        "generatedAt",
+        "savedAt",
+        "extractionTool",
+        "RAF",
+        "gradingMode",
+        "deckFunction",
+        "cards",
+        "cardCount",
+        "gradeDistribution",
+        "overallScore",
+        "verdict",
+        "blurb",
+        "viralScore",
+        "qa",
+        "coverQA",
+        "coverScore",
+        "fontArtifactCount",
+        "notes",
+        "topCards",
+        "worstCards",
+        "todos",
+        "hashtags",
+        "genre",
+        "bundle",
+        "exhibitions",
+        "channels",
+        "readings",
+        "marketingText",
+        "marketingEdition"
+      ],
+      "cardKeys": [
+        "cardNumber",
+        "cardName",
+        "grade",
+        "power",
+        "lore",
+        "gradeReason",
+        "artworkPrompt"
+      ]
+    },
+    {
+      "path": "KFB Comic Card Deck Viewer v4 (WS0)/decks/medkayfab_cardiology.json",
+      "deckId": "medkayfab_cardiology",
+      "format": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "deckKeys": [
+        "sourceFile",
+        "deckTitle",
+        "deckType",
+        "bundleSuggestion",
+        "pageCount",
+        "analysisVersion",
+        "generatedAt",
+        "savedAt",
+        "extractionTool",
+        "RAF",
+        "gradingMode",
+        "deckFunction",
+        "seriesId",
+        "cards",
+        "cardCount",
+        "gradeDistribution",
+        "overallScore",
+        "verdict",
+        "blurb",
+        "viralScore",
+        "qa",
+        "coverQA",
+        "coverScore",
+        "fontArtifactCount",
+        "notes",
+        "topCards",
+        "worstCards",
+        "todos",
+        "hashtags",
+        "genre",
+        "bundle",
+        "exhibitions",
+        "channels"
+      ],
+      "cardKeys": [
+        "cardNumber",
+        "cardName",
+        "grade",
+        "power",
+        "lore",
+        "gradeReason",
+        "artworkPrompt"
+      ]
+    },
+    {
+      "path": "KFB Comic Card Deck Viewer v4 (WS0)/decks/medkayfab_emergency.json",
+      "deckId": "medkayfab_emergency_medicine",
+      "format": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": true
+      },
+      "deckKeys": [
+        "sourceFile",
+        "deckTitle",
+        "deckType",
+        "bundleSuggestion",
+        "pageCount",
+        "analysisVersion",
+        "generatedAt",
+        "savedAt",
+        "extractionTool",
+        "RAF",
+        "gradingMode",
+        "deckFunction",
+        "seriesId",
+        "cards",
+        "cardCount",
+        "gradeDistribution",
+        "overallScore",
+        "verdict",
+        "blurb",
+        "viralScore",
+        "qa",
+        "coverQA",
+        "coverScore",
+        "fontArtifactCount",
+        "notes",
+        "topCards",
+        "worstCards",
+        "todos",
+        "hashtags",
+        "genre",
+        "bundle",
+        "exhibitions",
+        "channels"
+      ],
+      "cardKeys": [
+        "cardNumber",
+        "cardName",
+        "grade",
+        "power",
+        "lore",
+        "gradeReason",
+        "artworkPrompt"
+      ]
+    },
+    {
+      "path": "KFB Comic Card Deck Viewer v4 (WS0)/decks/medkayfab_pharmacology.json",
+      "deckId": "medkayfab_essential_pharmacology",
+      "format": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "deckKeys": [
+        "sourceFile",
+        "deckTitle",
+        "deckType",
+        "bundleSuggestion",
+        "pageCount",
+        "analysisVersion",
+        "generatedAt",
+        "savedAt",
+        "extractionTool",
+        "RAF",
+        "gradingMode",
+        "deckFunction",
+        "seriesId",
+        "cards",
+        "cardCount",
+        "gradeDistribution",
+        "overallScore",
+        "verdict",
+        "blurb",
+        "viralScore",
+        "qa",
+        "coverQA",
+        "coverScore",
+        "fontArtifactCount",
+        "notes",
+        "topCards",
+        "worstCards",
+        "todos",
+        "hashtags",
+        "genre",
+        "bundle",
+        "exhibitions",
+        "channels",
+        "marketingText",
+        "marketingEdition"
+      ],
+      "cardKeys": [
+        "cardNumber",
+        "cardName",
+        "grade",
+        "power",
+        "lore",
+        "gradeReason",
+        "artworkPrompt"
+      ]
+    },
+    {
+      "path": "KFB Comic Card Deck Viewer v4 (WS0)/decks/worlds_fair_conspiracy.json",
+      "deckId": "worlds_fair_conspiracy",
+      "format": {
+        "indent": 2,
+        "ensureAscii": false,
+        "trailingNewline": false
+      },
+      "deckKeys": [
+        "sourceFile",
+        "deckTitle",
+        "deckType",
+        "bundleSuggestion",
+        "pageCount",
+        "analysisVersion",
+        "generatedAt",
+        "savedAt",
+        "extractionTool",
+        "RAF",
+        "gradingMode",
+        "deckFunction",
+        "seriesId",
+        "cards",
+        "cardCount",
+        "gradeDistribution",
+        "overallScore",
+        "verdict",
+        "blurb",
+        "viralScore",
+        "qa",
+        "coverQA",
+        "coverScore",
+        "fontArtifactCount",
+        "notes",
+        "topCards",
+        "worstCards",
+        "todos",
+        "hashtags",
+        "genre",
+        "bundle",
+        "exhibitions",
+        "channels",
+        "marketingText",
+        "marketingEdition"
+      ],
+      "cardKeys": [
+        "cardNumber",
+        "cardName",
+        "grade",
+        "power",
+        "lore",
+        "gradeReason",
+        "artworkPrompt"
+      ]
+    }
+  ],
+  "viewerOnlyDecks": [
+    "worlds_fair_conspiracy"
+  ],
+  "readmes": [
+    {
+      "dir": "media/kfb",
+      "title": "KFB Deck-Dateien (media/kfb)"
+    },
+    {
+      "dir": "KFB Comic Card Deck Viewer v4 (WS0)/decks",
+      "title": "Deck-Kopien des alten Comic Card Deck Viewer v4"
+    }
+  ]
+}

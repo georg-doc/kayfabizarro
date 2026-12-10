@@ -20,6 +20,7 @@ function badge(text,cls=''){const node=document.createElement('span');node.class
 function unique(values){return [...new Set(values.filter(Boolean))].sort((a,b)=>String(a).localeCompare(String(b)));}
 function viewerUrl(row){const url=new URL(VIEWER_PATH,location.href);url.searchParams.set('deck',row.deckId);if(row.assetType==='Card')url.searchParams.set('card',row.cardNumber);else url.searchParams.set('page','1');return url.href;}
 function deckFor(row){return index.decks.find((deck)=>deck.deckId===row.deckId);}
+function gridFor(deck,page){return deck.cardGrid?.pages?.[String(page)]||deck.cardGrid?.default||{gridCols:2,gridRows:2};}
 function cardRef(row){return {schema:'kfb.card-ref/1',deckId:row.deckId,cardNumber:row.cardNumber,cardName:row.cardName,page:row.mappingVerified?row.page:null,quadrant:row.mappingVerified?row.quadrant:null,pdf:row.pdf,data:row.data};}
 function deckAssignment(row){return {deckId:row.deckId,role:$('deckRole').value||row.role||'primary'};}
 async function ensureData(){
@@ -73,7 +74,7 @@ async function renderPdf(row){
     const lib=await pdfjs();const doc=await lib.getDocument({url:representation.rawLatest,disableAutoFetch:true,rangeChunkSize:262144}).promise;if(token!==previewToken)return;
     const pageNo=row.assetType==='Card'&&row.mappingVerified&&row.page?row.page:1;const page=await doc.getPage(pageNo);const view=page.getViewport({scale:1.25});
     const source=document.createElement('canvas');source.width=Math.round(view.width);source.height=Math.round(view.height);await page.render({canvasContext:source.getContext('2d'),viewport:view}).promise;
-    if(row.assetType==='Card'&&row.mappingVerified){const crop=cardCropRect(source.width,source.height,row.quadrant);canvas.width=crop.sw;canvas.height=crop.sh;canvas.getContext('2d').drawImage(source,crop.sx,crop.sy,crop.sw,crop.sh,0,0,crop.sw,crop.sh);status.textContent=`Card ${row.cardNumber} · page ${pageNo} · quadrant ${['TL','TR','BL','BR'][row.quadrant]} · seam-safe crop`;}
+    if(row.assetType==='Card'&&row.mappingVerified){const grid=gridFor(deck,pageNo);const crop=cardCropRect(source.width,source.height,row.quadrant,undefined,grid);canvas.width=crop.sw;canvas.height=crop.sh;canvas.getContext('2d').drawImage(source,crop.sx,crop.sy,crop.sw,crop.sh,0,0,crop.sw,crop.sh);const place=grid.gridCols===2&&grid.gridRows===2?`quadrant ${['TL','TR','BL','BR'][row.quadrant]}`:`column ${row.quadrant+1} of ${grid.gridCols}`;status.textContent=`Card ${row.cardNumber} · page ${pageNo} · ${place} · seam-safe crop`;}
     else{canvas.width=source.width;canvas.height=source.height;canvas.getContext('2d').drawImage(source,0,0);status.textContent=`PDF page ${pageNo} of ${doc.numPages}`;}
   }catch(error){if(token===previewToken)status.textContent=`Preview unavailable: ${error.message}`;}
 }

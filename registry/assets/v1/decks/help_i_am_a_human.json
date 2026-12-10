@@ -43,7 +43,7 @@
       "cardNumber": 4,
       "deckId": "help_i_am_a_human",
       "grade": 1,
-      "lore": "Evolution favors those who can get along. (Ref: Hare & Wrangham)",
+      "lore": "Evolution favors those who can get along. (Ref: Hare & Woods)",
       "mappingVerified": false,
       "page": null,
       "power": "Domestication: Turn an enemy card into an ally.",
@@ -682,7 +682,7 @@
   "gameMode": "KFB",
   "gameUse": "review",
   "groupingStatus": "explicit",
-  "indexPages": 15,
+  "indexPages": 18,
   "mappingStatus": "unverified",
   "pdfPages": 18,
   "representations": {
@@ -693,7 +693,7 @@
         "path": "media/kfb/Help_I_Am_A_Human_-_ADD_web.pdf.json",
         "provenance": "manifest-explicit",
         "rawLatest": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/media/kfb/Help_I_Am_A_Human_-_ADD_web.pdf.json",
-        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/073b79c3fb4052f7f4691976663ffc0c9449f7f3/media/kfb/Help_I_Am_A_Human_-_ADD_web.pdf.json",
+        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/17043885fed61391c894e005f70aa31c0bbceaa2/media/kfb/Help_I_Am_A_Human_-_ADD_web.pdf.json",
         "sourceField": "data"
       }
     ],
@@ -705,7 +705,7 @@
         "path": "media/kfb/Help_I_Am_A_Human - ADD web ID.pdf",
         "provenance": "manifest-explicit",
         "rawLatest": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/media/kfb/Help_I_Am_A_Human%20-%20ADD%20web%20ID.pdf",
-        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/073b79c3fb4052f7f4691976663ffc0c9449f7f3/media/kfb/Help_I_Am_A_Human%20-%20ADD%20web%20ID.pdf",
+        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/17043885fed61391c894e005f70aa31c0bbceaa2/media/kfb/Help_I_Am_A_Human%20-%20ADD%20web%20ID.pdf",
         "sourceField": "pdf"
       }
     ],
@@ -716,9 +716,9 @@
   "schema": "kfb.asset-deck.v2",
   "schemaStatus": "canonical",
   "sets": [],
-  "sourceCommit": "073b79c3fb4052f7f4691976663ffc0c9449f7f3",
+  "sourceCommit": "17043885fed61391c894e005f70aa31c0bbceaa2",
   "sourceRegistry": {
-    "path": "media/kfb/index.json",
+    "path": "registry/assets/v1/decks/source/index.json",
     "provenance": "manifest-explicit",
     "schema": "kfb-deck-registry/v2"
   },
