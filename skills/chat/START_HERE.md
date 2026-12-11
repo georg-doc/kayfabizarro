@@ -1,3 +1,7 @@
+## 11.12.2026 · WS0 Workflow Research · Night Shift Pilot R1
+
+[Privater WS0-Pilotbrief und Jobliste](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/b04c22a7249c3e3ce362749c0202fdb9cf4a8227/docs/gameplay/webchat/briefings/KFB_SLEEPYTOKEN_NIGHT_SHIFT_R1.md) · [WS0 Intake #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7610010195). Begrenzter Pilotvorschlag mit bestehender Owner-Zuordnung; zuerst isolierter Dry-run und Budget-/Schreibschutzprüfung. Docs only, keine neue Runtime, kein produktiver Nachtlauf, keine neue Stage-/Hub-Route.
+
 ## 09.12.2026 · Psychonauts 2 Deep Dive · Infinite Rooms Benchmark
 
 [Privates HTML-Dossier](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/eff43f1e61f8eb89e761137f06a2f3c0a5f4fa27/docs/gameplay/webchat/research/game-ui-rooms-ad-r1/KFB_Psychonauts2_Dossier.html) · [Research-/Donor-/Meshy-Roster](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/eff43f1e61f8eb89e761137f06a2f3c0a5f4fa27/docs/gameplay/webchat/research/game-ui-rooms-ad-r1/PSYCHONAUTS2_DEEP_DIVE_R1.md) · [WS0 Intake #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7555102237). Georg bestätigt Referenzrichtung inklusive Schachbrett-Raumstrukturen. Bestehende Owner, Donor-first; keine Runtime oder Stage-/Hub-Produktänderung. WS0 koordiniert Astra AD und Rooms-Owner zur aktuellen Spielkamera-Bildserie. HTML lokal und GitHub identisch; Browser-Navigation im Research-Host blockiert.
