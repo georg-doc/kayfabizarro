@@ -126,3 +126,9 @@ Browser/visual QA remains pending. No Resident Atlas or DocCheck Project Island 
 - explicitly forbade generic-dog reconstruction before authoritative source inspection.
 
 Status: awaiting Doccy source.
+
+
+## 2026-12-13 · 2D actor transfer R1 — docs-only intake
+
+- Linked [private WSA Studio / WS0 intake](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7673341200) with source audit, animation craft and a separate compatible rig-family proposal.
+- Existing tool, source truth, actor protocol, 3D ownership, current browser gate and publication remain unchanged. No runtime tests, no merge/promotion of implementation.

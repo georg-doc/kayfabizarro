@@ -54,3 +54,8 @@ Current modifier inventory scaffold:
 `shared/eye-rig/modifier-atlas/`
 
 Static proof sanity is PASS; browser QA remains pending. The modifier atlas must remain source-first and must not invent unresolved DocCheck layer names/assets.
+
+
+## 2026-12-13 · Pending WS0 intake (docs only)
+
+[Private WSA Studio / WS0 2D actor transfer R1](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7673341200). The existing Studio remains the owner. Recover source and current proof before implementing; preserve current browser QA gate, ToolBox 3D boundary and actor contract. Separate compatible rig family is a proposal, not runtime admission. No new Site or Stage.

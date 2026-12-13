@@ -1,3 +1,7 @@
+## 13.12.2026 · WSA Studio / WS0 · 2D Cartoon Actors R1
+
+[Private owner intake](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7673341200). Docs-only transfer for existing 2D Animation Studio; separate compatible rig family, existing actor and EyeRig contracts retained. WS0 schedules existing owner, no new runtime, gate or publication. Private source/brief remains in private repository.
+
 ## 11.12.2026 · WS0 Workflow Research · Night Shift Pilot R1
 
 [Privater WS0-Pilotbrief und Jobliste](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/b04c22a7249c3e3ce362749c0202fdb9cf4a8227/docs/gameplay/webchat/briefings/KFB_SLEEPYTOKEN_NIGHT_SHIFT_R1.md) · [WS0 Intake #153](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7610010195). Begrenzter Pilotvorschlag mit bestehender Owner-Zuordnung; zuerst isolierter Dry-run und Budget-/Schreibschutzprüfung. Docs only, keine neue Runtime, kein produktiver Nachtlauf, keine neue Stage-/Hub-Route.
