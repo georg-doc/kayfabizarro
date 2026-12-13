@@ -1,3 +1,7 @@
+## 13.12.2026 · WSA Audio / WS0 · Bubble FM Interactive Music Core R2
+
+[Private owner brief / additive Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/168#issuecomment-7674745277) · [WS0 intake](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7674749176). Georg requests research and production planning for the existing mixer as a core game feature alongside playlists. Existing owners and product routes unchanged; docs only, no runtime, asset, Stage or publication change. WS0 routes the next native music proof. Private details remain in the private repository.
+
 ## 13.12.2026 · WSA Studio / WS0 · 2D Cartoon Actors R1
 
 [Private owner intake](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7673341200). Docs-only transfer for existing 2D Animation Studio; separate compatible rig family, existing actor and EyeRig contracts retained. WS0 schedules existing owner, no new runtime, gate or publication. Private source/brief remains in private repository.
