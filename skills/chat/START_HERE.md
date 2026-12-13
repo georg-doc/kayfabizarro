@@ -1,3 +1,7 @@
+## 13.12.2026 · WSA Astra / WS0 · Mobile World Encounters R1
+
+[Private owner research / additive Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/5521572620c7a6fc6f10de45c9abe79248bbd7af/docs/gameplay/webchat/sessions/2026-12-13-wandering-house-7b68b82.md) · [WS0 intake](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7675244049). Docs-only reference and bounded proposal; existing owner and product routes unchanged. Source/licence check before native proof; no runtime, asset, Stage or publication change. Private details remain in the private repository.
+
 ## 13.12.2026 · WSA Audio / WS0 · Bubble FM Interactive Music Core R2
 
 [Private owner brief / additive Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/168#issuecomment-7674745277) · [WS0 intake](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7674749176). Georg requests research and production planning for the existing mixer as a core game feature alongside playlists. Existing owners and product routes unchanged; docs only, no runtime, asset, Stage or publication change. WS0 routes the next native music proof. Private details remain in the private repository.
