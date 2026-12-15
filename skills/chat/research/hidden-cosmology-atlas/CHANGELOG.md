@@ -1,3 +1,7 @@
+## 2026-12-15 · Guided reading R2
+
+[Path proposal, preview, discard and personal revisions](packages/guided-reading-r1/RETURN.md). Local optional model selects only eligible references. No new hosted revision, corpus write or routing change.
+
 ## 2026-12-15 · Atlas guided reading R1
 
 [Two-case adapter, entry handler and test evidence](packages/guided-reading-r1/RETURN.md). Private candidate retained after Site Git transport failure. No evidence changes or deployment.

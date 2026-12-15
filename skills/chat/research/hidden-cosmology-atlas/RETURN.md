@@ -1,3 +1,9 @@
+## Guided reading R2 · 2026-12-15 · Personal paths
+
+[Recovery and checks](packages/guided-reading-r1/RETURN.md). Two Atlas cases, six authored questions, editable preview and scoped personal revisions. GitHub implementation `1d7864916f73cf185f2556ede21027f508a0bd2d`. 45 private Node checks and ten path checks passed. Model responses simulated. Private candidate retained after Site Git DNS failure. Next step is browser verification and transfer to the unchanged Site audience.
+
+---
+
 ## Guided reading R1 · 2026-12-15 · Private candidate, publication pending
 
 [Implementation, checks and recovery](packages/guided-reading-r1/RETURN.md). Two Atlas cases, four paths, source withholding and draft export. Adapter and host entry checkpoint `f3a36c857973e28d9593ecd1011123570378b163`. 10/10 public checks and 25/25 private Node checks. No browser verification. Site Git DNS failed and v30 remains unchanged. Next step is to verify the two round trips and publish the retained private candidate to the existing audience.
