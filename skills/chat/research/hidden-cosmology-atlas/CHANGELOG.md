@@ -1,3 +1,7 @@
+## 2026-12-15 · Guided reading R5.1
+
+[Browser verification](packages/guided-reading-r1/BROWSER_R51.md) · [Recovery](packages/guided-reading-r1/RETURN.md). Measured card titles, active location, aligned question/source context, fixed keyboard and scroll boundaries, and a visible resume action. Private reader tested in Chrome with twelve captures. Hosted transfer still pending DNS resolution. No public release.
+
 ## 2026-12-15 · Guided reading R5
 
 [Reader implementation and recovery](packages/guided-reading-r1/RETURN.md) · Added contextual playback, camera bounds, document focus, exact held cursor restoration and local annotations to the private reader. Browser evidence pending. No new public route or access change.
