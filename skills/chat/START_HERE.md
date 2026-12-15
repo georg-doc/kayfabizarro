@@ -1,3 +1,7 @@
+## 15.12.2026 · WS0 / WSB · Dr. Cyclops Eye Parts R1
+
+[Private references and handoff (Draft PR #211)](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/211) · [WS0 intake](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7747311861). Georg requested exact source persistence and Blender/Meshy MCP routing. Existing WSB figure and EyeRig owners retained; reference assets are private, no game runtime or Stage/Live change. Next: one comparison of the existing eye/lid rig against the approved expression references before model changes.
+
 ## 13.12.2026 · WSA Astra / WS0 · Mobile World Encounters R1
 
 [Private owner research / additive Return](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/5521572620c7a6fc6f10de45c9abe79248bbd7af/docs/gameplay/webchat/sessions/2026-12-13-wandering-house-7b68b82.md) · [WS0 intake](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7675244049). Docs-only reference and bounded proposal; existing owner and product routes unchanged. Source/licence check before native proof; no runtime, asset, Stage or publication change. Private details remain in the private repository.
