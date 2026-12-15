@@ -7,6 +7,7 @@ import subprocess
 from pathlib import Path
 
 from decks import build_decks
+from deck_source import load_source
 
 
 def git(root: Path, *args: str) -> str:
@@ -41,6 +42,7 @@ def main() -> int:
         tracked_paths=tracked,
         repo=config["sourceRepo"],
         commit=commit,
+        source_documents=load_source(root)[2] if config.get("deckSource") else None,
     )
     out = root / config["output"] / "decks"
     if out.exists():

@@ -1,0 +1,6677 @@
+{
+  "schema": "kfb.deck-print-audit/1",
+  "status": "draft; 217 historical cases classified",
+  "date": "2026-12-07",
+  "sourcePdf": "media/kfb/*.pdf on kayfabizarro main; existing PDFs unchanged since 0c20db91",
+  "priorAudit": "kayfabizarro data/kfb-decks-ssot @0c20db91; visual-check only",
+  "baseline": "KFB-Stunt-Car-Race ws0/verfuegbarkeit-r1 docs/verfuegbarkeit-r1/decks_main.csv dated 2026-12-03",
+  "note": "The 41 deck rows below are the old comparison cohort, not a 35- or 41-deck scope restriction. All 131 decks remain in the register. This record only classifies the 217 previously open card cases; it does not claim a new full text audit.",
+  "counts": {
+    "historicalComparedDecks": 41,
+    "existingRegistryDecks": 131,
+    "previouslyAppliedCards": 595,
+    "historicalOpenCases": 217,
+    "ocrVisuallyConfirmed": 36,
+    "printTypographyResolved": 102,
+    "unresolvedWithPrintCrop": 79
+  },
+  "decks": [
+    {
+      "deckId": "1001_kayfabe_nights",
+      "applied": [
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 58,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "ai_kayfabe",
+      "applied": [
+        {
+          "cardNumber": 7,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 9,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 18,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 31,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 43,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 49,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 53,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 54,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 5,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "anti_rules_toolkit",
+      "applied": [],
+      "open": [
+        {
+          "cardNumber": 51,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/anti_rules_toolkit__051.jpg"
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/anti_rules_toolkit__052.jpg"
+        },
+        {
+          "cardNumber": 53,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/anti_rules_toolkit__053.jpg"
+        },
+        {
+          "cardNumber": 54,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/anti_rules_toolkit__054.jpg"
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/anti_rules_toolkit__055.jpg"
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 15,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 57,
+          "reason": "missing in prior print pin",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/anti_rules_toolkit__057.jpg"
+        }
+      ]
+    },
+    {
+      "deckId": "big_bad_brain_wrestling",
+      "applied": [
+        {
+          "cardNumber": 12,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 50,
+          "fields": [
+            "cardName",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 14,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "cardName",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/big_bad_brain_wrestling__051.jpg"
+        }
+      ]
+    },
+    {
+      "deckId": "brain_flipper_image_spots",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 2,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 5,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 18,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 43,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 44,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 50,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 53,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 54,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 57,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 59,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 60,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 30,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "cinematic_kayfabizarro_2",
+      "applied": [
+        {
+          "cardNumber": 2,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 5,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 9,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 19,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 53,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 54,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 49,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "cosmic_grift_dark_journalism",
+      "applied": [],
+      "open": [
+        {
+          "cardNumber": 16,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "ignore_dystopia",
+      "applied": [
+        {
+          "cardNumber": 13,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "dream_wrestling_with_kayfabe_freud",
+      "applied": [
+        {
+          "cardNumber": 32,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 3,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "frizzlebob_s_ego_mania_narcissist",
+      "applied": [],
+      "open": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__001.jpg"
+        },
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__002.jpg"
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 2,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 2,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 3,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__007.jpg"
+        },
+        {
+          "cardNumber": 9,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 4,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 4,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__011.jpg"
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__012.jpg"
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 5,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 5,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__015.jpg"
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__016.jpg"
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 6,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 19,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__019.jpg"
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 6,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__021.jpg"
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__022.jpg"
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__023.jpg"
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 7,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 8,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 8,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__027.jpg"
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__028.jpg"
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__030.jpg"
+        },
+        {
+          "cardNumber": 31,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__031.jpg"
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__032.jpg"
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 10,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__037.jpg"
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 11,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 11,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__040.jpg"
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__041.jpg"
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 12,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 43,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__043.jpg"
+        },
+        {
+          "cardNumber": 44,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__044.jpg"
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 13,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__046.jpg"
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 13,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 13,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 49,
+          "reason": "missing in prior print pin",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__049.jpg"
+        },
+        {
+          "cardNumber": 50,
+          "reason": "missing in prior print pin",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__050.jpg"
+        },
+        {
+          "cardNumber": 51,
+          "reason": "missing in prior print pin",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__051.jpg"
+        },
+        {
+          "cardNumber": 52,
+          "reason": "missing in prior print pin",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__052.jpg"
+        },
+        {
+          "cardNumber": 53,
+          "reason": "missing in prior print pin",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__053.jpg"
+        },
+        {
+          "cardNumber": 54,
+          "reason": "missing in prior print pin",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__054.jpg"
+        },
+        {
+          "cardNumber": 55,
+          "reason": "missing in prior print pin",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__055.jpg"
+        },
+        {
+          "cardNumber": 56,
+          "reason": "missing in prior print pin",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_ego_mania_narcissist__056.jpg"
+        }
+      ]
+    },
+    {
+      "deckId": "frizzlebob_s_kayfabizarro_kompendium_elender_wic",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "frizzlebob_s_mission_control",
+      "applied": [],
+      "open": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__001.jpg"
+        },
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__002.jpg"
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 2,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "name",
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__004.jpg"
+        },
+        {
+          "cardNumber": 5,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__005.jpg"
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 3,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 3,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__008.jpg"
+        },
+        {
+          "cardNumber": 9,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__009.jpg"
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__010.jpg"
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__011.jpg"
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__012.jpg"
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__013.jpg"
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__014.jpg"
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__015.jpg"
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__016.jpg"
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__017.jpg"
+        },
+        {
+          "cardNumber": 18,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__018.jpg"
+        },
+        {
+          "cardNumber": 19,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 6,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 6,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__021.jpg"
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__022.jpg"
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__023.jpg"
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__024.jpg"
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__025.jpg"
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__026.jpg"
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__027.jpg"
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__028.jpg"
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__029.jpg"
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__030.jpg"
+        },
+        {
+          "cardNumber": 31,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__031.jpg"
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__032.jpg"
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 10,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 10,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__035.jpg"
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "power"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 10,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__037.jpg"
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__038.jpg"
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__039.jpg"
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__040.jpg"
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__041.jpg"
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__042.jpg"
+        },
+        {
+          "cardNumber": 43,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 12,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 44,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 12,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 13,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__046.jpg"
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__047.jpg"
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 13,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 49,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__049.jpg"
+        },
+        {
+          "cardNumber": 50,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__050.jpg"
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__051.jpg"
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__052.jpg"
+        },
+        {
+          "cardNumber": 53,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 15,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 54,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__054.jpg"
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 15,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": false,
+          "classification": "unresolved",
+          "resolution": "needs WS0 visual decision",
+          "printCrop": "print-crops/frizzlebob_s_mission_control__056.jpg"
+        }
+      ]
+    },
+    {
+      "deckId": "help_i_am_a_human",
+      "applied": [],
+      "open": [
+        {
+          "cardNumber": 4,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "human_nature_uncut_hilfe_ich_bin_ein_mensch",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 9,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 31,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 49,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "kosmik_kayfabizarro_sci_fi_space_opera",
+      "applied": [
+        {
+          "cardNumber": 13,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 50,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 25,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "kayfabizarro_monomyth_mayhem",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 5,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 9,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 19,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 44,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 53,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 54,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "kayfabizarro_philosophy",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 18,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 44,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 49,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 54,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 57,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 58,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 59,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 60,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 61,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 62,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 63,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 64,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 65,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 68,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "kayfabizarro_pulitzer_punk",
+      "applied": [
+        {
+          "cardNumber": 2,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 50,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 60,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "reality_redrawn",
+      "applied": [
+        {
+          "cardNumber": 9,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 6,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 54,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 57,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 60,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "kayfabizarro_siege_tower_wall_siege_kampaigns",
+      "applied": [
+        {
+          "cardNumber": 20,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 49,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "kreative_kayfab_creative_hero_journey",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 5,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 9,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 18,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 19,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 31,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 43,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 44,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 49,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 50,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "museum_of_modern_mess",
+      "applied": [
+        {
+          "cardNumber": 30,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "nibelungen_booster_pack_design",
+      "applied": [
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 5,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 18,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 57,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 6,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "pharaoh_piledriver",
+      "applied": [
+        {
+          "cardNumber": 4,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 45,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 49,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 50,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "romantic_kayfabe",
+      "applied": [
+        {
+          "cardNumber": 6,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 19,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 53,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 31,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "sonic_warfare_music_history_01",
+      "applied": [
+        {
+          "cardNumber": 43,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "saboteur_sketchbook_medicine_history_psyops_add_",
+      "applied": [
+        {
+          "cardNumber": 9,
+          "fields": [
+            "cardName",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 19,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 31,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 53,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 54,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "cardName",
+            "power",
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 2,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 43,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 44,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "cardName",
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 49,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 50,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "secret_spy_suplexes",
+      "applied": [
+        {
+          "cardNumber": 2,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 5,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 12,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "suppressed_book_deck",
+      "applied": [
+        {
+          "cardNumber": 2,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "symphonic_savagery",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 31,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 43,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 50,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 53,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 18,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "the_bards_barnyard_beatdown",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "the_biology_of_rebellion_hilfe_ich_bin_ein_mensc",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 9,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "the_carnival_of_unsolved_problems_therapy",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 9,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 18,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 31,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 43,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 44,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 5,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 19,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "the_kayfabe_crucible_coming_of_age",
+      "applied": [
+        {
+          "cardNumber": 3,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "the_kayfabe_money_trail_9_11",
+      "applied": [
+        {
+          "cardNumber": 6,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 57,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 60,
+          "fields": [
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "the_kayfabizarro_manifesto_cover_up",
+      "applied": [
+        {
+          "cardNumber": 5,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "the_move_id",
+      "applied": [
+        {
+          "cardNumber": 9,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 31,
+          "fields": [
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "uncle_frizzlebob_s_tragic_flaws_shakespeare",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 9,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 19,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 30,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 31,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 43,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 44,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "name",
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 49,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 50,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 53,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 54,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cardNumber": 5,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        },
+        {
+          "cardNumber": 18,
+          "fields": [
+            "power",
+            "lore"
+          ],
+          "reason": "print typography needs literal check",
+          "ocrExactCandidate": false,
+          "classification": "print-typography",
+          "resolution": "print spelling retained; game text follows documented rule"
+        }
+      ]
+    },
+    {
+      "deckId": "trust_and_betrayal",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 5,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 9,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 10,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 13,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 18,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 19,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 20,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 24,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 25,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 26,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 27,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 28,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 29,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 31,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 32,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 35,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 41,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 43,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 44,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 46,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 47,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 48,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 49,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 50,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 51,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 52,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 54,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 55,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 56,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        }
+      ],
+      "open": []
+    },
+    {
+      "deckId": "unspoken_systems_kayfabizarro_meta_deck_01",
+      "applied": [],
+      "open": [
+        {
+          "cardNumber": 38,
+          "fields": [
+            "cardName"
+          ],
+          "reason": "no card-specific visual proof",
+          "ocrExactCandidate": true,
+          "pdfPage": 11,
+          "classification": "ocr-visual",
+          "resolution": "accepted after visual check"
+        }
+      ]
+    },
+    {
+      "deckId": "woad_and_warriors",
+      "applied": [
+        {
+          "cardNumber": 1,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 2,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 3,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 4,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 6,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 7,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 8,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 11,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 12,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 14,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 15,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 16,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 17,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 18,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 19,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 21,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 22,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 23,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 31,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 33,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 34,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 36,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 37,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 38,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 39,
+          "fields": [
+            "power"
+          ]
+        },
+        {
+          "cardNumber": 40,
+          "fields": [
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 42,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 45,
+          "fields": [
+            "power",
+            "lore"
+          ]
+        },
+        {
+          "cardNumber": 50,
+          "fields": [
+            "power"
+          ]
+        }
+      ],
+      "open": []
+    }
+  ]
+}

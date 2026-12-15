@@ -10,7 +10,10 @@
   "extractionTool": "cowork_task_v3",
   "RAF": false,
   "gradingMode": "educational",
-  "deckFunction": ["educational", "workshop"],
+  "deckFunction": [
+    "educational",
+    "workshop"
+  ],
   "seriesId": "medkayfab",
   "cards": [
     {
@@ -519,12 +522,20 @@
     }
   ],
   "cardCount": 56,
-  "gradeDistribution": {"G1": 19, "G2": 35, "G3": 2},
+  "gradeDistribution": {
+    "G1": 19,
+    "G2": 35,
+    "G3": 2
+  },
   "overallScore": 8,
   "verdict": "The Immunology & Pathology ADD deck is FrizzleBob's most medically comprehensive hit — 56 character cards covering innate immunity, adaptive immunity, autoimmune disease, and biologics with surgical precision and genuine theatrical flair. Top cards (Granny Granuloma, Betty B27's \"can't see pee climb a tree,\" Rex Treg, Ana Anaphylaxis) are pure table theater. The bottom tier — particularly Card 51 and Card 56 — anchors in explanation-mode rather than invitation-mode. Fix the two G3s and this deck ships clean. Table-ready: Y.",
   "blurb": "56 character cards covering immune cells, autoimmunity, and biologics — built for medical students who learn by performing, not memorizing. FrizzleBob makes immunology stick.",
   "viralScore": 8,
-  "qa": {"readability": 8, "artworkConsistency": 9, "overall": 8},
+  "qa": {
+    "readability": 8,
+    "artworkConsistency": 9,
+    "overall": 8
+  },
   "coverQA": {
     "coverVisual": "5 — Full-chaos FrizzleBob medical rampage illustration with rabbit, EPISTEMIC SABOTAGE badges, high energy",
     "coverTitle": "5 — Bold, clear, immediately communicates scope: Immunology & Pathology Edition",
@@ -537,8 +548,15 @@
   "coverScore": 4.6,
   "fontArtifactCount": 0,
   "notes": "Filename 'ADD' likely indicates this is an add-on/addendum to a base MedKayfab deck. Cards 1-16 (pages 2-5) appear unnumbered while cards 17-56 carry explicit card numbers — suggesting pages 2-5 may reprint core cards from a base deck for standalone usability. No RAF dice boxes detected. Decorative fonts baked into power text but remain readable. Card 56 (Biologic Matrix) is a reference table rather than a standard character card. 'KayfaBINGO' callout visible on page 3. Image-based PDF, no extractable text layer.",
-  "topCards": ["Granny Granuloma", "Betty B27", "Rex Treg"],
-  "worstCards": ["Cell the Cellular Pathology", "FrizzleBob's Kayfabe Biologic Matrix"],
+  "topCards": [
+    "Granny Granuloma",
+    "Betty B27",
+    "Rex Treg"
+  ],
+  "worstCards": [
+    "Cell the Cellular Pathology",
+    "FrizzleBob's Kayfabe Biologic Matrix"
+  ],
   "todos": {
     "urgent": [
       "Card 56 (Biologic Matrix) is a reference table, not a performative card — convert to character format or remove",
@@ -553,9 +571,26 @@
       "Add FrizzleBob narrative bridges between sections (innate → adaptive → autoimmune → drugs)"
     ]
   },
-  "hashtags": ["#MedKayfab", "#Immunology", "#Kayfabizarro", "#MedStudy", "#USMLEPrep", "#Pathology", "#MedTwitter"],
+  "hashtags": [
+    "#MedKayfab",
+    "#Immunology",
+    "#Kayfabizarro",
+    "#MedStudy",
+    "#USMLEPrep",
+    "#Pathology",
+    "#MedTwitter"
+  ],
   "genre": "medical",
   "bundle": "EDUCATION",
-  "exhibitions": ["classroom", "workshop", "conference"],
-  "channels": ["Gumroad", "TikTok", "Instagram", "Substack"]
+  "exhibitions": [
+    "classroom",
+    "workshop",
+    "conference"
+  ],
+  "channels": [
+    "Gumroad",
+    "TikTok",
+    "Instagram",
+    "Substack"
+  ]
 }

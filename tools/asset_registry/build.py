@@ -31,6 +31,7 @@ if str(HERE) not in sys.path:
     sys.path.insert(0, str(HERE))
 
 from decks import build_decks
+from deck_source import load_source
 from delta import build_delta, read_previous_registry
 from dependencies import duplicate_name_problems, resolve_all_models
 from packs import assign_packs
@@ -317,8 +318,16 @@ def _prepare_output_dir(out_dir: Path) -> None:
             path.unlink()
     for name in GENERATED_DIRS:
         path = out_dir / name
-        if path.exists():
-            shutil.rmtree(path)
+        if not path.exists():
+            continue
+        if name == "decks" and (path / "source").is_dir():
+            # decks/source is the hand-owned deck source (N-356); only the projection is regenerated
+            for child in path.iterdir():
+                if child.name == "source":
+                    continue
+                shutil.rmtree(child) if child.is_dir() else child.unlink()
+            continue
+        shutil.rmtree(path)
 
 
 def _pack_outputs(out_dir: Path, packs: dict[str, dict], records: list[dict]) -> None:
@@ -427,6 +436,7 @@ def build_registry(repo_root: Path, config: dict, out_dir: Path | None = None) -
             tracked_paths=deck_tracked_paths,
             repo=repo,
             commit=commit,
+            source_documents=load_source(repo_root)[2] if config.get("deckSource") else None,
         )
 
     problems = dependency_problems + duplicate_name_problems(records) + deck_problems

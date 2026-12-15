@@ -10,7 +10,10 @@
   "extractionTool": "cowork_task_v3",
   "RAF": false,
   "gradingMode": "educational",
-  "deckFunction": ["education", "reference"],
+  "deckFunction": [
+    "education",
+    "reference"
+  ],
   "seriesId": "medkayfab",
   "cards": [
     {
@@ -519,12 +522,20 @@
     }
   ],
   "cardCount": 56,
-  "gradeDistribution": {"G1": 28, "G2": 24, "G3": 4},
+  "gradeDistribution": {
+    "G1": 28,
+    "G2": 24,
+    "G3": 4
+  },
   "overallScore": 9,
   "verdict": "FrizzleBob says: This deck does what most med-ed products are too scared to try — it makes the nervous system into a roster of characters you can fight with. Named syndromes become finishing moves, tracts become combatants, and the Attending closes as a final boss who demands you perform, not recite. Naming is exceptional throughout (Sphincter Sabotage, Wallenberg's Curse, Thunderclap Headache). Weak point: four cards run explanatory rather than performative (Autonomo, Hypothala, Cord Syndromes Summary, Cranio I-IV). Table-ready: YES.",
   "blurb": "56 cards. Every major neuroanatomy structure weaponized. For med students who want to actually remember where things go and what breaks when they die.",
   "viralScore": 8,
-  "qa": {"readability": 9, "artworkConsistency": 8, "overall": 9},
+  "qa": {
+    "readability": 9,
+    "artworkConsistency": 8,
+    "overall": 9
+  },
   "coverQA": {
     "coverVisual": "5 — FrizzleBob riding a brain like a surfboard, paint-brush blazing, anatomy diagrams exploding behind him",
     "coverTitle": "5 — MedKayfab: Neuroanatomy Edition! is exactly right — bold, declarative, series-consistent",
@@ -537,16 +548,54 @@
   "coverScore": 5.0,
   "fontArtifactCount": 0,
   "notes": "15 pages (1 cover + 14 card pages), 4 cards per page, 56 cards total. Page 2 Broca & Wernicke LORE partially obscured by illustration at extraction resolution — text approximated from context. Three distinct Spino cards: card 12 (Spinothalamic Tract), card 16 (Spinal Cord Cross-Section), card 46 (Spino Cord Syndromes Summary) — all distinct, no duplication. Page backgrounds vary per spread (map/notebook/lab/steampunk) without breaking visual unity. No RAF dice boxes present. ADD in filename likely refers to Additional version suffix.",
-  "topCards": ["Uncle FrizzleBob's Rule of the Street", "Aneurysm Annie", "Conus the Conus & Cauda", "Parry the Parietal Lobe", "Ventri the Ventricular System"],
-  "worstCards": ["Hypothala the Hypothalamus", "Autonomo the ANS", "Spino Cord Syndromes Summary"],
+  "topCards": [
+    "Uncle FrizzleBob's Rule of the Street",
+    "Aneurysm Annie",
+    "Conus the Conus & Cauda",
+    "Parry the Parietal Lobe",
+    "Ventri the Ventricular System"
+  ],
+  "worstCards": [
+    "Hypothala the Hypothalamus",
+    "Autonomo the ANS",
+    "Spino Cord Syndromes Summary"
+  ],
   "todos": {
-    "urgent": ["Rewrite Autonomo the ANS power to invite performance rather than explain mechanism", "Cranio I-IV needs a single performable act, not bilateral EW nuclei mechanics"],
-    "quickWins": ["Spino Cord Syndromes Summary could be renamed 'Central Cord Sandy' for character consistency", "Add RAF boxes if reprinting — deck is long enough to carry the mechanic"],
-    "niceToHave": ["Hypothala LORE is dense — consider splitting into two cards: Lateral vs Ventromedial", "Consider a divider card between Brain / Spinal Cord / Peripheral Nerve sections for orientation"]
+    "urgent": [
+      "Rewrite Autonomo the ANS power to invite performance rather than explain mechanism",
+      "Cranio I-IV needs a single performable act, not bilateral EW nuclei mechanics"
+    ],
+    "quickWins": [
+      "Spino Cord Syndromes Summary could be renamed 'Central Cord Sandy' for character consistency",
+      "Add RAF boxes if reprinting — deck is long enough to carry the mechanic"
+    ],
+    "niceToHave": [
+      "Hypothala LORE is dense — consider splitting into two cards: Lateral vs Ventromedial",
+      "Consider a divider card between Brain / Spinal Cord / Peripheral Nerve sections for orientation"
+    ]
   },
-  "hashtags": ["#MedKayfab", "#Neuroanatomy", "#MedStudentLife", "#USMLE", "#NeurologyCards", "#Kayfabizarro", "#MedicalEducation", "#BrainCards", "#ClinicalNeurology"],
+  "hashtags": [
+    "#MedKayfab",
+    "#Neuroanatomy",
+    "#MedStudentLife",
+    "#USMLE",
+    "#NeurologyCards",
+    "#Kayfabizarro",
+    "#MedicalEducation",
+    "#BrainCards",
+    "#ClinicalNeurology"
+  ],
   "genre": "medical",
   "bundle": "EDUCATION",
-  "exhibitions": ["classroom", "online", "conference"],
-  "channels": ["Gumroad", "TikTok", "Instagram", "Substack"]
+  "exhibitions": [
+    "classroom",
+    "online",
+    "conference"
+  ],
+  "channels": [
+    "Gumroad",
+    "TikTok",
+    "Instagram",
+    "Substack"
+  ]
 }

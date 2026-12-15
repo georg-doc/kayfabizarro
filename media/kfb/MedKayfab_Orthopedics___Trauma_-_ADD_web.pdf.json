@@ -10,7 +10,9 @@
   "extractionTool": "cowork_task_v3",
   "RAF": false,
   "gradingMode": "educational",
-  "deckFunction": ["education"],
+  "deckFunction": [
+    "education"
+  ],
   "seriesId": "medkayfab_megapack",
   "cards": [
     {
@@ -519,12 +521,20 @@
     }
   ],
   "cardCount": 56,
-  "gradeDistribution": {"G1": 35, "G2": 21, "G3": 0},
+  "gradeDistribution": {
+    "G1": 35,
+    "G2": 21,
+    "G3": 0
+  },
   "overallScore": 9,
   "verdict": "The Kinetic Chaos is MedKayfab at its sharpest: 56 cards spanning fractures, fixation, arthroplasty, infection, pharmacology and bone tumours, each giving a wrestling character name to a clinical fact that medical students traditionally forget. Fat-Embolism-Felix on motorcycles, Silent-Swiss-Cheese Pam, and Granny-Snap Hilda do more mnemonic work per square centimetre than most textbook diagrams. The synthesis quest cards on the final page add a clever exam layer. Only structural weakness: cards 09–12 on page 4 lack printed card numbers, and the Cauda-Equina-Caleb Redux may confuse first-timers without a cross-reference tag. Table-ready: Yes.",
   "blurb": "Fifty-six bone-and-knife wrestlers teach orthopaedic surgery through chaos — from Granny-Snap Hilda to Midnight-Numb Carl, every clinical crisis becomes a character you will never forget. Essential for med students, surgical residents, and anyone who has ever broken a bone.",
   "viralScore": 8,
-  "qa": {"readability": 9, "artworkConsistency": 8, "overall": 9},
+  "qa": {
+    "readability": 9,
+    "artworkConsistency": 8,
+    "overall": 9
+  },
   "coverQA": {
     "coverVisual": "5 — FrizzleBob as welder-mechanic with glowing bone, skeleton blueprints, alien helpers and rat scientist; extremely busy but perfectly on-theme.",
     "coverTitle": "4 — 'Orthopaedics & Trauma: The Kinetic Chaos' is punchy; 'Fixing the frame, one bolt at a time' is an excellent tagline.",
@@ -537,16 +547,52 @@
   "coverScore": 4.4,
   "fontArtifactCount": 0,
   "notes": "15 pages: 1 cover + 14 card spreads, 4 cards per spread in 2x2 grid. Cards 01-08 visible numbered on pages 2-3; cards 09-12 on page 4 lack printed card numbers (layout gap). Cards 13-52 numbered sequentially. Page 15 holds 4 special cards: The Orthopaedic Attending (Boss / Doc FrizzleBob, no POWER or LORE text printed) and Synthesis Quests 1-3 (patient-case learning cards). Cauda-Equina-Caleb appears twice: card 09 (Nerve Squash, saddle anaesthesia) and card 35 (Redux, perianal numbness/sciatica) — intentional dual-presentation teaching design. STAT boxes function as quick-reference clinical pearls in card corners; no RAF dice system on this deck. Page 10 uses a darker red-splatter border signalling emergency/high-acuity theme. Stay fluffy! is the recurring deck catchphrase.",
-  "topCards": ["ACL-Al", "Fat-Embolism-Felix", "Osteo-Porosis-Pam", "Compartment-Chris", "Cefazolin-Cef"],
-  "worstCards": ["The AO-Philosophy", "Ewing's-Ernie", "Paget's-Pat"],
+  "topCards": [
+    "ACL-Al",
+    "Fat-Embolism-Felix",
+    "Osteo-Porosis-Pam",
+    "Compartment-Chris",
+    "Cefazolin-Cef"
+  ],
+  "worstCards": [
+    "The AO-Philosophy",
+    "Ewing's-Ernie",
+    "Paget's-Pat"
+  ],
   "todos": {
-    "urgent": ["Add card numbers to the page 4 spread — cards 09-12 are currently unnumbered in the layout"],
-    "quickWins": ["Add a half-page 'How to use Synthesis Quest cards' note on final page", "Add 'see also: card 09' cross-reference tag to Cauda-Equina-Caleb Redux"],
-    "niceToHave": ["Add a MedKayfab series-overview card or spine divider for MegaPack bundling", "Consider a STAT-box legend card for users unfamiliar with clinical shorthand"]
+    "urgent": [
+      "Add card numbers to the page 4 spread — cards 09-12 are currently unnumbered in the layout"
+    ],
+    "quickWins": [
+      "Add a half-page 'How to use Synthesis Quest cards' note on final page",
+      "Add 'see also: card 09' cross-reference tag to Cauda-Equina-Caleb Redux"
+    ],
+    "niceToHave": [
+      "Add a MedKayfab series-overview card or spine divider for MegaPack bundling",
+      "Consider a STAT-box legend card for users unfamiliar with clinical shorthand"
+    ]
   },
-  "hashtags": ["#MedKayfab", "#Orthopaedics", "#MedEd", "#Kayfabizarro", "#MedStudents", "#BoneDoctors", "#SurgicalTraining", "#StayFluffy"],
+  "hashtags": [
+    "#MedKayfab",
+    "#Orthopaedics",
+    "#MedEd",
+    "#Kayfabizarro",
+    "#MedStudents",
+    "#BoneDoctors",
+    "#SurgicalTraining",
+    "#StayFluffy"
+  ],
   "genre": "medical",
   "bundle": "EDUCATION",
-  "exhibitions": ["classroom", "workshop", "conference"],
-  "channels": ["Gumroad", "TikTok", "Instagram", "YouTube"]
+  "exhibitions": [
+    "classroom",
+    "workshop",
+    "conference"
+  ],
+  "channels": [
+    "Gumroad",
+    "TikTok",
+    "Instagram",
+    "YouTube"
+  ]
 }

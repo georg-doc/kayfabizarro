@@ -1,9 +1,12 @@
-"""Data-only projection of the canonical KFB deck registry.
+"""Data-only projection of the KFB deck registry.
 
-``media/kfb/index.json`` and its referenced PDF/card JSON pairs remain the
-owners. This adapter measures PDF pages, normalizes the observed card schemas
-in memory, and emits searchable Deck/Card projections without changing source
-files.
+Since N-356 ``registry/assets/v1/decks/source`` owns the deck list and every
+card text (see ``deck_source.py``); ``media/kfb/*.pdf.json`` and
+``media/kfb/index.json`` are compatibility files generated from it. The PDFs in
+``media/kfb`` stay the print evidence. This adapter measures PDF pages,
+normalizes the observed card schemas in memory, and emits searchable Deck/Card
+projections. ``source_documents`` maps deckId -> source document; without it the
+card JSONs next to the PDFs are read (old layout, kept for tests).
 """
 from __future__ import annotations
 
@@ -111,6 +114,7 @@ def _normalized_cards(document: dict) -> tuple[list[dict], str]:
                 "grade": raw.get("grade"),
                 "sourcePosition": position,
             }
+            | ({"printReview": raw["printReview"].get("status", "open")} if isinstance(raw.get("printReview"), dict) else {})
         )
     return cards, status
 
@@ -136,6 +140,7 @@ def build_decks(
     tracked_paths: set[str],
     repo: str,
     commit: str,
+    source_documents: dict[str, dict] | None = None,
 ) -> tuple[list[dict], dict, list[dict], list[dict], dict, dict]:
     source = json.loads((repo_root / registry_path).read_text(encoding="utf-8"))
     source_schema = source.get("schema")
@@ -188,7 +193,12 @@ def build_decks(
             elif actual != declared:
                 problems.append(_problem("DECK_PATH_NORMALIZED", deck_id=deck_id, path=declared, detail=f"manifest path resolves to tracked file {actual}"))
 
-        document = _load_json(repo_root / resolved["data"]) if resolved.get("data") else {}
+        if source_documents is not None:
+            document = source_documents.get(deck_id) or {}
+            if not document:
+                problems.append(_problem("MISSING_DECK_SOURCE", deck_id=deck_id, path=registry_path, detail="no source document for this deck"))
+        else:
+            document = _load_json(repo_root / resolved["data"]) if resolved.get("data") else {}
         cards, schema_status = _normalized_cards(document)
         pdf_pages = _pdf_page_count(repo_root / resolved["pdf"]) if resolved.get("pdf") else None
         card_count = len(cards)
@@ -216,6 +226,7 @@ def build_decks(
                     "data": raw.get("data"),
                     "mappingVerified": mapping_verified,
                 }
+                | ({"printReview": card["printReview"]} if "printReview" in card else {})
             )
 
         tags = sorted(set(_list(document.get("hashtags")) + _list(document.get("deckFunction")) + _list(document.get("genre"))))
@@ -246,6 +257,8 @@ def build_decks(
             "sourceRegistry": {"path": registry_path, "schema": source_schema, "provenance": "manifest-explicit"},
             "sourceCommit": commit,
         }
+        if raw.get("cardGrid"):
+            record["cardGrid"] = raw["cardGrid"]
         records.append(record)
 
     records.sort(key=lambda deck: deck["deckId"])
@@ -262,6 +275,7 @@ def build_decks(
         "qaReport": "decks/qa-report.json",
         "decks": [
             {key: record[key] for key in ("deckId", "title", "gameMode", "deckType", "role", "sets", "bundleSuggestion", "cardCount", "pdfPages", "coverOffset", "coverOffsetStatus", "mappingStatus", "representations", "tags", "schemaStatus", "gameUse")}
+            | ({"cardGrid": record["cardGrid"]} if "cardGrid" in record else {})
             | {"shard": f"decks/{record['deckId']}.json"}
             for record in records
         ],
@@ -289,5 +303,9 @@ def build_decks(
         ],
         "unverifiedMappings": [deck["deckId"] for deck in records if deck["mappingStatus"] != "verified"],
         "sourceCorrections": [problem for problem in problems if problem["type"] == "DECK_PATH_NORMALIZED"],
+        "openPrintCases": [
+            {"deckId": card["deckId"], "cardNumber": card["cardNumber"]}
+            for card in card_catalog if card.get("printReview") == "open"
+        ],
     }
     return records, index, problems, card_catalog, town, qa

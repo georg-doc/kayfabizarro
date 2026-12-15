@@ -43,7 +43,7 @@
       "cardNumber": 4,
       "deckId": "pharaoh_piledriver",
       "grade": 2,
-      "lore": "Born from a god's sneeze. Moisture farming with extreme prejudice.",
+      "lore": "Born from a god's loogie. Moisture farming with extreme prejudice.",
       "mappingVerified": false,
       "page": null,
       "power": "Corrosive Spit: Destroys one Equipment Card.",
@@ -79,7 +79,7 @@
       "cardNumber": 7,
       "deckId": "pharaoh_piledriver",
       "grade": 1,
-      "lore": "Travels the sky in a yacht. Has a lion to eat humanity because they stopped clapping.",
+      "lore": "Travels the sky in a yacht. Sent a lion to eat humanity because they stopped clapping.",
       "mappingVerified": false,
       "page": null,
       "power": "Executive Order: Change the turn order. It's good to be the King.",
@@ -91,10 +91,10 @@
       "cardNumber": 8,
       "deckId": "pharaoh_piledriver",
       "grade": 2,
-      "lore": "Moves the sun by treating it like a ball of poop.",
+      "lore": "Moves the sun by treating it like a ball of poop. It's a living.",
       "mappingVerified": false,
       "page": null,
-      "power": "Resurrection Roll: Retrieve one card from your discard pile.",
+      "power": "Resurrection Roll: Retrieve one card from the discard pile.",
       "quadrant": null,
       "sourcePosition": 8
     },
@@ -538,7 +538,7 @@
       "lore": "The Underworld. Dangerous, full of snakes, and you have to pass 12 gates to leave.",
       "mappingVerified": false,
       "page": null,
-      "power": "",
+      "power": "Graveyard cards can attack from here.",
       "quadrant": null,
       "sourcePosition": 45
     },
@@ -562,7 +562,7 @@
       "lore": "City of the Sun. Where the Ennead holds their board meetings.",
       "mappingVerified": false,
       "page": null,
-      "power": "",
+      "power": "Solar gods get +2 Stats.",
       "quadrant": null,
       "sourcePosition": 47
     },
@@ -574,7 +574,7 @@
       "lore": "The first solid ground. Everything starts here. King of the Hill rules apply.",
       "mappingVerified": false,
       "page": null,
-      "power": "",
+      "power": "First card played gets \"High Ground\" advantage.",
       "quadrant": null,
       "sourcePosition": 48
     },
@@ -586,7 +586,7 @@
       "lore": "Set ate salad with Horus's... dressing. A gold disk appeared on his head. Awkward.",
       "mappingVerified": false,
       "page": null,
-      "power": "",
+      "power": "Public Humiliation: Opponent loses all \"Cool\" points.",
       "quadrant": null,
       "sourcePosition": 49
     },
@@ -598,7 +598,7 @@
       "lore": "She thought it was blood. It was dyed beer. The original hangover.",
       "mappingVerified": false,
       "page": null,
-      "power": "",
+      "power": "Forced Sleep: Remove the strongest attacker from play.",
       "quadrant": null,
       "sourcePosition": 50
     },
@@ -610,7 +610,7 @@
       "lore": "Isis found 13 pieces of Osiris. The fish ate the 14th. Had to make a gold replacement.",
       "mappingVerified": false,
       "page": null,
-      "power": "",
+      "power": "Prosthetic Power: Replace a lost limb with gold (+5 stats).",
       "quadrant": null,
       "sourcePosition": 51
     },
@@ -622,7 +622,7 @@
       "lore": "Nut couldn't give birth in the 360 day year. Thoth won 5 extra days gambling. Loophole!",
       "mappingVerified": false,
       "page": null,
-      "power": "",
+      "power": "Overtime: Take an extra turn.",
       "quadrant": null,
       "sourcePosition": 52
     }
@@ -645,7 +645,7 @@
         "path": "media/kfb/Pharaoh_Piledriver_-_ADD_web_ID.pdf.json",
         "provenance": "manifest-explicit",
         "rawLatest": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/media/kfb/Pharaoh_Piledriver_-_ADD_web_ID.pdf.json",
-        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/073b79c3fb4052f7f4691976663ffc0c9449f7f3/media/kfb/Pharaoh_Piledriver_-_ADD_web_ID.pdf.json",
+        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/17043885fed61391c894e005f70aa31c0bbceaa2/media/kfb/Pharaoh_Piledriver_-_ADD_web_ID.pdf.json",
         "sourceField": "data"
       }
     ],
@@ -657,7 +657,7 @@
         "path": "media/kfb/Pharaoh_Piledriver - ADD web ID.pdf",
         "provenance": "manifest-explicit",
         "rawLatest": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/media/kfb/Pharaoh_Piledriver%20-%20ADD%20web%20ID.pdf",
-        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/073b79c3fb4052f7f4691976663ffc0c9449f7f3/media/kfb/Pharaoh_Piledriver%20-%20ADD%20web%20ID.pdf",
+        "rawPinned": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/17043885fed61391c894e005f70aa31c0bbceaa2/media/kfb/Pharaoh_Piledriver%20-%20ADD%20web%20ID.pdf",
         "sourceField": "pdf"
       }
     ],
@@ -668,9 +668,9 @@
   "schema": "kfb.asset-deck.v2",
   "schemaStatus": "canonical",
   "sets": [],
-  "sourceCommit": "073b79c3fb4052f7f4691976663ffc0c9449f7f3",
+  "sourceCommit": "17043885fed61391c894e005f70aa31c0bbceaa2",
   "sourceRegistry": {
-    "path": "media/kfb/index.json",
+    "path": "registry/assets/v1/decks/source/index.json",
     "provenance": "manifest-explicit",
     "schema": "kfb-deck-registry/v2"
   },
