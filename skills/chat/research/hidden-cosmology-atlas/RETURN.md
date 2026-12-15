@@ -1,3 +1,9 @@
+## Guided reading R4 · 2026-12-15 · Discovery and personal links
+
+[Return and recovery](packages/guided-reading-r1/RETURN.md) · [Code and tests](https://github.com/georg-doc/kayfabizarro/commit/e4357589d61a32836da4283811bd36cf0fc37673) · [R5 plan](packages/guided-reading-r1/IMMERSIVE_READER_R5.md). Three reader dossiers yield 76 new exploratory questions alongside the 13 curated comparisons. Personal links, export and import are local. 106 reader and 45 module checks passed, including a repeat after restoration. Private Site remains at v30 after Git DNS failure. Next step is browser verification of the private candidate.
+
+---
+
 ## Guided reading R3 · 2026-12-15 · Cross-dossier exploration
 
 [Return and recovery](packages/guided-reading-r1/RETURN.md) · [Code and tests](https://github.com/georg-doc/kayfabizarro/commit/b11518be64b07cdecc3b5618efe232e042774a2f). Three dossiers, 11 cross-topic comparisons and two within the nudging dossier. Nested return, source selection and two-sided local drafts. All 29 module and 93 simulated reader checks passed, also after restoration. Site remains v30 after Site Git DNS failure. Next step is browser QA in the existing private Site workflow.

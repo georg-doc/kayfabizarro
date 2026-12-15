@@ -1,3 +1,26 @@
+## Discovery R4 · 15 December 2026
+
+**Private reader candidate. The existing hosted Site is still v30.** Atlas Editorial Research · `research/hidden-cosmology-atlas-2026-10-13` · Draft PR #394 · [implementation and tests](https://github.com/georg-doc/kayfabizarro/commit/e4357589d61a32836da4283811bd36cf0fc37673). No corpus changes, new host, audience changes or merge.
+
+### Reading experiment
+
+From “1937 oder 1938?” stop 2, choose “Querlesen” and then “Entdecken”. Try “Bedeutet „Veröffentlichung“ hier dasselbe?”. The reader places a reference to a printed edition next to the use of the same word for publication of results or a later version of a study. The reader can inspect both passages, visit either stop, return or keep a question. A selected passage opens discovery directly. The search covers only the three included dossiers.
+
+- [Discovery module](discover.mjs) derives candidates at build time from uncommon shared terms and [nine configurable reading questions](signals.json). The [existing resolver](compare.mjs) verifies unique passages, tour targets and supporting references. Known editorial pairs, ambiguous text, missing support and same-topic matches are excluded. The current input yields 76 additional pairs across the three topic combinations. These are exploratory questions. None becomes an editorial, historical or causal edge.
+- Up to six suggestions at a time, with paging and direct text highlights. Source exclusions affect both sides. A local language model, when available, can prioritize up to three visible IDs after a click. Invalid or late responses cannot create or save links. The discovery index works without a model.
+- “Merken” stores approved IDs locally. “Mein Netz” groups saved edges by dossier, filters by topic and reopens the passages. Exact-edition JSON export and import move references between browsers. No storage means the collection is held only in the open window. Personal graph data is separate from editorial content and personal tours.
+- No added permanent reader control. See the [R5 implementation plan](IMMERSIVE_READER_R5.md) for the later UI changes and presenter interface. Neither the full UX overhaul nor the presenter is part of R4.
+
+### Verification and private recovery
+
+- 45/45 module tests, including 16 [discovery tests](discover.test.mjs). Run `node --test selection.test.mjs paths.test.mjs compare.test.mjs discover.test.mjs` with the sibling Atlas data. 106/106 Node checks of assembled HTML, with simulated DOM, history and optional local model. Includes all 152 new jump directions and returns, all 76 pairs reachable through the UI, missing evidence, selection, storage, import, state and delayed model rejection. All three R3 packs, model records and 13 authored comparisons matched the prior reader. No browser paint or real model verification. Local HTTP binding failed with EPERM. Optional game CLI unavailable.
+- The private Site branch `atlas/guided-reading-r1` is clean at `2a91bd841ef127459c51fe987be28eb2241ee312`. Only `dist/guided.html` changed over R3. DNS resolution blocked direct mirror refresh and Site Git transfer. Public GitHub work used the authenticated connector. Hosted version readback stayed at v30 `f2f7073c7f65d2308df72387813da0eb114a295d`.
+- **Atlas-Entdecken-R4.html**, **Atlas-R5-UX.md** and **Atlas-Site-R4.zip** are in the owner's Library. Verified the four-commit Git bundle, cumulative diff and regeneration against the five relevant v30 files. All five matched byte for byte both times, and both test suites passed again on the rebuilt reader. SHA-256 of the HTML is `d8a12e82996f7b7e1e8ff030888152fb28ef9d897da78aadbccbf699dc3fffc6`. No private runtime source is published here.
+
+**Next gate** · Reconcile the candidate on the existing private Site after Git transport recovers. Verify discovery, source selection, saved graph, mobile and keyboard return, and capture the R4 baseline for R5 at the three R3 routes below.
+
+---
+
 ## Cross-dossier reading R3 · 15 December 2026
 
 **Private candidate ready for browser QA. Hosted version remains v30.** Atlas owner branch `research/hidden-cosmology-atlas-2026-10-13` · Draft PR #394 · [implementation and tests](https://github.com/georg-doc/kayfabizarro/commit/b11518be64b07cdecc3b5618efe232e042774a2f). No deployment, merge, changes to access, central routing or modifications to the source corpus.
