@@ -1,3 +1,11 @@
+## Guided reading · 2026-12-15 · Research proposal
+
+[Integration design, sources, proof boundaries and implementation order](packages/guided-reading-r1/README.md). The existing reader displayed C03-CHAIN-05 and the separate INF18/19 records. Two 1937 page images inspected via a second access copy. The exact 1938 publication remains open. No source master or existing receipt edited. C03 validator passed for six chains, 16 sources, 18 claims, 14 relations and 28 endpoints. Influence reference checks covered 20 sources, 18 claims and eight relations. No new Site version or integrated UI claim. Existing owner and Draft PR #394 retained.
+
+Next step is a read-only round trip from JT3-C04 through the compared passages and back to the same sentence.
+
+---
+
 ## Influence / Discourse research return · 2026-11-17
 
 Bounded first research pass for The Invisible Handshake:38 source/findmittel rows in [influence-r07](packages/influence-r07/), including Hughes author/course claims, Desmet, independent empirical contrasts, Yurchak/Curtis/Overton, NLP/nudges/AI, and primary planning/execution distinctions. No full Hughes video corpus, full Desmetbook, Curtisfilm/timecodes, or exhaustive covert-operation network completed. Evidence, interpretation, conceptual connection and fictional mechanic kept separate.

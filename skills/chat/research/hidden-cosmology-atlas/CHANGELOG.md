@@ -1,3 +1,7 @@
+## 2026-12-15 · Guided reading proposal
+
+Added the [two-case reader integration plan](packages/guided-reading-r1/README.md), including existing-route checks, an edition comparison, version lineage, source withholding and fallback criteria. Research only. No reader, evidence record, publication or routing change.
+
 ## Influence / Discourse research return · 2026-11-17
 
 Bounded first research pass for The Invisible Handshake:38 source/findmittel rows in [influence-r07](packages/influence-r07/), including Hughes author/course claims, Desmet, independent empirical contrasts, Yurchak/Curtis/Overton, NLP/nudges/AI, and primary planning/execution distinctions. No full Hughes video corpus, full Desmetbook, Curtisfilm/timecodes, or exhaustive covert-operation network completed. Evidence, interpretation, conceptual connection and fictional mechanic kept separate.
