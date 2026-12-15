@@ -1,3 +1,7 @@
+## 2026-12-15 · Guided reading R8
+
+[Word timing and input state](packages/guided-reading-r1/voice-timing.mjs) · [Tests](packages/guided-reading-r1/voice-timing.test.mjs) · [Observed behavior](packages/guided-reading-r1/BROWSER_R8.md) · [Handoff](packages/guided-reading-r1/RETURN.md). Local speech failure returns to reading time. Audible output and dictation need a working device. Private candidate, no route change.
+
 ## 2026-12-15 · Guided reading R7
 
 [Text registration, region moves and image placement](packages/guided-reading-r1/source-lens.mjs) · [Tests](packages/guided-reading-r1/source-lens.test.mjs) · [Browser observations](packages/guided-reading-r1/BROWSER_R7.md) · [Handoff](packages/guided-reading-r1/RETURN.md). Existing reader only, private recovery verified, no release. Complete edition files still needed for the document-specific proof.

@@ -1,3 +1,7 @@
+## Guided reading R8 · 2026-12-15 · Speech and local questions
+
+[Owner return and recovery](packages/guided-reading-r1/RETURN.md) · [Checks and device limits](packages/guided-reading-r1/BROWSER_R8.md). Local question input, mic/send swap, speech cues and guarded fallback in the existing reader. Chrome supplied unusably short speech events. The tour continued correctly with reading time. Audible speech and physical dictation remain open. 163 reader and 90 module tests passed. Private local head `fbe823c63142f0d1164937a76135e9760576d578`. Private v30 unchanged. No promotion.
+
 ## Guided reading R7 · 2026-12-15 · Original documents
 
 [Owner return and recovery](packages/guided-reading-r1/RETURN.md) · [Chrome and automated checks](packages/guided-reading-r1/BROWSER_R7.md). The existing viewer now pairs a registered original sheet and a readable Atlas article. The four-part edition comparison uses verified excerpts. A locally stored image and pin survived a fresh reader. 143 reader and 79 module checks passed. Private local head `37a15e14080094c99a8ce8b6843b3673f665a2cf`. Private host still v30. Complete edition-file verification and Site transport remain open. No routing change or promotion.
