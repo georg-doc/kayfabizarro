@@ -1,3 +1,9 @@
+## Guided reading R1 · 2026-12-15 · Private candidate, publication pending
+
+[Implementation, checks and recovery](packages/guided-reading-r1/RETURN.md). Two Atlas cases, four paths, source withholding and draft export. Adapter and host entry checkpoint `f3a36c857973e28d9593ecd1011123570378b163`. 10/10 public checks and 25/25 private Node checks. No browser verification. Site Git DNS failed and v30 remains unchanged. Next step is to verify the two round trips and publish the retained private candidate to the existing audience.
+
+---
+
 ## Guided reading · 2026-12-15 · Research proposal
 
 [Integration design, sources, proof boundaries and implementation order](packages/guided-reading-r1/README.md). The existing reader displayed C03-CHAIN-05 and the separate INF18/19 records. Two 1937 page images inspected via a second access copy. The exact 1938 publication remains open. No source master or existing receipt edited. C03 validator passed for six chains, 16 sources, 18 claims, 14 relations and 28 endpoints. Influence reference checks covered 20 sources, 18 claims and eight relations. No new Site version or integrated UI claim. Existing owner and Draft PR #394 retained.

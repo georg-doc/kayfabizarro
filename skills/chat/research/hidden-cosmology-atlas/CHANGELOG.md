@@ -1,3 +1,7 @@
+## 2026-12-15 · Atlas guided reading R1
+
+[Two-case adapter, entry handler and test evidence](packages/guided-reading-r1/RETURN.md). Private candidate retained after Site Git transport failure. No evidence changes or deployment.
+
 ## 2026-12-15 · Guided reading proposal
 
 Added the [two-case reader integration plan](packages/guided-reading-r1/README.md), including existing-route checks, an edition comparison, version lineage, source withholding and fallback criteria. Research only. No reader, evidence record, publication or routing change.
