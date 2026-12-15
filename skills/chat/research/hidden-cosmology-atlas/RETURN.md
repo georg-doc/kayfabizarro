@@ -1,3 +1,7 @@
+## Guided reading R6 · 2026-12-15 · Spatial tour
+
+[Owner return and recovery](packages/guided-reading-r1/RETURN.md) · [Chrome and automated checks](packages/guided-reading-r1/BROWSER_R6.md). The private candidate restores perspective and within-panel detail, image comparison and portable review state. 137 + 69 automated tests passed and were repeated after recovery. Keep reading time active. Device speech remains experimental. Private host still at version 30. Next proof uses original page layers and exact return. Existing project and access unchanged.
+
 ## Guided reading R5.1 · 2026-12-15 · Chrome verification
 
 [Return and recovery](packages/guided-reading-r1/RETURN.md) · [Measured browser results](packages/guided-reading-r1/BROWSER_R51.md) · [Reader module](https://github.com/georg-doc/kayfabizarro/commit/36c61d483c4e45cb41e36ed6e444dab0a390b826). The private candidate fixes overflow in the overview, mobile document drift and the hidden resume action. Chrome checks passed for 162 labels in 18 layouts. The two test groups passed 119/119 and 61/61, repeated after recovery. Private Site remains at version 30 because the Site Git host did not resolve. Next step is to reconcile the existing private source and upload in a network-enabled Site workspace. Canonical routing and access are unchanged.

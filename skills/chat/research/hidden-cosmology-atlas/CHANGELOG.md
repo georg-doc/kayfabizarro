@@ -1,3 +1,7 @@
+## 2026-12-15 · Guided reading R6
+
+[Spatial direction](packages/guided-reading-r1/direction.mjs), [tests](packages/guided-reading-r1/direction.test.mjs), [browser evidence](packages/guided-reading-r1/BROWSER_R6.md) and [private recovery status](packages/guided-reading-r1/RETURN.md). Existing routes unchanged. Reading-time mode verified on the private comparison, device speech pending. No new host or publication.
+
 ## 2026-12-15 · Guided reading R5.1
 
 [Browser verification](packages/guided-reading-r1/BROWSER_R51.md) · [Recovery](packages/guided-reading-r1/RETURN.md). Measured card titles, active location, aligned question/source context, fixed keyboard and scroll boundaries, and a visible resume action. Private reader tested in Chrome with twelve captures. Hosted transfer still pending DNS resolution. No public release.
