@@ -1,6 +1,6 @@
 // Contextual reading. The host retains its actual cards, disclosures, search and focus.
 (() => {
-  const cases = {edition:'Ausgaben vergleichen', salvi:'Studie prüfen'};
+  const cases = {edition:'Ausgaben vergleichen', salvi:'Studie prüfen', nudge:'Einwände prüfen'};
   const root = document.documentElement;
   let active;
   const useCase = () => new URL(location.href).searchParams.get('guide');
