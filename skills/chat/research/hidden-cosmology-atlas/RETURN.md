@@ -1,3 +1,9 @@
+## Guided reading R5 · 2026-12-15 · Immersive reader
+
+[Return, evidence and recovery](packages/guided-reading-r1/RETURN.md) · [Reader module and tests](https://github.com/georg-doc/kayfabizarro/commit/b3045c6031d93ecf02b47048fb4f4de2bfbc878b). Compact controls, measured framing, named chapters, selection-based questions and private notes. 118 simulated reader tests and 57 module tests passed twice. Browser verification remains open. Private Site still v30 after Site Git DNS failure. The presenter is a later integration.
+
+---
+
 ## Guided reading R4 · 2026-12-15 · Discovery and personal links
 
 [Return and recovery](packages/guided-reading-r1/RETURN.md) · [Code and tests](https://github.com/georg-doc/kayfabizarro/commit/e4357589d61a32836da4283811bd36cf0fc37673) · [R5 plan](packages/guided-reading-r1/IMMERSIVE_READER_R5.md). Three reader dossiers yield 76 new exploratory questions alongside the 13 curated comparisons. Personal links, export and import are local. 106 reader and 45 module checks passed, including a repeat after restoration. Private Site remains at v30 after Git DNS failure. Next step is browser verification of the private candidate.

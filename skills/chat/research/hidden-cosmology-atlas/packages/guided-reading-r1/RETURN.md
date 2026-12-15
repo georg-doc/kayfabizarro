@@ -1,3 +1,25 @@
+## Immersive reader R5 · 15 December 2026
+
+**Private implementation candidate. Browser acceptance and Site transfer pending.** Existing Atlas Editorial Research owner · `research/hidden-cosmology-atlas-2026-10-13` · Draft PR #394 · [public module and tests](https://github.com/georg-doc/kayfabizarro/commit/b3045c6031d93ecf02b47048fb4f4de2bfbc878b). The [R5 plan](IMMERSIVE_READER_R5.md) is the acceptance reference. Existing access, source corpus and central routing are unchanged.
+
+### Reading experience
+
+- The private build replaces the permanent header, deck and numbered row with contextual controls. The original controller supplies the camera, play state, read clock and stop navigation. Playback hides controls after about three seconds of inactivity. Pointer, touch or focus reveals them. The minimap is opt-in while exploring. Chapter names, reading paths and transcripts share a sheet. The presentation includes light and dark styling, type size, optional paragraph focus, captions and reading speed.
+- [Focus geometry](focus.mjs) uses available width, height, measured overlays and a scrollable anchor-aware fallback. [Icons](glyphs.mjs) are embedded vectors. Active status is derived from the reader. A held cursor can be recovered after asking a question, previewing a route or crossing dossiers. Selection allows a note, a question or discovery. Annotation storage is scoped to the current packet fingerprint and unambiguous text anchors.
+- Try “Das spätere Transkript” in the edition tour. Select the phrase about publication in 1938, open the question control and resume. Check the original source and the second version of the tour. Test the table on the nudging dossier in portrait and landscape.
+- Answers shown by the offline search are source passages. A compatible on-device model may rank known stops on explicit request. Free-form model answers and voice playback are not connected. No provider changes. The optional presenter remains deferred until the actual module is supplied.
+
+### Verification and recovery
+
+- 118/118 reader tests using a simulated DOM and controlled clocks. 57/57 module tests, including 12 geometry, mode, cursor, note and icon checks. Run `node --test *.test.mjs` in this package with sibling Atlas data. All 175 checks passed again on the rebuilt recovery candidate. The three prior content packs, source records, 13 authored comparisons, 76 discovery pairs and graph key matched the R4 build.
+- The [browser suite](browser-qa.mjs) is syntax-checked only. It is prepared for a private HTTP preview with Playwright, including widths 1440, 1280, 390 and landscape 844. Local HTTP binding returned EPERM. An installed isolated Chromium test process exited at launch. No actual screenshots, measured visible-area percentages, verified contrast, live model results or visual pass. The optional game CLI was unavailable.
+- The private Site checkout is clean on `atlas/guided-reading-r1` at `343e991483e798b75a555019f487b3ef0f954481`. Only `dist/guided.html` changed over R4. Git DNS failed for the central mirror and Site transfer. The authenticated GitHub connector succeeded. Site version readback stayed at v30 `f2f7073c7f65d2308df72387813da0eb114a295d`. No second Site or promotion.
+- The owner's Library contains **Atlas-Fokus-R5.html** and **Atlas-Site-R5.zip**. The private archive includes the five-commit bundle, cumulative diff, patch series, source, R4 baseline, tests and instructions. Bundle verified. All five affected files matched the candidate byte for byte both after patching the relevant v30 base files and after regenerating. Standalone SHA-256 `103e392b13fdc2f64b835defb09168e1605e23a7fd30eeaaeec7d0aa3bf4a675`.
+
+**Next gate** · Run the browser suite in an enabled environment against the existing private preview, inspect visual frames, real touch and keyboard behavior, and reconcile with the private Site before transfer. Verify each of the three established R3 entry routes against the actual hosted revision.
+
+---
+
 ## Discovery R4 · 15 December 2026
 
 **Private reader candidate. The existing hosted Site is still v30.** Atlas Editorial Research · `research/hidden-cosmology-atlas-2026-10-13` · Draft PR #394 · [implementation and tests](https://github.com/georg-doc/kayfabizarro/commit/e4357589d61a32836da4283811bd36cf0fc37673). No corpus changes, new host, audience changes or merge.
