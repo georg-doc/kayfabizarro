@@ -1,3 +1,9 @@
+## Guided reading R3 · 2026-12-15 · Cross-dossier exploration
+
+[Return and recovery](packages/guided-reading-r1/RETURN.md) · [Code and tests](https://github.com/georg-doc/kayfabizarro/commit/b11518be64b07cdecc3b5618efe232e042774a2f). Three dossiers, 11 cross-topic comparisons and two within the nudging dossier. Nested return, source selection and two-sided local drafts. All 29 module and 93 simulated reader checks passed, also after restoration. Site remains v30 after Site Git DNS failure. Next step is browser QA in the existing private Site workflow.
+
+---
+
 ## Guided reading R2 · 2026-12-15 · Personal paths
 
 [Recovery and checks](packages/guided-reading-r1/RETURN.md). Two Atlas cases, six authored questions, editable preview and scoped personal revisions. GitHub implementation `1d7864916f73cf185f2556ede21027f508a0bd2d`. 45 private Node checks and ten path checks passed. Model responses simulated. Private candidate retained after Site Git DNS failure. Next step is browser verification and transfer to the unchanged Site audience.

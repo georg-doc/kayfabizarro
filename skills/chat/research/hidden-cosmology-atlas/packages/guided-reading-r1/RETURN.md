@@ -1,3 +1,25 @@
+## Cross-dossier reading R3 · 15 December 2026
+
+**Private candidate ready for browser QA. Hosted version remains v30.** Atlas owner branch `research/hidden-cosmology-atlas-2026-10-13` · Draft PR #394 · [implementation and tests](https://github.com/georg-doc/kayfabizarro/commit/b11518be64b07cdecc3b5618efe232e042774a2f). No deployment, merge, changes to access, central routing or modifications to the source corpus.
+
+### What to try
+
+At stop 2 in “1937 oder 1938?” choose “Querlesen”. “Wann darf ich eine Zahl ersetzen?” contrasts a disputed publication date with an explicit correction to a published estimate. “Hier weiterlesen” opens the marked sentence of “Wirkt ein Nudge?”. From there, inspect the methodological dispute or compare the field result to the AI debate experiment in “81 Prozent wovon?”. Return once per jump with “Zurück” or Escape. “Atlas” closes the embedded reader at its original host entry.
+
+- Three dossiers, 27 panels, six paths, 44 authored stops, nine personal path suggestions. Eleven editorial comparisons across the three topic pairs plus two comparisons within the nudging dossier. Each one works in both directions. Local filters suppress the conclusion where evidence is excluded. A draft can carry both passages, links, excluded references and a follow-up question. No automated submissions or inference of historical links. Manual dossier selection starts a new journey. Session return state is separate from the existing personal path storage.
+- [Comparison data](comparisons.json) and [resolver](compare.mjs) require an unambiguous passage, registered support and a valid target on an existing tour. [New dossier](nudge.md), [reference adapter](nudges.mjs) and [presets](nudge-presets.json) project INF13–17, including the [published correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC9171817/), [reanalysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9351501/), [response](https://pmc.ncbi.nlm.nih.gov/articles/PMC9351449/), [later synthesis](https://onlinelibrary.wiley.com/doi/abs/10.1002/bdm.70053) and [field results](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA18709). Comparisons quote the Atlas panels. Primary records are linked separately.
+- [Entry handler](atlas-guides.js) adds a third launch point. The private Site build updates `dist/atlas-guides.js`, `dist/guided.html` and `dist/influence.html` over R2. Existing fingerprints for both earlier dossiers were rechecked against R2. The private engine remains in its original project.
+
+### Checks and recovery
+
+- 29/29 module tests in the package including [nine cross-reading checks](compare.test.mjs). Run `node --test selection.test.mjs paths.test.mjs compare.test.mjs` with the sibling Atlas data packages. The built reader passed 93/93 Node tests with a simulated DOM, history and optional model responses. These include all 26 directions, exact target text and return position, a two-hop excursion, exclusions, personal routes, draft export, host identity and compact view state. HTTP binding failed locally. No real browser layout, camera or live model test. The optional game CLI was unavailable.
+- Existing private Site checkout branch `atlas/guided-reading-r1` is clean at `ca014bf861fa6023a184f5456f651fbfa082ee0f`. DNS resolution failed for the Site Git endpoint during upload. Version list read back v30 at `f2f7073c7f65d2308df72387813da0eb114a295d`. Do not deploy the partial public site/ copy.
+- **Atlas-Querlesen-R3.html** is the standalone reader. **Atlas-Site-R3.zip** contains the three-commit recovery bundle, cumulative diff, patch series, source, checks and runbook. Both private files were saved to the owner's Library. Verified the bundle and restored the five affected files against v30. All five matched after patching and after regeneration. Both suites passed again on the restored build. SHA-256 of the reader is `2f9a129f31cb2702c18ae73b472dae6f165bd12ce8d695058da99897494c14a4`.
+
+**Next gate** · Reconcile the candidate with the existing private Site after Git transport recovers. Check “Querlesen”, forward and return focus, scroll and source filters at 390 and 1440 px. Use the original audience and verify the actual hosted revision through `/?guide=edition#chain/C03-CHAIN-05`, `/influence.html?guide=salvi` and `/influence.html?guide=nudge`.
+
+---
+
 ## Personal reading paths R2 · 15 December 2026
 
 **Private candidate retained. Existing Site still at v30.** No new model provider service, new Site or corpus change. Public implementation and tests [1d78649](https://github.com/georg-doc/kayfabizarro/commit/1d7864916f73cf185f2556ede21027f508a0bd2d) in Draft PR #394. The previous R1 handoff below remains the basis for restoration.

@@ -1,3 +1,7 @@
+## 2026-12-15 · Guided reading R3
+
+[Querlesen and private recovery](packages/guided-reading-r1/RETURN.md) add reversible comparisons, direct text anchors, the INF13–17 dossier and a third entry point. References are projected from existing data. The hosted version and access are unchanged.
+
 ## 2026-12-15 · Guided reading R2
 
 [Path proposal, preview, discard and personal revisions](packages/guided-reading-r1/RETURN.md). Local optional model selects only eligible references. No new hosted revision, corpus write or routing change.
