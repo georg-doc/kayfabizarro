@@ -1,3 +1,7 @@
+## 2026-12-15 · Guided reading R7
+
+[Text registration, region moves and image placement](packages/guided-reading-r1/source-lens.mjs) · [Tests](packages/guided-reading-r1/source-lens.test.mjs) · [Browser observations](packages/guided-reading-r1/BROWSER_R7.md) · [Handoff](packages/guided-reading-r1/RETURN.md). Existing reader only, private recovery verified, no release. Complete edition files still needed for the document-specific proof.
+
 ## 2026-12-15 · Guided reading R6
 
 [Spatial direction](packages/guided-reading-r1/direction.mjs), [tests](packages/guided-reading-r1/direction.test.mjs), [browser evidence](packages/guided-reading-r1/BROWSER_R6.md) and [private recovery status](packages/guided-reading-r1/RETURN.md). Existing routes unchanged. Reading-time mode verified on the private comparison, device speech pending. No new host or publication.

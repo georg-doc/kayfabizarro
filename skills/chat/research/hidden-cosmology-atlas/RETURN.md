@@ -1,3 +1,7 @@
+## Guided reading R7 · 2026-12-15 · Original documents
+
+[Owner return and recovery](packages/guided-reading-r1/RETURN.md) · [Chrome and automated checks](packages/guided-reading-r1/BROWSER_R7.md). The existing viewer now pairs a registered original sheet and a readable Atlas article. The four-part edition comparison uses verified excerpts. A locally stored image and pin survived a fresh reader. 143 reader and 79 module checks passed. Private local head `37a15e14080094c99a8ce8b6843b3673f665a2cf`. Private host still v30. Complete edition-file verification and Site transport remain open. No routing change or promotion.
+
 ## Guided reading R6 · 2026-12-15 · Spatial tour
 
 [Owner return and recovery](packages/guided-reading-r1/RETURN.md) · [Chrome and automated checks](packages/guided-reading-r1/BROWSER_R6.md). The private candidate restores perspective and within-panel detail, image comparison and portable review state. 137 + 69 automated tests passed and were repeated after recovery. Keep reading time active. Device speech remains experimental. Private host still at version 30. Next proof uses original page layers and exact return. Existing project and access unchanged.
