@@ -1,3 +1,7 @@
+## 16.12.2026 · Dr. Cyclops · Nach Feierabend R2
+
+[Private apartment prototype and WSB notes](https://github.com/georg-doc/dr-cyclops-character-kit/tree/ca29e5deaaeccf4df39bd72b8763d81c0462900b/references/Cyclops%20v2/Feierabend-R2) · [Character Kit PR #2](https://github.com/georg-doc/dr-cyclops-character-kit/pull/2). Autonomous routines, egg companion, chair and lab. Existing A3 locomotion retained. Offline review only.
+
 ## 16.12.2026 · Dr. Cyclops · Iso A3
 
 [Eight-way walk and idle](https://github.com/georg-doc/dr-cyclops-character-kit/tree/272e65937caf7a2552bf9e596e1c96de8d172f4b/references/Cyclops%20v2/Iso-A3) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7778774910) · [Presenter](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7778776770). Added N, E, S and W. A2.1 diagonals retained. Cardinal views ready for review, no runtime change.
