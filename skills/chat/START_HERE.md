@@ -1,3 +1,7 @@
+## 16.12.2026 · Dr. Cyclops · V-4085 · R2 approved
+
+[Private R2 index](https://github.com/georg-doc/dr-cyclops-character-kit/tree/bf6a11642ad684b156a6933c75974757133391bb/references/Cyclops%20v2/R2) · [Cyclops](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7773666741) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7773667842). 16 sheets and 64 transparent poses. Use sheet 39 for HANG hands, resolving the R1 note below. Book angle in 28 pose 04 deferred. No runtime change.
+
 ## 16.12.2026 · Dr. Cyclops · V-4085 · Design R1
 
 [Private Character Kit PR #2](https://github.com/georg-doc/dr-cyclops-character-kit/pull/2) · [Presenter / WSB](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7772873768) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7772874480). Georg approved 20 reference boards. Correct both hands in HANG on board 20 before animation. No runtime or Stage change.
