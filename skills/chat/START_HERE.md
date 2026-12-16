@@ -1,3 +1,7 @@
+## 16.12.2026 · Dr. Cyclops · V-4085 · R3
+
+[Private R3 index](https://github.com/georg-doc/dr-cyclops-character-kit/tree/f579e59f928efde24dcd56cf5caeccd9c2de1a99/references/Cyclops%20v2/R3) · [Cyclops](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7775233349) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7775234317). Georg approved archival of 24 scenes and 96 poses. Use Reading_Fix for 28/04. Correct the extra hand in 41/03 before animation. No runtime change.
+
 ## 16.12.2026 · Dr. Cyclops · V-4085 · R2 approved
 
 [Private R2 index](https://github.com/georg-doc/dr-cyclops-character-kit/tree/bf6a11642ad684b156a6933c75974757133391bb/references/Cyclops%20v2/R2) · [Cyclops](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7773666741) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7773667842). 16 sheets and 64 transparent poses. Use sheet 39 for HANG hands, resolving the R1 note below. Book angle in 28 pose 04 deferred. No runtime change.
