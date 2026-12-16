@@ -1,3 +1,7 @@
+## 16.12.2026 · Dr. Cyclops · Iso A3
+
+[Eight-way walk and idle](https://github.com/georg-doc/dr-cyclops-character-kit/tree/272e65937caf7a2552bf9e596e1c96de8d172f4b/references/Cyclops%20v2/Iso-A3) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7778774910) · [Presenter](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7778776770). Added N, E, S and W. A2.1 diagonals retained. Cardinal views ready for review, no runtime change.
+
 ## 16.12.2026 · Dr. Cyclops · V-4107 · Iso A2.1 PASS
 
 [Private return](https://github.com/georg-doc/dr-cyclops-character-kit/blob/28652919156ab921063f61169479c444b1876aa3/references/Cyclops%20v2/Iso-A2.1/RETURN.md) · [WSB](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/211#issuecomment-7778249286) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7778249990) · [Presenter](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7778251986). Georg approved 36 iso sprites. WSB to compare weight corrections in the source rig at Walking 74%. Render correction only. No runtime change.
