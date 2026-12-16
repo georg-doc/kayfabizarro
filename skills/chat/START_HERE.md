@@ -1,3 +1,7 @@
+## 16.12.2026 · Dr. Cyclops · V-4085 · Design R1
+
+[Private Character Kit PR #2](https://github.com/georg-doc/dr-cyclops-character-kit/pull/2) · [Presenter / WSB](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7772873768) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7772874480). Georg approved 20 reference boards. Correct both hands in HANG on board 20 before animation. No runtime or Stage change.
+
 ## 15.12.2026 · WS0 / WSB · Dr. Cyclops Eye Parts R1
 
 [Private references and handoff (Draft PR #211)](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/211) · [WS0 intake](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7747311861). Georg requested exact source persistence and Blender/Meshy MCP routing. Existing WSB figure and EyeRig owners retained; reference assets are private, no game runtime or Stage/Live change. Next: one comparison of the existing eye/lid rig against the approved expression references before model changes.
