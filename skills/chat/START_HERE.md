@@ -1,3 +1,7 @@
+## 16.12.2026 · Dr. Cyclops · V-4107 · Iso A2.1 PASS
+
+[Private return](https://github.com/georg-doc/dr-cyclops-character-kit/blob/28652919156ab921063f61169479c444b1876aa3/references/Cyclops%20v2/Iso-A2.1/RETURN.md) · [WSB](https://github.com/georg-doc/KFB-Stunt-Car-Race/pull/211#issuecomment-7778249286) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7778249990) · [Presenter](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7778251986). Georg approved 36 iso sprites. WSB to compare weight corrections in the source rig at Walking 74%. Render correction only. No runtime change.
+
 ## 16.12.2026 · Dr. Cyclops · V-4085 · R3
 
 [Private R3 index](https://github.com/georg-doc/dr-cyclops-character-kit/tree/f579e59f928efde24dcd56cf5caeccd9c2de1a99/references/Cyclops%20v2/R3) · [Cyclops](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7775233349) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7775234317). Georg approved archival of 24 scenes and 96 poses. Use Reading_Fix for 28/04. Correct the extra hand in 41/03 before animation. No runtime change.
