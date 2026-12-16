@@ -1,3 +1,17 @@
+## R8 · 16.12.2026 · WSA Atlas übergibt an Fable 5.2 auf WS1
+
+[ATLAS_UEBERGABE_FABLE.md](ATLAS_UEBERGABE_FABLE.md) · [Privater Prüfstand](https://github.com/georg-doc/interactive-explainer/tree/e0a9ed89fe60b98d06b51be06b43aa911d76a248/atlas-r7) · [Draft #394](https://github.com/georg-doc/kayfabizarro/pull/394) · [Chrome-Belege R7](packages/guided-reading-r1/BROWSER_R7.md)
+
+**Maßgeblich ist R7.** Der Auftrag vom 16.12. löst die Planung zur Sprachregie vom 15.12. ab. Fable übernimmt ab 17.12. um 01:00 Uhr MEZ den gemeinsamen Reader für DocCheck/CME und anschließend das Game-Wiki. In dieser Runde blieben Laufzeit, Wiki und Hosting v30 unverändert. Kein Presenter und keine Freigabe oder Veröffentlichung.
+
+- **Sicherung.** `georg-doc/interactive-explainer` · `weiter/atlas-r7` · `e0a9ed89fe60b98d06b51be06b43aa911d76a248`. Kein PR oder Merge im privaten Repo. `atlas-r7/` enthält 121 Dateien mit Quellmodulen, Medien, fertigem Reader, Tests und Historie. `docs/UEBERGABE.md` zeigt darauf. Alle 122 Dateien am Remote-Stand verifiziert. R7 lässt sich ohne Chat-Anhang bauen.
+- **R7.** Der erneute Build aus 0.6.1 und dem Atlas-Quellstand stimmt mit dem Original überein. 143 Reader- und 79 Modultests bestanden. Beim Wanderhaus kamen 11 Prüfungen mit den beiden Originaltexten von Studio hinzu. Der Weg vom Inventar nach D2 und zurück erhielt Stopp, Textanker, Scrollposition, Lesezeit und Entwurf. Die Rückkehr bleibt pausiert. Die Zuordnung ist kuratiert. Reale Wortposition und Wiki-Rechte bleiben offen.
+- **Git.** Die GitHub-API bestätigt den privaten Branch. `git bundle verify` und `git ls-remote` am von GitHub zurückgelesenen Bundle bestätigen `atlas/guided-reading-r1` bei `37a15e14080094c99a8ce8b6843b3673f665a2cf`. Das ist der historische Site-Ref im Bundle. Der direkte GitHub-Aufruf scheiterte mit `Could not resolve host: github.com`. Beide GitHub-Refs auf WS1 direkt nachprüfen.
+- **Nächster Schritt.** An einer freigegebenen mehrseitigen CME-PDF bei 390 und 1440 Pixeln Leserposition, Beleg und Rückweg messen. Der frühere Sprachversuch ist separat archiviert. Geräteprüfung von Stimme und Mikrofon steht aus.
+
+<details>
+<summary>Frühere Rückgaben bis 15.12.2026</summary>
+
 ## Guided reading R8 · 2026-12-15 · Speech and local questions
 
 [Owner return and recovery](packages/guided-reading-r1/RETURN.md) · [Checks and device limits](packages/guided-reading-r1/BROWSER_R8.md). Local question input, mic/send swap, speech cues and guarded fallback in the existing reader. Chrome supplied unusably short speech events. The tour continued correctly with reading time. Audible speech and physical dictation remain open. 163 reader and 90 module tests passed. Private local head `fbe823c63142f0d1164937a76135e9760576d578`. Private v30 unchanged. No promotion.
@@ -848,3 +862,11 @@ Dritte Vergleichsmatrix: sechs Achsen, vier Autoren; drei separate Karten ergän
 Inhalt `a7fe4ef850c3175d7dec56982efde5f8798283c0`; 23 geänderte Dateien exakt zurückgelesen und Remote-Head bestätigt. Bestehende private Site erfolgreich publiziert: `appgdep_6af65bdb0c7c8191902fee6f23f9de1b`, Site-Quelle `bc51217b4334be7f1478013b0d6ed9c4c21d0dca`. [Vergleich öffnen](https://kfb-research-atlas.frizzlebob.chatgpt.site/vallee.html#symbole-kontrolle).
 
 Prüfung: sechs Tabellenzeilen im lokalen Browser, Bramley-Quellenlink öffnet Register mit Editions-/Seitenfundstelle und Rückweg. Interne Anker und Quellenzuordnungen auflösbar; veraltete Zählung auf 58 korrigiert. Live-Host nicht authentifiziert visuell geprüft; Publikation durch Sites bestätigt. Nächster Gate: Georgs inhaltliche Sichtung, keine automatische Einzelfallvertiefung.
+
+</details>
+
+## Aufgeräumt · 16.12.2026
+
+Acht nachweislich reproduzierbare Vorschau- und Testverzeichnisse sowie neun lokale ZIP-Exportkopien entfernt. Die Dateien in der Library, Quellstände, Git-Arbeitskopien und ein abweichender Entwurf blieben erhalten. Die entfernten Dateien belegten 0,089 GB. Während der Bereinigung stieg der freie Plattenplatz laut `df` um **0,082 GB** auf 17,82 GB. Das ist eine Momentaufnahme bei laufendem Betrieb.
+
+**Modell-Vorschlag** · Fable 5.2 auf WS1 für die Übernahme des Readers und den ersten CME-Gerätetest.

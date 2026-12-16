@@ -1,3 +1,19 @@
+## R8 · 16.12.2026 · WSA Atlas übergibt an Fable 5.2 auf WS1
+
+[ATLAS_UEBERGABE_FABLE.md](../../ATLAS_UEBERGABE_FABLE.md) · [Privater Prüfstand](https://github.com/georg-doc/interactive-explainer/tree/e0a9ed89fe60b98d06b51be06b43aa911d76a248/atlas-r7) · [Draft #394](https://github.com/georg-doc/kayfabizarro/pull/394) · [Chrome-Belege R7](BROWSER_R7.md)
+
+**Maßgeblich ist R7.** Der Auftrag vom 16.12. löst die Planung zur Sprachregie vom 15.12. ab. Fable übernimmt ab 17.12. um 01:00 Uhr MEZ den gemeinsamen Reader für DocCheck/CME und anschließend das Game-Wiki. In dieser Runde blieben Laufzeit, Wiki und Hosting v30 unverändert. Kein Presenter und keine Freigabe oder Veröffentlichung.
+
+- **Sicherung.** `georg-doc/interactive-explainer` · `weiter/atlas-r7` · `e0a9ed89fe60b98d06b51be06b43aa911d76a248`. Kein PR oder Merge im privaten Repo. `atlas-r7/` enthält 121 Dateien mit Quellmodulen, Medien, fertigem Reader, Tests und Historie. `docs/UEBERGABE.md` zeigt darauf. Alle 122 Dateien am Remote-Stand verifiziert. R7 lässt sich ohne Chat-Anhang bauen.
+- **R7.** Der erneute Build aus 0.6.1 und dem Atlas-Quellstand stimmt mit dem Original überein. 143 Reader- und 79 Modultests bestanden. Beim Wanderhaus kamen 11 Prüfungen mit den beiden Originaltexten von Studio hinzu. Der Weg vom Inventar nach D2 und zurück erhielt Stopp, Textanker, Scrollposition, Lesezeit und Entwurf. Die Rückkehr bleibt pausiert. Die Zuordnung ist kuratiert. Reale Wortposition und Wiki-Rechte bleiben offen.
+- **Git.** Die GitHub-API bestätigt den privaten Branch. `git bundle verify` und `git ls-remote` am von GitHub zurückgelesenen Bundle bestätigen `atlas/guided-reading-r1` bei `37a15e14080094c99a8ce8b6843b3673f665a2cf`. Das ist der historische Site-Ref im Bundle. Der direkte GitHub-Aufruf scheiterte mit `Could not resolve host: github.com`. Beide GitHub-Refs auf WS1 direkt nachprüfen.
+- **Nächster Schritt.** An einer freigegebenen mehrseitigen CME-PDF bei 390 und 1440 Pixeln Leserposition, Beleg und Rückweg messen. Der frühere Sprachversuch ist separat archiviert. Geräteprüfung von Stimme und Mikrofon steht aus.
+
+**Wiederanlauf.** Die neun historischen Site-Commits basieren auf v30 `f2f7073c7f65d2308df72387813da0eb114a295d`. Der R7-Reader hat SHA-256 `e8bf121bb013d371fa618c704bc3fd39a7ce882877898b0a655edbb4d296f1a5`. Der bestehende Sprachversuch `fbe823c63142f0d1164937a76135e9760576d578` liegt separat in `history/pre-handoff.bundle`. Sein Mikrofon-/Senden-Wechsel bleibt eine Referenz für WS1. [Pilot mit Studio](https://github.com/georg-doc/interactive-explainer/blob/e0a9ed89fe60b98d06b51be06b43aa911d76a248/atlas-r7/wanderhaus.test.mjs).
+
+<details>
+<summary>Frühere Rückgaben bis 15.12.2026</summary>
+
 ## Reader R8 · Speech and local questions · 15 December 2026
 
 **Private candidate. Audible device validation remains open.** Full donor parity remains the objective. Same owner on `research/hidden-cosmology-atlas-2026-10-13`, [draft 394](https://github.com/georg-doc/kayfabizarro/pull/394). [Neutral helpers](https://github.com/georg-doc/kayfabizarro/commit/1a8faffc2621d2f492dd3dadc48df9d73e77802a) · [Test and evidence commit](https://github.com/georg-doc/kayfabizarro/commit/8bde347b87e805c259681a6851e201d1e583738f) · [Observed behavior and limits](BROWSER_R8.md).
@@ -156,3 +172,11 @@ The complete previous Site source is v30, `f2f7073c7f65d2308df72387813da0eb114a2
 Private recovery packet **Atlas-Site-R1.zip** contains a one-commit bundle, alternative patch, build sources, tests and a runbook. The independent reading file is **Atlas-Lesemodus.html**. No private source is attached to this public branch.
 
 **Next gate:** a Sites-capable run with working Git transport should restore the candidate onto the current complete Site, check both return paths at 390 and 1440 pixels, publish to the unchanged audience and verify the edition and study entries in the authenticated Site. Candidate paths are `/?guide=edition#chain/C03-CHAIN-05` and `/influence.html?guide=salvi`. Do not present them as hosted until verified.
+
+</details>
+
+## Aufgeräumt · 16.12.2026
+
+Acht nachweislich reproduzierbare Vorschau- und Testverzeichnisse sowie neun lokale ZIP-Exportkopien entfernt. Die Dateien in der Library, Quellstände, Git-Arbeitskopien und ein abweichender Entwurf blieben erhalten. Die entfernten Dateien belegten 0,089 GB. Während der Bereinigung stieg der freie Plattenplatz laut `df` um **0,082 GB** auf 17,82 GB. Das ist eine Momentaufnahme bei laufendem Betrieb.
+
+**Modell-Vorschlag** · Fable 5.2 auf WS1 für die Übernahme des Readers und den ersten CME-Gerätetest.
