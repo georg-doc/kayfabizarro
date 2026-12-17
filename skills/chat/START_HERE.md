@@ -1,3 +1,7 @@
+## 17.12.2026 · Dr. Cyclops · Nach Feierabend R2 handoff
+
+[Private return and source](https://github.com/georg-doc/dr-cyclops-character-kit/blob/1914636d7828e3e996408f9dfe35c7179772616e/references/Cyclops%20v2/Feierabend-R2/RETURN.md) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7792565071) · [WSA Cyclops](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7792566184). R1/R2, room and companion assets, rebuild and Chromium evidence. A3 retained. Offline only.
+
 ## 16.12.2026 · Dr. Cyclops · Nach Feierabend R2
 
 [Private apartment prototype and WSB notes](https://github.com/georg-doc/dr-cyclops-character-kit/tree/ca29e5deaaeccf4df39bd72b8763d81c0462900b/references/Cyclops%20v2/Feierabend-R2) · [Character Kit PR #2](https://github.com/georg-doc/dr-cyclops-character-kit/pull/2). Autonomous routines, egg companion, chair and lab. Existing A3 locomotion retained. Offline review only.
