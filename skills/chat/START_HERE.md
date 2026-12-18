@@ -1,3 +1,6 @@
+## 18.12.2026 · [ToolBox – Storytold, FigCraft und Lyria](https://github.com/georg-doc/kayfabizarro/tree/main/tools/KFB-ToolBox/storytold-r1)
+19 kommentierte Einträge, lokaler Pitch-Helfer, 12/12 Node-Prüfungen mit synthetischen Daten. [Return und nächster Versuch](https://github.com/georg-doc/kayfabizarro/tree/main/tools/KFB-ToolBox/storytold-r1/RETURN.md). Recherche, keine Runtime- oder Produktfreigabe.
+
 ## 17.12.2026 · Dr. Cyclops · Nach Feierabend R2 handoff
 
 [Private return and source](https://github.com/georg-doc/dr-cyclops-character-kit/blob/1914636d7828e3e996408f9dfe35c7179772616e/references/Cyclops%20v2/Feierabend-R2/RETURN.md) · [WS0](https://github.com/georg-doc/KFB-Stunt-Car-Race/issues/153#issuecomment-7792565071) · [WSA Cyclops](https://github.com/georg-doc/dr-cyclops-character-kit/issues/1#issuecomment-7792566184). R1/R2, room and companion assets, rebuild and Chromium evidence. A3 retained. Offline only.

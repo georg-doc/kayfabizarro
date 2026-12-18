@@ -1,3 +1,6 @@
+## 18.12.2026 · [ToolBox – Storytold, FigCraft und Lyria](https://github.com/georg-doc/kayfabizarro/tree/main/tools/KFB-ToolBox/storytold-r1)
+19 kommentierte Einträge, lokaler Pitch-Helfer, 12/12 Node-Prüfungen mit synthetischen Daten. [Return und nächster Versuch](https://github.com/georg-doc/kayfabizarro/tree/main/tools/KFB-ToolBox/storytold-r1/RETURN.md). Recherche, keine Runtime- oder Produktfreigabe.
+
 # KFB ToolBox v1
 
 **Einstieg:** [START_HERE.md](START_HERE.md) · [Masterplan](MASTERPLAN.md) · [frischer Produktionschat](_handover/TOOLBOX_V1_2026-09-14/START_HERE.md)

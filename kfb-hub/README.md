@@ -1,3 +1,6 @@
+## 18.12.2026 · [ToolBox – Storytold, FigCraft und Lyria](https://github.com/georg-doc/kayfabizarro/tree/main/tools/KFB-ToolBox/storytold-r1)
+19 kommentierte Einträge, lokaler Pitch-Helfer, 12/12 Node-Prüfungen mit synthetischen Daten. [Return und nächster Versuch](https://github.com/georg-doc/kayfabizarro/tree/main/tools/KFB-ToolBox/storytold-r1/RETURN.md). Recherche, keine Runtime- oder Produktfreigabe.
+
 # KFB Production Hub
 
 **Permanent URL:** https://kayfabizarro.pages.dev/kfb-hub/

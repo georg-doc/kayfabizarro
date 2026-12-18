@@ -1,7 +1,7 @@
 {
   "schema": "kfb.surface-board/2",
-  "revision": "2026-12-06.4",
-  "updatedAt": "2026-12-06T21:29:38Z",
+  "revision": "2026-12-18.1",
+  "updatedAt": "2026-12-18T15:42:07.157Z",
   "owner": "KFB Production Control",
   "syncMode": "LIVE_GITHUB_MAIN",
   "liveSource": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/kfb-hub/current-board.json",
@@ -664,6 +664,11 @@
       "title": "WS0 · Black Ink Blob Character Production (candidate)",
       "summary": "18 visually approved source sheets; L0/L1/L2 prompt system, alpha and cell-risk QA; no new PNG asset import or game-runtime PASS. WS0 intake issue #466.",
       "url": "https://github.com/georg-doc/kayfabizarro/blob/docs/ws0-black-ink-blob-series-2026-11-04/media/2D_Assets/KFB_Custom/WS0_BLACK_INK_BLOB_SERIES/README.md"
+    },
+    {
+      "title": "ToolBox · Storytold und Redaktion",
+      "summary": "19 Werkzeuge, lokale Job-Pitches, sieben VS-Code-Slices. Recherche und Tests, keine Produktfreigabe.",
+      "url": "https://github.com/georg-doc/kayfabizarro/tree/main/tools/KFB-ToolBox/storytold-r1"
     }
   ],
   "surfaceRoles": {
