@@ -1,0 +1,222 @@
+[
+  {
+    "command": "node.create",
+    "params": {
+      "type": "component",
+      "name": "Breite=390",
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 218,
+      "props": {
+        "fill": "#fff9e9",
+        "cornerRadius": 18
+      },
+      "children": [
+        {
+          "type": "rectangle",
+          "x": 24,
+          "y": 22,
+          "width": 14,
+          "height": 14,
+          "props": {
+            "fill": "#dc623c",
+            "cornerRadius": 7
+          }
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 18,
+          "text": "Platon   /   Höhlengleichnis",
+          "props": {
+            "fontSize": 16,
+            "fill": "#143b38",
+            "fontWeight": 400
+          }
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 53,
+          "text": "Wessen Schatten?",
+          "props": {
+            "fontSize": 32,
+            "fill": "#143b38",
+            "fontWeight": 700
+          }
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 111,
+          "text": "Dreh die Lampe. Was wandert mit?",
+          "props": {
+            "fontSize": 18,
+            "fill": "#143b38",
+            "fontWeight": 400
+          }
+        },
+        {
+          "type": "rectangle",
+          "x": 24,
+          "y": 152,
+          "width": 342,
+          "height": 2,
+          "props": {
+            "fill": "#d7d2be",
+            "cornerRadius": 0
+          }
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 172,
+          "text": "Politeia VII  ·  514a–515c",
+          "props": {
+            "fontSize": 15,
+            "fill": "#56645b",
+            "fontWeight": 400
+          }
+        },
+        {
+          "type": "text",
+          "x": 296,
+          "y": 169,
+          "text": "Quelle",
+          "props": {
+            "fontSize": 17,
+            "fill": "#a34525",
+            "fontWeight": 700
+          }
+        }
+      ]
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "component",
+      "name": "Breite=620",
+      "x": 430,
+      "y": 0,
+      "width": 620,
+      "height": 218,
+      "props": {
+        "fill": "#fff9e9",
+        "cornerRadius": 18
+      },
+      "children": [
+        {
+          "type": "rectangle",
+          "x": 24,
+          "y": 22,
+          "width": 14,
+          "height": 14,
+          "props": {
+            "fill": "#dc623c",
+            "cornerRadius": 7
+          }
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 18,
+          "text": "Platon   /   Höhlengleichnis",
+          "props": {
+            "fontSize": 16,
+            "fill": "#143b38",
+            "fontWeight": 400
+          }
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 53,
+          "text": "Wessen Schatten?",
+          "props": {
+            "fontSize": 39,
+            "fill": "#143b38",
+            "fontWeight": 700
+          }
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 111,
+          "text": "Dreh die Lampe. Was wandert mit?",
+          "props": {
+            "fontSize": 18,
+            "fill": "#143b38",
+            "fontWeight": 400
+          }
+        },
+        {
+          "type": "rectangle",
+          "x": 24,
+          "y": 152,
+          "width": 572,
+          "height": 2,
+          "props": {
+            "fill": "#d7d2be",
+            "cornerRadius": 0
+          }
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 172,
+          "text": "Politeia VII  ·  514a–515c",
+          "props": {
+            "fontSize": 15,
+            "fill": "#56645b",
+            "fontWeight": 400
+          }
+        },
+        {
+          "type": "text",
+          "x": 526,
+          "y": 169,
+          "text": "Quelle",
+          "props": {
+            "fontSize": 17,
+            "fill": "#a34525",
+            "fontWeight": 700
+          }
+        }
+      ]
+    }
+  },
+  {
+    "command": "component.combineVariants",
+    "params": {
+      "ids": [
+        2,
+        10
+      ]
+    }
+  },
+  {
+    "command": "instance.create",
+    "params": {
+      "component": 2,
+      "x": 0,
+      "y": 300
+    }
+  },
+  {
+    "command": "instance.create",
+    "params": {
+      "component": 10,
+      "x": 430,
+      "y": 300
+    }
+  },
+  {
+    "command": "text.set",
+    "params": {
+      "id": 23,
+      "text": "Dreh die Lampe. Was bleibt stehen?"
+    }
+  }
+]
