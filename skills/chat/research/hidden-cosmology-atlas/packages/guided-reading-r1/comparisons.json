@@ -1,0 +1,275 @@
+[
+  {
+    "id": "edition-order",
+    "type": "Fassungen",
+    "question": "Wann sind zwei Fundstellen nur ein Befund?",
+    "sides": [
+      {
+        "board": "edition",
+        "panel": "fazit",
+        "excerpt": "Eine entsprechende Definition ist bereits im September 1937 belegt. Auf welche Veröffentlichung von 1938 sich das Transkript bezieht, bleibt offen."
+      },
+      {
+        "board": "salvi",
+        "panel": "fassungen",
+        "excerpt": "Zwei Publikationen, eine Studienlinie. Wer beide Zahlen als unabhängige Bestätigung behandelt, zählt die Arbeit doppelt."
+      }
+    ],
+    "together": "In beiden Fällen führt ein zweites Dokument zur Frage nach der Herkunft.",
+    "limit": "Bei der Studie ist die Versionsbeziehung bekannt. Beim Heft bleibt die genaue Vorlage des späteren Zitats offen.",
+    "next": "Welcher bibliografische Nachweis würde die beiden Druckfassungen miteinander verbinden?",
+    "causal": false
+  },
+  {
+    "id": "revision",
+    "type": "Kontrast",
+    "question": "Wann darf ich eine Zahl ersetzen?",
+    "sides": [
+      {
+        "board": "edition",
+        "panel": "transkript",
+        "excerpt": "Der einleitende Satz behauptet keine Erstveröffentlichung."
+      },
+      {
+        "board": "nudge",
+        "panel": "schaetzung",
+        "excerpt": "Die veröffentlichte Berichtigung ersetzt d = 0,45 durch d = 0,43."
+      }
+    ],
+    "together": "In beiden Dossiers kursieren zwei verschiedene Angaben. Nur in einem gibt es eine ausdrückliche Berichtigung.",
+    "limit": "Das ältere Heft belegt einen früheren Wortlaut. Es entscheidet nicht darüber, ob 1938 ein weiterer Druck erschien.",
+    "next": "Welches Dokument benennt ausdrücklich die zu ersetzende Stelle und den Ersatzwert?",
+    "causal": false
+  },
+  {
+    "id": "headline",
+    "type": "Messgrößen",
+    "question": "81,2 Prozent und 1,4 Prozentpunkte – welche Zahl ist größer?",
+    "sides": [
+      {
+        "board": "salvi",
+        "panel": "journal",
+        "excerpt": "Die Autoren berichten für personalisiertes GPT-4 gegenüber menschlichen Gesprächspartnern um 81,2 % höhere Odds für stärkere Zustimmung nach der Debatte."
+      },
+      {
+        "board": "nudge",
+        "panel": "praxis",
+        "excerpt": "Im Mittel steigt die Teilnahme um 1,4 Prozentpunkte."
+      }
+    ],
+    "together": "Beide Studien vergleichen eine Reaktion mit einer Bezugsgruppe.",
+    "limit": "Ein relativer Unterschied der Odds auf einer Zustimmungsskala und eine absolute Änderung einer Teilnahmequote haben keine gemeinsame Rangfolge.",
+    "next": "Welche Ausgangsrate, Zielgröße und Vergleichsgruppe müsste man für einen fairen Vergleich kennen?",
+    "causal": false
+  },
+  {
+    "id": "countercheck",
+    "type": "Gegenprobe",
+    "question": "Was ändert sich, wenn man den Vergleich wechselt?",
+    "sides": [
+      {
+        "board": "salvi",
+        "panel": "kontrolle",
+        "excerpt": "Die Autoren lassen offen, wie viel des beobachteten Vorteils auf Personalisierung zurückgeht."
+      },
+      {
+        "board": "nudge",
+        "panel": "einwand",
+        "excerpt": "In ihrer Analyse finden sie keinen belastbaren Gesamteffekt nach dieser Anpassung."
+      }
+    ],
+    "together": "Ein Befund kann an Überzeugungskraft verlieren, sobald man eine andere Vergleichsfrage stellt.",
+    "limit": "Die KI-Studie vergleicht Versuchsbedingungen. Die Gegenrechnung untersucht, welche Studien überhaupt in die Auswertung gelangten.",
+    "next": "Welche einzelne Annahme wird jeweils verändert und was bleibt konstant?",
+    "causal": false
+  },
+  {
+    "id": "missing",
+    "type": "Lücke",
+    "question": "Was fehlt zwischen den sichtbaren Stellen?",
+    "sides": [
+      {
+        "board": "edition",
+        "panel": "vergleich",
+        "excerpt": "Im Heft steht dazwischen ein weiterer Absatz über künstliche Knappheit."
+      },
+      {
+        "board": "nudge",
+        "panel": "auswahl",
+        "excerpt": "Für die Nudge-Literatur sieht auch das Team um Mertens Anzeichen für selektive Veröffentlichung."
+      }
+    ],
+    "together": "In beiden Fällen verändert die Auswahl des sichtbaren Materials, was man daraus folgern kann.",
+    "limit": "Der Absatz ist direkt nachlesbar. Die Zahl unveröffentlichter Studien muss geschätzt werden. Aus beidem folgt für sich allein keine Absicht.",
+    "next": "Ist die Lücke am Original nachweisbar oder nur unter bestimmten Annahmen abschätzbar?",
+    "causal": false
+  },
+  {
+    "id": "time",
+    "type": "Zeithorizont",
+    "question": "Wie weit reicht ein einzelner Zeitpunkt?",
+    "sides": [
+      {
+        "board": "edition",
+        "panel": "heft",
+        "excerpt": "In der linken Spalte auf der gedruckten Seite 2 stehen Monat, Jahr und Inhaltsverzeichnis."
+      },
+      {
+        "board": "salvi",
+        "panel": "mass",
+        "excerpt": "Hier geht es um einen Vergleich auf einer abgestuften Zustimmungsskala."
+      }
+    ],
+    "together": "Ein datiertes Heft und eine Befragung unmittelbar nach einer Debatte fixieren jeweils einen Beobachtungspunkt.",
+    "limit": "Für die Erstveröffentlichung fehlen gegebenenfalls frühere Hefte. Für die Dauer einer Meinungsänderung fehlen spätere Messungen.",
+    "next": "Welche frühere oder spätere Beobachtung könnte die bisherige Einordnung verändern?",
+    "causal": false
+  },
+  {
+    "id": "scales",
+    "type": "Reichweite",
+    "question": "Was trennt eine Versuchssituation vom Alltag?",
+    "sides": [
+      {
+        "board": "salvi",
+        "panel": "design",
+        "excerpt": "Nach kurzen Online-Debatten gaben Teilnehmer erneut an, wie stark sie einer Aussage zustimmten."
+      },
+      {
+        "board": "nudge",
+        "panel": "praxis",
+        "excerpt": "DellaVigna und Linos untersuchen 126 randomisierte Versuche zweier US-amerikanischer Nudge Units."
+      }
+    ],
+    "together": "Beide Untersuchungen messen, wie sich Entscheidungen unter veränderten Bedingungen verschieben.",
+    "limit": "Eine Zustimmungsangabe nach einem Gespräch und die tatsächliche Teilnahme an einem Programm sind unterschiedliche Endpunkte.",
+    "next": "Wie ließe sich dieselbe Entscheidung einmal im Gespräch und einmal im Alltag beobachten?",
+    "causal": false
+  },
+  {
+    "id": "scope",
+    "type": "Zuschreibung",
+    "question": "Wer zieht hier den Schluss?",
+    "sides": [
+      {
+        "board": "edition",
+        "panel": "relation",
+        "excerpt": "Die Zuordnung stammt aus der Redaktion. Sie belegt weder eine direkte Übernahme noch einen Datierungsfehler."
+      },
+      {
+        "board": "salvi",
+        "panel": "titel",
+        "excerpt": "Wie viel davon die persönlichen Angaben erklären, ließ sich im direkten Vergleich nicht sicher bestimmen."
+      }
+    ],
+    "together": "Die Redaktion muss unterscheiden, was eine Quelle sagt und welche Deutung sie selbst ergänzt.",
+    "limit": "Eine Editionshypothese und eine Erklärung für einen statistischen Unterschied benötigen verschiedene Prüfungen.",
+    "next": "Welche stärkere Behauptung würde der vorgeschlagene Satz beim Leser nahelegen?",
+    "causal": false
+  },
+  {
+    "id": "counting",
+    "type": "Zählweise",
+    "question": "Wie viele Beobachtungen stecken in einer Zahl?",
+    "sides": [
+      {
+        "board": "salvi",
+        "panel": "preprint",
+        "excerpt": "Die frühere Fassung berichtet 81,7 % höhere Odds."
+      },
+      {
+        "board": "nudge",
+        "panel": "synthese",
+        "excerpt": "Hu und Kollegen berichten 2025 für ihre Zusammenfassung von 14 Metaanalysen einen Wert von d = 0,27."
+      }
+    ],
+    "together": "Wer mehrere Arbeiten zusammenfasst, muss zuerst klären, welche Daten jede Fassung enthält.",
+    "limit": "Vorabdruck und Journalfassung gehören zusammen. Ob sich in den 14 Übersichten einzelne Studien überschneiden, lässt sich an der Zahl 14 nicht ablesen.",
+    "next": "Welche Primärstudien werden in mehr als einer Übersicht ausgewertet?",
+    "causal": false
+  },
+  {
+    "id": "measure",
+    "type": "Maßstab",
+    "question": "Wer gestaltet eine Entscheidung?",
+    "sides": [
+      {
+        "board": "edition",
+        "panel": "passage",
+        "excerpt": "Sie beschreibt die Organisation von Produktion und Verteilung als technische Aufgabe."
+      },
+      {
+        "board": "nudge",
+        "panel": "praxis",
+        "excerpt": "Die Versuche unterscheiden sich in Maßnahmen und Zielgruppen."
+      }
+    ],
+    "together": "Der historische Text und die Feldversuche eröffnen die Frage, wer die Bedingungen einer Entscheidung gestaltet.",
+    "limit": "Das Heft formuliert ein gesellschaftliches Programm, die Feldversuche messen begrenzte Eingriffe. Die gedankliche Nähe belegt keine historische Verbindung.",
+    "next": "Wer entscheidet über das Ziel, und woran würde eine betroffene Person den Eingriff erkennen?",
+    "causal": false
+  },
+  {
+    "id": "finding",
+    "type": "Prüfverfahren",
+    "question": "Wo sitzt die Unsicherheit?",
+    "sides": [
+      {
+        "board": "edition",
+        "panel": "datum",
+        "excerpt": "Die Datierung und die Textstelle stehen auf zwei verschiedenen Seiten."
+      },
+      {
+        "board": "nudge",
+        "panel": "antwort",
+        "excerpt": "Keines davon ist ein neues Experiment."
+      }
+    ],
+    "together": "Ein Dokument kann mehrere Fundstellen liefern. Eine Untersuchung kann mehrere Schätzungen liefern.",
+    "limit": "Die Seiten stützen verschiedene Teilfragen. Die Szenarien rechnen dagegen dieselbe Frage mit veränderten Annahmen durch.",
+    "next": "Was entfällt beim Weglassen einer Seite oder eines Vergleichsszenarios?",
+    "causal": false
+  },
+  {
+    "id": "effect",
+    "type": "Methodenstreit",
+    "question": "Widersprechen sich d = 0,43 und „kein belastbarer Effekt“?",
+    "sides": [
+      {
+        "board": "nudge",
+        "panel": "schaetzung",
+        "excerpt": "Ihr Gesamtwert beträgt d = 0,43."
+      },
+      {
+        "board": "nudge",
+        "panel": "einwand",
+        "excerpt": "In ihrer Analyse finden sie keinen belastbaren Gesamteffekt nach dieser Anpassung."
+      }
+    ],
+    "together": "Maier und Kollegen prüfen den Gesamtbefund der Übersicht von Mertens und Kollegen anhand der zusammengetragenen Daten erneut.",
+    "limit": "Die Schätzungen setzen Verschiedenes voraus. Der Streit dreht sich darum, wie belastbar der Durchschnitt nach Berücksichtigung der Publikationsauswahl bleibt.",
+    "next": "Welche Annahmen über nicht veröffentlichte Ergebnisse verändern die Schätzung am stärksten?",
+    "causal": false
+  },
+  {
+    "id": "averages",
+    "type": "Kontrast",
+    "question": "Wie passt ein Wert nahe null zu positiven Feldversuchen?",
+    "sides": [
+      {
+        "board": "nudge",
+        "panel": "synthese",
+        "excerpt": "Nach ihrer Anpassung für Publikationsverzerrung sinkt er auf d = 0,004."
+      },
+      {
+        "board": "nudge",
+        "panel": "praxis",
+        "excerpt": "Im Mittel steigt die Teilnahme um 1,4 Prozentpunkte."
+      }
+    ],
+    "together": "Beide Arbeiten verdichten zahlreiche Untersuchungen zu einem Durchschnitt.",
+    "limit": "Sie verwenden unterschiedliche Auswahlkriterien, Maßzahlen und Zielgruppen. Die beiden Werte widerlegen sich daher nicht.",
+    "next": "Auf welche identische Maßnahme und Zielgröße ließen sich beide Datensätze eingrenzen?",
+    "causal": false
+  }
+]

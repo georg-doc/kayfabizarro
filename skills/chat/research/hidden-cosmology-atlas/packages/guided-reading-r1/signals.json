@@ -1,0 +1,146 @@
+[
+  {
+    "label": "Fassungen",
+    "words": [
+      "frühere fassung",
+      "erstveröffentlichung",
+      "nachdruck",
+      "vorabdruck",
+      "berichtigung",
+      "eine studienlinie",
+      "späteren veröffentlichung",
+      "früheren wortlaut",
+      "auf welche veröffentlichung"
+    ],
+    "question": "Wann ändert eine zweite Fassung die Aussage?",
+    "next": "Was unterscheidet die beiden Versionen, und welche Angabe wird ausdrücklich ersetzt?",
+    "limit": "Eine neue Fassung kann dieselben Daten enthalten. Erst der Vergleich mit dem ursprünglichen Text zeigt, was sich geändert hat.",
+    "priority": 3
+  },
+  {
+    "label": "Offene Frage",
+    "words": [
+      "bleibt offen",
+      "bleiben offen",
+      "bleibt hier offen",
+      "lassen offen",
+      "nicht bestimmen",
+      "nicht sicher bestimmen",
+      "bleibt separat zu prüfen",
+      "nicht berücksichtigt",
+      "keinen belastbaren"
+    ],
+    "question": "Was bleibt nach dem Lesen beider Stellen offen?",
+    "next": "Welche zusätzliche Beobachtung oder Fundstelle könnte die offene Frage in jedem Fall entscheiden?",
+    "limit": "Die Lücken können verschiedene Ursachen haben. Prüfe für jede Aussage einzeln, welcher Beleg fehlt.",
+    "priority": 1
+  },
+  {
+    "label": "Gegenprobe",
+    "words": [
+      "direkten vergleich",
+      "vergleichsgruppe",
+      "ohne persönliche angaben",
+      "selektive veröffentlichung",
+      "angenommenen verzerrung",
+      "neu aus",
+      "mehreren modellen",
+      "vergleich erreichte",
+      "mit und ohne persönliche angaben",
+      "diskutiert mit gpt"
+    ],
+    "question": "Welche Annahme würdest du zur Probe verändern?",
+    "next": "Welche Größe bleibt im jeweiligen Vergleich konstant, und welche müsste man verändern?",
+    "limit": "Ein anderer Vergleich kann eine andere Frage beantworten. Welche Schlussfolgerung würde dann noch gelten?"
+  },
+  {
+    "label": "Messgröße",
+    "words": [
+      "prozentpunkt",
+      "standardisiert",
+      "höhere odds",
+      "zustimmungsskala",
+      "effektgrößen",
+      "teilnahmequote",
+      "gesamtwert",
+      "wert von d",
+      "anteil überzeugt"
+    ],
+    "question": "Worauf bezieht sich die Zahl jeweils?",
+    "next": "Welche Einheit, welche Bezugsgruppe und welchen Zeitraum verwendet jede Untersuchung?",
+    "limit": "Lege zuerst fest, was gezählt wird. Ähnlich aussehende Zahlen können unterschiedliche Größen beschreiben."
+  },
+  {
+    "label": "Zuschreibung",
+    "words": [
+      "die autoren",
+      "das team um",
+      "die redaktion",
+      "stammt aus der redaktion",
+      "kollegen berichten"
+    ],
+    "question": "Wer steht hinter der jeweiligen Aussage?",
+    "next": "Welche Aussage steht in der Originalquelle, und welcher Teil stammt aus einer späteren Deutung?",
+    "limit": "Die Textstellen nennen unterschiedliche Sprecher. Was behaupten sie selbst und was deutet die Redaktion?"
+  },
+  {
+    "label": "Zählweise",
+    "words": [
+      "zwei verschiedenen seiten",
+      "eine studienlinie",
+      "stichprobengröße",
+      "unabhängige bestätigung",
+      "ein neues experiment",
+      "effektgrößen aus",
+      "metaanalysen",
+      "selben forschungsarbeit",
+      "zusammengetragene material"
+    ],
+    "question": "Was zählt als unabhängige Beobachtung?",
+    "next": "An welchen Dokumenten oder Datensätzen ließe sich eine Doppelzählung erkennen?",
+    "limit": "Mehr Fundstellen bedeuten nicht automatisch mehr unabhängige Beobachtungen. Prüfe, worauf jede Angabe zurückgeht.",
+    "priority": 1.5
+  },
+  {
+    "label": "Zeitpunkt",
+    "words": [
+      "nach der debatte",
+      "nach kurzen online-debatten",
+      "monat, jahr",
+      "zeitpunkt",
+      "die datierung und"
+    ],
+    "question": "Welcher Zeitpunkt ist für die Aussage entscheidend?",
+    "next": "Was wurde jeweils zuerst dokumentiert, und was erfährt man erst aus einer späteren Quelle?",
+    "limit": "Das Datum einer Veröffentlichung und der Zeitpunkt einer Beobachtung können auseinanderliegen."
+  },
+  {
+    "label": "Einwand",
+    "words": [
+      "keinen belastbaren",
+      "weder eine direkte",
+      "nicht sicher bestimmen",
+      "lässt sich kein anteil",
+      "lassen offen",
+      "nicht bestimmen",
+      "keine erstveröffentlichung"
+    ],
+    "question": "Wie weit trägt der Einwand?",
+    "next": "Welche stärkere Behauptung schränkt die Textstelle ein? Welche Beobachtung bleibt trotzdem bestehen?",
+    "limit": "Hier lohnt sich der Blick auf die genaue Formulierung. Ein Vorbehalt ist keine Widerlegung der anderen Quelle."
+  },
+  {
+    "label": "Wortlaut",
+    "words": [
+      "der definition",
+      "im heft steht dazwischen",
+      "die redaktion kann",
+      "aus dieser angabe",
+      "die autoren lassen offen"
+    ],
+    "question": "Welcher Zusatz macht die Aussage präziser?",
+    "next": "Wie lässt sich die Textstelle knapp wiedergeben, ohne den Sinn der Aussage zu verändern?",
+    "limit": "Welche Formulierung ist im Original zu finden? Prüfe, wie ein ausgelassener Zusatz die Aussage verändern würde.",
+    "priority": -1
+  }
+]

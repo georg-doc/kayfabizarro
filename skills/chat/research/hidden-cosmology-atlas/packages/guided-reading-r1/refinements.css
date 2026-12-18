@@ -1,0 +1,121 @@
+/* Reader R5.1 · same palette, camera and player */
+#app:is([data-mode=paused],[data-mode=preview]) #world :is(.node:not(.focus),.edge){opacity:0;pointer-events:none}
+#app #world .node.focus .card{border-color:var(--quiet-line)}
+#app #world .node header{align-items:center;gap:8px 10px;margin-bottom:15px}
+#app #world .node header::before{width:24px}
+#app #world .node h2{flex-basis:auto;max-width:100%;text-wrap:balance;overflow-wrap:anywhere}
+#app #world .body{hyphens:manual}
+#app #world .body p{margin-bottom:.72em}
+#app #world .body p:last-child{margin-bottom:0}
+#app #world .body td,#app #world .body th{overflow-wrap:anywhere}
+#app #world .fartitle{padding:5%;border:3px solid var(--quiet-line);border-radius:24px;line-height:1.13;hyphens:manual;letter-spacing:-.02em;overflow-wrap:anywhere;box-shadow:0 6px 26px #20140609;cursor:pointer}
+#app #world .fartitle.at-stop{color:var(--k-source);border-color:var(--k-source);background:color-mix(in srgb,var(--k-source) 7%,var(--panel))}
+#app #world .fartitle:hover{border-color:var(--k-source)}
+#app[data-view=overview] #world .edge{border-top-width:4px;opacity:.72}
+#app[data-view=overview] #world .edge:after{border-width:9px 0 9px 17px;top:-11px}
+#app #reading-tools #branch:before,#app #player #play:before{position:absolute;inset:0;margin:auto}
+#app #foot #narr{background:transparent;padding:4px 10px;line-height:1.4}
+#app[data-view=doc] #foot #narr{background:var(--panel)}
+#app #foot #focus-rail{box-shadow:0 4px 18px #2418030c,0 1px 3px #24180309}
+#app #chapter-name{font-weight:550}
+#app #chapters{width:clamp(210px,30vw,324px)}
+#app #bar:before,#app #bar i{height:3px}
+#app #bar i:after{content:"";position:absolute;right:-4px;top:-3px;width:9px;height:9px;background:var(--k-source);border-radius:50%}
+#app #bar:focus-within i:after,#app #bar:hover i:after{transform:scale(1.25)}
+#app #corners .start{overflow:hidden}
+#app #fork #discard{margin:-7px -9px 0 8px}
+#app #fork #context-header{font:500 14px/1.45 var(--body);text-transform:none;letter-spacing:0;margin-bottom:6px;max-width:88%}
+#app #fork h2{margin:0 0 15px}
+#app #fork #anchor-preview{margin:8px 0 6px}
+#app #fork #anchor-refs{margin-bottom:15px}
+#app #fork #query{min-height:44px}
+#app #fork #suggestions{gap:6px;margin:10px 0 4px}
+#app #fork .branch-actions{display:flex;align-items:center;justify-content:space-between;position:sticky;bottom:0;padding:10px 0;z-index:2;gap:8px;flex-wrap:wrap}
+#app #fork .branch-actions .btn{min-height:44px}
+#app #fork #continue-reading{margin:0;padding-inline:16px;border:0;border-radius:26px;color:var(--panel);background:var(--k-source)}
+#app #fork #continue-reading:hover{background:var(--ink)}
+#app #fork #edit-order:not([open])~.branch-actions :is(#apply,#try){display:none}
+#app #fork #edit-order:not([open])~.branch-actions #continue-reading{margin-right:auto}
+#app #fork .branch-tools{justify-content:flex-start}
+#app #fork #as-request{font-size:14px}
+#app #fork #edit-order summary{padding:6px 0}
+#app #context-text{overflow-wrap:anywhere}
+#app #fork #path-message:empty{display:none}
+#app #doc .node{scroll-margin-block:0}
+#app #doc .body{line-height:1.65}
+#app[data-view=doc] #foot:before{content:"";position:absolute;inset:-14px 0 -45px;z-index:-1;background:linear-gradient(transparent,var(--panel) 30%);pointer-events:none}
+#app[data-view=doc][data-idle=true] #foot:before{display:none}
+@media(max-width:820px){
+ #app #chapters{width:184px}
+ #app #explore{bottom:calc(80px + env(safe-area-inset-bottom))}
+}
+@media(max-width:660px),(max-height:500px){
+ #app #chapters{width:44px}
+ #app #world .node .card{padding:18px 19px}
+ #app #world .node h2{font-size:26px}
+ #app #world .node .body{line-height:1.48}
+ #app #world .node header{margin-bottom:12px}
+ #app #world .node header:before{display:none}
+ #app #world .node header .chip.kind{flex:1 1 100%}
+ #app #fork{padding:18px 19px 0}
+ #app #fork .branch-actions{display:flex}
+ #app #foot #narr{font-size:15px;padding:3px 4px}
+}
+@media(max-width:480px){
+ #app #fork #continue-reading{width:100%}
+ #app #fork #suggestions .btn{border-radius:14px}
+ #app #fork #fork-title{font-size:25px}
+ #app #fork .branch-actions{gap:5px}
+ #app #fork .branch-actions .btn{font-size:14px}
+ #app #world .node .chip.kind{font-size:12px}
+ #app #world .node header{gap:5px}
+}
+@media(max-width:359px){
+ #app #world .node .card{padding:15px}
+ #app #world .node h2{font-size:24px}
+ #app #foot #narr{font-size:14px}
+}
+@media(max-height:500px){
+ #app #world .node .card{padding:14px 21px}
+ #app #world .node header .chip.kind{flex:0 0 auto}
+ #app #world .node header{margin-bottom:10px}
+ #app #world .node h2{font-size:25px}
+ #app #world .node .body{line-height:1.42}
+ #app #foot #narr{font-size:14px;max-height:5.9em;max-width:calc(100vw - 407px)}
+ #app[data-mode=explore] #explore{bottom:6px}
+ #app[data-mode=explore] #foot{justify-content:flex-start}
+}
+@media(max-width:680px) and (max-height:500px){
+ #app #foot{flex-direction:column;gap:4px}
+ #app #foot #narr{max-width:96vw;max-height:4.5em}
+ #app #foot #bar{width:38px}
+ #app[data-mode=explore] #foot{align-items:flex-start}
+ #app #focus-rail{max-width:96vw}
+}
+@media(max-width:446px) and (max-height:500px){
+ #app[data-mode=explore] #explore{bottom:66px}
+ #app[data-mode=explore] #foot{align-items:center}
+}
+@media(prefers-reduced-motion:no-preference){
+ #app #bar i:after{transition:transform .15s ease-out}
+ #app #world .fartitle{transition:background .16s ease,border-color .16s ease}
+}
+
+/* Only the article column scrolls. A surrounding focus or title must not shift the chrome. */
+#app[data-skin=atlas]{overflow:clip}
+#app[data-view=overview] #world{transform-style:flat}
+#app[data-view=overview] #world .node{z-index:1}
+#app[data-view=doc] #corners:before{inset:-12px -18px -11px}
+#app[data-view=doc] #foot:before{bottom:calc(0px - max(18px,env(safe-area-inset-bottom)))}
+#app #doc .body{hyphens:manual}
+#app #doc .node h2{overflow-wrap:anywhere}
+#app #doc .node .card{padding-top:24px}
+#app #doc .body :is(td,th){overflow-wrap:anywhere}
+#app #fork #anchor-preview:empty{display:none}
+#app #fork #path-message{line-height:1.45}
+#app #fork #context-header{white-space:normal;overflow-wrap:anywhere}
+#app #fork #query{min-width:0}
+#app #world .fartitle{background-color:var(--panel)}
+@media(max-width:660px){
+ #app[data-view=doc] #foot:before{bottom:calc(0px - max(9px,env(safe-area-inset-bottom)))}
+}

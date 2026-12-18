@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {routeFrame,cameraPose,focusBeat,canvasProjection} from './direction.mjs';
+const a={tx:0,ty:0,tz:0,pitch:0,yaw:0,s:.5},b={tx:600,ty:200,tz:-280,pitch:8,yaw:-14,s:2};
+const nodes=['frage','transkript','datum','heft'].map((id,i)=>({id,row:i>>1,col:i%2,x:i%2*700,y:(i>>1)*460,width:550,height:360,text:id}));
+const edges=[{id:'p',from:'frage',to:'datum',type:'sequence'},{id:'r',from:'frage',to:'transkript',type:'source'}];
+test('Opening frames the question, evidence and next step together',()=>assert.deepEqual(routeFrame(nodes,edges,'frage',null,true),['frage','datum','transkript']));
+test('Side move retains both endpoints',()=>assert.deepEqual(routeFrame(nodes,edges,'heft','transkript',false),['heft','transkript']));
+test('No phantom panel for a missing target',()=>assert.throws(()=>routeFrame(nodes,edges,'other')));
+test('Time interpolation moves through depth and keeps exponential zoom',()=>assert.deepEqual(cameraPose(a,b,.5),{tx:300,ty:100,tz:-140,pitch:4,yaw:-7,s:1}));
+test('Seeking back to the same point loses no precision',()=>{const p=cameraPose(a,b,.23);cameraPose(a,b,.9);assert.deepEqual(cameraPose(a,b,.23),p)});
+test('The camera settles before the sentence ends',()=>{assert.equal(focusBeat(.05),0);assert.equal(focusBeat(.4),1);assert.ok(focusBeat(.22)>0&&focusBeat(.22)<1)});
+test('JSON Canvas keeps node IDs and branch orientation',()=>{const c=canvasProjection(nodes,edges);assert.equal(c.edges[0].fromSide,'bottom');assert.equal(c.edges[1].fromSide,'right');assert.deepEqual(c.nodes.map(x=>x.id),nodes.map(x=>x.id))});
+test('Reject dangling links, duplicate identifiers and bad dimensions',()=>{assert.throws(()=>canvasProjection(nodes.slice(0,2),edges));assert.throws(()=>canvasProjection([...nodes,nodes[0]],edges));assert.throws(()=>canvasProjection([{...nodes[0],x:NaN}],[]))});
