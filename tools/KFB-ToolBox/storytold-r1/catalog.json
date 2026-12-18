@@ -1,0 +1,173 @@
+[
+  {
+    "id": "figcraft",
+    "role": "UIUX-Designer",
+    "use": "Komponenten, Varianten, Auto-Layout, Variablen",
+    "trial": "Eine Tafel in zwei Breiten, Text austauschen und Override prüfen",
+    "risk": "Kein Nachweis für verlustfreien Figma-Rundlauf",
+    "route": "local",
+    "source": "https://github.com/storytold/figcraft"
+  },
+  {
+    "id": "photocraft",
+    "role": "Character-Designer",
+    "use": "PSD, Ebenen, Masken, Batch",
+    "trial": "Original und freigestellte Pose vor hell und dunkel vergleichen",
+    "risk": "Schriften und Effekte beim Wiedereinlesen prüfen",
+    "route": "local",
+    "source": "https://github.com/storytold/photocraft"
+  },
+  {
+    "id": "effectcraft",
+    "role": "Technical-Artist",
+    "use": "Compositing, PNG-Folgen, JSON-Projekt",
+    "trial": "Einen Einschlag ohne Spiellogik exportieren und im Spiel auslösen",
+    "risk": "Lottie verliert komplexe Effekte",
+    "route": "local",
+    "source": "https://github.com/storytold/effectcraft"
+  },
+  {
+    "id": "anicraft",
+    "role": "Game-Animator",
+    "use": "Vektor-Timeline, Symbole, Sprite-Export",
+    "trial": "Eine Augenreaktion als Overlay testen",
+    "risk": "Bitmap-Puppen und Anker zuerst testen, frühe Alpha",
+    "route": "local",
+    "source": "https://github.com/storytold/anicraft"
+  },
+  {
+    "id": "materialcraft",
+    "role": "Technical-Artist",
+    "use": "Parametrische PBR-Maps",
+    "trial": "Ein vorhandenes Clay-Material in drei Rauheiten vergleichen",
+    "risk": "Alte Beispielbibliothek entfernt",
+    "route": "local",
+    "source": "https://github.com/storytold/materialcraft"
+  },
+  {
+    "id": "texturecraft",
+    "role": "Blender-WSB",
+    "use": "GLB, Masken, Baking, Textur-Export",
+    "trial": "Abnutzung einer Manschette isolieren und Maps ans Original binden",
+    "risk": "Rig und Morphs beim Reexport ungeprüft",
+    "route": "local",
+    "source": "https://github.com/storytold/texturecraft"
+  },
+  {
+    "id": "artcraft",
+    "role": "Art-Director",
+    "use": "2D/3D-Inszenierung, Kamerawahl, Posing",
+    "trial": "Eine Raumvorlage mit zwei Kameras vergleichen",
+    "risk": "Modellkosten und Identitätsdrift, Stage-MCP offen #2003",
+    "route": "studio",
+    "source": "https://github.com/storytold/artcraft"
+  },
+  {
+    "id": "vectorcraft",
+    "role": "UIUX-Designer",
+    "use": "Vektorformen und Pfade",
+    "trial": "Pin-Silhouette in zwei Größen prüfen",
+    "risk": "SVG-Filter gegen Original prüfen",
+    "route": "optional",
+    "source": "https://github.com/storytold/vectorcraft"
+  },
+  {
+    "id": "designcraft",
+    "role": "Producer-WS1",
+    "use": "Seitenvorlagen und Textfluss",
+    "trial": "Freigabebogen einer Doppelseite",
+    "risk": "Druck und Schriften separat prüfen",
+    "route": "optional",
+    "source": "https://github.com/storytold/designcraft"
+  },
+  {
+    "id": "filmcraft",
+    "role": "Producer-WS1",
+    "use": "Schnitt und Untertitel",
+    "trial": "Zwei Spielmitschnitte bildgleich gegenüberstellen",
+    "risk": "Codec und Farbraum prüfen",
+    "route": "optional",
+    "source": "https://github.com/storytold/filmcraft"
+  },
+  {
+    "id": "lightcraft",
+    "role": "Art-Director",
+    "use": "Farbanpassung und Bibliothek",
+    "trial": "Drei Referenzfotos unter gleicher Korrektur vergleichen",
+    "risk": "Keine Korrektur an QA-Originalen",
+    "route": "optional",
+    "source": "https://github.com/storytold/lightcraft"
+  },
+  {
+    "id": "soundcraft",
+    "role": "Sound-Designer",
+    "use": "Spuren, Marker, Automation",
+    "trial": "Vorhandene Sprach- und Effektspur auf Verständlichkeit prüfen",
+    "risk": "Export und Pegel messen",
+    "route": "optional",
+    "source": "https://github.com/storytold/soundcraft"
+  },
+  {
+    "id": "loopcraft",
+    "role": "Sound-Designer",
+    "use": "Clips, Automation, Stem-Export",
+    "trial": "Vorhandene freigegebene Spuren auf Schleifennaht und Phasenlage testen",
+    "risk": "Kein Ersatz für den FM-Transport",
+    "route": "optional",
+    "source": "https://github.com/storytold/loopcraft"
+  },
+  {
+    "id": "craft-anything",
+    "role": "Build-QA",
+    "use": "Inspektion und Vergleiche",
+    "trial": "Eigene Webansicht bei drei Breiten vergleichen",
+    "risk": "Spielverhalten nur teilweise geprüft",
+    "route": "reference",
+    "source": "https://github.com/storytold/craft-anything"
+  },
+  {
+    "id": "autocraft",
+    "role": "CTO",
+    "use": "Dubletten, Priorität, Status",
+    "trial": "Einen anonymisierten Issue-Auszug lesend sortieren",
+    "risk": "Kein Schreibzugriff oder Auto-Merge",
+    "route": "reference",
+    "source": "https://github.com/storytold/autocraft"
+  },
+  {
+    "id": "craft-ai-integrations",
+    "role": "CTO",
+    "use": "Adapter, Einwilligung, Jobs",
+    "trial": "Kosten und Provider vor Auftrag sichtbar machen",
+    "risk": "Schnittstellen im Wandel",
+    "route": "reference",
+    "source": "https://github.com/storytold/craft-ai-integrations"
+  },
+  {
+    "id": "craft-launcher",
+    "role": "Build-QA",
+    "use": "Installation und Updates",
+    "trial": "Versionen und Prüfsummen protokollieren",
+    "risk": "Keine automatischen Updates im Vergleichslauf",
+    "route": "reference",
+    "source": "https://github.com/storytold/craft-launcher"
+  },
+  {
+    "id": "lyria",
+    "role": "Sound-Designer",
+    "use": "Gemini Musik mit oder ohne Gesang",
+    "trial": "Verfügbarkeit, Download und Lizenznachweis dokumentieren",
+    "risk": "Keine pauschale kommerzielle Freigabe",
+    "route": "studio",
+    "source": "https://support.google.com/gemini/answer/16901237?hl=de"
+  },
+  {
+    "id": "suno",
+    "role": "Sound-Designer",
+    "use": "Bestandsarchiv",
+    "trial": "KFB-Favoriten auf bezahlten Download prüfen",
+    "risk": "Gratis-Downloads nur privat",
+    "route": "studio",
+    "source": "https://help.suno.com/en/articles/13614785"
+  }
+]
