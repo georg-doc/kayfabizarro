@@ -1,0 +1,56 @@
+{
+  "note": "Nur Prüfdaten für Redaktion, kein ix.raum-Schema oder Spielinhalt",
+  "sources": {
+    "atlas": {
+      "rev": "r1",
+      "visibility": "public"
+    }
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "title": "Wessen Schatten?",
+      "source": "atlas",
+      "rev": "r1",
+      "locator": "Tafel 2, Absatz 1",
+      "room": "eingang"
+    },
+    {
+      "id": "b2",
+      "title": "Die Lampe drehen",
+      "source": "atlas",
+      "rev": "r1",
+      "locator": "Tafel 2, Absatz 2",
+      "room": "licht"
+    }
+  ],
+  "tour": [
+    "b1",
+    "b2"
+  ],
+  "doors": [
+    [
+      "eingang",
+      "licht"
+    ]
+  ],
+  "resume": {
+    "stop": "b1",
+    "focus": "satz-2",
+    "zoom": 1.2
+  },
+  "layout": {
+    "b1": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2": [
+      340,
+      20,
+      40,
+      -9
+    ]
+  }
+}
