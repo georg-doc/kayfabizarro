@@ -1,0 +1,7 @@
+# VS Code · WS0 koordiniert 02 · UI/UX führt aus
+Ziel ist eine Entscheidung, ob FigCraft den Korrekturaufwand an einer bestehenden Tafel senkt. [Versuch und Befehle](README.md). Grundlagen und UIUX-Rollenkarte im Wiki lesen. E-010 und V-4365 beibehalten. Planung auf kayfabizarro/main, Folgearbeit isoliert auf vorgeschlagenem Zweig tooling/figcraft-02b. Kein Eingriff in Spiel, Atlas oder DocCheck.
+
+1. Im frischen Checkout die gespeicherte board.figcraft öffnen und neben board.png prüfen. Zuerst Quelldatei isoliert zeigen. CLI und MCP mit obigen Befehlen reproduzieren. Mac-Version dokumentieren.
+2. Dieselbe freigegebene Explainer-Tafel mit dem bisherigen Weg und in FigCraft bearbeiten. Einmal langen Titel einsetzen, lokalen Fragetext behalten, übergeordnete Farbe ändern. Bei 390 und Desktop auf Überlauf und Vererbung prüfen. Speichern, schließen, neu öffnen. Undo in aktiver Sitzung gesondert testen.
+3. Pro Weg Minuten, Handgriffe, Nacharbeit, visuelle Abweichungen und editierbare Felder melden. Bei verlorenem Text oder doppelter Inhaltspflege FigCraft nur für Entwürfe nutzen. Sonst einen schmalen Komponentenexport vorschlagen. Keine ungeprüfte Übernahme ins Design-Skill.
+4. Im Explainer-Kanal vor/nach, Quell-Commit, Versionen und Rückfall melden. WS1 behält Tour- und Quellenhoheit. Die Prüfdatei ist kein verbindlicher KFB-Stil. Glenns Original vor einer DocCheck-Ableitung separat zuordnen.
