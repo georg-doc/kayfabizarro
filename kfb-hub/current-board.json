@@ -1,7 +1,7 @@
 {
   "schema": "kfb.surface-board/2",
-  "revision": "2026-12-18.1",
-  "updatedAt": "2026-12-18T15:42:07.157Z",
+  "revision": "2026-12-18.2",
+  "updatedAt": "2026-12-18T15:53:12.214Z",
   "owner": "KFB Production Control",
   "syncMode": "LIVE_GITHUB_MAIN",
   "liveSource": "https://raw.githubusercontent.com/georg-doc/kayfabizarro/main/kfb-hub/current-board.json",
@@ -669,6 +669,11 @@
       "title": "ToolBox · Storytold und Redaktion",
       "summary": "19 Werkzeuge, lokale Job-Pitches, sieben VS-Code-Slices. Recherche und Tests, keine Produktfreigabe.",
       "url": "https://github.com/georg-doc/kayfabizarro/tree/main/tools/KFB-ToolBox/storytold-r1"
+    },
+    {
+      "title": "VS Code · FigCraft und Explainer 01/02",
+      "summary": "Versuch, Originaldatei und Aufträge für WS0 und WS1",
+      "url": "https://github.com/georg-doc/kayfabizarro/blob/e00ace9c60e09a7740bd11bfb9a61f34c1f00fd5/tools/KFB-ToolBox/storytold-r1/poc-01-02/README.md"
     }
   ],
   "surfaceRoles": {

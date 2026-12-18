@@ -1,3 +1,6 @@
+## 18.12.2026 · VS Code 01/02 gestartet
+[Versuch und Bild](https://github.com/georg-doc/kayfabizarro/blob/e00ace9c60e09a7740bd11bfb9a61f34c1f00fd5/tools/KFB-ToolBox/storytold-r1/poc-01-02/README.md) · [WS0 – FigCraft](https://github.com/georg-doc/kayfabizarro/blob/e00ace9c60e09a7740bd11bfb9a61f34c1f00fd5/tools/KFB-ToolBox/storytold-r1/poc-01-02/WS0.md) · [WS1 Explainer – Quellen](https://github.com/georg-doc/kayfabizarro/blob/e00ace9c60e09a7740bd11bfb9a61f34c1f00fd5/tools/KFB-ToolBox/storytold-r1/poc-01-02/WS1.md). 6/6 Quellenprüfungen, FigCraft 0.21.0 mit Varianten, MCP-Undo und identischem PNG nach JSON-Rundlauf. Offen sind interaktiver Atlas-Rücksprung und Vergleich am Mac. Keine Runtime-Änderung.
+
 # Return · 18.12.2026 · ToolBox / WS0
 [Start](README.md) · [Plan](BOARD.md) · [Audio](AUDIO.md) · [Prüfung](TESTS.md) · [Rollen-Einstieg](https://github.com/georg-doc/KFB-Stunt-Car-Race/blob/85bf4b8d723b4b91d80e3eae8fa9701fd1f3e9f7/docs/kfb-wiki/Grundlagen.md)
 
